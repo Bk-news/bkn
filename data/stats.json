@@ -21360,15 +21360,15 @@
    }
   },
   "2026-11-25": {
-   "total": 778,
-   "news": 767,
+   "total": 779,
+   "news": 768,
    "articles": 11,
    "positive": 0,
-   "neutral": 778,
+   "neutral": 779,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 239,
+    "US": 240,
     "GB": 159,
     "SA": 103,
     "DE": 2,
@@ -21393,7 +21393,7 @@
     "Arab News": 78,
     "WSJ": 26,
     "Spiegel": 2,
-    "Al-Monitor": 28,
+    "Al-Monitor": 29,
     "BBC": 19,
     "The Guardian": 28,
     "Reuters": 103,
@@ -21633,7 +21633,7 @@
     ],
     "Al-Monitor": [
      0,
-     28,
+     29,
      0
     ],
     "BBC": [
@@ -22414,15 +22414,15 @@
    }
   },
   "2026-11-26": {
-   "total": 627,
-   "news": 619,
+   "total": 629,
+   "news": 621,
    "articles": 8,
    "positive": 0,
-   "neutral": 627,
+   "neutral": 629,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 112,
+    "SA": 114,
     "US": 139,
     "GB": 141,
     "FR": 5,
@@ -22432,7 +22432,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 97,
+    "Arab News": 99,
     "富途牛牛": 1,
     "Al-Monitor": 26,
     "WSJ": 13,
@@ -22592,7 +22592,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     97,
+     99,
      0
     ],
     "富途牛牛": [
@@ -23373,18 +23373,18 @@
    }
   },
   "2026-11-27": {
-   "total": 526,
-   "news": 522,
+   "total": 528,
+   "news": 524,
    "articles": 4,
    "positive": 0,
-   "neutral": 526,
+   "neutral": 528,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 88,
     "HK": 3,
     "US": 117,
-    "SA": 85,
+    "SA": 87,
     "FR": 3,
     "DE": 2
    },
@@ -23394,7 +23394,7 @@
     "Reuters": 53,
     "South China Morning Post": 3,
     "WSJ": 8,
-    "Arab News": 78,
+    "Arab News": 80,
     "Bloomberg.com": 34,
     "Al-Monitor": 22,
     "Saudi Gazette": 17,
@@ -23600,7 +23600,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     80,
      0
     ],
     "Bloomberg.com": [
@@ -24511,15 +24511,15 @@
    }
   },
   "2026-11-28": {
-   "total": 188,
-   "news": 188,
+   "total": 223,
+   "news": 223,
    "articles": 0,
    "positive": 0,
-   "neutral": 188,
+   "neutral": 223,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 34,
+    "SA": 39,
     "US": 35,
     "JP": 1,
     "FR": 5,
@@ -24529,20 +24529,20 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Arab News": 31,
+    "Arab News": 40,
     "The Washington Post": 6,
     "CNN": 2,
     "Yeni Safak English": 9,
     "Al-Monitor": 18,
-    "Middle East Eye": 2,
-    "Breakingthenews.net": 2,
+    "Middle East Eye": 3,
+    "Breakingthenews.net": 3,
     "Khmer Times": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "Dawn": 1,
     "WSJ": 3,
     "Facebook": 1,
     "Nikkei Asia": 1,
-    "Bioengineer.org": 1,
+    "Bioengineer.org": 2,
     "France 24": 3,
     "Financial Times": 4,
     "BBC": 6,
@@ -24552,7 +24552,7 @@
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
-    "Arab News PK": 2,
+    "Arab News PK": 3,
     "A News": 1,
     "Industry Odisha": 1,
     "AD Middle East": 1,
@@ -24562,28 +24562,28 @@
     "ISNA News Agency": 1,
     "Arise News": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 4,
     "The Arab Weekly": 1,
     "ASHARQ AL-AWSAT English": 1,
     "CryptoSlate": 1,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 5,
     "The Friday Times": 1,
     "سانا": 2,
     "شفق نيوز": 2,
     "The Diplomatic Insight": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Traders Union": 1,
     "CNBC": 1,
     "The Business Standard": 1,
     "Follow the Money - Platform for investigative journalism": 1,
     "NDTV": 1,
     "The Hindu": 1,
-    "The Jerusalem Post": 1,
+    "The Jerusalem Post": 2,
     "thekabultribune.com": 1,
     "Gulf News": 1,
     "The National": 1,
     "Hürriyet Daily News": 1,
-    "Yahoo Sports": 4,
+    "Yahoo Sports": 5,
     "Agenzia Nova": 1,
     "UA.NEWS": 2,
     "شبكة يافا الإخبارية": 1,
@@ -24610,8 +24610,21 @@
     "Enab Baladi": 1,
     "امید رادیو": 1,
     "조선일보": 1,
-    "The Peninsula Qatar": 1,
-    "Crypto Briefing": 1
+    "The Peninsula Qatar": 2,
+    "Crypto Briefing": 1,
+    "news.sbs.co.kr": 1,
+    "파이낸셜뉴스": 1,
+    "Ahram Online": 1,
+    "Briefs Finance": 1,
+    "وكالة خبر للأنباء": 1,
+    "Kurdistan24": 1,
+    "Roya News English": 1,
+    "PPC Land": 1,
+    "Al Arabiya English": 1,
+    "The Indian EYE": 1,
+    "Jacobin": 1,
+    "NewsBreak: Local News & Alerts": 1,
+    "Middle East Monitor": 1
    },
    "sourceTone": {
     "X": [
@@ -24621,7 +24634,7 @@
     ],
     "Arab News": [
      0,
-     31,
+     40,
      0
     ],
     "The Washington Post": [
@@ -24646,12 +24659,12 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "Breakingthenews.net": [
      0,
-     2,
+     3,
      0
     ],
     "Khmer Times": [
@@ -24661,7 +24674,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Dawn": [
@@ -24686,7 +24699,7 @@
     ],
     "Bioengineer.org": [
      0,
-     1,
+     2,
      0
     ],
     "France 24": [
@@ -24736,7 +24749,7 @@
     ],
     "Arab News PK": [
      0,
-     2,
+     3,
      0
     ],
     "A News": [
@@ -24786,7 +24799,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     4,
      0
     ],
     "The Arab Weekly": [
@@ -24806,7 +24819,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     5,
      0
     ],
     "The Friday Times": [
@@ -24831,7 +24844,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Traders Union": [
@@ -24866,7 +24879,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "thekabultribune.com": [
@@ -24891,7 +24904,7 @@
     ],
     "Yahoo Sports": [
      0,
-     4,
+     5,
      0
     ],
     "Agenzia Nova": [
@@ -25026,10 +25039,75 @@
     ],
     "The Peninsula Qatar": [
      0,
-     1,
+     2,
      0
     ],
     "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "news.sbs.co.kr": [
+     0,
+     1,
+     0
+    ],
+    "파이낸셜뉴스": [
+     0,
+     1,
+     0
+    ],
+    "Ahram Online": [
+     0,
+     1,
+     0
+    ],
+    "Briefs Finance": [
+     0,
+     1,
+     0
+    ],
+    "وكالة خبر للأنباء": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "Roya News English": [
+     0,
+     1,
+     0
+    ],
+    "PPC Land": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "The Indian EYE": [
+     0,
+     1,
+     0
+    ],
+    "Jacobin": [
+     0,
+     1,
+     0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
      0,
      1,
      0
