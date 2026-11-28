@@ -23373,11 +23373,11 @@
    }
   },
   "2026-11-27": {
-   "total": 528,
-   "news": 524,
+   "total": 529,
+   "news": 525,
    "articles": 4,
    "positive": 0,
-   "neutral": 528,
+   "neutral": 529,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -23565,7 +23565,7 @@
     "DW.com": 1,
     "Envanter Medya": 1,
     "fundsforNGOs": 1,
-    "DD News": 1,
+    "DD News": 2,
     "www.unian.info": 1,
     "Texarkana Gazette": 1,
     "marketscreener.com": 1,
@@ -24455,7 +24455,7 @@
     ],
     "DD News": [
      0,
-     1,
+     2,
      0
     ],
     "www.unian.info": [
@@ -24511,25 +24511,25 @@
    }
   },
   "2026-11-28": {
-   "total": 223,
-   "news": 223,
+   "total": 241,
+   "news": 241,
    "articles": 0,
    "positive": 0,
-   "neutral": 223,
+   "neutral": 241,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 39,
+    "SA": 44,
     "US": 35,
     "JP": 1,
     "FR": 5,
-    "GB": 15,
+    "GB": 16,
     "HK": 1
    },
    "topics": {},
    "sources": {
-    "X": 1,
-    "Arab News": 40,
+    "X": 2,
+    "Arab News": 46,
     "The Washington Post": 6,
     "CNN": 2,
     "Yeni Safak English": 9,
@@ -24537,7 +24537,7 @@
     "Middle East Eye": 3,
     "Breakingthenews.net": 3,
     "Khmer Times": 1,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "Dawn": 1,
     "WSJ": 3,
     "Facebook": 1,
@@ -24548,7 +24548,7 @@
     "BBC": 6,
     "South China Morning Post": 2,
     "Saudi Gazette": 8,
-    "Reuters": 4,
+    "Reuters": 5,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24580,10 +24580,10 @@
     "The Hindu": 1,
     "The Jerusalem Post": 2,
     "thekabultribune.com": 1,
-    "Gulf News": 1,
-    "The National": 1,
+    "Gulf News": 2,
+    "The National": 2,
     "Hürriyet Daily News": 1,
-    "Yahoo Sports": 5,
+    "Yahoo Sports": 7,
     "Agenzia Nova": 1,
     "UA.NEWS": 2,
     "شبكة يافا الإخبارية": 1,
@@ -24624,17 +24624,22 @@
     "The Indian EYE": 1,
     "Jacobin": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "Middle East Monitor": 1
+    "Middle East Monitor": 1,
+    "صحيفة مال": 1,
+    "MTV Lebanon": 1,
+    "The Atlantic": 1,
+    "Daily Observer": 1,
+    "Critical Threats": 1
    },
    "sourceTone": {
     "X": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News": [
      0,
-     40,
+     46,
      0
     ],
     "The Washington Post": [
@@ -24674,7 +24679,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "Dawn": [
@@ -24729,7 +24734,7 @@
     ],
     "Reuters": [
      0,
-     4,
+     5,
      0
     ],
     "L'Orient Today": [
@@ -24889,12 +24894,12 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "The National": [
      0,
-     1,
+     2,
      0
     ],
     "Hürriyet Daily News": [
@@ -24904,7 +24909,7 @@
     ],
     "Yahoo Sports": [
      0,
-     5,
+     7,
      0
     ],
     "Agenzia Nova": [
@@ -25108,6 +25113,31 @@
      0
     ],
     "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "MTV Lebanon": [
+     0,
+     1,
+     0
+    ],
+    "The Atlantic": [
+     0,
+     1,
+     0
+    ],
+    "Daily Observer": [
+     0,
+     1,
+     0
+    ],
+    "Critical Threats": [
      0,
      1,
      0
