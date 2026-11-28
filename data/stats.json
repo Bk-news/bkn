@@ -24511,15 +24511,15 @@
    }
   },
   "2026-11-28": {
-   "total": 264,
-   "news": 264,
+   "total": 269,
+   "news": 269,
    "articles": 0,
    "positive": 0,
-   "neutral": 264,
+   "neutral": 269,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 45,
+    "SA": 48,
     "US": 37,
     "JP": 1,
     "FR": 5,
@@ -24529,12 +24529,12 @@
    "topics": {},
    "sources": {
     "X": 2,
-    "Arab News": 47,
+    "Arab News": 50,
     "The Washington Post": 6,
     "CNN": 2,
     "Yeni Safak English": 10,
     "Al-Monitor": 19,
-    "Middle East Eye": 3,
+    "Middle East Eye": 4,
     "Breakingthenews.net": 3,
     "Khmer Times": 1,
     "وكالة الأنباء السعودية": 5,
@@ -24639,7 +24639,8 @@
     "Africanews": 1,
     "Yahoo Finance": 1,
     "The Financial Express": 1,
-    "News of Bahrain": 1
+    "News of Bahrain": 1,
+    "Magzter": 1
    },
    "sourceTone": {
     "X": [
@@ -24649,7 +24650,7 @@
     ],
     "Arab News": [
      0,
-     47,
+     50,
      0
     ],
     "The Washington Post": [
@@ -24674,7 +24675,7 @@
     ],
     "Middle East Eye": [
      0,
-     3,
+     4,
      0
     ],
     "Breakingthenews.net": [
@@ -25198,6 +25199,11 @@
      0
     ],
     "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Magzter": [
      0,
      1,
      0
