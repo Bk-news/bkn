@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 532,
-   "news": 528,
+   "total": 533,
+   "news": 529,
    "articles": 4,
    "positive": 0,
-   "neutral": 532,
+   "neutral": 533,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 89,
     "HK": 3,
-    "US": 119,
+    "US": 120,
     "SA": 87,
     "FR": 3,
     "DE": 2
@@ -23396,7 +23396,7 @@
     "WSJ": 8,
     "Arab News": 80,
     "Bloomberg.com": 34,
-    "Al-Monitor": 23,
+    "Al-Monitor": 24,
     "Saudi Gazette": 17,
     "The Guardian": 4,
     "Xinhua": 1,
@@ -23610,7 +23610,7 @@
     ],
     "Al-Monitor": [
      0,
-     23,
+     24,
      0
     ],
     "Saudi Gazette": [
@@ -24511,44 +24511,44 @@
    }
   },
   "2026-11-28": {
-   "total": 277,
-   "news": 277,
+   "total": 316,
+   "news": 316,
    "articles": 0,
    "positive": 0,
-   "neutral": 277,
+   "neutral": 316,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "SA": 49,
-    "US": 42,
+    "SA": 60,
+    "US": 46,
     "JP": 1,
-    "FR": 5,
-    "GB": 18,
+    "FR": 6,
+    "GB": 29,
     "HK": 1
    },
    "topics": {},
    "sources": {
     "X": 2,
-    "Arab News": 51,
+    "Arab News": 62,
     "The Washington Post": 9,
     "CNN": 2,
     "Yeni Safak English": 10,
-    "Al-Monitor": 19,
+    "Al-Monitor": 21,
     "Middle East Eye": 4,
-    "Breakingthenews.net": 3,
-    "Khmer Times": 1,
+    "Breakingthenews.net": 4,
+    "Khmer Times": 2,
     "وكالة الأنباء السعودية": 5,
     "Dawn": 1,
     "WSJ": 5,
     "Facebook": 1,
     "Nikkei Asia": 1,
     "Bioengineer.org": 2,
-    "France 24": 3,
+    "France 24": 4,
     "Financial Times": 4,
-    "BBC": 6,
+    "BBC": 7,
     "South China Morning Post": 2,
-    "Saudi Gazette": 8,
-    "Reuters": 7,
+    "Saudi Gazette": 9,
+    "Reuters": 17,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24562,8 +24562,8 @@
     "ISNA News Agency": 1,
     "Arise News": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 4,
-    "The Arab Weekly": 1,
+    "Anadolu Ajansı": 5,
+    "The Arab Weekly": 2,
     "ASHARQ AL-AWSAT English": 1,
     "CryptoSlate": 1,
     "https://houseofsaud.com/": 5,
@@ -24583,7 +24583,7 @@
     "Gulf News": 2,
     "The National": 2,
     "Hürriyet Daily News": 1,
-    "Yahoo Sports": 8,
+    "Yahoo Sports": 9,
     "Agenzia Nova": 1,
     "UA.NEWS": 3,
     "شبكة يافا الإخبارية": 2,
@@ -24598,10 +24598,10 @@
     "Türkiye Today": 1,
     "ESPN": 1,
     "Qatar news agency": 1,
-    "Latin Times": 1,
+    "Latin Times": 2,
     "Fubo": 1,
-    "AP News": 1,
-    "The New York Times": 3,
+    "AP News": 2,
+    "The New York Times": 4,
     "Le Monde.fr": 2,
     "The Guardian": 1,
     "Daily Times": 1,
@@ -24612,13 +24612,13 @@
     "조선일보": 1,
     "The Peninsula Qatar": 2,
     "Crypto Briefing": 1,
-    "news.sbs.co.kr": 1,
+    "news.sbs.co.kr": 2,
     "파이낸셜뉴스": 1,
     "Ahram Online": 1,
     "Briefs Finance": 1,
     "وكالة خبر للأنباء": 1,
     "Kurdistan24": 1,
-    "Roya News English": 1,
+    "Roya News English": 2,
     "PPC Land": 1,
     "Al Arabiya English": 1,
     "The Indian EYE": 1,
@@ -24642,7 +24642,10 @@
     "News of Bahrain": 1,
     "Magzter": 1,
     "https://dailyasianage.com/": 1,
-    "Al Majalla": 1
+    "Al Majalla": 1,
+    "Free Malaysia Today": 1,
+    "The Straits Times": 1,
+    "MLQ.ai": 1
    },
    "sourceTone": {
     "X": [
@@ -24652,7 +24655,7 @@
     ],
     "Arab News": [
      0,
-     51,
+     62,
      0
     ],
     "The Washington Post": [
@@ -24672,7 +24675,7 @@
     ],
     "Al-Monitor": [
      0,
-     19,
+     21,
      0
     ],
     "Middle East Eye": [
@@ -24682,12 +24685,12 @@
     ],
     "Breakingthenews.net": [
      0,
-     3,
+     4,
      0
     ],
     "Khmer Times": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -24722,7 +24725,7 @@
     ],
     "France 24": [
      0,
-     3,
+     4,
      0
     ],
     "Financial Times": [
@@ -24732,7 +24735,7 @@
     ],
     "BBC": [
      0,
-     6,
+     7,
      0
     ],
     "South China Morning Post": [
@@ -24742,12 +24745,12 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     9,
      0
     ],
     "Reuters": [
      0,
-     7,
+     17,
      0
     ],
     "L'Orient Today": [
@@ -24817,12 +24820,12 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "The Arab Weekly": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -24922,7 +24925,7 @@
     ],
     "Yahoo Sports": [
      0,
-     8,
+     9,
      0
     ],
     "Agenzia Nova": [
@@ -24997,7 +25000,7 @@
     ],
     "Latin Times": [
      0,
-     1,
+     2,
      0
     ],
     "Fubo": [
@@ -25007,12 +25010,12 @@
     ],
     "AP News": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
      0,
-     3,
+     4,
      0
     ],
     "Le Monde.fr": [
@@ -25067,7 +25070,7 @@
     ],
     "news.sbs.co.kr": [
      0,
-     1,
+     2,
      0
     ],
     "파이낸셜뉴스": [
@@ -25097,7 +25100,7 @@
     ],
     "Roya News English": [
      0,
-     1,
+     2,
      0
     ],
     "PPC Land": [
@@ -25216,6 +25219,21 @@
      0
     ],
     "Al Majalla": [
+     0,
+     1,
+     0
+    ],
+    "Free Malaysia Today": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "MLQ.ai": [
      0,
      1,
      0
