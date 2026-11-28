@@ -24511,16 +24511,16 @@
    }
   },
   "2026-11-28": {
-   "total": 275,
-   "news": 275,
+   "total": 277,
+   "news": 277,
    "articles": 0,
    "positive": 0,
-   "neutral": 275,
+   "neutral": 277,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 49,
-    "US": 41,
+    "US": 42,
     "JP": 1,
     "FR": 5,
     "GB": 18,
@@ -24530,7 +24530,7 @@
    "sources": {
     "X": 2,
     "Arab News": 51,
-    "The Washington Post": 8,
+    "The Washington Post": 9,
     "CNN": 2,
     "Yeni Safak English": 10,
     "Al-Monitor": 19,
@@ -24641,7 +24641,8 @@
     "The Financial Express": 1,
     "News of Bahrain": 1,
     "Magzter": 1,
-    "https://dailyasianage.com/": 1
+    "https://dailyasianage.com/": 1,
+    "Al Majalla": 1
    },
    "sourceTone": {
     "X": [
@@ -24656,7 +24657,7 @@
     ],
     "The Washington Post": [
      0,
-     8,
+     9,
      0
     ],
     "CNN": [
@@ -25210,6 +25211,11 @@
      0
     ],
     "https://dailyasianage.com/": [
+     0,
+     1,
+     0
+    ],
+    "Al Majalla": [
      0,
      1,
      0
