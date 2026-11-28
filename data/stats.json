@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 530,
-   "news": 526,
+   "total": 531,
+   "news": 527,
    "articles": 4,
    "positive": 0,
-   "neutral": 530,
+   "neutral": 531,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 89,
     "HK": 3,
-    "US": 117,
+    "US": 118,
     "SA": 87,
     "FR": 3,
     "DE": 2
@@ -23412,7 +23412,7 @@
     "France 24": 2,
     "The Washington Post": 7,
     "The Independent": 1,
-    "AP News": 14,
+    "AP News": 15,
     "CNN": 18,
     "The New York Times": 9,
     "BBC": 26,
@@ -23690,7 +23690,7 @@
     ],
     "AP News": [
      0,
-     14,
+     15,
      0
     ],
     "CNN": [
@@ -24511,16 +24511,16 @@
    }
   },
   "2026-11-28": {
-   "total": 269,
-   "news": 269,
+   "total": 271,
+   "news": 271,
    "articles": 0,
    "positive": 0,
-   "neutral": 269,
+   "neutral": 271,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 48,
-    "US": 37,
+    "US": 38,
     "JP": 1,
     "FR": 5,
     "GB": 18,
@@ -24530,7 +24530,7 @@
    "sources": {
     "X": 2,
     "Arab News": 50,
-    "The Washington Post": 6,
+    "The Washington Post": 7,
     "CNN": 2,
     "Yeni Safak English": 10,
     "Al-Monitor": 19,
@@ -24640,7 +24640,8 @@
     "Yahoo Finance": 1,
     "The Financial Express": 1,
     "News of Bahrain": 1,
-    "Magzter": 1
+    "Magzter": 1,
+    "https://dailyasianage.com/": 1
    },
    "sourceTone": {
     "X": [
@@ -24655,7 +24656,7 @@
     ],
     "The Washington Post": [
      0,
-     6,
+     7,
      0
     ],
     "CNN": [
@@ -25204,6 +25205,11 @@
      0
     ],
     "Magzter": [
+     0,
+     1,
+     0
+    ],
+    "https://dailyasianage.com/": [
      0,
      1,
      0
