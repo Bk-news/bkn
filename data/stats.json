@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 513,
-   "news": 509,
+   "total": 526,
+   "news": 522,
    "articles": 4,
    "positive": 0,
-   "neutral": 513,
+   "neutral": 526,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 83,
+    "GB": 88,
     "HK": 3,
-    "US": 113,
+    "US": 117,
     "SA": 85,
     "FR": 3,
     "DE": 2
@@ -23391,17 +23391,17 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Reuters": 49,
+    "Reuters": 53,
     "South China Morning Post": 3,
-    "WSJ": 7,
+    "WSJ": 8,
     "Arab News": 78,
-    "Bloomberg.com": 33,
-    "Al-Monitor": 21,
+    "Bloomberg.com": 34,
+    "Al-Monitor": 22,
     "Saudi Gazette": 17,
     "The Guardian": 4,
     "Xinhua": 1,
     "Yemen Online": 3,
-    "https://houseofsaud.com/": 5,
+    "https://houseofsaud.com/": 6,
     "MMA Junkie": 3,
     "BigGo Finance": 3,
     "IHF": 1,
@@ -23414,8 +23414,8 @@
     "The Independent": 1,
     "AP News": 14,
     "CNN": 18,
-    "The New York Times": 8,
-    "BBC": 25,
+    "The New York Times": 9,
+    "BBC": 26,
     "Financial Times": 4,
     "Le Monde.fr": 1,
     "Zawya": 3,
@@ -23572,7 +23572,10 @@
     "The Insight International": 1,
     "Türkiye Today": 1,
     "Firstpost": 1,
-    "Business Recorder": 1
+    "Business Recorder": 1,
+    "Times Now": 1,
+    "BNN Bloomberg": 1,
+    "The American Bazaar": 1
    },
    "sourceTone": {
     "X": [
@@ -23582,7 +23585,7 @@
     ],
     "Reuters": [
      0,
-     49,
+     53,
      0
     ],
     "South China Morning Post": [
@@ -23592,7 +23595,7 @@
     ],
     "WSJ": [
      0,
-     7,
+     8,
      0
     ],
     "Arab News": [
@@ -23602,12 +23605,12 @@
     ],
     "Bloomberg.com": [
      0,
-     33,
+     34,
      0
     ],
     "Al-Monitor": [
      0,
-     21,
+     22,
      0
     ],
     "Saudi Gazette": [
@@ -23632,7 +23635,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     5,
+     6,
      0
     ],
     "MMA Junkie": [
@@ -23697,12 +23700,12 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "BBC": [
      0,
-     25,
+     26,
      0
     ],
     "Financial Times": [
@@ -24489,33 +24492,48 @@
      0,
      1,
      0
+    ],
+    "Times Now": [
+     0,
+     1,
+     0
+    ],
+    "BNN Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "The American Bazaar": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-11-28": {
-   "total": 161,
-   "news": 161,
+   "total": 188,
+   "news": 188,
    "articles": 0,
    "positive": 0,
-   "neutral": 161,
+   "neutral": 188,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 24,
-    "US": 28,
+    "SA": 34,
+    "US": 35,
     "JP": 1,
     "FR": 5,
-    "GB": 14,
+    "GB": 15,
     "HK": 1
    },
    "topics": {},
    "sources": {
     "X": 1,
-    "Arab News": 22,
-    "The Washington Post": 5,
+    "Arab News": 31,
+    "The Washington Post": 6,
     "CNN": 2,
     "Yeni Safak English": 9,
-    "Al-Monitor": 12,
+    "Al-Monitor": 18,
     "Middle East Eye": 2,
     "Breakingthenews.net": 2,
     "Khmer Times": 1,
@@ -24527,9 +24545,9 @@
     "Bioengineer.org": 1,
     "France 24": 3,
     "Financial Times": 4,
-    "BBC": 5,
+    "BBC": 6,
     "South China Morning Post": 2,
-    "Saudi Gazette": 6,
+    "Saudi Gazette": 8,
     "Reuters": 4,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
@@ -24544,14 +24562,14 @@
     "ISNA News Agency": 1,
     "Arise News": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "The Arab Weekly": 1,
     "ASHARQ AL-AWSAT English": 1,
     "CryptoSlate": 1,
     "https://houseofsaud.com/": 3,
     "The Friday Times": 1,
     "سانا": 2,
-    "شفق نيوز": 1,
+    "شفق نيوز": 2,
     "The Diplomatic Insight": 1,
     "Yemen Online": 1,
     "Traders Union": 1,
@@ -24565,7 +24583,7 @@
     "Gulf News": 1,
     "The National": 1,
     "Hürriyet Daily News": 1,
-    "Yahoo Sports": 3,
+    "Yahoo Sports": 4,
     "Agenzia Nova": 1,
     "UA.NEWS": 2,
     "شبكة يافا الإخبارية": 1,
@@ -24588,7 +24606,12 @@
     "The Guardian": 1,
     "Daily Times": 1,
     "Howl.Link": 1,
-    "Nation Thailand": 1
+    "Nation Thailand": 1,
+    "Enab Baladi": 1,
+    "امید رادیو": 1,
+    "조선일보": 1,
+    "The Peninsula Qatar": 1,
+    "Crypto Briefing": 1
    },
    "sourceTone": {
     "X": [
@@ -24598,12 +24621,12 @@
     ],
     "Arab News": [
      0,
-     22,
+     31,
      0
     ],
     "The Washington Post": [
      0,
-     5,
+     6,
      0
     ],
     "CNN": [
@@ -24618,7 +24641,7 @@
     ],
     "Al-Monitor": [
      0,
-     12,
+     18,
      0
     ],
     "Middle East Eye": [
@@ -24678,7 +24701,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "South China Morning Post": [
@@ -24688,7 +24711,7 @@
     ],
     "Saudi Gazette": [
      0,
-     6,
+     8,
      0
     ],
     "Reuters": [
@@ -24763,7 +24786,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "The Arab Weekly": [
@@ -24798,7 +24821,7 @@
     ],
     "شفق نيوز": [
      0,
-     1,
+     2,
      0
     ],
     "The Diplomatic Insight": [
@@ -24868,7 +24891,7 @@
     ],
     "Yahoo Sports": [
      0,
-     3,
+     4,
      0
     ],
     "Agenzia Nova": [
@@ -24982,6 +25005,31 @@
      0
     ],
     "Nation Thailand": [
+     0,
+     1,
+     0
+    ],
+    "Enab Baladi": [
+     0,
+     1,
+     0
+    ],
+    "امید رادیو": [
+     0,
+     1,
+     0
+    ],
+    "조선일보": [
+     0,
+     1,
+     0
+    ],
+    "The Peninsula Qatar": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
      0,
      1,
      0
