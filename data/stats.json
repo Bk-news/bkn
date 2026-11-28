@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 260,
-   "news": 260,
+   "total": 261,
+   "news": 261,
    "articles": 0,
    "positive": 0,
-   "neutral": 260,
+   "neutral": 261,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -24638,7 +24638,8 @@
     "Global Advisory Experts": 2,
     "Africanews": 1,
     "Yahoo Finance": 1,
-    "The Financial Express": 1
+    "The Financial Express": 1,
+    "News of Bahrain": 1
    },
    "sourceTone": {
     "X": [
@@ -25192,6 +25193,11 @@
      0
     ],
     "The Financial Express": [
+     0,
+     1,
+     0
+    ],
+    "News of Bahrain": [
      0,
      1,
      0
