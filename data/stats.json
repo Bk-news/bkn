@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 509,
-   "news": 505,
+   "total": 513,
+   "news": 509,
    "articles": 4,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 513,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 83,
     "HK": 3,
-    "US": 109,
+    "US": 113,
     "SA": 85,
     "FR": 3,
     "DE": 2
@@ -23395,7 +23395,7 @@
     "South China Morning Post": 3,
     "WSJ": 7,
     "Arab News": 78,
-    "Bloomberg.com": 31,
+    "Bloomberg.com": 33,
     "Al-Monitor": 21,
     "Saudi Gazette": 17,
     "The Guardian": 4,
@@ -23412,7 +23412,7 @@
     "France 24": 2,
     "The Washington Post": 7,
     "The Independent": 1,
-    "AP News": 12,
+    "AP News": 14,
     "CNN": 18,
     "The New York Times": 8,
     "BBC": 25,
@@ -23602,7 +23602,7 @@
     ],
     "Bloomberg.com": [
      0,
-     31,
+     33,
      0
     ],
     "Al-Monitor": [
@@ -23687,7 +23687,7 @@
     ],
     "AP News": [
      0,
-     12,
+     14,
      0
     ],
     "CNN": [
@@ -24493,44 +24493,44 @@
    }
   },
   "2026-11-28": {
-   "total": 125,
-   "news": 125,
+   "total": 161,
+   "news": 161,
    "articles": 0,
    "positive": 0,
-   "neutral": 125,
+   "neutral": 161,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 18,
-    "US": 14,
+    "SA": 24,
+    "US": 28,
     "JP": 1,
-    "FR": 2,
-    "GB": 7,
+    "FR": 5,
+    "GB": 14,
     "HK": 1
    },
    "topics": {},
    "sources": {
     "X": 1,
-    "Arab News": 19,
-    "The Washington Post": 2,
-    "CNN": 1,
+    "Arab News": 22,
+    "The Washington Post": 5,
+    "CNN": 2,
     "Yeni Safak English": 9,
-    "Al-Monitor": 9,
+    "Al-Monitor": 12,
     "Middle East Eye": 2,
     "Breakingthenews.net": 2,
     "Khmer Times": 1,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "Dawn": 1,
-    "WSJ": 1,
+    "WSJ": 3,
     "Facebook": 1,
     "Nikkei Asia": 1,
     "Bioengineer.org": 1,
-    "France 24": 2,
+    "France 24": 3,
     "Financial Times": 4,
-    "BBC": 2,
+    "BBC": 5,
     "South China Morning Post": 2,
-    "Saudi Gazette": 3,
-    "Reuters": 1,
+    "Saudi Gazette": 6,
+    "Reuters": 4,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24571,7 +24571,7 @@
     "شبكة يافا الإخبارية": 1,
     "CairoScene": 1,
     "Arabian Business": 1,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 2,
     "Los Angeles Times": 1,
     "CNA": 1,
     "Daily Times Of Bangladesh": 1,
@@ -24579,7 +24579,16 @@
     "The Express Tribune": 1,
     "Türkiye Today": 1,
     "ESPN": 1,
-    "Qatar news agency": 1
+    "Qatar news agency": 1,
+    "Latin Times": 1,
+    "Fubo": 1,
+    "AP News": 1,
+    "The New York Times": 3,
+    "Le Monde.fr": 2,
+    "The Guardian": 1,
+    "Daily Times": 1,
+    "Howl.Link": 1,
+    "Nation Thailand": 1
    },
    "sourceTone": {
     "X": [
@@ -24589,17 +24598,17 @@
     ],
     "Arab News": [
      0,
-     19,
+     22,
      0
     ],
     "The Washington Post": [
      0,
-     2,
+     5,
      0
     ],
     "CNN": [
      0,
-     1,
+     2,
      0
     ],
     "Yeni Safak English": [
@@ -24609,7 +24618,7 @@
     ],
     "Al-Monitor": [
      0,
-     9,
+     12,
      0
     ],
     "Middle East Eye": [
@@ -24629,7 +24638,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Dawn": [
@@ -24639,7 +24648,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     3,
      0
     ],
     "Facebook": [
@@ -24659,7 +24668,7 @@
     ],
     "France 24": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
@@ -24669,7 +24678,7 @@
     ],
     "BBC": [
      0,
-     2,
+     5,
      0
     ],
     "South China Morning Post": [
@@ -24679,12 +24688,12 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     6,
      0
     ],
     "Reuters": [
      0,
-     1,
+     4,
      0
     ],
     "L'Orient Today": [
@@ -24889,7 +24898,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "Los Angeles Times": [
@@ -24928,6 +24937,51 @@
      0
     ],
     "Qatar news agency": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "Fubo": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     3,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     2,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Daily Times": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "Nation Thailand": [
      0,
      1,
      0
