@@ -23373,15 +23373,15 @@
    }
   },
   "2026-11-27": {
-   "total": 529,
-   "news": 525,
+   "total": 530,
+   "news": 526,
    "articles": 4,
    "positive": 0,
-   "neutral": 529,
+   "neutral": 530,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 88,
+    "GB": 89,
     "HK": 3,
     "US": 117,
     "SA": 87,
@@ -23391,7 +23391,7 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Reuters": 53,
+    "Reuters": 54,
     "South China Morning Post": 3,
     "WSJ": 8,
     "Arab News": 80,
@@ -23585,7 +23585,7 @@
     ],
     "Reuters": [
      0,
-     53,
+     54,
      0
     ],
     "South China Morning Post": [
@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 241,
-   "news": 241,
+   "total": 256,
+   "news": 256,
    "articles": 0,
    "positive": 0,
-   "neutral": 241,
+   "neutral": 256,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -24523,7 +24523,7 @@
     "US": 35,
     "JP": 1,
     "FR": 5,
-    "GB": 16,
+    "GB": 17,
     "HK": 1
    },
    "topics": {},
@@ -24532,7 +24532,7 @@
     "Arab News": 46,
     "The Washington Post": 6,
     "CNN": 2,
-    "Yeni Safak English": 9,
+    "Yeni Safak English": 10,
     "Al-Monitor": 18,
     "Middle East Eye": 3,
     "Breakingthenews.net": 3,
@@ -24548,7 +24548,7 @@
     "BBC": 6,
     "South China Morning Post": 2,
     "Saudi Gazette": 8,
-    "Reuters": 5,
+    "Reuters": 6,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24585,8 +24585,8 @@
     "Hürriyet Daily News": 1,
     "Yahoo Sports": 7,
     "Agenzia Nova": 1,
-    "UA.NEWS": 2,
-    "شبكة يافا الإخبارية": 1,
+    "UA.NEWS": 3,
+    "شبكة يافا الإخبارية": 2,
     "CairoScene": 1,
     "Arabian Business": 1,
     "Bloomberg.com": 2,
@@ -24629,7 +24629,15 @@
     "MTV Lebanon": 1,
     "The Atlantic": 1,
     "Daily Observer": 1,
-    "Critical Threats": 1
+    "Critical Threats": 1,
+    "thecradle.co": 1,
+    "Fana News -": 2,
+    "懂球帝": 1,
+    "US Muslims": 2,
+    "jawlah.co": 1,
+    "Global Advisory Experts": 2,
+    "Africanews": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "X": [
@@ -24654,7 +24662,7 @@
     ],
     "Yeni Safak English": [
      0,
-     9,
+     10,
      0
     ],
     "Al-Monitor": [
@@ -24734,7 +24742,7 @@
     ],
     "Reuters": [
      0,
-     5,
+     6,
      0
     ],
     "L'Orient Today": [
@@ -24919,12 +24927,12 @@
     ],
     "UA.NEWS": [
      0,
-     2,
+     3,
      0
     ],
     "شبكة يافا الإخبارية": [
      0,
-     1,
+     2,
      0
     ],
     "CairoScene": [
@@ -25138,6 +25146,46 @@
      0
     ],
     "Critical Threats": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     2,
+     0
+    ],
+    "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     2,
+     0
+    ],
+    "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Global Advisory Experts": [
+     0,
+     2,
+     0
+    ],
+    "Africanews": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
