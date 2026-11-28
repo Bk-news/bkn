@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 258,
-   "news": 258,
+   "total": 260,
+   "news": 260,
    "articles": 0,
    "positive": 0,
-   "neutral": 258,
+   "neutral": 260,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -24523,7 +24523,7 @@
     "US": 36,
     "JP": 1,
     "FR": 5,
-    "GB": 17,
+    "GB": 18,
     "HK": 1
    },
    "topics": {},
@@ -24548,7 +24548,7 @@
     "BBC": 6,
     "South China Morning Post": 2,
     "Saudi Gazette": 8,
-    "Reuters": 6,
+    "Reuters": 7,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24637,7 +24637,8 @@
     "jawlah.co": 1,
     "Global Advisory Experts": 2,
     "Africanews": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "The Financial Express": 1
    },
    "sourceTone": {
     "X": [
@@ -24742,7 +24743,7 @@
     ],
     "Reuters": [
      0,
-     6,
+     7,
      0
     ],
     "L'Orient Today": [
@@ -25186,6 +25187,11 @@
      0
     ],
     "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "The Financial Express": [
      0,
      1,
      0
