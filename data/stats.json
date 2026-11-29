@@ -25367,16 +25367,16 @@
    }
   },
   "2026-11-29": {
-   "total": 255,
-   "news": 251,
+   "total": 259,
+   "news": 255,
    "articles": 4,
    "positive": 0,
-   "neutral": 255,
+   "neutral": 259,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 31,
-    "SA": 33,
+    "SA": 36,
     "FR": 16,
     "US": 18
    },
@@ -25394,7 +25394,7 @@
     "AP News": 3,
     "Livemint": 1,
     "Financial Times": 1,
-    "Saudi Gazette": 11,
+    "Saudi Gazette": 14,
     "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 2,
@@ -25515,7 +25515,8 @@
     "ETV Bharat": 1,
     "The Express Tribune": 1,
     "Firstpost": 1,
-    "The News Pakistan": 1
+    "The News Pakistan": 1,
+    "| Associated Press Of Pakistan": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25580,7 +25581,7 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     14,
      0
     ],
     "ABNA English": [
@@ -26184,6 +26185,11 @@
      0
     ],
     "The News Pakistan": [
+     0,
+     1,
+     0
+    ],
+    "| Associated Press Of Pakistan": [
      0,
      1,
      0
