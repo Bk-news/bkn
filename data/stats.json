@@ -25355,15 +25355,15 @@
    }
   },
   "2026-11-29": {
-   "total": 57,
-   "news": 57,
+   "total": 59,
+   "news": 59,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 59,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 6,
+    "GB": 7,
     "SA": 5,
     "FR": 2,
     "US": 3
@@ -25411,7 +25411,8 @@
     "Gulf Business": 1,
     "houseofsaud.com": 1,
     "Khaama Press": 1,
-    "The Guardian": 1
+    "The Guardian": 2,
+    "5050 Markets": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25620,6 +25621,11 @@
      0
     ],
     "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "5050 Markets": [
      0,
      1,
      0
