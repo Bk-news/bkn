@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 427,
-   "news": 419,
+   "total": 428,
+   "news": 420,
    "articles": 8,
    "positive": 0,
-   "neutral": 427,
+   "neutral": 428,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -25541,7 +25541,8 @@
     "Israel National News": 1,
     "Envanter Medya": 1,
     "L'Hémicycle": 1,
-    "eKathimerini.com": 1
+    "eKathimerini.com": 1,
+    "صحيفة مال": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26325,6 +26326,11 @@
      0
     ],
     "eKathimerini.com": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
      0,
      1,
      0
