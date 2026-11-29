@@ -25319,11 +25319,11 @@
    }
   },
   "2026-11-29": {
-   "total": 4,
-   "news": 4,
+   "total": 5,
+   "news": 5,
    "articles": 0,
    "positive": 0,
-   "neutral": 4,
+   "neutral": 5,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -25333,7 +25333,8 @@
    "sources": {
     "Reuters": 2,
     "MMA Sucka": 1,
-    "X": 1
+    "X": 1,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25347,6 +25348,11 @@
      0
     ],
     "X": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
      0,
      1,
      0
