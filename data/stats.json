@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 371,
-   "news": 371,
+   "total": 372,
+   "news": 372,
    "articles": 0,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 372,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24662,7 +24662,8 @@
     "Pressenza - International Press Agency": 1,
     "The Standard": 1,
     "New Age BD": 1,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "مركز سوث24": 1
    },
    "sourceTone": {
     "X": [
@@ -25336,6 +25337,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "مركز سوث24": [
      0,
      1,
      0
