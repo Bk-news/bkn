@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 354,
-   "news": 354,
+   "total": 355,
+   "news": 355,
    "articles": 0,
    "positive": 0,
-   "neutral": 354,
+   "neutral": 355,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24656,7 +24656,8 @@
     "houseofsaud.com": 1,
     "Yardbarker": 1,
     "CBS Sports": 1,
-    "Devdiscourse": 2
+    "Devdiscourse": 2,
+    "The New Arab": 1
    },
    "sourceTone": {
     "X": [
@@ -25302,6 +25303,11 @@
     "Devdiscourse": [
      0,
      2,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
      0
     ]
    }
