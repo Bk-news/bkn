@@ -24511,15 +24511,15 @@
    }
   },
   "2026-11-28": {
-   "total": 398,
-   "news": 397,
+   "total": 399,
+   "news": 398,
    "articles": 1,
    "positive": 0,
-   "neutral": 398,
+   "neutral": 399,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 71,
+    "SA": 72,
     "US": 55,
     "JP": 1,
     "FR": 8,
@@ -24529,7 +24529,7 @@
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 76,
+    "Arab News": 77,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24676,7 +24676,7 @@
     ],
     "Arab News": [
      0,
-     76,
+     77,
      0
     ],
     "The Washington Post": [
@@ -25367,13 +25367,13 @@
    }
   },
   "2026-11-29": {
-   "total": 419,
-   "news": 411,
+   "total": 422,
+   "news": 414,
    "articles": 8,
    "positive": 0,
-   "neutral": 419,
+   "neutral": 422,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
     "GB": 54,
     "SA": 74,
@@ -25527,7 +25527,7 @@
     "Tehran Times": 1,
     "Newser": 1,
     "Fox News": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "DNE Africa": 1,
     "Kuwait Times": 1,
     "upi": 1,
@@ -25539,7 +25539,9 @@
     "DW.com": 1,
     "https://houseofsaud.com/": 1,
     "Israel National News": 1,
-    "Envanter Medya": 1
+    "Envanter Medya": 1,
+    "L'Hémicycle": 1,
+    "eKathimerini.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26254,7 +26256,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "DNE Africa": [
@@ -26313,6 +26315,16 @@
      0
     ],
     "Envanter Medya": [
+     0,
+     1,
+     0
+    ],
+    "L'Hémicycle": [
+     0,
+     1,
+     0
+    ],
+    "eKathimerini.com": [
      0,
      1,
      0
