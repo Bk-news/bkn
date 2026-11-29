@@ -25367,17 +25367,17 @@
    }
   },
   "2026-11-29": {
-   "total": 416,
-   "news": 408,
+   "total": 419,
+   "news": 411,
    "articles": 8,
    "positive": 0,
-   "neutral": 416,
+   "neutral": 419,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 54,
-    "SA": 73,
-    "FR": 53,
+    "SA": 74,
+    "FR": 54,
     "US": 34,
     "HK": 2,
     "JP": 1,
@@ -25391,7 +25391,7 @@
     "The Defense Post": 2,
     "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 54,
+    "Arab News": 55,
     "Le Monde.fr": 6,
     "BBC": 5,
     "AP News": 5,
@@ -25437,7 +25437,7 @@
     "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 47,
+    "France 24": 48,
     "Politico": 1,
     "The Washington Post": 5,
     "Al-Monitor": 10,
@@ -25538,7 +25538,8 @@
     "Informat.ro": 1,
     "DW.com": 1,
     "https://houseofsaud.com/": 1,
-    "Israel National News": 1
+    "Israel National News": 1,
+    "Envanter Medya": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25573,7 +25574,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     55,
      0
     ],
     "Le Monde.fr": [
@@ -25803,7 +25804,7 @@
     ],
     "France 24": [
      0,
-     47,
+     48,
      0
     ],
     "Politico": [
@@ -26307,6 +26308,11 @@
      0
     ],
     "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "Envanter Medya": [
      0,
      1,
      0
