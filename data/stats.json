@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 574,
-   "news": 570,
+   "total": 577,
+   "news": 573,
    "articles": 4,
    "positive": 0,
-   "neutral": 574,
+   "neutral": 577,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 122,
     "HK": 3,
-    "US": 124,
+    "US": 127,
     "SA": 89,
     "FR": 5,
     "DE": 2
@@ -23393,9 +23393,9 @@
     "X": 1,
     "Reuters": 87,
     "South China Morning Post": 3,
-    "WSJ": 10,
+    "WSJ": 11,
     "Arab News": 82,
-    "Bloomberg.com": 34,
+    "Bloomberg.com": 35,
     "Al-Monitor": 24,
     "Saudi Gazette": 17,
     "The Guardian": 4,
@@ -23497,7 +23497,7 @@
     "Awaz The Voice": 1,
     "The Economic Times": 1,
     "Spiegel": 2,
-    "Bloomberg": 5,
+    "Bloomberg": 6,
     "Atlantic Council": 2,
     "The Economist": 2,
     "Mining.com": 1,
@@ -23595,7 +23595,7 @@
     ],
     "WSJ": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
@@ -23605,7 +23605,7 @@
     ],
     "Bloomberg.com": [
      0,
-     34,
+     35,
      0
     ],
     "Al-Monitor": [
@@ -24115,7 +24115,7 @@
     ],
     "Bloomberg": [
      0,
-     5,
+     6,
      0
     ],
     "Atlantic Council": [
@@ -24511,16 +24511,16 @@
    }
   },
   "2026-11-28": {
-   "total": 382,
-   "news": 382,
+   "total": 383,
+   "news": 383,
    "articles": 0,
    "positive": 0,
-   "neutral": 382,
+   "neutral": 383,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 68,
-    "US": 53,
+    "US": 54,
     "JP": 1,
     "FR": 7,
     "GB": 40,
@@ -24530,7 +24530,7 @@
    "sources": {
     "X": 3,
     "Arab News": 72,
-    "The Washington Post": 9,
+    "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
     "Al-Monitor": 22,
@@ -24679,7 +24679,7 @@
     ],
     "The Washington Post": [
      0,
-     9,
+     10,
      0
     ],
     "CNN": [
@@ -25355,34 +25355,34 @@
    }
   },
   "2026-11-29": {
-   "total": 102,
-   "news": 101,
-   "articles": 1,
+   "total": 138,
+   "news": 134,
+   "articles": 4,
    "positive": 0,
-   "neutral": 102,
+   "neutral": 138,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 11,
-    "SA": 12,
-    "FR": 7,
-    "US": 15
+    "GB": 21,
+    "SA": 21,
+    "FR": 14,
+    "US": 17
    },
    "topics": {},
    "sources": {
-    "Reuters": 5,
+    "Reuters": 12,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
     "Middle East Eye": 2,
     "Oman Observer": 1,
-    "Arab News": 9,
+    "Arab News": 17,
     "Le Monde.fr": 3,
     "BBC": 3,
     "AP News": 3,
     "Livemint": 1,
     "Financial Times": 1,
-    "Saudi Gazette": 4,
+    "Saudi Gazette": 6,
     "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 1,
@@ -25390,11 +25390,11 @@
     "MorungExpress": 1,
     "8AM Media": 2,
     "Daily Sun": 1,
-    "Arab News PK": 1,
+    "Arab News PK": 2,
     "OnlineKhabar English News": 1,
     "SBS 뉴스": 1,
     "The Hype Magazine": 1,
-    "Investing.com": 1,
+    "Investing.com": 2,
     "THISDAYLIVE": 1,
     "NST Online": 1,
     "BigGo Finance": 1,
@@ -25405,7 +25405,7 @@
     "EnterpriseAM": 1,
     "The Economic Times": 1,
     "India Today": 1,
-    "CGTN": 1,
+    "CGTN": 2,
     "아시아경제": 1,
     "Facebook": 1,
     "Gulf Business": 1,
@@ -25422,22 +25422,27 @@
     "Al Arabiya English": 1,
     "Arabian Business": 1,
     "Al Jazeera": 1,
-    "France 24": 4,
+    "France 24": 11,
     "Politico": 1,
     "The Washington Post": 3,
-    "Al-Monitor": 3,
+    "Al-Monitor": 5,
     "Atlantic Council": 1,
     "Bloomberg.com": 2,
     "파이낸셜뉴스": 1,
     "The Arkansas Democrat-Gazette": 1,
     "The New Indian Express": 1,
     "Bloomberg": 1,
-    "Washington Times": 1
+    "Washington Times": 1,
+    "CNBC": 1,
+    "The Economist": 3,
+    "The Independent": 1,
+    "Investing.com UK": 1,
+    "The Jerusalem Post": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     5,
+     12,
      0
     ],
     "MMA Sucka": [
@@ -25467,7 +25472,7 @@
     ],
     "Arab News": [
      0,
-     9,
+     17,
      0
     ],
     "Le Monde.fr": [
@@ -25497,7 +25502,7 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     6,
      0
     ],
     "ABNA English": [
@@ -25537,7 +25542,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "OnlineKhabar English News": [
@@ -25557,7 +25562,7 @@
     ],
     "Investing.com": [
      0,
-     1,
+     2,
      0
     ],
     "THISDAYLIVE": [
@@ -25612,7 +25617,7 @@
     ],
     "CGTN": [
      0,
-     1,
+     2,
      0
     ],
     "아시아경제": [
@@ -25697,7 +25702,7 @@
     ],
     "France 24": [
      0,
-     4,
+     11,
      0
     ],
     "Politico": [
@@ -25712,7 +25717,7 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     5,
      0
     ],
     "Atlantic Council": [
@@ -25746,6 +25751,31 @@
      0
     ],
     "Washington Times": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     3,
+     0
+    ],
+    "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com UK": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
      0,
      1,
      0
