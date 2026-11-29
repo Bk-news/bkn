@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 393,
-   "news": 392,
+   "total": 394,
+   "news": 393,
    "articles": 1,
    "positive": 0,
-   "neutral": 393,
+   "neutral": 394,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24578,7 +24578,7 @@
     "Follow the Money - Platform for investigative journalism": 1,
     "NDTV": 1,
     "The Hindu": 2,
-    "The Jerusalem Post": 2,
+    "The Jerusalem Post": 3,
     "thekabultribune.com": 1,
     "Gulf News": 2,
     "The National": 2,
@@ -24921,7 +24921,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     2,
+     3,
      0
     ],
     "thekabultribune.com": [
@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 239,
-   "news": 235,
+   "total": 240,
+   "news": 236,
    "articles": 4,
    "positive": 0,
-   "neutral": 239,
+   "neutral": 240,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -25510,7 +25510,8 @@
     "Yahoo": 1,
     "Around Prague": 1,
     "Earth.com": 1,
-    "Demokratis.co.id": 1
+    "Demokratis.co.id": 1,
+    "The Daily Jagran": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26154,6 +26155,11 @@
      0
     ],
     "Demokratis.co.id": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Jagran": [
      0,
      1,
      0
