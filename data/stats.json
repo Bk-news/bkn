@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 369,
-   "news": 369,
+   "total": 371,
+   "news": 371,
    "articles": 0,
    "positive": 0,
-   "neutral": 369,
+   "neutral": 371,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24633,7 +24633,7 @@
     "thecradle.co": 1,
     "Fana News -": 2,
     "懂球帝": 1,
-    "US Muslims": 3,
+    "US Muslims": 4,
     "jawlah.co": 1,
     "Global Advisory Experts": 2,
     "Africanews": 1,
@@ -24661,7 +24661,8 @@
     "Institute for the Study of War": 1,
     "Pressenza - International Press Agency": 1,
     "The Standard": 1,
-    "New Age BD": 1
+    "New Age BD": 1,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "X": [
@@ -25191,7 +25192,7 @@
     ],
     "US Muslims": [
      0,
-     3,
+     4,
      0
     ],
     "jawlah.co": [
@@ -25333,15 +25334,20 @@
      0,
      1,
      0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-11-29": {
-   "total": 43,
-   "news": 43,
+   "total": 49,
+   "news": 49,
    "articles": 0,
    "positive": 0,
-   "neutral": 43,
+   "neutral": 49,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25383,7 +25389,13 @@
     "Yemen Online": 1,
     "ShiaWaves": 1,
     "Anadolu Ajansı": 1,
-    "The New York Times": 1
+    "The New York Times": 1,
+    "EnterpriseAM": 1,
+    "The Economic Times": 1,
+    "India Today": 1,
+    "CGTN": 1,
+    "아시아경제": 1,
+    "Facebook": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25542,6 +25554,36 @@
      0
     ],
     "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "EnterpriseAM": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "India Today": [
+     0,
+     1,
+     0
+    ],
+    "CGTN": [
+     0,
+     1,
+     0
+    ],
+    "아시아경제": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
      0,
      1,
      0
