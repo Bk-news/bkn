@@ -25337,18 +25337,18 @@
    }
   },
   "2026-11-29": {
-   "total": 42,
-   "news": 42,
+   "total": 43,
+   "news": 43,
    "articles": 0,
    "positive": 0,
-   "neutral": 42,
+   "neutral": 43,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 4,
     "SA": 4,
     "FR": 2,
-    "US": 2
+    "US": 3
    },
    "topics": {},
    "sources": {
@@ -25382,7 +25382,8 @@
     "BigGo Finance": 1,
     "Yemen Online": 1,
     "ShiaWaves": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "The New York Times": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25536,6 +25537,11 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
      0,
      1,
      0
