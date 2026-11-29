@@ -25367,17 +25367,17 @@
    }
   },
   "2026-11-29": {
-   "total": 253,
-   "news": 249,
+   "total": 255,
+   "news": 251,
    "articles": 4,
    "positive": 0,
-   "neutral": 253,
+   "neutral": 255,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 31,
-    "SA": 32,
-    "FR": 15,
+    "SA": 33,
+    "FR": 16,
     "US": 18
    },
    "topics": {},
@@ -25394,7 +25394,7 @@
     "AP News": 3,
     "Livemint": 1,
     "Financial Times": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 11,
     "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 2,
@@ -25434,7 +25434,7 @@
     "Al Arabiya English": 4,
     "Arabian Business": 1,
     "Al Jazeera": 1,
-    "France 24": 12,
+    "France 24": 13,
     "Politico": 1,
     "The Washington Post": 4,
     "Al-Monitor": 5,
@@ -25580,7 +25580,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     11,
      0
     ],
     "ABNA English": [
@@ -25780,7 +25780,7 @@
     ],
     "France 24": [
      0,
-     12,
+     13,
      0
     ],
     "Politico": [
