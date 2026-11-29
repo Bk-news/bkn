@@ -25349,11 +25349,11 @@
    }
   },
   "2026-11-29": {
-   "total": 49,
-   "news": 49,
+   "total": 52,
+   "news": 52,
    "articles": 0,
    "positive": 0,
-   "neutral": 49,
+   "neutral": 52,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25377,7 +25377,7 @@
     "Livemint": 1,
     "Financial Times": 1,
     "Saudi Gazette": 1,
-    "ABNA English": 5,
+    "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 1,
     "Haberler.com": 1,
@@ -25401,7 +25401,9 @@
     "India Today": 1,
     "CGTN": 1,
     "아시아경제": 1,
-    "Facebook": 1
+    "Facebook": 1,
+    "Gulf Business": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25471,7 +25473,7 @@
     ],
     "ABNA English": [
      0,
-     5,
+     6,
      0
     ],
     "Caterer Middle East": [
@@ -25590,6 +25592,16 @@
      0
     ],
     "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
