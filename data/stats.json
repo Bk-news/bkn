@@ -23373,15 +23373,15 @@
    }
   },
   "2026-11-27": {
-   "total": 545,
-   "news": 541,
+   "total": 546,
+   "news": 542,
    "articles": 4,
    "positive": 0,
-   "neutral": 545,
+   "neutral": 546,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 100,
+    "GB": 101,
     "HK": 3,
     "US": 120,
     "SA": 87,
@@ -23391,7 +23391,7 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Reuters": 65,
+    "Reuters": 66,
     "South China Morning Post": 3,
     "WSJ": 8,
     "Arab News": 80,
@@ -23585,7 +23585,7 @@
     ],
     "Reuters": [
      0,
-     65,
+     66,
      0
     ],
     "South China Morning Post": [
@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 348,
-   "news": 348,
+   "total": 354,
+   "news": 354,
    "articles": 0,
    "positive": 0,
-   "neutral": 348,
+   "neutral": 354,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24523,7 +24523,7 @@
     "US": 47,
     "JP": 1,
     "FR": 6,
-    "GB": 35,
+    "GB": 36,
     "HK": 1
    },
    "topics": {},
@@ -24548,7 +24548,7 @@
     "BBC": 7,
     "South China Morning Post": 2,
     "Saudi Gazette": 10,
-    "Reuters": 23,
+    "Reuters": 24,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24577,7 +24577,7 @@
     "The Business Standard": 1,
     "Follow the Money - Platform for investigative journalism": 1,
     "NDTV": 1,
-    "The Hindu": 1,
+    "The Hindu": 2,
     "The Jerusalem Post": 2,
     "thekabultribune.com": 1,
     "Gulf News": 2,
@@ -24585,7 +24585,7 @@
     "Hürriyet Daily News": 1,
     "Yahoo Sports": 9,
     "Agenzia Nova": 1,
-    "UA.NEWS": 3,
+    "UA.NEWS": 4,
     "شبكة يافا الإخبارية": 2,
     "CairoScene": 1,
     "Arabian Business": 1,
@@ -24633,7 +24633,7 @@
     "thecradle.co": 1,
     "Fana News -": 2,
     "懂球帝": 1,
-    "US Muslims": 2,
+    "US Muslims": 3,
     "jawlah.co": 1,
     "Global Advisory Experts": 2,
     "Africanews": 1,
@@ -24655,7 +24655,8 @@
     "Capital FM Africa": 1,
     "houseofsaud.com": 1,
     "Yardbarker": 1,
-    "CBS Sports": 1
+    "CBS Sports": 1,
+    "Devdiscourse": 2
    },
    "sourceTone": {
     "X": [
@@ -24760,7 +24761,7 @@
     ],
     "Reuters": [
      0,
-     23,
+     24,
      0
     ],
     "L'Orient Today": [
@@ -24905,7 +24906,7 @@
     ],
     "The Hindu": [
      0,
-     1,
+     2,
      0
     ],
     "The Jerusalem Post": [
@@ -24945,7 +24946,7 @@
     ],
     "UA.NEWS": [
      0,
-     3,
+     4,
      0
     ],
     "شبكة يافا الإخبارية": [
@@ -25185,7 +25186,7 @@
     ],
     "US Muslims": [
      0,
-     2,
+     3,
      0
     ],
     "jawlah.co": [
@@ -25296,6 +25297,11 @@
     "CBS Sports": [
      0,
      1,
+     0
+    ],
+    "Devdiscourse": [
+     0,
+     2,
      0
     ]
    }
