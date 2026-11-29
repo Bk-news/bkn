@@ -23373,15 +23373,15 @@
    }
   },
   "2026-11-27": {
-   "total": 533,
-   "news": 529,
+   "total": 544,
+   "news": 540,
    "articles": 4,
    "positive": 0,
-   "neutral": 533,
+   "neutral": 544,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 89,
+    "GB": 100,
     "HK": 3,
     "US": 120,
     "SA": 87,
@@ -23391,7 +23391,7 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Reuters": 54,
+    "Reuters": 65,
     "South China Morning Post": 3,
     "WSJ": 8,
     "Arab News": 80,
@@ -23585,7 +23585,7 @@
     ],
     "Reuters": [
      0,
-     54,
+     65,
      0
     ],
     "South China Morning Post": [
@@ -24511,48 +24511,48 @@
    }
   },
   "2026-11-28": {
-   "total": 316,
-   "news": 316,
+   "total": 345,
+   "news": 345,
    "articles": 0,
    "positive": 0,
-   "neutral": 316,
+   "neutral": 345,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 60,
+    "SA": 61,
     "US": 46,
     "JP": 1,
     "FR": 6,
-    "GB": 29,
+    "GB": 34,
     "HK": 1
    },
    "topics": {},
    "sources": {
-    "X": 2,
-    "Arab News": 62,
+    "X": 3,
+    "Arab News": 65,
     "The Washington Post": 9,
     "CNN": 2,
     "Yeni Safak English": 10,
     "Al-Monitor": 21,
     "Middle East Eye": 4,
-    "Breakingthenews.net": 4,
+    "Breakingthenews.net": 5,
     "Khmer Times": 2,
-    "وكالة الأنباء السعودية": 5,
+    "وكالة الأنباء السعودية": 6,
     "Dawn": 1,
     "WSJ": 5,
     "Facebook": 1,
-    "Nikkei Asia": 1,
+    "Nikkei Asia": 2,
     "Bioengineer.org": 2,
     "France 24": 4,
     "Financial Times": 4,
     "BBC": 7,
     "South China Morning Post": 2,
-    "Saudi Gazette": 9,
-    "Reuters": 17,
+    "Saudi Gazette": 10,
+    "Reuters": 22,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
-    "Arab News PK": 3,
+    "Arab News PK": 5,
     "A News": 1,
     "Industry Odisha": 1,
     "AD Middle East": 1,
@@ -24562,7 +24562,7 @@
     "ISNA News Agency": 1,
     "Arise News": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 5,
+    "Anadolu Ajansı": 6,
     "The Arab Weekly": 2,
     "ASHARQ AL-AWSAT English": 1,
     "CryptoSlate": 1,
@@ -24571,7 +24571,7 @@
     "سانا": 2,
     "شفق نيوز": 2,
     "The Diplomatic Insight": 1,
-    "Yemen Online": 2,
+    "Yemen Online": 3,
     "Traders Union": 1,
     "CNBC": 1,
     "The Business Standard": 1,
@@ -24618,7 +24618,7 @@
     "Briefs Finance": 1,
     "وكالة خبر للأنباء": 1,
     "Kurdistan24": 1,
-    "Roya News English": 2,
+    "Roya News English": 3,
     "PPC Land": 1,
     "Al Arabiya English": 1,
     "The Indian EYE": 1,
@@ -24645,17 +24645,27 @@
     "Al Majalla": 1,
     "Free Malaysia Today": 1,
     "The Straits Times": 1,
-    "MLQ.ai": 1
+    "MLQ.ai": 1,
+    "BreakingNews.ie": 1,
+    "The Canberra Times": 1,
+    "Madhyamam": 2,
+    "Kyabram Free Press": 1,
+    "BGNES": 1,
+    "MMA Junkie": 1,
+    "Capital FM Africa": 1,
+    "houseofsaud.com": 1,
+    "Yardbarker": 1,
+    "CBS Sports": 1
    },
    "sourceTone": {
     "X": [
      0,
-     2,
+     3,
      0
     ],
     "Arab News": [
      0,
-     62,
+     65,
      0
     ],
     "The Washington Post": [
@@ -24685,7 +24695,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     4,
+     5,
      0
     ],
     "Khmer Times": [
@@ -24695,7 +24705,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     5,
+     6,
      0
     ],
     "Dawn": [
@@ -24715,7 +24725,7 @@
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -24745,12 +24755,12 @@
     ],
     "Saudi Gazette": [
      0,
-     9,
+     10,
      0
     ],
     "Reuters": [
      0,
-     17,
+     22,
      0
     ],
     "L'Orient Today": [
@@ -24770,7 +24780,7 @@
     ],
     "Arab News PK": [
      0,
-     3,
+     5,
      0
     ],
     "A News": [
@@ -24820,7 +24830,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     5,
+     6,
      0
     ],
     "The Arab Weekly": [
@@ -24865,7 +24875,7 @@
     ],
     "Yemen Online": [
      0,
-     2,
+     3,
      0
     ],
     "Traders Union": [
@@ -25100,7 +25110,7 @@
     ],
     "Roya News English": [
      0,
-     2,
+     3,
      0
     ],
     "PPC Land": [
@@ -25234,6 +25244,56 @@
      0
     ],
     "MLQ.ai": [
+     0,
+     1,
+     0
+    ],
+    "BreakingNews.ie": [
+     0,
+     1,
+     0
+    ],
+    "The Canberra Times": [
+     0,
+     1,
+     0
+    ],
+    "Madhyamam": [
+     0,
+     2,
+     0
+    ],
+    "Kyabram Free Press": [
+     0,
+     1,
+     0
+    ],
+    "BGNES": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "Capital FM Africa": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Yardbarker": [
+     0,
+     1,
+     0
+    ],
+    "CBS Sports": [
      0,
      1,
      0
