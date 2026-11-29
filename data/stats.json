@@ -24511,15 +24511,15 @@
    }
   },
   "2026-11-28": {
-   "total": 396,
-   "news": 395,
+   "total": 397,
+   "news": 396,
    "articles": 1,
    "positive": 0,
-   "neutral": 396,
+   "neutral": 397,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 70,
+    "SA": 71,
     "US": 55,
     "JP": 1,
     "FR": 7,
@@ -24529,7 +24529,7 @@
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 75,
+    "Arab News": 76,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24676,7 +24676,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     76,
      0
     ],
     "The Washington Post": [
@@ -25367,17 +25367,17 @@
    }
   },
   "2026-11-29": {
-   "total": 349,
-   "news": 341,
+   "total": 388,
+   "news": 380,
    "articles": 8,
    "positive": 0,
-   "neutral": 349,
+   "neutral": 388,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 48,
-    "SA": 59,
-    "FR": 32,
+    "GB": 53,
+    "SA": 70,
+    "FR": 43,
     "US": 33,
     "HK": 2,
     "JP": 1,
@@ -25385,13 +25385,13 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 33,
+    "Reuters": 38,
     "MMA Sucka": 1,
-    "X": 1,
+    "X": 2,
     "The Defense Post": 2,
-    "Middle East Eye": 3,
+    "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 39,
+    "Arab News": 51,
     "Le Monde.fr": 6,
     "BBC": 5,
     "AP News": 5,
@@ -25422,7 +25422,7 @@
     "India Today": 1,
     "CGTN": 2,
     "아시아경제": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "Gulf Business": 1,
     "houseofsaud.com": 1,
     "Khaama Press": 1,
@@ -25437,7 +25437,7 @@
     "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 26,
+    "France 24": 37,
     "Politico": 1,
     "The Washington Post": 5,
     "Al-Monitor": 10,
@@ -25460,7 +25460,7 @@
     "Report.az": 1,
     "Modern Ghana": 1,
     "Euronews.com": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "NewsCord": 2,
     "TRT World": 1,
     "RTE.ie": 1,
@@ -25493,7 +25493,7 @@
     "Gulf News": 3,
     "Il Sole 24 ORE": 1,
     "The Hindu": 1,
-    "The Times of India": 1,
+    "The Times of India": 2,
     "Yeni Safak English": 1,
     "Ynetnews": 1,
     "ITVX": 1,
@@ -25527,12 +25527,18 @@
     "Tehran Times": 1,
     "Newser": 1,
     "Fox News": 1,
-    "The Times of Israel": 1
+    "The Times of Israel": 1,
+    "DNE Africa": 1,
+    "Kuwait Times": 1,
+    "upi": 1,
+    "Мілітарний": 1,
+    "Українські Національні Новини (УНН)": 1,
+    "FIBA": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     33,
+     38,
      0
     ],
     "MMA Sucka": [
@@ -25542,7 +25548,7 @@
     ],
     "X": [
      0,
-     1,
+     2,
      0
     ],
     "The Defense Post": [
@@ -25552,7 +25558,7 @@
     ],
     "Middle East Eye": [
      0,
-     3,
+     4,
      0
     ],
     "Oman Observer": [
@@ -25562,7 +25568,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     51,
      0
     ],
     "Le Monde.fr": [
@@ -25717,7 +25723,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "Gulf Business": [
@@ -25792,7 +25798,7 @@
     ],
     "France 24": [
      0,
-     26,
+     37,
      0
     ],
     "Politico": [
@@ -25907,7 +25913,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "NewsCord": [
@@ -26072,7 +26078,7 @@
     ],
     "The Times of India": [
      0,
-     1,
+     2,
      0
     ],
     "Yeni Safak English": [
@@ -26241,6 +26247,36 @@
      0
     ],
     "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "upi": [
+     0,
+     1,
+     0
+    ],
+    "Мілітарний": [
+     0,
+     1,
+     0
+    ],
+    "Українські Національні Новини (УНН)": [
+     0,
+     1,
+     0
+    ],
+    "FIBA": [
      0,
      1,
      0
