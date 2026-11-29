@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 577,
-   "news": 573,
+   "total": 581,
+   "news": 577,
    "articles": 4,
    "positive": 0,
-   "neutral": 577,
+   "neutral": 581,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 122,
+    "GB": 125,
     "HK": 3,
-    "US": 127,
+    "US": 128,
     "SA": 89,
     "FR": 5,
     "DE": 2
@@ -23391,11 +23391,11 @@
    "topics": {},
    "sources": {
     "X": 1,
-    "Reuters": 87,
+    "Reuters": 90,
     "South China Morning Post": 3,
     "WSJ": 11,
     "Arab News": 82,
-    "Bloomberg.com": 35,
+    "Bloomberg.com": 36,
     "Al-Monitor": 24,
     "Saudi Gazette": 17,
     "The Guardian": 4,
@@ -23585,7 +23585,7 @@
     ],
     "Reuters": [
      0,
-     87,
+     90,
      0
     ],
     "South China Morning Post": [
@@ -23605,7 +23605,7 @@
     ],
     "Bloomberg.com": [
      0,
-     35,
+     36,
      0
     ],
     "Al-Monitor": [
@@ -24511,25 +24511,25 @@
    }
   },
   "2026-11-28": {
-   "total": 383,
-   "news": 383,
+   "total": 389,
+   "news": 389,
    "articles": 0,
    "positive": 0,
-   "neutral": 383,
+   "neutral": 389,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 68,
+    "SA": 69,
     "US": 54,
     "JP": 1,
     "FR": 7,
-    "GB": 40,
+    "GB": 45,
     "HK": 3
    },
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 72,
+    "Arab News": 73,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24548,7 +24548,7 @@
     "BBC": 7,
     "South China Morning Post": 4,
     "Saudi Gazette": 10,
-    "Reuters": 27,
+    "Reuters": 32,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24674,7 +24674,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "The Washington Post": [
@@ -24769,7 +24769,7 @@
     ],
     "Reuters": [
      0,
-     27,
+     32,
      0
     ],
     "L'Orient Today": [
@@ -25355,28 +25355,28 @@
    }
   },
   "2026-11-29": {
-   "total": 138,
-   "news": 134,
+   "total": 168,
+   "news": 164,
    "articles": 4,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 168,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "GB": 21,
-    "SA": 21,
+    "GB": 27,
+    "SA": 23,
     "FR": 14,
     "US": 17
    },
    "topics": {},
    "sources": {
-    "Reuters": 12,
+    "Reuters": 18,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
     "Middle East Eye": 2,
     "Oman Observer": 1,
-    "Arab News": 17,
+    "Arab News": 21,
     "Le Monde.fr": 3,
     "BBC": 3,
     "AP News": 3,
@@ -25398,10 +25398,10 @@
     "THISDAYLIVE": 1,
     "NST Online": 1,
     "BigGo Finance": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 3,
     "ShiaWaves": 1,
     "Anadolu Ajansı": 1,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "EnterpriseAM": 1,
     "The Economic Times": 1,
     "India Today": 1,
@@ -25437,12 +25437,28 @@
     "The Economist": 3,
     "The Independent": 1,
     "Investing.com UK": 1,
-    "The Jerusalem Post": 1
+    "The Jerusalem Post": 1,
+    "Gulf Daily News (Bahrain)": 1,
+    "ABC News & Headlines – Australian Broadcasting Corporation": 1,
+    "Nacionale": 1,
+    "Connected to India": 1,
+    "Report.az": 1,
+    "Modern Ghana": 1,
+    "Euronews.com": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "NewsCord": 2,
+    "TRT World": 1,
+    "RTE.ie": 1,
+    "سانا": 1,
+    "Voice of Nigeria": 1,
+    "Jordan News": 1,
+    "News of Bahrain": 1,
+    "Defence24.com": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     12,
+     18,
      0
     ],
     "MMA Sucka": [
@@ -25472,7 +25488,7 @@
     ],
     "Arab News": [
      0,
-     17,
+     21,
      0
     ],
     "Le Monde.fr": [
@@ -25582,7 +25598,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     3,
      0
     ],
     "ShiaWaves": [
@@ -25597,7 +25613,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "EnterpriseAM": [
@@ -25776,6 +25792,86 @@
      0
     ],
     "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Daily News (Bahrain)": [
+     0,
+     1,
+     0
+    ],
+    "ABC News & Headlines – Australian Broadcasting Corporation": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "Connected to India": [
+     0,
+     1,
+     0
+    ],
+    "Report.az": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Euronews.com": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     2,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "RTE.ie": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Voice of Nigeria": [
+     0,
+     1,
+     0
+    ],
+    "Jordan News": [
+     0,
+     1,
+     0
+    ],
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
      0,
      1,
      0
