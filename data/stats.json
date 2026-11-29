@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 245,
-   "news": 241,
+   "total": 250,
+   "news": 246,
    "articles": 4,
    "positive": 0,
-   "neutral": 245,
+   "neutral": 250,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -25415,7 +25415,7 @@
     "Anadolu Ajansı": 2,
     "The New York Times": 3,
     "EnterpriseAM": 1,
-    "The Economic Times": 2,
+    "The Economic Times": 3,
     "India Today": 1,
     "CGTN": 2,
     "아시아경제": 1,
@@ -25511,7 +25511,11 @@
     "Around Prague": 1,
     "Earth.com": 1,
     "Demokratis.co.id": 1,
-    "The Daily Jagran": 1
+    "The Daily Jagran": 1,
+    "ETV Bharat": 1,
+    "The Express Tribune": 1,
+    "Firstpost": 1,
+    "The News Pakistan": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25681,7 +25685,7 @@
     ],
     "The Economic Times": [
      0,
-     2,
+     3,
      0
     ],
     "India Today": [
@@ -26160,6 +26164,26 @@
      0
     ],
     "The Daily Jagran": [
+     0,
+     1,
+     0
+    ],
+    "ETV Bharat": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "The News Pakistan": [
      0,
      1,
      0
