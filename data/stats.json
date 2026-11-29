@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 235,
-   "news": 231,
+   "total": 238,
+   "news": 234,
    "articles": 4,
    "positive": 0,
-   "neutral": 235,
+   "neutral": 238,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -25484,10 +25484,10 @@
     "thekabultribune.com": 1,
     "Breakingthenews.net": 1,
     "The National": 1,
-    "Khaleej Times": 1,
+    "Khaleej Times": 2,
     "ANI News": 1,
     "South China Morning Post": 1,
-    "Gulf News": 2,
+    "Gulf News": 3,
     "Il Sole 24 ORE": 1,
     "The Hindu": 1,
     "The Times of India": 1,
@@ -25509,7 +25509,8 @@
     "1News.az": 1,
     "Yahoo": 1,
     "Around Prague": 1,
-    "Earth.com": 1
+    "Earth.com": 1,
+    "Demokratis.co.id": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26024,7 +26025,7 @@
     ],
     "Khaleej Times": [
      0,
-     1,
+     2,
      0
     ],
     "ANI News": [
@@ -26039,7 +26040,7 @@
     ],
     "Gulf News": [
      0,
-     2,
+     3,
      0
     ],
     "Il Sole 24 ORE": [
@@ -26148,6 +26149,11 @@
      0
     ],
     "Earth.com": [
+     0,
+     1,
+     0
+    ],
+    "Demokratis.co.id": [
      0,
      1,
      0
