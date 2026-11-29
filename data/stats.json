@@ -25355,11 +25355,11 @@
    }
   },
   "2026-11-29": {
-   "total": 60,
-   "news": 60,
+   "total": 61,
+   "news": 61,
    "articles": 0,
    "positive": 0,
-   "neutral": 60,
+   "neutral": 61,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25412,7 +25412,8 @@
     "houseofsaud.com": 1,
     "Khaama Press": 1,
     "The Guardian": 2,
-    "5050 Markets": 1
+    "5050 Markets": 1,
+    "شبكة تواصل الإخبارية": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25626,6 +25627,11 @@
      0
     ],
     "5050 Markets": [
+     0,
+     1,
+     0
+    ],
+    "شبكة تواصل الإخبارية": [
      0,
      1,
      0
