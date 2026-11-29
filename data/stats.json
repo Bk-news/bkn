@@ -24511,11 +24511,11 @@
    }
   },
   "2026-11-28": {
-   "total": 359,
-   "news": 359,
+   "total": 360,
+   "news": 360,
    "articles": 0,
    "positive": 0,
-   "neutral": 359,
+   "neutral": 360,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -24657,7 +24657,8 @@
     "Yardbarker": 1,
     "CBS Sports": 1,
     "Devdiscourse": 2,
-    "The New Arab": 1
+    "The New Arab": 1,
+    "Institute for the Study of War": 1
    },
    "sourceTone": {
     "X": [
@@ -25306,6 +25307,11 @@
      0
     ],
     "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Institute for the Study of War": [
      0,
      1,
      0
