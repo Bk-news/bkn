@@ -25355,11 +25355,11 @@
    }
   },
   "2026-11-29": {
-   "total": 63,
-   "news": 63,
+   "total": 64,
+   "news": 64,
    "articles": 0,
    "positive": 0,
-   "neutral": 63,
+   "neutral": 64,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25414,7 +25414,8 @@
     "The Guardian": 2,
     "5050 Markets": 1,
     "شبكة تواصل الإخبارية": 1,
-    "Kompas.com": 1
+    "Kompas.com": 1,
+    "NDTV": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25638,6 +25639,11 @@
      0
     ],
     "Kompas.com": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
      0,
      1,
      0
