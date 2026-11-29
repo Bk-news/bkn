@@ -25355,18 +25355,18 @@
    }
   },
   "2026-11-29": {
-   "total": 61,
-   "news": 61,
+   "total": 63,
+   "news": 63,
    "articles": 0,
    "positive": 0,
-   "neutral": 61,
+   "neutral": 63,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 7,
     "SA": 6,
     "FR": 2,
-    "US": 3
+    "US": 4
    },
    "topics": {},
    "sources": {
@@ -25379,7 +25379,7 @@
     "Arab News": 6,
     "Le Monde.fr": 2,
     "BBC": 2,
-    "AP News": 2,
+    "AP News": 3,
     "Livemint": 1,
     "Financial Times": 1,
     "Saudi Gazette": 1,
@@ -25413,7 +25413,8 @@
     "Khaama Press": 1,
     "The Guardian": 2,
     "5050 Markets": 1,
-    "شبكة تواصل الإخبارية": 1
+    "شبكة تواصل الإخبارية": 1,
+    "Kompas.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25463,7 +25464,7 @@
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "Livemint": [
@@ -25632,6 +25633,11 @@
      0
     ],
     "شبكة تواصل الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Kompas.com": [
      0,
      1,
      0
