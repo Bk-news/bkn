@@ -24511,13 +24511,13 @@
    }
   },
   "2026-11-28": {
-   "total": 395,
-   "news": 394,
+   "total": 396,
+   "news": 395,
    "articles": 1,
    "positive": 0,
-   "neutral": 395,
+   "neutral": 396,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
     "SA": 70,
     "US": 55,
@@ -24529,7 +24529,7 @@
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 74,
+    "Arab News": 75,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24676,7 +24676,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "The Washington Post": [
@@ -25367,38 +25367,38 @@
    }
   },
   "2026-11-29": {
-   "total": 310,
-   "news": 303,
-   "articles": 7,
+   "total": 349,
+   "news": 341,
+   "articles": 8,
    "positive": 0,
-   "neutral": 310,
+   "neutral": 349,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 40,
-    "SA": 48,
-    "FR": 23,
-    "US": 30,
+    "GB": 48,
+    "SA": 59,
+    "FR": 32,
+    "US": 33,
     "HK": 2,
     "JP": 1,
-    "DE": 2
+    "DE": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 26,
+    "Reuters": 33,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
     "Middle East Eye": 3,
     "Oman Observer": 1,
-    "Arab News": 32,
-    "Le Monde.fr": 5,
+    "Arab News": 39,
+    "Le Monde.fr": 6,
     "BBC": 5,
     "AP News": 5,
     "Livemint": 1,
     "Financial Times": 2,
-    "Saudi Gazette": 23,
-    "ABNA English": 6,
+    "Saudi Gazette": 27,
+    "ABNA English": 7,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 2,
     "Haberler.com": 2,
@@ -25413,10 +25413,10 @@
     "THISDAYLIVE": 1,
     "NST Online": 1,
     "BigGo Finance": 1,
-    "Yemen Online": 3,
+    "Yemen Online": 4,
     "ShiaWaves": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 5,
+    "The New York Times": 6,
     "EnterpriseAM": 1,
     "The Economic Times": 3,
     "India Today": 1,
@@ -25437,19 +25437,19 @@
     "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 18,
+    "France 24": 26,
     "Politico": 1,
     "The Washington Post": 5,
-    "Al-Monitor": 8,
+    "Al-Monitor": 10,
     "Atlantic Council": 2,
     "Bloomberg.com": 2,
     "파이낸셜뉴스": 1,
     "The Arkansas Democrat-Gazette": 1,
     "The New Indian Express": 1,
-    "Bloomberg": 3,
+    "Bloomberg": 4,
     "Washington Times": 1,
     "CNBC": 1,
-    "The Economist": 5,
+    "The Economist": 6,
     "The Independent": 2,
     "Investing.com UK": 1,
     "The Jerusalem Post": 1,
@@ -25521,14 +25521,18 @@
     "The News Pakistan": 1,
     "| Associated Press Of Pakistan": 1,
     "Nikkei Asia": 1,
-    "Spiegel": 2,
+    "Spiegel": 3,
     "WSJ": 2,
-    "sanad.uk": 1
+    "sanad.uk": 1,
+    "Tehran Times": 1,
+    "Newser": 1,
+    "Fox News": 1,
+    "The Times of Israel": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     26,
+     33,
      0
     ],
     "MMA Sucka": [
@@ -25558,12 +25562,12 @@
     ],
     "Arab News": [
      0,
-     32,
+     39,
      0
     ],
     "Le Monde.fr": [
      0,
-     5,
+     6,
      0
     ],
     "BBC": [
@@ -25588,12 +25592,12 @@
     ],
     "Saudi Gazette": [
      0,
-     23,
+     27,
      0
     ],
     "ABNA English": [
      0,
-     6,
+     7,
      0
     ],
     "Caterer Middle East": [
@@ -25668,7 +25672,7 @@
     ],
     "Yemen Online": [
      0,
-     3,
+     4,
      0
     ],
     "ShiaWaves": [
@@ -25683,7 +25687,7 @@
     ],
     "The New York Times": [
      0,
-     5,
+     6,
      0
     ],
     "EnterpriseAM": [
@@ -25788,7 +25792,7 @@
     ],
     "France 24": [
      0,
-     18,
+     26,
      0
     ],
     "Politico": [
@@ -25803,7 +25807,7 @@
     ],
     "Al-Monitor": [
      0,
-     8,
+     10,
      0
     ],
     "Atlantic Council": [
@@ -25833,7 +25837,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     4,
      0
     ],
     "Washington Times": [
@@ -25848,7 +25852,7 @@
     ],
     "The Economist": [
      0,
-     5,
+     6,
      0
     ],
     "The Independent": [
@@ -26208,7 +26212,7 @@
     ],
     "Spiegel": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
@@ -26217,6 +26221,26 @@
      0
     ],
     "sanad.uk": [
+     0,
+     1,
+     0
+    ],
+    "Tehran Times": [
+     0,
+     1,
+     0
+    ],
+    "Newser": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
      0,
      1,
      0
