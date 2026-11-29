@@ -24511,25 +24511,25 @@
    }
   },
   "2026-11-28": {
-   "total": 374,
-   "news": 374,
+   "total": 376,
+   "news": 376,
    "articles": 0,
    "positive": 0,
-   "neutral": 374,
+   "neutral": 376,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 67,
+    "SA": 68,
     "US": 49,
     "JP": 1,
     "FR": 6,
-    "GB": 39,
+    "GB": 40,
     "HK": 2
    },
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 71,
+    "Arab News": 72,
     "The Washington Post": 9,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24663,7 +24663,8 @@
     "The Standard": 1,
     "New Age BD": 1,
     "The Defense Post": 1,
-    "مركز سوث24": 1
+    "مركز سوث24": 1,
+    "BBC Shop": 1
    },
    "sourceTone": {
     "X": [
@@ -24673,7 +24674,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "The Washington Post": [
@@ -25342,6 +25343,11 @@
      0
     ],
     "مركز سوث24": [
+     0,
+     1,
+     0
+    ],
+    "BBC Shop": [
      0,
      1,
      0
