@@ -25355,11 +25355,11 @@
    }
   },
   "2026-11-29": {
-   "total": 168,
-   "news": 164,
+   "total": 208,
+   "news": 204,
    "articles": 4,
    "positive": 0,
-   "neutral": 168,
+   "neutral": 208,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -25370,23 +25370,23 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 18,
+    "Reuters": 19,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
     "Middle East Eye": 2,
     "Oman Observer": 1,
-    "Arab News": 21,
+    "Arab News": 23,
     "Le Monde.fr": 3,
     "BBC": 3,
     "AP News": 3,
     "Livemint": 1,
     "Financial Times": 1,
-    "Saudi Gazette": 6,
+    "Saudi Gazette": 7,
     "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 1,
-    "Haberler.com": 1,
+    "Haberler.com": 2,
     "MorungExpress": 1,
     "8AM Media": 2,
     "Daily Sun": 1,
@@ -25394,7 +25394,7 @@
     "OnlineKhabar English News": 1,
     "SBS 뉴스": 1,
     "The Hype Magazine": 1,
-    "Investing.com": 2,
+    "Investing.com": 3,
     "THISDAYLIVE": 1,
     "NST Online": 1,
     "BigGo Finance": 1,
@@ -25419,7 +25419,7 @@
     "thenationalnews.com": 1,
     "The Kenyan Diaspora Media": 1,
     "TradingView": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 3,
     "Arabian Business": 1,
     "Al Jazeera": 1,
     "France 24": 11,
@@ -25435,7 +25435,7 @@
     "Washington Times": 1,
     "CNBC": 1,
     "The Economist": 3,
-    "The Independent": 1,
+    "The Independent": 2,
     "Investing.com UK": 1,
     "The Jerusalem Post": 1,
     "Gulf Daily News (Bahrain)": 1,
@@ -25445,7 +25445,7 @@
     "Report.az": 1,
     "Modern Ghana": 1,
     "Euronews.com": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "NewsCord": 2,
     "TRT World": 1,
     "RTE.ie": 1,
@@ -25453,12 +25453,41 @@
     "Voice of Nigeria": 1,
     "Jordan News": 1,
     "News of Bahrain": 1,
-    "Defence24.com": 1
+    "Defence24.com": 1,
+    "MLQ.ai": 1,
+    "Curly Tales": 1,
+    "The Lufkin Daily News": 1,
+    "Demócrata": 1,
+    "Ratopati": 1,
+    "巴士的報": 1,
+    "联合早报": 1,
+    "Tempo.co English": 1,
+    "The Week": 1,
+    "The Straits Times": 1,
+    "ThePrint": 1,
+    "Moneycontrol.com": 1,
+    "The New Arab": 1,
+    "Clare FM": 1,
+    "Haaretz": 1,
+    "thekabultribune.com": 1,
+    "Breakingthenews.net": 1,
+    "The National": 1,
+    "Khaleej Times": 1,
+    "ANI News": 1,
+    "South China Morning Post": 1,
+    "Gulf News": 2,
+    "Il Sole 24 ORE": 1,
+    "The Hindu": 1,
+    "The Times of India": 1,
+    "Yeni Safak English": 1,
+    "Ynetnews": 1,
+    "ITVX": 1,
+    "Dawn": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     18,
+     19,
      0
     ],
     "MMA Sucka": [
@@ -25488,7 +25517,7 @@
     ],
     "Arab News": [
      0,
-     21,
+     23,
      0
     ],
     "Le Monde.fr": [
@@ -25518,7 +25547,7 @@
     ],
     "Saudi Gazette": [
      0,
-     6,
+     7,
      0
     ],
     "ABNA English": [
@@ -25538,7 +25567,7 @@
     ],
     "Haberler.com": [
      0,
-     1,
+     2,
      0
     ],
     "MorungExpress": [
@@ -25578,7 +25607,7 @@
     ],
     "Investing.com": [
      0,
-     2,
+     3,
      0
     ],
     "THISDAYLIVE": [
@@ -25703,7 +25732,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     3,
      0
     ],
     "Arabian Business": [
@@ -25783,7 +25812,7 @@
     ],
     "The Independent": [
      0,
-     1,
+     2,
      0
     ],
     "Investing.com UK": [
@@ -25833,7 +25862,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "NewsCord": [
@@ -25872,6 +25901,151 @@
      0
     ],
     "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "MLQ.ai": [
+     0,
+     1,
+     0
+    ],
+    "Curly Tales": [
+     0,
+     1,
+     0
+    ],
+    "The Lufkin Daily News": [
+     0,
+     1,
+     0
+    ],
+    "Demócrata": [
+     0,
+     1,
+     0
+    ],
+    "Ratopati": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "联合早报": [
+     0,
+     1,
+     0
+    ],
+    "Tempo.co English": [
+     0,
+     1,
+     0
+    ],
+    "The Week": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "ThePrint": [
+     0,
+     1,
+     0
+    ],
+    "Moneycontrol.com": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Clare FM": [
+     0,
+     1,
+     0
+    ],
+    "Haaretz": [
+     0,
+     1,
+     0
+    ],
+    "thekabultribune.com": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "Khaleej Times": [
+     0,
+     1,
+     0
+    ],
+    "ANI News": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     2,
+     0
+    ],
+    "Il Sole 24 ORE": [
+     0,
+     1,
+     0
+    ],
+    "The Hindu": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "ITVX": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
      0,
      1,
      0
