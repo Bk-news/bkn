@@ -25307,11 +25307,11 @@
    }
   },
   "2026-11-29": {
-   "total": 1,
-   "news": 1,
+   "total": 3,
+   "news": 3,
    "articles": 0,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 3,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -25319,10 +25319,22 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 1
+    "Reuters": 1,
+    "MMA Sucka": 1,
+    "X": 1
    },
    "sourceTone": {
     "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "MMA Sucka": [
+     0,
+     1,
+     0
+    ],
+    "X": [
      0,
      1,
      0
