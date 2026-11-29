@@ -24511,18 +24511,18 @@
    }
   },
   "2026-11-28": {
-   "total": 397,
-   "news": 396,
+   "total": 398,
+   "news": 397,
    "articles": 1,
    "positive": 0,
-   "neutral": 397,
+   "neutral": 398,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 71,
     "US": 55,
     "JP": 1,
-    "FR": 7,
+    "FR": 8,
     "GB": 47,
     "HK": 3
    },
@@ -24543,7 +24543,7 @@
     "Facebook": 1,
     "Nikkei Asia": 2,
     "Bioengineer.org": 2,
-    "France 24": 4,
+    "France 24": 5,
     "Financial Times": 4,
     "BBC": 7,
     "South China Morning Post": 4,
@@ -24746,7 +24746,7 @@
     ],
     "France 24": [
      0,
-     4,
+     5,
      0
     ],
     "Financial Times": [
@@ -25367,31 +25367,31 @@
    }
   },
   "2026-11-29": {
-   "total": 388,
-   "news": 380,
+   "total": 416,
+   "news": 408,
    "articles": 8,
    "positive": 0,
-   "neutral": 388,
+   "neutral": 416,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 53,
-    "SA": 70,
-    "FR": 43,
-    "US": 33,
+    "GB": 54,
+    "SA": 73,
+    "FR": 53,
+    "US": 34,
     "HK": 2,
     "JP": 1,
     "DE": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 38,
-    "MMA Sucka": 1,
+    "Reuters": 39,
+    "MMA Sucka": 2,
     "X": 2,
     "The Defense Post": 2,
     "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 51,
+    "Arab News": 54,
     "Le Monde.fr": 6,
     "BBC": 5,
     "AP News": 5,
@@ -25416,10 +25416,10 @@
     "Yemen Online": 4,
     "ShiaWaves": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 6,
+    "The New York Times": 7,
     "EnterpriseAM": 1,
     "The Economic Times": 3,
-    "India Today": 1,
+    "India Today": 3,
     "CGTN": 2,
     "아시아경제": 1,
     "Facebook": 2,
@@ -25437,7 +25437,7 @@
     "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 37,
+    "France 24": 47,
     "Politico": 1,
     "The Washington Post": 5,
     "Al-Monitor": 10,
@@ -25446,7 +25446,7 @@
     "파이낸셜뉴스": 1,
     "The Arkansas Democrat-Gazette": 1,
     "The New Indian Express": 1,
-    "Bloomberg": 4,
+    "Bloomberg": 5,
     "Washington Times": 1,
     "CNBC": 1,
     "The Economist": 6,
@@ -25490,10 +25490,10 @@
     "Khaleej Times": 2,
     "ANI News": 1,
     "South China Morning Post": 3,
-    "Gulf News": 3,
+    "Gulf News": 4,
     "Il Sole 24 ORE": 1,
     "The Hindu": 1,
-    "The Times of India": 2,
+    "The Times of India": 3,
     "Yeni Safak English": 1,
     "Ynetnews": 1,
     "ITVX": 1,
@@ -25531,19 +25531,24 @@
     "DNE Africa": 1,
     "Kuwait Times": 1,
     "upi": 1,
-    "Мілітарний": 1,
-    "Українські Національні Новини (УНН)": 1,
-    "FIBA": 1
+    "Мілітарний": 2,
+    "Українські Національні Новини (УНН)": 2,
+    "FIBA": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Informat.ro": 1,
+    "DW.com": 1,
+    "https://houseofsaud.com/": 1,
+    "Israel National News": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     38,
+     39,
      0
     ],
     "MMA Sucka": [
      0,
-     1,
+     2,
      0
     ],
     "X": [
@@ -25568,7 +25573,7 @@
     ],
     "Arab News": [
      0,
-     51,
+     54,
      0
     ],
     "Le Monde.fr": [
@@ -25693,7 +25698,7 @@
     ],
     "The New York Times": [
      0,
-     6,
+     7,
      0
     ],
     "EnterpriseAM": [
@@ -25708,7 +25713,7 @@
     ],
     "India Today": [
      0,
-     1,
+     3,
      0
     ],
     "CGTN": [
@@ -25798,7 +25803,7 @@
     ],
     "France 24": [
      0,
-     37,
+     47,
      0
     ],
     "Politico": [
@@ -25843,7 +25848,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     5,
      0
     ],
     "Washington Times": [
@@ -26063,7 +26068,7 @@
     ],
     "Gulf News": [
      0,
-     3,
+     4,
      0
     ],
     "Il Sole 24 ORE": [
@@ -26078,7 +26083,7 @@
     ],
     "The Times of India": [
      0,
-     2,
+     3,
      0
     ],
     "Yeni Safak English": [
@@ -26268,15 +26273,40 @@
     ],
     "Мілітарний": [
      0,
-     1,
+     2,
      0
     ],
     "Українські Національні Новини (УНН)": [
      0,
-     1,
+     2,
      0
     ],
     "FIBA": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Informat.ro": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
      0,
      1,
      0
