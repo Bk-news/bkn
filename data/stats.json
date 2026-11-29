@@ -22414,16 +22414,16 @@
    }
   },
   "2026-11-26": {
-   "total": 630,
-   "news": 622,
+   "total": 631,
+   "news": 623,
    "articles": 8,
    "positive": 0,
-   "neutral": 630,
+   "neutral": 631,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 114,
-    "US": 140,
+    "US": 141,
     "GB": 141,
     "FR": 5,
     "HK": 4,
@@ -22436,7 +22436,7 @@
     "富途牛牛": 1,
     "Al-Monitor": 26,
     "WSJ": 13,
-    "Bloomberg": 6,
+    "Bloomberg": 7,
     "Bioengineer.org": 8,
     "X": 2,
     "Chosunbiz": 2,
@@ -22612,7 +22612,7 @@
     ],
     "Bloomberg": [
      0,
-     6,
+     7,
      0
     ],
     "Bioengineer.org": [
@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 581,
-   "news": 577,
+   "total": 584,
+   "news": 580,
    "articles": 4,
    "positive": 0,
-   "neutral": 581,
+   "neutral": 584,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 125,
     "HK": 3,
-    "US": 128,
+    "US": 131,
     "SA": 89,
     "FR": 5,
     "DE": 2
@@ -23395,7 +23395,7 @@
     "South China Morning Post": 3,
     "WSJ": 11,
     "Arab News": 82,
-    "Bloomberg.com": 36,
+    "Bloomberg.com": 38,
     "Al-Monitor": 24,
     "Saudi Gazette": 17,
     "The Guardian": 4,
@@ -23497,7 +23497,7 @@
     "Awaz The Voice": 1,
     "The Economic Times": 1,
     "Spiegel": 2,
-    "Bloomberg": 6,
+    "Bloomberg": 7,
     "Atlantic Council": 2,
     "The Economist": 2,
     "Mining.com": 1,
@@ -23605,7 +23605,7 @@
     ],
     "Bloomberg.com": [
      0,
-     36,
+     38,
      0
     ],
     "Al-Monitor": [
@@ -24115,7 +24115,7 @@
     ],
     "Bloomberg": [
      0,
-     6,
+     7,
      0
     ],
     "Atlantic Council": [
@@ -24511,16 +24511,16 @@
    }
   },
   "2026-11-28": {
-   "total": 390,
-   "news": 389,
+   "total": 392,
+   "news": 391,
    "articles": 1,
    "positive": 0,
-   "neutral": 390,
+   "neutral": 392,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 69,
-    "US": 54,
+    "US": 55,
     "JP": 1,
     "FR": 7,
     "GB": 46,
@@ -24589,7 +24589,7 @@
     "شبكة يافا الإخبارية": 2,
     "CairoScene": 1,
     "Arabian Business": 1,
-    "Bloomberg.com": 3,
+    "Bloomberg.com": 4,
     "Los Angeles Times": 1,
     "CNA": 1,
     "Daily Times Of Bangladesh": 1,
@@ -24665,7 +24665,8 @@
     "The Defense Post": 1,
     "مركز سوث24": 1,
     "BBC Shop": 1,
-    "The Economist": 1
+    "The Economist": 1,
+    "Investing.com": 1
    },
    "sourceTone": {
     "X": [
@@ -24975,7 +24976,7 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "Los Angeles Times": [
@@ -25357,26 +25358,31 @@
      0,
      1,
      0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-11-29": {
-   "total": 210,
-   "news": 206,
+   "total": 229,
+   "news": 225,
    "articles": 4,
    "positive": 0,
-   "neutral": 210,
+   "neutral": 229,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 27,
+    "GB": 29,
     "SA": 23,
     "FR": 14,
     "US": 17
    },
    "topics": {},
    "sources": {
-    "Reuters": 19,
+    "Reuters": 21,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
@@ -25391,7 +25397,7 @@
     "Saudi Gazette": 7,
     "ABNA English": 6,
     "Caterer Middle East": 1,
-    "Deccan Chronicle": 1,
+    "Deccan Chronicle": 2,
     "Haberler.com": 2,
     "MorungExpress": 1,
     "8AM Media": 2,
@@ -25409,7 +25415,7 @@
     "Anadolu Ajansı": 2,
     "The New York Times": 3,
     "EnterpriseAM": 1,
-    "The Economic Times": 1,
+    "The Economic Times": 2,
     "India Today": 1,
     "CGTN": 2,
     "아시아경제": 1,
@@ -25421,11 +25427,11 @@
     "5050 Markets": 1,
     "شبكة تواصل الإخبارية": 1,
     "Kompas.com": 1,
-    "NDTV": 1,
+    "NDTV": 2,
     "thenationalnews.com": 1,
     "The Kenyan Diaspora Media": 1,
     "TradingView": 1,
-    "Al Arabiya English": 3,
+    "Al Arabiya English": 4,
     "Arabian Business": 1,
     "Al Jazeera": 1,
     "France 24": 11,
@@ -25488,12 +25494,25 @@
     "Yeni Safak English": 1,
     "Ynetnews": 1,
     "ITVX": 1,
-    "Dawn": 1
+    "Dawn": 1,
+    "iNFOnews.ca": 1,
+    "New Age BD": 1,
+    "cwibc.co.id": 1,
+    "Global Advisory Experts": 1,
+    "Zawya": 1,
+    "PUKmedia": 1,
+    "DAZN": 1,
+    "The Arab Weekly": 1,
+    "Nessma TV": 1,
+    "Daily Sabah": 1,
+    "Kurdistan TV": 1,
+    "1News.az": 1,
+    "Yahoo": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     19,
+     21,
      0
     ],
     "MMA Sucka": [
@@ -25568,7 +25587,7 @@
     ],
     "Deccan Chronicle": [
      0,
-     1,
+     2,
      0
     ],
     "Haberler.com": [
@@ -25658,7 +25677,7 @@
     ],
     "The Economic Times": [
      0,
-     1,
+     2,
      0
     ],
     "India Today": [
@@ -25718,7 +25737,7 @@
     ],
     "NDTV": [
      0,
-     1,
+     2,
      0
     ],
     "thenationalnews.com": [
@@ -25738,7 +25757,7 @@
     ],
     "Al Arabiya English": [
      0,
-     3,
+     4,
      0
     ],
     "Arabian Business": [
@@ -26052,6 +26071,71 @@
      0
     ],
     "Dawn": [
+     0,
+     1,
+     0
+    ],
+    "iNFOnews.ca": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "cwibc.co.id": [
+     0,
+     1,
+     0
+    ],
+    "Global Advisory Experts": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "PUKmedia": [
+     0,
+     1,
+     0
+    ],
+    "DAZN": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Nessma TV": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan TV": [
+     0,
+     1,
+     0
+    ],
+    "1News.az": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
      0,
      1,
      0
