@@ -23373,17 +23373,17 @@
    }
   },
   "2026-11-27": {
-   "total": 584,
-   "news": 580,
+   "total": 585,
+   "news": 581,
    "articles": 4,
    "positive": 0,
-   "neutral": 584,
+   "neutral": 585,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 125,
     "HK": 3,
-    "US": 131,
+    "US": 132,
     "SA": 89,
     "FR": 5,
     "DE": 2
@@ -23497,7 +23497,7 @@
     "Awaz The Voice": 1,
     "The Economic Times": 1,
     "Spiegel": 2,
-    "Bloomberg": 7,
+    "Bloomberg": 8,
     "Atlantic Council": 2,
     "The Economist": 2,
     "Mining.com": 1,
@@ -24115,7 +24115,7 @@
     ],
     "Bloomberg": [
      0,
-     7,
+     8,
      0
     ],
     "Atlantic Council": [
@@ -25367,16 +25367,16 @@
    }
   },
   "2026-11-29": {
-   "total": 229,
-   "news": 225,
+   "total": 233,
+   "news": 229,
    "articles": 4,
    "positive": 0,
-   "neutral": 229,
+   "neutral": 233,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 29,
-    "SA": 23,
+    "SA": 25,
     "FR": 14,
     "US": 17
    },
@@ -25388,7 +25388,7 @@
     "The Defense Post": 2,
     "Middle East Eye": 3,
     "Oman Observer": 1,
-    "Arab News": 23,
+    "Arab News": 25,
     "Le Monde.fr": 3,
     "BBC": 3,
     "AP News": 3,
@@ -25507,7 +25507,9 @@
     "Daily Sabah": 1,
     "Kurdistan TV": 1,
     "1News.az": 1,
-    "Yahoo": 1
+    "Yahoo": 1,
+    "Around Prague": 1,
+    "Earth.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25542,7 +25544,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     25,
      0
     ],
     "Le Monde.fr": [
@@ -26136,6 +26138,16 @@
      0
     ],
     "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "Around Prague": [
+     0,
+     1,
+     0
+    ],
+    "Earth.com": [
      0,
      1,
      0
