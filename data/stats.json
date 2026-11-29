@@ -25367,34 +25367,37 @@
    }
   },
   "2026-11-29": {
-   "total": 270,
-   "news": 265,
-   "articles": 5,
+   "total": 310,
+   "news": 303,
+   "articles": 7,
    "positive": 0,
-   "neutral": 270,
+   "neutral": 310,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 4,
    "countries": {
-    "GB": 31,
-    "SA": 42,
-    "FR": 18,
-    "US": 20
+    "GB": 40,
+    "SA": 48,
+    "FR": 23,
+    "US": 30,
+    "HK": 2,
+    "JP": 1,
+    "DE": 2
    },
    "topics": {},
    "sources": {
-    "Reuters": 23,
+    "Reuters": 26,
     "MMA Sucka": 1,
     "X": 1,
     "The Defense Post": 2,
     "Middle East Eye": 3,
     "Oman Observer": 1,
-    "Arab News": 29,
-    "Le Monde.fr": 3,
-    "BBC": 3,
-    "AP News": 4,
+    "Arab News": 32,
+    "Le Monde.fr": 5,
+    "BBC": 5,
+    "AP News": 5,
     "Livemint": 1,
-    "Financial Times": 1,
-    "Saudi Gazette": 20,
+    "Financial Times": 2,
+    "Saudi Gazette": 23,
     "ABNA English": 6,
     "Caterer Middle East": 1,
     "Deccan Chronicle": 2,
@@ -25412,8 +25415,8 @@
     "BigGo Finance": 1,
     "Yemen Online": 3,
     "ShiaWaves": 1,
-    "Anadolu Ajansı": 2,
-    "The New York Times": 3,
+    "Anadolu Ajansı": 4,
+    "The New York Times": 5,
     "EnterpriseAM": 1,
     "The Economic Times": 3,
     "India Today": 1,
@@ -25423,7 +25426,7 @@
     "Gulf Business": 1,
     "houseofsaud.com": 1,
     "Khaama Press": 1,
-    "The Guardian": 2,
+    "The Guardian": 3,
     "5050 Markets": 1,
     "شبكة تواصل الإخبارية": 1,
     "Kompas.com": 1,
@@ -25431,22 +25434,22 @@
     "thenationalnews.com": 1,
     "The Kenyan Diaspora Media": 1,
     "TradingView": 1,
-    "Al Arabiya English": 4,
+    "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 15,
+    "France 24": 18,
     "Politico": 1,
-    "The Washington Post": 4,
-    "Al-Monitor": 5,
+    "The Washington Post": 5,
+    "Al-Monitor": 8,
     "Atlantic Council": 2,
     "Bloomberg.com": 2,
     "파이낸셜뉴스": 1,
     "The Arkansas Democrat-Gazette": 1,
     "The New Indian Express": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 3,
     "Washington Times": 1,
     "CNBC": 1,
-    "The Economist": 3,
+    "The Economist": 5,
     "The Independent": 2,
     "Investing.com UK": 1,
     "The Jerusalem Post": 1,
@@ -25486,7 +25489,7 @@
     "The National": 1,
     "Khaleej Times": 2,
     "ANI News": 1,
-    "South China Morning Post": 1,
+    "South China Morning Post": 3,
     "Gulf News": 3,
     "Il Sole 24 ORE": 1,
     "The Hindu": 1,
@@ -25516,12 +25519,16 @@
     "The Express Tribune": 1,
     "Firstpost": 1,
     "The News Pakistan": 1,
-    "| Associated Press Of Pakistan": 1
+    "| Associated Press Of Pakistan": 1,
+    "Nikkei Asia": 1,
+    "Spiegel": 2,
+    "WSJ": 2,
+    "sanad.uk": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     23,
+     26,
      0
     ],
     "MMA Sucka": [
@@ -25551,22 +25558,22 @@
     ],
     "Arab News": [
      0,
-     29,
+     32,
      0
     ],
     "Le Monde.fr": [
      0,
-     3,
+     5,
      0
     ],
     "BBC": [
      0,
-     3,
+     5,
      0
     ],
     "AP News": [
      0,
-     4,
+     5,
      0
     ],
     "Livemint": [
@@ -25576,12 +25583,12 @@
     ],
     "Financial Times": [
      0,
-     1,
+     2,
      0
     ],
     "Saudi Gazette": [
      0,
-     20,
+     23,
      0
     ],
     "ABNA English": [
@@ -25671,12 +25678,12 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     4,
      0
     ],
     "The New York Times": [
      0,
-     3,
+     5,
      0
     ],
     "EnterpriseAM": [
@@ -25726,7 +25733,7 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "5050 Markets": [
@@ -25766,7 +25773,7 @@
     ],
     "Al Arabiya English": [
      0,
-     4,
+     5,
      0
     ],
     "Arabian Business": [
@@ -25781,7 +25788,7 @@
     ],
     "France 24": [
      0,
-     15,
+     18,
      0
     ],
     "Politico": [
@@ -25791,12 +25798,12 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     5,
+     8,
      0
     ],
     "Atlantic Council": [
@@ -25826,7 +25833,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     3,
      0
     ],
     "Washington Times": [
@@ -25841,7 +25848,7 @@
     ],
     "The Economist": [
      0,
-     3,
+     5,
      0
     ],
     "The Independent": [
@@ -26041,7 +26048,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     3,
      0
     ],
     "Gulf News": [
@@ -26190,6 +26197,26 @@
      0
     ],
     "| Associated Press Of Pakistan": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "WSJ": [
+     0,
+     2,
+     0
+    ],
+    "sanad.uk": [
      0,
      1,
      0
