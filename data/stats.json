@@ -25355,11 +25355,11 @@
    }
   },
   "2026-11-29": {
-   "total": 64,
-   "news": 64,
+   "total": 67,
+   "news": 67,
    "articles": 0,
    "positive": 0,
-   "neutral": 64,
+   "neutral": 67,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25415,7 +25415,10 @@
     "5050 Markets": 1,
     "شبكة تواصل الإخبارية": 1,
     "Kompas.com": 1,
-    "NDTV": 1
+    "NDTV": 1,
+    "thenationalnews.com": 1,
+    "The Kenyan Diaspora Media": 1,
+    "TradingView": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25644,6 +25647,21 @@
      0
     ],
     "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "The Kenyan Diaspora Media": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
      0,
      1,
      0
