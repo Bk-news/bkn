@@ -25349,11 +25349,11 @@
    }
   },
   "2026-11-29": {
-   "total": 53,
-   "news": 53,
+   "total": 54,
+   "news": 54,
    "articles": 0,
    "positive": 0,
-   "neutral": 53,
+   "neutral": 54,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25403,7 +25403,8 @@
     "아시아경제": 1,
     "Facebook": 1,
     "Gulf Business": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "Khaama Press": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25602,6 +25603,11 @@
      0
     ],
     "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Khaama Press": [
      0,
      1,
      0
