@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 430,
-   "news": 422,
+   "total": 431,
+   "news": 423,
    "articles": 8,
    "positive": 0,
-   "neutral": 430,
+   "neutral": 431,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -25542,7 +25542,8 @@
     "Envanter Medya": 1,
     "L'Hémicycle": 1,
     "eKathimerini.com": 1,
-    "صحيفة مال": 1
+    "صحيفة مال": 1,
+    "news.sbs.co.kr": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26331,6 +26332,11 @@
      0
     ],
     "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "news.sbs.co.kr": [
      0,
      1,
      0
