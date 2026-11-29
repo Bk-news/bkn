@@ -25355,11 +25355,11 @@
    }
   },
   "2026-11-29": {
-   "total": 68,
-   "news": 68,
+   "total": 69,
+   "news": 69,
    "articles": 0,
    "positive": 0,
-   "neutral": 68,
+   "neutral": 69,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -25419,7 +25419,8 @@
     "thenationalnews.com": 1,
     "The Kenyan Diaspora Media": 1,
     "TradingView": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "Arabian Business": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25668,6 +25669,11 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
      0,
      1,
      0
