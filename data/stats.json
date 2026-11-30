@@ -25367,15 +25367,15 @@
    }
   },
   "2026-11-29": {
-   "total": 468,
-   "news": 458,
+   "total": 469,
+   "news": 459,
    "articles": 10,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 469,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 60,
+    "GB": 61,
     "SA": 83,
     "FR": 59,
     "US": 42,
@@ -25396,7 +25396,7 @@
     "BBC": 6,
     "AP News": 7,
     "Livemint": 1,
-    "Financial Times": 3,
+    "Financial Times": 4,
     "Saudi Gazette": 27,
     "ABNA English": 7,
     "Caterer Middle East": 1,
@@ -25610,7 +25610,7 @@
     ],
     "Financial Times": [
      0,
-     3,
+     4,
      0
     ],
     "Saudi Gazette": [
@@ -26386,11 +26386,11 @@
    }
   },
   "2026-11-30": {
-   "total": 265,
-   "news": 265,
+   "total": 266,
+   "news": 266,
    "articles": 0,
    "positive": 0,
-   "neutral": 265,
+   "neutral": 266,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -26504,7 +26504,8 @@
     "Asia News Network": 1,
     "Gulf Business": 1,
     "DNE Africa": 1,
-    "WE News English": 1
+    "WE News English": 1,
+    "Sports Illustrated": 1
    },
    "sourceTone": {
     "France 24": [
@@ -27018,6 +27019,11 @@
      0
     ],
     "WE News English": [
+     0,
+     1,
+     0
+    ],
+    "Sports Illustrated": [
      0,
      1,
      0
