@@ -25367,16 +25367,16 @@
    }
   },
   "2026-11-29": {
-   "total": 454,
-   "news": 445,
+   "total": 455,
+   "news": 446,
    "articles": 9,
    "positive": 0,
-   "neutral": 454,
+   "neutral": 455,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 57,
-    "SA": 80,
+    "SA": 81,
     "FR": 57,
     "US": 39,
     "HK": 3,
@@ -25391,7 +25391,7 @@
     "The Defense Post": 2,
     "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 62,
+    "Arab News": 63,
     "Le Monde.fr": 6,
     "BBC": 6,
     "AP News": 5,
@@ -25583,7 +25583,7 @@
     ],
     "Arab News": [
      0,
-     62,
+     63,
      0
     ],
     "Le Monde.fr": [
@@ -26374,11 +26374,11 @@
    }
   },
   "2026-11-30": {
-   "total": 45,
-   "news": 45,
+   "total": 46,
+   "news": 46,
    "articles": 0,
    "positive": 0,
-   "neutral": 45,
+   "neutral": 46,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -26411,7 +26411,8 @@
     "صحيفة سبق الإلكترونية": 1,
     "조선일보": 2,
     "Modern Ghana": 1,
-    "Institute for the Study of War": 1
+    "Institute for the Study of War": 1,
+    "Global Advisory Experts": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26525,6 +26526,11 @@
      0
     ],
     "Institute for the Study of War": [
+     0,
+     1,
+     0
+    ],
+    "Global Advisory Experts": [
      0,
      1,
      0
