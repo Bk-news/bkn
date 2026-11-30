@@ -26386,17 +26386,17 @@
    }
   },
   "2026-11-30": {
-   "total": 238,
-   "news": 238,
+   "total": 240,
+   "news": 240,
    "articles": 0,
    "positive": 0,
-   "neutral": 238,
+   "neutral": 240,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "FR": 43,
     "SA": 37,
-    "US": 26,
+    "US": 27,
     "GB": 30,
     "JP": 3
    },
@@ -26431,7 +26431,7 @@
     "Saudi Gazette": 14,
     "Investing.com": 1,
     "Financial Times": 12,
-    "The Washington Post": 3,
+    "The Washington Post": 4,
     "NewsBytes": 1,
     "CNN": 1,
     "The Guardian": 2,
@@ -26494,7 +26494,8 @@
     "Ynetnews": 1,
     "Sherdog": 1,
     "Al Majalla": 1,
-    "AeroTime": 1
+    "AeroTime": 1,
+    "www.marketscreener.com": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26644,7 +26645,7 @@
     ],
     "The Washington Post": [
      0,
-     3,
+     4,
      0
     ],
     "NewsBytes": [
@@ -26958,6 +26959,11 @@
      0
     ],
     "AeroTime": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
      0,
      1,
      0
