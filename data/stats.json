@@ -24511,15 +24511,15 @@
    }
   },
   "2026-11-28": {
-   "total": 404,
-   "news": 403,
+   "total": 405,
+   "news": 404,
    "articles": 1,
    "positive": 0,
-   "neutral": 404,
+   "neutral": 405,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 75,
+    "SA": 76,
     "US": 55,
     "JP": 1,
     "FR": 8,
@@ -24529,7 +24529,7 @@
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 80,
+    "Arab News": 81,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24676,7 +24676,7 @@
     ],
     "Arab News": [
      0,
-     80,
+     81,
      0
     ],
     "The Washington Post": [
@@ -26386,24 +26386,24 @@
    }
   },
   "2026-11-30": {
-   "total": 271,
-   "news": 271,
+   "total": 274,
+   "news": 274,
    "articles": 0,
    "positive": 0,
-   "neutral": 271,
+   "neutral": 274,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "FR": 45,
-    "SA": 44,
+    "FR": 46,
+    "SA": 46,
     "US": 33,
     "GB": 34,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "France 24": 44,
-    "Arab News": 33,
+    "France 24": 45,
+    "Arab News": 34,
     "Israel National News": 1,
     "Bloomberg.com": 11,
     "Al-Monitor": 9,
@@ -26428,7 +26428,7 @@
     "Global Advisory Experts": 1,
     "chinadailyhk": 1,
     "Demócrata": 1,
-    "Saudi Gazette": 15,
+    "Saudi Gazette": 16,
     "Investing.com": 1,
     "Financial Times": 13,
     "The Washington Post": 4,
@@ -26510,12 +26510,12 @@
    "sourceTone": {
     "France 24": [
      0,
-     44,
+     45,
      0
     ],
     "Arab News": [
      0,
-     33,
+     34,
      0
     ],
     "Israel National News": [
@@ -26640,7 +26640,7 @@
     ],
     "Saudi Gazette": [
      0,
-     15,
+     16,
      0
     ],
     "Investing.com": [
