@@ -26386,11 +26386,11 @@
    }
   },
   "2026-11-30": {
-   "total": 241,
-   "news": 241,
+   "total": 247,
+   "news": 247,
    "articles": 0,
    "positive": 0,
-   "neutral": 241,
+   "neutral": 247,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -26495,7 +26495,13 @@
     "Sherdog": 1,
     "Al Majalla": 1,
     "AeroTime": 1,
-    "www.marketscreener.com": 1
+    "www.marketscreener.com": 1,
+    "CairoScene": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Open Magazine": 1,
+    "Egyptian Gazette": 1,
+    "UA.NEWS": 1,
+    "Asia News Network": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26964,6 +26970,36 @@
      0
     ],
     "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "CairoScene": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Open Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Asia News Network": [
      0,
      1,
      0
