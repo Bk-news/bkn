@@ -25367,17 +25367,17 @@
    }
   },
   "2026-11-29": {
-   "total": 460,
-   "news": 450,
+   "total": 461,
+   "news": 451,
    "articles": 10,
    "positive": 0,
-   "neutral": 460,
+   "neutral": 461,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 58,
     "SA": 82,
-    "FR": 58,
+    "FR": 59,
     "US": 40,
     "HK": 4,
     "JP": 1,
@@ -25392,7 +25392,7 @@
     "Middle East Eye": 4,
     "Oman Observer": 1,
     "Arab News": 64,
-    "Le Monde.fr": 7,
+    "Le Monde.fr": 8,
     "BBC": 6,
     "AP News": 6,
     "Livemint": 1,
@@ -25588,7 +25588,7 @@
     ],
     "Le Monde.fr": [
      0,
-     7,
+     8,
      0
     ],
     "BBC": [
@@ -26374,30 +26374,30 @@
    }
   },
   "2026-11-30": {
-   "total": 91,
-   "news": 91,
+   "total": 130,
+   "news": 130,
    "articles": 0,
    "positive": 0,
-   "neutral": 91,
+   "neutral": 130,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "FR": 28,
-    "SA": 10,
-    "US": 16,
-    "GB": 9,
-    "JP": 2
+    "FR": 33,
+    "SA": 19,
+    "US": 25,
+    "GB": 18,
+    "JP": 3
    },
    "topics": {},
    "sources": {
-    "France 24": 27,
-    "Arab News": 7,
+    "France 24": 32,
+    "Arab News": 12,
     "Israel National News": 1,
-    "Bloomberg.com": 5,
-    "Al-Monitor": 4,
+    "Bloomberg.com": 8,
+    "Al-Monitor": 8,
     "BBC": 2,
-    "Reuters": 3,
-    "WSJ": 3,
+    "Reuters": 9,
+    "WSJ": 5,
     "The Express Tribune": 1,
     "Gulf News": 1,
     "Crypto Briefing": 1,
@@ -26416,30 +26416,33 @@
     "Global Advisory Experts": 1,
     "chinadailyhk": 1,
     "Demócrata": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 8,
     "Investing.com": 1,
-    "Financial Times": 2,
-    "The Washington Post": 2,
+    "Financial Times": 6,
+    "The Washington Post": 3,
     "NewsBytes": 1,
     "CNN": 1,
     "The Guardian": 2,
-    "Nikkei Asia": 2,
+    "Nikkei Asia": 3,
     "The New York Times": 1,
     "AP News": 1,
     "Le Monde.fr": 1,
     "Investing.com UK": 1,
     "Moneycontrol.com": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "thecradle.co": 1,
+    "Jewish News": 1,
+    "Yahoo": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     27,
+     32,
      0
     ],
     "Arab News": [
      0,
-     7,
+     12,
      0
     ],
     "Israel National News": [
@@ -26449,12 +26452,12 @@
     ],
     "Bloomberg.com": [
      0,
-     5,
+     8,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     8,
      0
     ],
     "BBC": [
@@ -26464,12 +26467,12 @@
     ],
     "Reuters": [
      0,
-     3,
+     9,
      0
     ],
     "WSJ": [
      0,
-     3,
+     5,
      0
     ],
     "The Express Tribune": [
@@ -26564,7 +26567,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     8,
      0
     ],
     "Investing.com": [
@@ -26574,12 +26577,12 @@
     ],
     "Financial Times": [
      0,
-     2,
+     6,
      0
     ],
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "NewsBytes": [
@@ -26599,7 +26602,7 @@
     ],
     "Nikkei Asia": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
@@ -26628,6 +26631,21 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "Jewish News": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
      0,
      1,
      0
