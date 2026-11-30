@@ -26386,29 +26386,29 @@
    }
   },
   "2026-11-30": {
-   "total": 247,
-   "news": 247,
+   "total": 251,
+   "news": 251,
    "articles": 0,
    "positive": 0,
-   "neutral": 247,
+   "neutral": 251,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "FR": 43,
-    "SA": 37,
+    "FR": 44,
+    "SA": 38,
     "US": 28,
-    "GB": 30,
+    "GB": 31,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "France 24": 42,
-    "Arab News": 27,
+    "France 24": 43,
+    "Arab News": 28,
     "Israel National News": 1,
     "Bloomberg.com": 9,
     "Al-Monitor": 8,
     "BBC": 2,
-    "Reuters": 19,
+    "Reuters": 20,
     "WSJ": 7,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26501,17 +26501,18 @@
     "Open Magazine": 1,
     "Egyptian Gazette": 1,
     "UA.NEWS": 1,
-    "Asia News Network": 1
+    "Asia News Network": 1,
+    "Gulf Business": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     42,
+     43,
      0
     ],
     "Arab News": [
      0,
-     27,
+     28,
      0
     ],
     "Israel National News": [
@@ -26536,7 +26537,7 @@
     ],
     "Reuters": [
      0,
-     19,
+     20,
      0
     ],
     "WSJ": [
@@ -27000,6 +27001,11 @@
      0
     ],
     "Asia News Network": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
      0,
      1,
      0
