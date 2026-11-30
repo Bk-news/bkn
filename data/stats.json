@@ -26386,23 +26386,23 @@
    }
   },
   "2026-11-30": {
-   "total": 259,
-   "news": 259,
+   "total": 261,
+   "news": 261,
    "articles": 0,
    "positive": 0,
-   "neutral": 259,
+   "neutral": 261,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "FR": 44,
+    "FR": 45,
     "SA": 42,
     "US": 30,
-    "GB": 31,
+    "GB": 32,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "France 24": 43,
+    "France 24": 44,
     "Arab News": 31,
     "Israel National News": 1,
     "Bloomberg.com": 10,
@@ -26430,7 +26430,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 15,
     "Investing.com": 1,
-    "Financial Times": 12,
+    "Financial Times": 13,
     "The Washington Post": 4,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26507,7 +26507,7 @@
    "sourceTone": {
     "France 24": [
      0,
-     43,
+     44,
      0
     ],
     "Arab News": [
@@ -26647,7 +26647,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     13,
      0
     ],
     "The Washington Post": [
