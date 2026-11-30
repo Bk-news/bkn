@@ -26374,11 +26374,11 @@
    }
   },
   "2026-11-30": {
-   "total": 47,
-   "news": 47,
+   "total": 48,
+   "news": 48,
    "articles": 0,
    "positive": 0,
-   "neutral": 47,
+   "neutral": 48,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -26412,7 +26412,8 @@
     "조선일보": 2,
     "Modern Ghana": 1,
     "Institute for the Study of War": 1,
-    "Global Advisory Experts": 1
+    "Global Advisory Experts": 1,
+    "chinadailyhk": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26531,6 +26532,11 @@
      0
     ],
     "Global Advisory Experts": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
      0,
      1,
      0
