@@ -26374,22 +26374,22 @@
    }
   },
   "2026-11-30": {
-   "total": 54,
-   "news": 54,
+   "total": 55,
+   "news": 55,
    "articles": 0,
    "positive": 0,
-   "neutral": 54,
+   "neutral": 55,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
-    "FR": 23,
+    "FR": 24,
     "SA": 4,
     "US": 4,
     "GB": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 23,
+    "France 24": 24,
     "Arab News": 4,
     "Israel National News": 1,
     "Bloomberg.com": 2,
@@ -26419,7 +26419,7 @@
    "sourceTone": {
     "France 24": [
      0,
-     23,
+     24,
      0
     ],
     "Arab News": [
