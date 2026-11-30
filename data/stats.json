@@ -25367,11 +25367,11 @@
    }
   },
   "2026-11-29": {
-   "total": 466,
-   "news": 456,
+   "total": 468,
+   "news": 458,
    "articles": 10,
    "positive": 0,
-   "neutral": 466,
+   "neutral": 468,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -25548,7 +25548,9 @@
     "Sight Magazine": 1,
     "Palestine Chronicle": 1,
     "Modern Diplomacy": 1,
-    "Seoul Economic Daily": 1
+    "Seoul Economic Daily": 1,
+    "The Japan Times": 1,
+    "Dukagjini - Lajmet e fundit": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -26370,15 +26372,25 @@
      0,
      1,
      0
+    ],
+    "The Japan Times": [
+     0,
+     1,
+     0
+    ],
+    "Dukagjini - Lajmet e fundit": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-11-30": {
-   "total": 202,
-   "news": 202,
+   "total": 235,
+   "news": 235,
    "articles": 0,
    "positive": 0,
-   "neutral": 202,
+   "neutral": 235,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -26391,9 +26403,9 @@
    "topics": {},
    "sources": {
     "France 24": 42,
-    "Arab News": 26,
+    "Arab News": 27,
     "Israel National News": 1,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 9,
     "Al-Monitor": 8,
     "BBC": 2,
     "Reuters": 18,
@@ -26402,7 +26414,7 @@
     "Gulf News": 1,
     "Crypto Briefing": 1,
     "Yemen Online": 1,
-    "Breakingthenews.net": 1,
+    "Breakingthenews.net": 2,
     "LinkedIn": 1,
     "https://houseofsaud.com/": 1,
     "Fubo": 1,
@@ -26418,7 +26430,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 14,
     "Investing.com": 1,
-    "Financial Times": 9,
+    "Financial Times": 12,
     "The Washington Post": 3,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26440,10 +26452,10 @@
     "Deadline": 1,
     "NEWS.am": 1,
     "Naharnet": 1,
-    "NewsCord": 1,
+    "NewsCord": 2,
     "Al Jazeera": 2,
     "The National": 1,
-    "TradeArabia": 2,
+    "TradeArabia": 3,
     "Inquirer.net": 1,
     "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia": 1,
     "BigGo Finance": 1,
@@ -26458,7 +26470,31 @@
     "A News": 1,
     "Free Press Kashmir": 1,
     "Egypt Today": 1,
-    "The National Herald": 1
+    "The National Herald": 1,
+    "Qazinform": 1,
+    "MiGFlug": 1,
+    "Envanter Medya": 1,
+    "INDiplomacy": 1,
+    "Foreign Affairs": 1,
+    "Carroll County Mirror-Democrat": 1,
+    "Maritime Logistics News": 1,
+    "SaudiGulf Projects": 1,
+    "Arise News": 1,
+    "Kuehne+Nagel": 1,
+    "سانا": 2,
+    "Zawya": 1,
+    "NHKニュース": 1,
+    "Yahoo Sports": 1,
+    "Middle East Monitor": 1,
+    "www.thenationalnews.com": 1,
+    "Condé Nast Traveller Middle East": 1,
+    "Defence24.com": 1,
+    "South China Morning Post": 1,
+    "Korea JoongAng Daily": 1,
+    "Ynetnews": 1,
+    "Sherdog": 1,
+    "Al Majalla": 1,
+    "AeroTime": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26468,7 +26504,7 @@
     ],
     "Arab News": [
      0,
-     26,
+     27,
      0
     ],
     "Israel National News": [
@@ -26478,7 +26514,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     9,
      0
     ],
     "Al-Monitor": [
@@ -26523,7 +26559,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     1,
+     2,
      0
     ],
     "LinkedIn": [
@@ -26603,7 +26639,7 @@
     ],
     "Financial Times": [
      0,
-     9,
+     12,
      0
     ],
     "The Washington Post": [
@@ -26713,7 +26749,7 @@
     ],
     "NewsCord": [
      0,
-     1,
+     2,
      0
     ],
     "Al Jazeera": [
@@ -26728,7 +26764,7 @@
     ],
     "TradeArabia": [
      0,
-     2,
+     3,
      0
     ],
     "Inquirer.net": [
@@ -26802,6 +26838,126 @@
      0
     ],
     "The National Herald": [
+     0,
+     1,
+     0
+    ],
+    "Qazinform": [
+     0,
+     1,
+     0
+    ],
+    "MiGFlug": [
+     0,
+     1,
+     0
+    ],
+    "Envanter Medya": [
+     0,
+     1,
+     0
+    ],
+    "INDiplomacy": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     1,
+     0
+    ],
+    "Carroll County Mirror-Democrat": [
+     0,
+     1,
+     0
+    ],
+    "Maritime Logistics News": [
+     0,
+     1,
+     0
+    ],
+    "SaudiGulf Projects": [
+     0,
+     1,
+     0
+    ],
+    "Arise News": [
+     0,
+     1,
+     0
+    ],
+    "Kuehne+Nagel": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     2,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "NHKニュース": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Korea JoongAng Daily": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "Al Majalla": [
+     0,
+     1,
+     0
+    ],
+    "AeroTime": [
      0,
      1,
      0
