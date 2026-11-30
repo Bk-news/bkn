@@ -26374,22 +26374,22 @@
    }
   },
   "2026-11-30": {
-   "total": 42,
-   "news": 42,
+   "total": 44,
+   "news": 44,
    "articles": 0,
    "positive": 0,
-   "neutral": 42,
+   "neutral": 44,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 17,
+    "FR": 18,
     "SA": 2,
     "US": 4,
     "GB": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 17,
+    "France 24": 18,
     "Arab News": 2,
     "Israel National News": 1,
     "Bloomberg.com": 2,
@@ -26410,12 +26410,13 @@
     "联合早报": 1,
     "صحيفة سبق الإلكترونية": 1,
     "조선일보": 2,
-    "Modern Ghana": 1
+    "Modern Ghana": 1,
+    "Institute for the Study of War": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     17,
+     18,
      0
     ],
     "Arab News": [
@@ -26519,6 +26520,11 @@
      0
     ],
     "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Institute for the Study of War": [
      0,
      1,
      0
