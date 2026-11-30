@@ -24511,25 +24511,25 @@
    }
   },
   "2026-11-28": {
-   "total": 401,
-   "news": 400,
+   "total": 404,
+   "news": 403,
    "articles": 1,
    "positive": 0,
-   "neutral": 401,
+   "neutral": 404,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 73,
+    "SA": 75,
     "US": 55,
     "JP": 1,
     "FR": 8,
-    "GB": 47,
+    "GB": 48,
     "HK": 4
    },
    "topics": {},
    "sources": {
     "X": 3,
-    "Arab News": 78,
+    "Arab News": 80,
     "The Washington Post": 10,
     "CNN": 2,
     "Yeni Safak English": 10,
@@ -24548,7 +24548,7 @@
     "BBC": 7,
     "South China Morning Post": 5,
     "Saudi Gazette": 10,
-    "Reuters": 33,
+    "Reuters": 34,
     "L'Orient Today": 1,
     "UkrMedia News": 1,
     "Jordan News": 1,
@@ -24676,7 +24676,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     80,
      0
     ],
     "The Washington Post": [
@@ -24771,7 +24771,7 @@
     ],
     "Reuters": [
      0,
-     33,
+     34,
      0
     ],
     "L'Orient Today": [
@@ -25367,34 +25367,34 @@
    }
   },
   "2026-11-29": {
-   "total": 463,
-   "news": 453,
+   "total": 466,
+   "news": 456,
    "articles": 10,
    "positive": 0,
-   "neutral": 463,
+   "neutral": 466,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 59,
-    "SA": 82,
+    "GB": 60,
+    "SA": 83,
     "FR": 59,
-    "US": 41,
+    "US": 42,
     "HK": 4,
     "JP": 1,
     "DE": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 40,
+    "Reuters": 41,
     "MMA Sucka": 2,
     "X": 3,
     "The Defense Post": 2,
     "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 64,
+    "Arab News": 65,
     "Le Monde.fr": 8,
     "BBC": 6,
-    "AP News": 6,
+    "AP News": 7,
     "Livemint": 1,
     "Financial Times": 3,
     "Saudi Gazette": 27,
@@ -25553,7 +25553,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     40,
+     41,
      0
     ],
     "MMA Sucka": [
@@ -25583,7 +25583,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "Le Monde.fr": [
@@ -25598,7 +25598,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "Livemint": [
@@ -26374,29 +26374,29 @@
    }
   },
   "2026-11-30": {
-   "total": 168,
-   "news": 168,
+   "total": 202,
+   "news": 202,
    "articles": 0,
    "positive": 0,
-   "neutral": 168,
+   "neutral": 202,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "FR": 40,
-    "SA": 32,
+    "FR": 43,
+    "SA": 37,
     "US": 25,
-    "GB": 28,
+    "GB": 29,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "France 24": 39,
-    "Arab News": 20,
+    "France 24": 42,
+    "Arab News": 26,
     "Israel National News": 1,
     "Bloomberg.com": 8,
     "Al-Monitor": 8,
     "BBC": 2,
-    "Reuters": 17,
+    "Reuters": 18,
     "WSJ": 5,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26411,7 +26411,7 @@
     "联合早报": 1,
     "صحيفة سبق الإلكترونية": 1,
     "조선일보": 2,
-    "Modern Ghana": 1,
+    "Modern Ghana": 2,
     "Institute for the Study of War": 1,
     "Global Advisory Experts": 1,
     "chinadailyhk": 1,
@@ -26438,17 +26438,37 @@
     "marketscreener.com": 1,
     "Mezha.net": 1,
     "Deadline": 1,
-    "NEWS.am": 1
+    "NEWS.am": 1,
+    "Naharnet": 1,
+    "NewsCord": 1,
+    "Al Jazeera": 2,
+    "The National": 1,
+    "TradeArabia": 2,
+    "Inquirer.net": 1,
+    "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia": 1,
+    "BigGo Finance": 1,
+    "ICIS": 1,
+    "MMA Sucka": 1,
+    "El Paso Times": 1,
+    "Daily Sabah": 2,
+    "Magzter": 1,
+    "Traders Union": 1,
+    "Libya Herald": 1,
+    "The Media Line": 1,
+    "A News": 1,
+    "Free Press Kashmir": 1,
+    "Egypt Today": 1,
+    "The National Herald": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     39,
+     42,
      0
     ],
     "Arab News": [
      0,
-     20,
+     26,
      0
     ],
     "Israel National News": [
@@ -26473,7 +26493,7 @@
     ],
     "Reuters": [
      0,
-     17,
+     18,
      0
     ],
     "WSJ": [
@@ -26548,7 +26568,7 @@
     ],
     "Modern Ghana": [
      0,
-     1,
+     2,
      0
     ],
     "Institute for the Study of War": [
@@ -26682,6 +26702,106 @@
      0
     ],
     "NEWS.am": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     2,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     2,
+     0
+    ],
+    "Inquirer.net": [
+     0,
+     1,
+     0
+    ],
+    "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia": [
+     0,
+     1,
+     0
+    ],
+    "BigGo Finance": [
+     0,
+     1,
+     0
+    ],
+    "ICIS": [
+     0,
+     1,
+     0
+    ],
+    "MMA Sucka": [
+     0,
+     1,
+     0
+    ],
+    "El Paso Times": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     2,
+     0
+    ],
+    "Magzter": [
+     0,
+     1,
+     0
+    ],
+    "Traders Union": [
+     0,
+     1,
+     0
+    ],
+    "Libya Herald": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Today": [
+     0,
+     1,
+     0
+    ],
+    "The National Herald": [
      0,
      1,
      0
