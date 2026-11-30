@@ -25367,17 +25367,17 @@
    }
   },
   "2026-11-29": {
-   "total": 443,
-   "news": 434,
+   "total": 451,
+   "news": 442,
    "articles": 9,
    "positive": 0,
-   "neutral": 443,
+   "neutral": 451,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
     "GB": 57,
     "SA": 77,
-    "FR": 56,
+    "FR": 57,
     "US": 39,
     "HK": 3,
     "JP": 1,
@@ -25387,11 +25387,11 @@
    "sources": {
     "Reuters": 40,
     "MMA Sucka": 2,
-    "X": 2,
+    "X": 3,
     "The Defense Post": 2,
     "Middle East Eye": 4,
     "Oman Observer": 1,
-    "Arab News": 58,
+    "Arab News": 59,
     "Le Monde.fr": 6,
     "BBC": 6,
     "AP News": 5,
@@ -25437,7 +25437,7 @@
     "Al Arabiya English": 5,
     "Arabian Business": 1,
     "Al Jazeera": 2,
-    "France 24": 50,
+    "France 24": 51,
     "Politico": 1,
     "The Washington Post": 5,
     "Al-Monitor": 12,
@@ -25461,7 +25461,7 @@
     "Modern Ghana": 1,
     "Euronews.com": 1,
     "ASHARQ AL-AWSAT English": 3,
-    "NewsCord": 2,
+    "NewsCord": 3,
     "TRT World": 1,
     "RTE.ie": 1,
     "سانا": 1,
@@ -25544,7 +25544,11 @@
     "eKathimerini.com": 1,
     "صحيفة مال": 1,
     "news.sbs.co.kr": 1,
-    "WION": 1
+    "WION": 1,
+    "Sight Magazine": 1,
+    "Palestine Chronicle": 1,
+    "Modern Diplomacy": 1,
+    "Seoul Economic Daily": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -25559,7 +25563,7 @@
     ],
     "X": [
      0,
-     2,
+     3,
      0
     ],
     "The Defense Post": [
@@ -25579,7 +25583,7 @@
     ],
     "Arab News": [
      0,
-     58,
+     59,
      0
     ],
     "Le Monde.fr": [
@@ -25809,7 +25813,7 @@
     ],
     "France 24": [
      0,
-     50,
+     51,
      0
     ],
     "Politico": [
@@ -25929,7 +25933,7 @@
     ],
     "NewsCord": [
      0,
-     2,
+     3,
      0
     ],
     "TRT World": [
@@ -26346,29 +26350,49 @@
      0,
      1,
      0
+    ],
+    "Sight Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Palestine Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "Seoul Economic Daily": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-11-30": {
-   "total": 27,
-   "news": 27,
+   "total": 40,
+   "news": 40,
    "articles": 0,
    "positive": 0,
-   "neutral": 27,
+   "neutral": 40,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 9,
+    "FR": 16,
     "SA": 2,
     "US": 4,
     "GB": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 9,
+    "France 24": 16,
     "Arab News": 2,
     "Israel National News": 1,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 2,
     "Al-Monitor": 2,
     "BBC": 1,
     "Reuters": 1,
@@ -26381,12 +26405,16 @@
     "LinkedIn": 1,
     "https://houseofsaud.com/": 1,
     "Fubo": 1,
-    "MMAOddsBreaker": 1
+    "MMAOddsBreaker": 1,
+    "China Daily Global Edition": 1,
+    "联合早报": 1,
+    "صحيفة سبق الإلكترونية": 1,
+    "조선일보": 2
    },
    "sourceTone": {
     "France 24": [
      0,
-     9,
+     16,
      0
     ],
     "Arab News": [
@@ -26401,7 +26429,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "Al-Monitor": [
@@ -26467,6 +26495,26 @@
     "MMAOddsBreaker": [
      0,
      1,
+     0
+    ],
+    "China Daily Global Edition": [
+     0,
+     1,
+     0
+    ],
+    "联合早报": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة سبق الإلكترونية": [
+     0,
+     1,
+     0
+    ],
+    "조선일보": [
+     0,
+     2,
      0
     ]
    }
