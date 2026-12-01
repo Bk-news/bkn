@@ -27315,11 +27315,11 @@
    }
   },
   "2026-12-01": {
-   "total": 60,
-   "news": 60,
+   "total": 61,
+   "news": 61,
    "articles": 0,
    "positive": 0,
-   "neutral": 60,
+   "neutral": 61,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27327,7 +27327,7 @@
     "GB": 19,
     "JP": 2,
     "US": 6,
-    "SA": 2
+    "SA": 3
    },
    "topics": {},
    "sources": {
@@ -27351,7 +27351,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 1,
-    "Arab News": 2,
+    "Arab News": 3,
     "The Washington Post": 1,
     "The Guardian": 1,
     "The New York Times": 1,
@@ -27465,7 +27465,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     3,
      0
     ],
     "The Washington Post": [
