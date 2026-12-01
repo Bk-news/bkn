@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 501,
-   "news": 498,
+   "total": 503,
+   "news": 500,
    "articles": 3,
    "positive": 0,
-   "neutral": 501,
+   "neutral": 503,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 66,
     "GB": 142,
     "JP": 6,
-    "US": 75,
+    "US": 76,
     "SA": 79,
     "HK": 5,
     "DE": 2
@@ -27351,7 +27351,7 @@
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 15,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 7,
     "AP News": 4,
     "Al-Monitor": 31,
     "MMA Sucka": 3,
@@ -27445,7 +27445,8 @@
     "Heavy.com": 1,
     "MMANews.com": 1,
     "Firstpost": 1,
-    "اسلام تايمز": 1
+    "اسلام تايمز": 1,
+    "The Business Standard": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27480,7 +27481,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     7,
      0
     ],
     "AP News": [
@@ -27949,6 +27950,11 @@
      0
     ],
     "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
      0,
      1,
      0
