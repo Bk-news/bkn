@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 713,
-   "news": 707,
+   "total": 733,
+   "news": 727,
    "articles": 6,
    "positive": 0,
-   "neutral": 713,
+   "neutral": 733,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 85,
     "SA": 97,
     "US": 85,
-    "GB": 241,
+    "GB": 261,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26410,7 +26410,7 @@
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
     "BBC": 4,
-    "Reuters": 85,
+    "Reuters": 86,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 26,
     "Investing.com": 2,
-    "Financial Times": 137,
+    "Financial Times": 156,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 2,
@@ -26591,7 +26591,7 @@
     ],
     "Reuters": [
      0,
-     85,
+     86,
      0
     ],
     "WSJ": [
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     137,
+     156,
      0
     ],
     "The Washington Post": [
@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 465,
-   "news": 462,
+   "total": 473,
+   "news": 470,
    "articles": 3,
    "positive": 0,
-   "neutral": 465,
+   "neutral": 473,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 65,
-    "GB": 134,
+    "GB": 135,
     "JP": 6,
     "US": 73,
     "SA": 72,
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "France 24": 62,
-    "Reuters": 68,
+    "Reuters": 69,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 14,
@@ -27390,7 +27390,7 @@
     "Bloomberg": 3,
     "DNE Africa": 1,
     "Arms Control Association": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "Business Insider Africa": 2,
     "Sherdog": 1,
     "Middle East Online": 1,
@@ -27400,7 +27400,7 @@
     "UFC.com": 2,
     "https://debuglies.com": 1,
     "The Daily Star": 2,
-    "thecradle.co": 1,
+    "thecradle.co": 2,
     "ASHARQ AL-AWSAT English": 1,
     "New Age BD": 2,
     "Nacionale": 1,
@@ -27432,7 +27432,12 @@
     "RFI": 1,
     "Seeking Alpha": 1,
     "Fast Company Middle East": 1,
-    "Industrial Info Resources": 1
+    "Industrial Info Resources": 1,
+    "Luxurious Magazine": 1,
+    "Quantum Commodity Intelligence": 1,
+    "Smart Water Magazine": 1,
+    "The Spectator": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27447,7 +27452,7 @@
     ],
     "Reuters": [
      0,
-     68,
+     69,
      0
     ],
     "Financial Times": [
@@ -27662,7 +27667,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "Business Insider Africa": [
@@ -27712,7 +27717,7 @@
     ],
     "thecradle.co": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -27871,6 +27876,31 @@
      0
     ],
     "Industrial Info Resources": [
+     0,
+     1,
+     0
+    ],
+    "Luxurious Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Quantum Commodity Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "Smart Water Magazine": [
+     0,
+     1,
+     0
+    ],
+    "The Spectator": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
