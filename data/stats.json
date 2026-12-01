@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 473,
-   "news": 470,
+   "total": 478,
+   "news": 475,
    "articles": 3,
    "positive": 0,
-   "neutral": 473,
+   "neutral": 478,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 65,
-    "GB": 135,
+    "FR": 66,
+    "GB": 136,
     "JP": 6,
     "US": 73,
     "SA": 72,
@@ -27346,8 +27346,8 @@
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 3,
-    "France 24": 62,
-    "Reuters": 69,
+    "France 24": 63,
+    "Reuters": 70,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 14,
@@ -27365,7 +27365,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 52,
+    "Arab News": 53,
     "The Washington Post": 2,
     "The Guardian": 33,
     "The New York Times": 11,
@@ -27437,7 +27437,9 @@
     "Quantum Commodity Intelligence": 1,
     "Smart Water Magazine": 1,
     "The Spectator": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "houseofsaud.com": 1,
+    "jawlah.co": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27447,12 +27449,12 @@
     ],
     "France 24": [
      0,
-     62,
+     63,
      0
     ],
     "Reuters": [
      0,
-     69,
+     70,
      0
     ],
     "Financial Times": [
@@ -27542,7 +27544,7 @@
     ],
     "Arab News": [
      0,
-     52,
+     53,
      0
     ],
     "The Washington Post": [
@@ -27901,6 +27903,16 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
      0,
      1,
      0
