@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 611,
-   "news": 605,
+   "total": 615,
+   "news": 609,
    "articles": 6,
    "positive": 0,
-   "neutral": 611,
+   "neutral": 615,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 84,
     "SA": 93,
-    "US": 80,
-    "GB": 149,
+    "US": 81,
+    "GB": 152,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26432,10 +26432,10 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 2,
-    "Financial Times": 76,
+    "Financial Times": 79,
     "The Washington Post": 5,
     "NewsBytes": 1,
-    "CNN": 1,
+    "CNN": 2,
     "The Guardian": 6,
     "Nikkei Asia": 5,
     "The New York Times": 3,
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     76,
+     79,
      0
     ],
     "The Washington Post": [
@@ -26716,7 +26716,7 @@
     ],
     "CNN": [
      0,
-     1,
+     2,
      0
     ],
     "The Guardian": [
@@ -27327,35 +27327,35 @@
    }
   },
   "2026-12-01": {
-   "total": 299,
-   "news": 296,
+   "total": 335,
+   "news": 332,
    "articles": 3,
    "positive": 0,
-   "neutral": 299,
+   "neutral": 335,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 42,
-    "GB": 95,
+    "FR": 47,
+    "GB": 106,
     "JP": 6,
-    "US": 58,
-    "SA": 51,
+    "US": 63,
+    "SA": 61,
     "HK": 5,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 2,
-    "France 24": 39,
-    "Reuters": 38,
-    "Financial Times": 18,
+    "France 24": 44,
+    "Reuters": 43,
+    "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 13,
     "Bloomberg.com": 5,
     "AP News": 3,
-    "Al-Monitor": 18,
+    "Al-Monitor": 23,
     "MMA Sucka": 1,
-    "X": 1,
+    "X": 2,
     "Modern Ghana": 1,
     "Yahoo Sports": 1,
     "https://houseofsaud.com/": 3,
@@ -27365,9 +27365,9 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 31,
+    "Arab News": 36,
     "The Washington Post": 2,
-    "The Guardian": 25,
+    "The Guardian": 30,
     "The New York Times": 10,
     "EnergyNow": 2,
     "Al Jazeera": 1,
@@ -27376,7 +27376,7 @@
     "Middle East Eye": 1,
     "CNBC": 1,
     "Mezha.net": 2,
-    "Saudi Gazette": 22,
+    "Saudi Gazette": 27,
     "PBS": 1,
     "Le Monde.fr": 3,
     "South China Morning Post": 5,
@@ -27396,7 +27396,11 @@
     "Middle East Online": 1,
     "Semafor": 1,
     "Fox News": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "UFC.com": 1,
+    "https://debuglies.com": 1,
+    "The Daily Star": 1,
+    "thecradle.co": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27406,17 +27410,17 @@
     ],
     "France 24": [
      0,
-     39,
+     44,
      0
     ],
     "Reuters": [
      0,
-     38,
+     43,
      0
     ],
     "Financial Times": [
      0,
-     18,
+     19,
      0
     ],
     "Nikkei Asia": [
@@ -27441,7 +27445,7 @@
     ],
     "Al-Monitor": [
      0,
-     18,
+     23,
      0
     ],
     "MMA Sucka": [
@@ -27451,7 +27455,7 @@
     ],
     "X": [
      0,
-     1,
+     2,
      0
     ],
     "Modern Ghana": [
@@ -27501,7 +27505,7 @@
     ],
     "Arab News": [
      0,
-     31,
+     36,
      0
     ],
     "The Washington Post": [
@@ -27511,7 +27515,7 @@
     ],
     "The Guardian": [
      0,
-     25,
+     30,
      0
     ],
     "The New York Times": [
@@ -27556,7 +27560,7 @@
     ],
     "Saudi Gazette": [
      0,
-     22,
+     27,
      0
     ],
     "PBS": [
@@ -27655,6 +27659,26 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "UFC.com": [
+     0,
+     1,
+     0
+    ],
+    "https://debuglies.com": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Star": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
      0,
      1,
      0
