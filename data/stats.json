@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 629,
-   "news": 623,
+   "total": 642,
+   "news": 636,
    "articles": 6,
    "positive": 0,
-   "neutral": 629,
+   "neutral": 642,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 84,
-    "SA": 94,
-    "US": 84,
-    "GB": 162,
+    "SA": 96,
+    "US": 85,
+    "GB": 172,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26405,7 +26405,7 @@
    "topics": {},
    "sources": {
     "France 24": 77,
-    "Arab News": 72,
+    "Arab News": 74,
     "Israel National News": 1,
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
@@ -26432,11 +26432,11 @@
     "Demócrata": 1,
     "Saudi Gazette": 26,
     "Investing.com": 2,
-    "Financial Times": 84,
+    "Financial Times": 89,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 2,
-    "The Guardian": 11,
+    "The Guardian": 16,
     "Nikkei Asia": 5,
     "The New York Times": 3,
     "AP News": 3,
@@ -26556,7 +26556,7 @@
     "EnergyNow": 1,
     "Aviacionline": 1,
     "Forbes Middle East": 1,
-    "Bloomberg": 2
+    "Bloomberg": 3
    },
    "sourceTone": {
     "France 24": [
@@ -26566,7 +26566,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     74,
      0
     ],
     "Israel National News": [
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     84,
+     89,
      0
     ],
     "The Washington Post": [
@@ -26721,7 +26721,7 @@
     ],
     "The Guardian": [
      0,
-     11,
+     16,
      0
     ],
     "Nikkei Asia": [
@@ -27321,40 +27321,40 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     3,
      0
     ]
    }
   },
   "2026-12-01": {
-   "total": 361,
-   "news": 358,
+   "total": 388,
+   "news": 385,
    "articles": 3,
    "positive": 0,
-   "neutral": 361,
+   "neutral": 388,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 53,
-    "GB": 113,
+    "FR": 59,
+    "GB": 120,
     "JP": 6,
-    "US": 64,
-    "SA": 67,
+    "US": 69,
+    "SA": 70,
     "HK": 5,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 2,
-    "France 24": 50,
-    "Reuters": 49,
+    "France 24": 56,
+    "Reuters": 55,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 13,
-    "Bloomberg.com": 5,
-    "AP News": 3,
-    "Al-Monitor": 25,
-    "MMA Sucka": 2,
+    "Bloomberg.com": 6,
+    "AP News": 4,
+    "Al-Monitor": 28,
+    "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
     "Yahoo Sports": 1,
@@ -27365,15 +27365,15 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 42,
+    "Arab News": 45,
     "The Washington Post": 2,
-    "The Guardian": 31,
+    "The Guardian": 32,
     "The New York Times": 10,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 2,
     "Global Advisory Experts": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "CNBC": 1,
     "Mezha.net": 2,
     "Saudi Gazette": 27,
@@ -27402,7 +27402,10 @@
     "The Daily Star": 1,
     "thecradle.co": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "New Age BD": 1
+    "New Age BD": 2,
+    "Nacionale": 1,
+    "Legis1": 1,
+    "Phenomenal World": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27412,12 +27415,12 @@
     ],
     "France 24": [
      0,
-     50,
+     56,
      0
     ],
     "Reuters": [
      0,
-     49,
+     55,
      0
     ],
     "Financial Times": [
@@ -27437,22 +27440,22 @@
     ],
     "Bloomberg.com": [
      0,
-     5,
+     6,
      0
     ],
     "AP News": [
      0,
-     3,
+     4,
      0
     ],
     "Al-Monitor": [
      0,
-     25,
+     28,
      0
     ],
     "MMA Sucka": [
      0,
-     2,
+     3,
      0
     ],
     "X": [
@@ -27507,7 +27510,7 @@
     ],
     "Arab News": [
      0,
-     42,
+     45,
      0
     ],
     "The Washington Post": [
@@ -27517,7 +27520,7 @@
     ],
     "The Guardian": [
      0,
-     31,
+     32,
      0
     ],
     "The New York Times": [
@@ -27547,7 +27550,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "CNBC": [
@@ -27691,6 +27694,21 @@
      0
     ],
     "New Age BD": [
+     0,
+     2,
+     0
+    ],
+    "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "Legis1": [
+     0,
+     1,
+     0
+    ],
+    "Phenomenal World": [
      0,
      1,
      0
