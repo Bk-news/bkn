@@ -26386,11 +26386,11 @@
    }
   },
   "2026-11-30": {
-   "total": 588,
-   "news": 583,
+   "total": 595,
+   "news": 590,
    "articles": 5,
    "positive": 0,
-   "neutral": 588,
+   "neutral": 595,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -26449,7 +26449,7 @@
     "Yahoo": 3,
     "شبكة تواصل الإخبارية": 1,
     "Forex Factory": 1,
-    "marketscreener.com": 3,
+    "marketscreener.com": 4,
     "Mezha.net": 1,
     "Deadline": 1,
     "NEWS.am": 1,
@@ -26486,7 +26486,7 @@
     "سانا": 2,
     "Zawya": 1,
     "NHKニュース": 1,
-    "Yahoo Sports": 3,
+    "Yahoo Sports": 4,
     "Middle East Monitor": 1,
     "www.thenationalnews.com": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -26502,7 +26502,7 @@
     "ASHARQ AL-AWSAT English": 3,
     "Open Magazine": 1,
     "Egyptian Gazette": 1,
-    "UA.NEWS": 2,
+    "UA.NEWS": 3,
     "Asia News Network": 1,
     "Gulf Business": 1,
     "DNE Africa": 1,
@@ -26521,7 +26521,7 @@
     "Xinhua": 1,
     "MMA Fighting": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "IraqiNews": 1,
     "Middle East Eye": 3,
     "DatamarNews": 1,
@@ -26551,7 +26551,10 @@
     "The Lufkin Daily News": 1,
     "PrimeXBT": 1,
     "Hürriyet Daily News": 1,
-    "The Arkansas Democrat-Gazette": 1
+    "The Arkansas Democrat-Gazette": 1,
+    "The Times of India": 1,
+    "EnergyNow": 1,
+    "Aviacionline": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26781,7 +26784,7 @@
     ],
     "marketscreener.com": [
      0,
-     3,
+     4,
      0
     ],
     "Mezha.net": [
@@ -26966,7 +26969,7 @@
     ],
     "Yahoo Sports": [
      0,
-     3,
+     4,
      0
     ],
     "Middle East Monitor": [
@@ -27046,7 +27049,7 @@
     ],
     "UA.NEWS": [
      0,
-     2,
+     3,
      0
     ],
     "Asia News Network": [
@@ -27141,7 +27144,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "IraqiNews": [
@@ -27293,15 +27296,30 @@
      0,
      1,
      0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow": [
+     0,
+     1,
+     0
+    ],
+    "Aviacionline": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-01": {
-   "total": 50,
-   "news": 50,
+   "total": 51,
+   "news": 51,
    "articles": 0,
    "positive": 0,
-   "neutral": 50,
+   "neutral": 51,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27336,7 +27354,8 @@
     "Arab News": 1,
     "The Washington Post": 1,
     "The Guardian": 1,
-    "The New York Times": 1
+    "The New York Times": 1,
+    "EnergyNow": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27455,6 +27474,11 @@
      0
     ],
     "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow": [
      0,
      1,
      0
