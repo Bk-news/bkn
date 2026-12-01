@@ -26386,31 +26386,31 @@
    }
   },
   "2026-11-30": {
-   "total": 327,
-   "news": 324,
-   "articles": 3,
+   "total": 356,
+   "news": 351,
+   "articles": 5,
    "positive": 0,
-   "neutral": 327,
+   "neutral": 356,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 48,
-    "SA": 55,
-    "US": 53,
-    "GB": 42,
+    "FR": 53,
+    "SA": 62,
+    "US": 62,
+    "GB": 50,
     "JP": 5,
     "HK": 2,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 45,
-    "Arab News": 36,
+    "France 24": 47,
+    "Arab News": 41,
     "Israel National News": 1,
-    "Bloomberg.com": 16,
-    "Al-Monitor": 15,
+    "Bloomberg.com": 18,
+    "Al-Monitor": 20,
     "BBC": 3,
-    "Reuters": 23,
+    "Reuters": 25,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26430,17 +26430,17 @@
     "Global Advisory Experts": 1,
     "chinadailyhk": 1,
     "Demócrata": 1,
-    "Saudi Gazette": 23,
+    "Saudi Gazette": 25,
     "Investing.com": 1,
-    "Financial Times": 16,
+    "Financial Times": 20,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
-    "The Guardian": 4,
+    "The Guardian": 6,
     "Nikkei Asia": 5,
     "The New York Times": 2,
     "AP News": 3,
-    "Le Monde.fr": 3,
+    "Le Monde.fr": 6,
     "Investing.com UK": 1,
     "Moneycontrol.com": 1,
     "Al Arabiya English": 1,
@@ -26512,7 +26512,7 @@
     "صحيفة مال": 1,
     "reNEWS": 1,
     "The Duke Chronicle": 1,
-    "Atlantic Council": 2,
+    "Atlantic Council": 4,
     "Spiegel": 2,
     "Economist Education": 1,
     "The European Times": 2,
@@ -26521,12 +26521,12 @@
    "sourceTone": {
     "France 24": [
      0,
-     45,
+     47,
      0
     ],
     "Arab News": [
      0,
-     36,
+     41,
      0
     ],
     "Israel National News": [
@@ -26536,12 +26536,12 @@
     ],
     "Bloomberg.com": [
      0,
-     16,
+     18,
      0
     ],
     "Al-Monitor": [
      0,
-     15,
+     20,
      0
     ],
     "BBC": [
@@ -26551,7 +26551,7 @@
     ],
     "Reuters": [
      0,
-     23,
+     25,
      0
     ],
     "WSJ": [
@@ -26651,7 +26651,7 @@
     ],
     "Saudi Gazette": [
      0,
-     23,
+     25,
      0
     ],
     "Investing.com": [
@@ -26661,7 +26661,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     20,
      0
     ],
     "The Washington Post": [
@@ -26681,7 +26681,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     6,
      0
     ],
     "Nikkei Asia": [
@@ -26701,7 +26701,7 @@
     ],
     "Le Monde.fr": [
      0,
-     3,
+     6,
      0
     ],
     "Investing.com UK": [
@@ -27061,7 +27061,7 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "Spiegel": [
@@ -27087,24 +27087,24 @@
    }
   },
   "2026-12-01": {
-   "total": 33,
-   "news": 33,
+   "total": 44,
+   "news": 44,
    "articles": 0,
    "positive": 0,
-   "neutral": 33,
+   "neutral": 44,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 8,
-    "GB": 12,
+    "FR": 11,
+    "GB": 15,
     "JP": 1,
     "US": 4
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
-    "France 24": 8,
-    "Reuters": 8,
+    "France 24": 11,
+    "Reuters": 11,
     "Financial Times": 4,
     "Nikkei Asia": 1,
     "WSJ": 1,
@@ -27115,9 +27115,12 @@
     "X": 1,
     "Modern Ghana": 1,
     "Yahoo Sports": 1,
-    "https://houseofsaud.com/": 1,
-    "MMA Junkie": 1,
-    "China Daily Global Edition": 1
+    "https://houseofsaud.com/": 2,
+    "MMA Junkie": 2,
+    "China Daily Global Edition": 1,
+    "Critical Threats": 1,
+    "BigGo Finance": 1,
+    "The Lufkin Daily News": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27127,12 +27130,12 @@
     ],
     "France 24": [
      0,
-     8,
+     11,
      0
     ],
     "Reuters": [
      0,
-     8,
+     11,
      0
     ],
     "Financial Times": [
@@ -27187,15 +27190,30 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Junkie": [
      0,
-     1,
+     2,
      0
     ],
     "China Daily Global Edition": [
+     0,
+     1,
+     0
+    ],
+    "Critical Threats": [
+     0,
+     1,
+     0
+    ],
+    "BigGo Finance": [
+     0,
+     1,
+     0
+    ],
+    "The Lufkin Daily News": [
      0,
      1,
      0
