@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 655,
-   "news": 649,
+   "total": 678,
+   "news": 672,
    "articles": 6,
    "positive": 0,
-   "neutral": 655,
+   "neutral": 678,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 85,
     "SA": 97,
     "US": 85,
-    "GB": 183,
+    "GB": 206,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26410,7 +26410,7 @@
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
     "BBC": 4,
-    "Reuters": 67,
+    "Reuters": 77,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 26,
     "Investing.com": 2,
-    "Financial Times": 97,
+    "Financial Times": 110,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 2,
@@ -26591,7 +26591,7 @@
     ],
     "Reuters": [
      0,
-     67,
+     77,
      0
     ],
     "WSJ": [
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     97,
+     110,
      0
     ],
     "The Washington Post": [
@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 415,
-   "news": 412,
+   "total": 432,
+   "news": 429,
    "articles": 3,
    "positive": 0,
-   "neutral": 415,
+   "neutral": 432,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 65,
-    "GB": 129,
+    "GB": 132,
     "JP": 6,
     "US": 72,
     "SA": 70,
@@ -27345,9 +27345,9 @@
    },
    "topics": {},
    "sources": {
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "France 24": 62,
-    "Reuters": 63,
+    "Reuters": 66,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 13,
@@ -27357,15 +27357,15 @@
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 2,
     "https://houseofsaud.com/": 3,
-    "MMA Junkie": 5,
+    "MMA Junkie": 6,
     "China Daily Global Edition": 1,
     "Critical Threats": 1,
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 45,
+    "Arab News": 46,
     "The Washington Post": 2,
     "The Guardian": 33,
     "The New York Times": 11,
@@ -27391,12 +27391,12 @@
     "DNE Africa": 1,
     "Arms Control Association": 1,
     "The Times of Israel": 1,
-    "Business Insider Africa": 1,
+    "Business Insider Africa": 2,
     "Sherdog": 1,
     "Middle East Online": 1,
     "Semafor": 1,
     "Fox News": 1,
-    "Breakingthenews.net": 1,
+    "Breakingthenews.net": 2,
     "UFC.com": 2,
     "https://debuglies.com": 1,
     "The Daily Star": 2,
@@ -27411,12 +27411,19 @@
     "The Conversation": 1,
     "The National Interest": 1,
     "Egypt Oil & Gas": 1,
-    "Houston Chronicle": 1
+    "Houston Chronicle": 1,
+    "Tehran Times": 1,
+    "Defense Mirror": 1,
+    "Al Arabiya English": 2,
+    "Jewish Insider": 1,
+    "Fragomen": 1,
+    "PR Newswire": 1,
+    "MMA Fighting": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "France 24": [
@@ -27426,7 +27433,7 @@
     ],
     "Reuters": [
      0,
-     63,
+     66,
      0
     ],
     "Financial Times": [
@@ -27476,7 +27483,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     2,
      0
     ],
     "https://houseofsaud.com/": [
@@ -27486,7 +27493,7 @@
     ],
     "MMA Junkie": [
      0,
-     5,
+     6,
      0
     ],
     "China Daily Global Edition": [
@@ -27516,7 +27523,7 @@
     ],
     "Arab News": [
      0,
-     45,
+     46,
      0
     ],
     "The Washington Post": [
@@ -27646,7 +27653,7 @@
     ],
     "Business Insider Africa": [
      0,
-     1,
+     2,
      0
     ],
     "Sherdog": [
@@ -27671,7 +27678,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     1,
+     2,
      0
     ],
     "UFC.com": [
@@ -27745,6 +27752,41 @@
      0
     ],
     "Houston Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Tehran Times": [
+     0,
+     1,
+     0
+    ],
+    "Defense Mirror": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     2,
+     0
+    ],
+    "Jewish Insider": [
+     0,
+     1,
+     0
+    ],
+    "Fragomen": [
+     0,
+     1,
+     0
+    ],
+    "PR Newswire": [
+     0,
+     1,
+     0
+    ],
+    "MMA Fighting": [
      0,
      1,
      0
