@@ -26386,19 +26386,19 @@
    }
   },
   "2026-11-30": {
-   "total": 304,
-   "news": 301,
+   "total": 327,
+   "news": 324,
    "articles": 3,
    "positive": 0,
-   "neutral": 304,
+   "neutral": 327,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 8,
    "countries": {
     "FR": 48,
-    "SA": 51,
-    "US": 40,
-    "GB": 39,
-    "JP": 4,
+    "SA": 55,
+    "US": 53,
+    "GB": 42,
+    "JP": 5,
     "HK": 2,
     "DE": 2
    },
@@ -26407,11 +26407,11 @@
     "France 24": 45,
     "Arab News": 36,
     "Israel National News": 1,
-    "Bloomberg.com": 12,
-    "Al-Monitor": 10,
+    "Bloomberg.com": 16,
+    "Al-Monitor": 15,
     "BBC": 3,
     "Reuters": 23,
-    "WSJ": 9,
+    "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
     "Crypto Briefing": 1,
@@ -26430,16 +26430,16 @@
     "Global Advisory Experts": 1,
     "chinadailyhk": 1,
     "Demócrata": 1,
-    "Saudi Gazette": 19,
+    "Saudi Gazette": 23,
     "Investing.com": 1,
-    "Financial Times": 13,
+    "Financial Times": 16,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
     "The Guardian": 4,
-    "Nikkei Asia": 4,
+    "Nikkei Asia": 5,
     "The New York Times": 2,
-    "AP News": 2,
+    "AP News": 3,
     "Le Monde.fr": 3,
     "Investing.com UK": 1,
     "Moneycontrol.com": 1,
@@ -26515,7 +26515,8 @@
     "Atlantic Council": 2,
     "Spiegel": 2,
     "Economist Education": 1,
-    "The European Times": 1
+    "The European Times": 2,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26535,12 +26536,12 @@
     ],
     "Bloomberg.com": [
      0,
-     12,
+     16,
      0
     ],
     "Al-Monitor": [
      0,
-     10,
+     15,
      0
     ],
     "BBC": [
@@ -26555,7 +26556,7 @@
     ],
     "WSJ": [
      0,
-     9,
+     12,
      0
     ],
     "The Express Tribune": [
@@ -26650,7 +26651,7 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     23,
      0
     ],
     "Investing.com": [
@@ -26660,7 +26661,7 @@
     ],
     "Financial Times": [
      0,
-     13,
+     16,
      0
     ],
     "The Washington Post": [
@@ -26685,7 +26686,7 @@
     ],
     "Nikkei Asia": [
      0,
-     4,
+     5,
      0
     ],
     "The New York Times": [
@@ -26695,7 +26696,7 @@
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "Le Monde.fr": [
@@ -27075,38 +27076,48 @@
     ],
     "The European Times": [
      0,
+     2,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
      1,
      0
     ]
    }
   },
   "2026-12-01": {
-   "total": 16,
-   "news": 16,
+   "total": 33,
+   "news": 33,
    "articles": 0,
    "positive": 0,
-   "neutral": 16,
+   "neutral": 33,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 3,
-    "GB": 5,
+    "FR": 8,
+    "GB": 12,
     "JP": 1,
     "US": 4
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
-    "France 24": 3,
-    "Reuters": 3,
-    "Financial Times": 2,
+    "France 24": 8,
+    "Reuters": 8,
+    "Financial Times": 4,
     "Nikkei Asia": 1,
     "WSJ": 1,
     "Bloomberg.com": 1,
     "AP News": 1,
     "Al-Monitor": 1,
     "MMA Sucka": 1,
-    "X": 1
+    "X": 1,
+    "Modern Ghana": 1,
+    "Yahoo Sports": 1,
+    "https://houseofsaud.com/": 1,
+    "MMA Junkie": 1,
+    "China Daily Global Edition": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27116,17 +27127,17 @@
     ],
     "France 24": [
      0,
-     3,
+     8,
      0
     ],
     "Reuters": [
      0,
-     3,
+     8,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     4,
      0
     ],
     "Nikkei Asia": [
@@ -27160,6 +27171,31 @@
      0
     ],
     "X": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "China Daily Global Edition": [
      0,
      1,
      0
