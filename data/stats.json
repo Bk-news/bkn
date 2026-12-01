@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 513,
-   "news": 508,
+   "total": 553,
+   "news": 548,
    "articles": 5,
    "positive": 0,
-   "neutral": 513,
+   "neutral": 553,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 83,
     "SA": 84,
     "US": 76,
-    "GB": 105,
+    "GB": 127,
     "JP": 5,
     "HK": 2,
     "DE": 2
@@ -26410,7 +26410,7 @@
     "Bloomberg.com": 18,
     "Al-Monitor": 37,
     "BBC": 3,
-    "Reuters": 61,
+    "Reuters": 66,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 2,
-    "Financial Times": 39,
+    "Financial Times": 56,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26446,16 +26446,16 @@
     "Al Arabiya English": 2,
     "thecradle.co": 1,
     "Jewish News": 1,
-    "Yahoo": 2,
+    "Yahoo": 3,
     "شبكة تواصل الإخبارية": 1,
     "Forex Factory": 1,
-    "marketscreener.com": 1,
+    "marketscreener.com": 3,
     "Mezha.net": 1,
     "Deadline": 1,
     "NEWS.am": 1,
     "Naharnet": 1,
     "NewsCord": 2,
-    "Al Jazeera": 2,
+    "Al Jazeera": 4,
     "The National": 1,
     "TradeArabia": 3,
     "Inquirer.net": 1,
@@ -26526,16 +26526,26 @@
     "Middle East Eye": 2,
     "DatamarNews": 1,
     "The National Interest": 1,
-    "Crude Oil Prices Today | OilPrice.com": 1,
+    "Crude Oil Prices Today | OilPrice.com": 2,
     "DW.com": 1,
-    "MMA Junkie": 2,
+    "MMA Junkie": 3,
     "US Muslims": 2,
     "Pipeline and Gas Journal": 1,
-    "MMA Mania": 1,
+    "MMA Mania": 2,
     "EY": 1,
     "UFC.com": 1,
     "DAZN": 1,
-    "The AFC": 1
+    "The AFC": 1,
+    "Enab Baladi": 1,
+    "Latin Times": 1,
+    "شفق نيوز": 1,
+    "Seatrade Maritime News": 1,
+    "UConn Today": 1,
+    "Eurasia Review": 1,
+    "Avi-Go": 1,
+    "CNBC": 1,
+    "Breaking Defense": 1,
+    "Briefs Finance": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26570,7 +26580,7 @@
     ],
     "Reuters": [
      0,
-     61,
+     66,
      0
     ],
     "WSJ": [
@@ -26680,7 +26690,7 @@
     ],
     "Financial Times": [
      0,
-     39,
+     56,
      0
     ],
     "The Washington Post": [
@@ -26750,7 +26760,7 @@
     ],
     "Yahoo": [
      0,
-     2,
+     3,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -26765,7 +26775,7 @@
     ],
     "marketscreener.com": [
      0,
-     1,
+     3,
      0
     ],
     "Mezha.net": [
@@ -26795,7 +26805,7 @@
     ],
     "Al Jazeera": [
      0,
-     2,
+     4,
      0
     ],
     "The National": [
@@ -27150,7 +27160,7 @@
     ],
     "Crude Oil Prices Today | OilPrice.com": [
      0,
-     1,
+     2,
      0
     ],
     "DW.com": [
@@ -27160,7 +27170,7 @@
     ],
     "MMA Junkie": [
      0,
-     2,
+     3,
      0
     ],
     "US Muslims": [
@@ -27175,7 +27185,7 @@
     ],
     "MMA Mania": [
      0,
-     1,
+     2,
      0
     ],
     "EY": [
@@ -27194,6 +27204,56 @@
      0
     ],
     "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "Enab Baladi": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Seatrade Maritime News": [
+     0,
+     1,
+     0
+    ],
+    "UConn Today": [
+     0,
+     1,
+     0
+    ],
+    "Eurasia Review": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "Breaking Defense": [
+     0,
+     1,
+     0
+    ],
+    "Briefs Finance": [
      0,
      1,
      0
