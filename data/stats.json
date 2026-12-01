@@ -27315,11 +27315,11 @@
    }
   },
   "2026-12-01": {
-   "total": 51,
-   "news": 51,
+   "total": 52,
+   "news": 52,
    "articles": 0,
    "positive": 0,
-   "neutral": 51,
+   "neutral": 52,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27355,7 +27355,8 @@
     "The Washington Post": 1,
     "The Guardian": 1,
     "The New York Times": 1,
-    "EnergyNow": 1
+    "EnergyNow": 1,
+    "Al Jazeera": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27479,6 +27480,11 @@
      0
     ],
     "EnergyNow": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
      0,
      1,
      0
