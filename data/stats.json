@@ -26386,31 +26386,31 @@
    }
   },
   "2026-11-30": {
-   "total": 473,
-   "news": 468,
+   "total": 513,
+   "news": 508,
    "articles": 5,
    "positive": 0,
-   "neutral": 473,
+   "neutral": 513,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 74,
-    "SA": 82,
-    "US": 75,
-    "GB": 91,
+    "FR": 83,
+    "SA": 84,
+    "US": 76,
+    "GB": 105,
     "JP": 5,
     "HK": 2,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 68,
-    "Arab News": 61,
+    "France 24": 77,
+    "Arab News": 63,
     "Israel National News": 1,
     "Bloomberg.com": 18,
-    "Al-Monitor": 33,
+    "Al-Monitor": 37,
     "BBC": 3,
-    "Reuters": 47,
+    "Reuters": 61,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26431,7 +26431,7 @@
     "chinadailyhk": 1,
     "Demócrata": 1,
     "Saudi Gazette": 25,
-    "Investing.com": 1,
+    "Investing.com": 2,
     "Financial Times": 39,
     "The Washington Post": 5,
     "NewsBytes": 1,
@@ -26443,7 +26443,7 @@
     "Le Monde.fr": 6,
     "Investing.com UK": 1,
     "Moneycontrol.com": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "thecradle.co": 1,
     "Jewish News": 1,
     "Yahoo": 2,
@@ -26523,23 +26523,29 @@
     "Goal.com": 1,
     "Anadolu Ajansı": 2,
     "IraqiNews": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "DatamarNews": 1,
     "The National Interest": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "DW.com": 1,
-    "MMA Junkie": 1,
-    "US Muslims": 1
+    "MMA Junkie": 2,
+    "US Muslims": 2,
+    "Pipeline and Gas Journal": 1,
+    "MMA Mania": 1,
+    "EY": 1,
+    "UFC.com": 1,
+    "DAZN": 1,
+    "The AFC": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     68,
+     77,
      0
     ],
     "Arab News": [
      0,
-     61,
+     63,
      0
     ],
     "Israel National News": [
@@ -26554,7 +26560,7 @@
     ],
     "Al-Monitor": [
      0,
-     33,
+     37,
      0
     ],
     "BBC": [
@@ -26564,7 +26570,7 @@
     ],
     "Reuters": [
      0,
-     47,
+     61,
      0
     ],
     "WSJ": [
@@ -26669,7 +26675,7 @@
     ],
     "Investing.com": [
      0,
-     1,
+     2,
      0
     ],
     "Financial Times": [
@@ -26729,7 +26735,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "thecradle.co": [
@@ -27129,7 +27135,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "DatamarNews": [
@@ -27154,10 +27160,40 @@
     ],
     "MMA Junkie": [
      0,
-     1,
+     2,
      0
     ],
     "US Muslims": [
+     0,
+     2,
+     0
+    ],
+    "Pipeline and Gas Journal": [
+     0,
+     1,
+     0
+    ],
+    "MMA Mania": [
+     0,
+     1,
+     0
+    ],
+    "EY": [
+     0,
+     1,
+     0
+    ],
+    "UFC.com": [
+     0,
+     1,
+     0
+    ],
+    "DAZN": [
+     0,
+     1,
+     0
+    ],
+    "The AFC": [
      0,
      1,
      0
