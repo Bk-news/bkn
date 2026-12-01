@@ -25367,15 +25367,15 @@
    }
   },
   "2026-11-29": {
-   "total": 469,
-   "news": 459,
+   "total": 479,
+   "news": 469,
    "articles": 10,
    "positive": 0,
-   "neutral": 469,
+   "neutral": 479,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 61,
+    "GB": 71,
     "SA": 83,
     "FR": 59,
     "US": 42,
@@ -25396,7 +25396,7 @@
     "BBC": 6,
     "AP News": 7,
     "Livemint": 1,
-    "Financial Times": 4,
+    "Financial Times": 14,
     "Saudi Gazette": 27,
     "ABNA English": 7,
     "Caterer Middle East": 1,
@@ -25610,7 +25610,7 @@
     ],
     "Financial Times": [
      0,
-     4,
+     14,
      0
     ],
     "Saudi Gazette": [
@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 553,
-   "news": 548,
+   "total": 583,
+   "news": 578,
    "articles": 5,
    "positive": 0,
-   "neutral": 553,
+   "neutral": 583,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 83,
     "SA": 84,
     "US": 76,
-    "GB": 127,
+    "GB": 147,
     "JP": 5,
     "HK": 2,
     "DE": 2
@@ -26408,9 +26408,9 @@
     "Arab News": 63,
     "Israel National News": 1,
     "Bloomberg.com": 18,
-    "Al-Monitor": 37,
+    "Al-Monitor": 38,
     "BBC": 3,
-    "Reuters": 66,
+    "Reuters": 67,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 2,
-    "Financial Times": 56,
+    "Financial Times": 75,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26499,7 +26499,7 @@
     "AeroTime": 1,
     "www.marketscreener.com": 1,
     "CairoScene": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "Open Magazine": 1,
     "Egyptian Gazette": 1,
     "UA.NEWS": 2,
@@ -26528,7 +26528,7 @@
     "The National Interest": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "DW.com": 1,
-    "MMA Junkie": 3,
+    "MMA Junkie": 4,
     "US Muslims": 2,
     "Pipeline and Gas Journal": 1,
     "MMA Mania": 2,
@@ -26545,7 +26545,13 @@
     "Avi-Go": 1,
     "CNBC": 1,
     "Breaking Defense": 1,
-    "Briefs Finance": 1
+    "Briefs Finance": 1,
+    "Democracy Now!": 1,
+    "The Defense Post": 2,
+    "The Lufkin Daily News": 1,
+    "PrimeXBT": 1,
+    "Hürriyet Daily News": 1,
+    "The Arkansas Democrat-Gazette": 1
    },
    "sourceTone": {
     "France 24": [
@@ -26570,7 +26576,7 @@
     ],
     "Al-Monitor": [
      0,
-     37,
+     38,
      0
     ],
     "BBC": [
@@ -26580,7 +26586,7 @@
     ],
     "Reuters": [
      0,
-     66,
+     67,
      0
     ],
     "WSJ": [
@@ -26690,7 +26696,7 @@
     ],
     "Financial Times": [
      0,
-     56,
+     75,
      0
     ],
     "The Washington Post": [
@@ -27025,7 +27031,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "Open Magazine": [
@@ -27170,7 +27176,7 @@
     ],
     "MMA Junkie": [
      0,
-     3,
+     4,
      0
     ],
     "US Muslims": [
@@ -27254,6 +27260,36 @@
      0
     ],
     "Briefs Finance": [
+     0,
+     1,
+     0
+    ],
+    "Democracy Now!": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     2,
+     0
+    ],
+    "The Lufkin Daily News": [
+     0,
+     1,
+     0
+    ],
+    "PrimeXBT": [
+     0,
+     1,
+     0
+    ],
+    "Hürriyet Daily News": [
+     0,
+     1,
+     0
+    ],
+    "The Arkansas Democrat-Gazette": [
      0,
      1,
      0
