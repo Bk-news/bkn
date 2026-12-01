@@ -27315,11 +27315,11 @@
    }
   },
   "2026-12-01": {
-   "total": 57,
-   "news": 57,
+   "total": 58,
+   "news": 58,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 58,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27358,7 +27358,8 @@
     "EnergyNow": 1,
     "Al Jazeera": 1,
     "The Jerusalem Post": 1,
-    "Global Advisory Experts": 1
+    "Global Advisory Experts": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27497,6 +27498,11 @@
      0
     ],
     "Global Advisory Experts": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
