@@ -25367,15 +25367,15 @@
    }
   },
   "2026-11-29": {
-   "total": 494,
-   "news": 484,
+   "total": 495,
+   "news": 485,
    "articles": 10,
    "positive": 0,
-   "neutral": 494,
+   "neutral": 495,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 85,
+    "GB": 86,
     "SA": 84,
     "FR": 59,
     "US": 42,
@@ -25385,7 +25385,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 41,
+    "Reuters": 42,
     "MMA Sucka": 2,
     "X": 3,
     "The Defense Post": 2,
@@ -25555,7 +25555,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     41,
+     42,
      0
     ],
     "MMA Sucka": [
@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 678,
-   "news": 672,
+   "total": 699,
+   "news": 693,
    "articles": 6,
    "positive": 0,
-   "neutral": 678,
+   "neutral": 699,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 85,
     "SA": 97,
     "US": 85,
-    "GB": 206,
+    "GB": 227,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26410,7 +26410,7 @@
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
     "BBC": 4,
-    "Reuters": 77,
+    "Reuters": 85,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 26,
     "Investing.com": 2,
-    "Financial Times": 110,
+    "Financial Times": 123,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 2,
@@ -26591,7 +26591,7 @@
     ],
     "Reuters": [
      0,
-     77,
+     85,
      0
     ],
     "WSJ": [
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     110,
+     123,
      0
     ],
     "The Washington Post": [
@@ -27327,19 +27327,19 @@
    }
   },
   "2026-12-01": {
-   "total": 432,
-   "news": 429,
+   "total": 450,
+   "news": 447,
    "articles": 3,
    "positive": 0,
-   "neutral": 432,
+   "neutral": 450,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 65,
-    "GB": 132,
+    "GB": 134,
     "JP": 6,
     "US": 72,
-    "SA": 70,
+    "SA": 72,
     "HK": 5,
     "DE": 2
    },
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "France 24": 62,
-    "Reuters": 66,
+    "Reuters": 68,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 13,
@@ -27358,22 +27358,22 @@
     "X": 2,
     "Modern Ghana": 1,
     "Yahoo Sports": 2,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 4,
     "MMA Junkie": 6,
     "China Daily Global Edition": 1,
     "Critical Threats": 1,
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 46,
+    "Arab News": 51,
     "The Washington Post": 2,
     "The Guardian": 33,
     "The New York Times": 11,
     "EnergyNow": 2,
     "Al Jazeera": 1,
-    "The Jerusalem Post": 2,
+    "The Jerusalem Post": 3,
     "Global Advisory Experts": 1,
-    "Middle East Eye": 2,
+    "Middle East Eye": 3,
     "CNBC": 1,
     "Mezha.net": 2,
     "Saudi Gazette": 27,
@@ -27414,11 +27414,18 @@
     "Houston Chronicle": 1,
     "Tehran Times": 1,
     "Defense Mirror": 1,
-    "Al Arabiya English": 2,
+    "Al Arabiya English": 3,
     "Jewish Insider": 1,
     "Fragomen": 1,
     "PR Newswire": 1,
-    "MMA Fighting": 1
+    "MMA Fighting": 1,
+    "Radio Free Europe/Radio Liberty": 1,
+    "Turkish Minute": 1,
+    "Investing.com": 1,
+    "The Circuit": 1,
+    "Daily Sabah": 1,
+    "NewsBreak: Local News & Alerts": 1,
+    "Geopolitical Futures": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27433,7 +27440,7 @@
     ],
     "Reuters": [
      0,
-     66,
+     68,
      0
     ],
     "Financial Times": [
@@ -27488,7 +27495,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     4,
      0
     ],
     "MMA Junkie": [
@@ -27523,7 +27530,7 @@
     ],
     "Arab News": [
      0,
-     46,
+     51,
      0
     ],
     "The Washington Post": [
@@ -27553,7 +27560,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     2,
+     3,
      0
     ],
     "Global Advisory Experts": [
@@ -27563,7 +27570,7 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "CNBC": [
@@ -27768,7 +27775,7 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     3,
      0
     ],
     "Jewish Insider": [
@@ -27787,6 +27794,41 @@
      0
     ],
     "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "Radio Free Europe/Radio Liberty": [
+     0,
+     1,
+     0
+    ],
+    "Turkish Minute": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "Geopolitical Futures": [
      0,
      1,
      0
