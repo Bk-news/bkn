@@ -26386,18 +26386,18 @@
    }
   },
   "2026-11-30": {
-   "total": 733,
-   "news": 727,
+   "total": 735,
+   "news": 729,
    "articles": 6,
    "positive": 0,
-   "neutral": 733,
+   "neutral": 735,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 85,
     "SA": 97,
     "US": 85,
-    "GB": 261,
+    "GB": 263,
     "JP": 5,
     "HK": 3,
     "DE": 2
@@ -26410,7 +26410,7 @@
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
     "BBC": 4,
-    "Reuters": 86,
+    "Reuters": 88,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26591,7 +26591,7 @@
     ],
     "Reuters": [
      0,
-     86,
+     88,
      0
     ],
     "WSJ": [
@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 478,
-   "news": 475,
+   "total": 487,
+   "news": 484,
    "articles": 3,
    "positive": 0,
-   "neutral": 478,
+   "neutral": 487,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 66,
-    "GB": 136,
+    "GB": 139,
     "JP": 6,
-    "US": 73,
+    "US": 74,
     "SA": 72,
     "HK": 5,
     "DE": 2
@@ -27347,13 +27347,13 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "France 24": 63,
-    "Reuters": 70,
+    "Reuters": 72,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 14,
     "Bloomberg.com": 6,
     "AP News": 4,
-    "Al-Monitor": 30,
+    "Al-Monitor": 31,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
@@ -27367,7 +27367,7 @@
     "BBC": 14,
     "Arab News": 53,
     "The Washington Post": 2,
-    "The Guardian": 33,
+    "The Guardian": 34,
     "The New York Times": 11,
     "EnergyNow": 2,
     "Al Jazeera": 1,
@@ -27439,7 +27439,12 @@
     "The Spectator": 1,
     "DW.com": 1,
     "houseofsaud.com": 1,
-    "jawlah.co": 1
+    "jawlah.co": 1,
+    "The Big Lead": 1,
+    "SammyGuru": 1,
+    "Heavy.com": 1,
+    "MMANews.com": 1,
+    "Firstpost": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27454,7 +27459,7 @@
     ],
     "Reuters": [
      0,
-     70,
+     72,
      0
     ],
     "Financial Times": [
@@ -27484,7 +27489,7 @@
     ],
     "Al-Monitor": [
      0,
-     30,
+     31,
      0
     ],
     "MMA Sucka": [
@@ -27554,7 +27559,7 @@
     ],
     "The Guardian": [
      0,
-     33,
+     34,
      0
     ],
     "The New York Times": [
@@ -27913,6 +27918,31 @@
      0
     ],
     "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "The Big Lead": [
+     0,
+     1,
+     0
+    ],
+    "SammyGuru": [
+     0,
+     1,
+     0
+    ],
+    "Heavy.com": [
+     0,
+     1,
+     0
+    ],
+    "MMANews.com": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
      0,
      1,
      0
