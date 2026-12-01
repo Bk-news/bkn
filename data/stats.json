@@ -27315,16 +27315,16 @@
    }
   },
   "2026-12-01": {
-   "total": 58,
-   "news": 58,
+   "total": 60,
+   "news": 60,
    "articles": 0,
    "positive": 0,
-   "neutral": 58,
+   "neutral": 60,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 12,
-    "GB": 18,
+    "GB": 19,
     "JP": 2,
     "US": 6,
     "SA": 2
@@ -27333,7 +27333,7 @@
    "sources": {
     "Anadolu Ajansı": 1,
     "France 24": 12,
-    "Reuters": 12,
+    "Reuters": 13,
     "Financial Times": 4,
     "Nikkei Asia": 2,
     "WSJ": 1,
@@ -27359,7 +27359,8 @@
     "Al Jazeera": 1,
     "The Jerusalem Post": 1,
     "Global Advisory Experts": 1,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "CNBC": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27374,7 +27375,7 @@
     ],
     "Reuters": [
      0,
-     12,
+     13,
      0
     ],
     "Financial Times": [
@@ -27503,6 +27504,11 @@
      0
     ],
     "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
      0,
      1,
      0
