@@ -27315,27 +27315,27 @@
    }
   },
   "2026-12-01": {
-   "total": 52,
-   "news": 52,
+   "total": 55,
+   "news": 55,
    "articles": 0,
    "positive": 0,
-   "neutral": 52,
+   "neutral": 55,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 11,
+    "FR": 12,
     "GB": 18,
-    "JP": 1,
+    "JP": 2,
     "US": 6,
-    "SA": 1
+    "SA": 2
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
-    "France 24": 11,
+    "France 24": 12,
     "Reuters": 12,
     "Financial Times": 4,
-    "Nikkei Asia": 1,
+    "Nikkei Asia": 2,
     "WSJ": 1,
     "Bloomberg.com": 1,
     "AP News": 1,
@@ -27351,7 +27351,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 1,
-    "Arab News": 1,
+    "Arab News": 2,
     "The Washington Post": 1,
     "The Guardian": 1,
     "The New York Times": 1,
@@ -27366,7 +27366,7 @@
     ],
     "France 24": [
      0,
-     11,
+     12,
      0
     ],
     "Reuters": [
@@ -27381,7 +27381,7 @@
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "WSJ": [
@@ -27461,7 +27461,7 @@
     ],
     "Arab News": [
      0,
-     1,
+     2,
      0
     ],
     "The Washington Post": [
