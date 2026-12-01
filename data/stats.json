@@ -26386,35 +26386,35 @@
    }
   },
   "2026-11-30": {
-   "total": 356,
-   "news": 351,
+   "total": 394,
+   "news": 389,
    "articles": 5,
    "positive": 0,
-   "neutral": 356,
+   "neutral": 394,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 53,
-    "SA": 62,
-    "US": 62,
-    "GB": 50,
+    "FR": 59,
+    "SA": 68,
+    "US": 68,
+    "GB": 63,
     "JP": 5,
     "HK": 2,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 47,
-    "Arab News": 41,
+    "France 24": 53,
+    "Arab News": 47,
     "Israel National News": 1,
     "Bloomberg.com": 18,
-    "Al-Monitor": 20,
+    "Al-Monitor": 26,
     "BBC": 3,
-    "Reuters": 25,
+    "Reuters": 31,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
-    "Crypto Briefing": 1,
+    "Crypto Briefing": 2,
     "Yemen Online": 1,
     "Breakingthenews.net": 2,
     "LinkedIn": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 1,
-    "Financial Times": 20,
+    "Financial Times": 26,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26446,7 +26446,7 @@
     "Al Arabiya English": 1,
     "thecradle.co": 1,
     "Jewish News": 1,
-    "Yahoo": 1,
+    "Yahoo": 2,
     "شبكة تواصل الإخبارية": 1,
     "Forex Factory": 1,
     "marketscreener.com": 1,
@@ -26462,7 +26462,7 @@
     "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia": 2,
     "BigGo Finance": 1,
     "ICIS": 1,
-    "MMA Sucka": 1,
+    "MMA Sucka": 2,
     "El Paso Times": 1,
     "Daily Sabah": 2,
     "Magzter": 1,
@@ -26516,17 +26516,22 @@
     "Spiegel": 2,
     "Economist Education": 1,
     "The European Times": 2,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "BBC Shop": 1,
+    "Xinhua": 1,
+    "MMA Fighting": 1,
+    "Goal.com": 1,
+    "Anadolu Ajansı": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     47,
+     53,
      0
     ],
     "Arab News": [
      0,
-     41,
+     47,
      0
     ],
     "Israel National News": [
@@ -26541,7 +26546,7 @@
     ],
     "Al-Monitor": [
      0,
-     20,
+     26,
      0
     ],
     "BBC": [
@@ -26551,7 +26556,7 @@
     ],
     "Reuters": [
      0,
-     25,
+     31,
      0
     ],
     "WSJ": [
@@ -26571,7 +26576,7 @@
     ],
     "Crypto Briefing": [
      0,
-     1,
+     2,
      0
     ],
     "Yemen Online": [
@@ -26661,7 +26666,7 @@
     ],
     "Financial Times": [
      0,
-     20,
+     26,
      0
     ],
     "The Washington Post": [
@@ -26731,7 +26736,7 @@
     ],
     "Yahoo": [
      0,
-     1,
+     2,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -26811,7 +26816,7 @@
     ],
     "MMA Sucka": [
      0,
-     1,
+     2,
      0
     ],
     "El Paso Times": [
@@ -27083,22 +27088,48 @@
      0,
      1,
      0
+    ],
+    "BBC Shop": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-01": {
-   "total": 44,
-   "news": 44,
+   "total": 46,
+   "news": 46,
    "articles": 0,
    "positive": 0,
-   "neutral": 44,
+   "neutral": 46,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 11,
-    "GB": 15,
+    "GB": 16,
     "JP": 1,
-    "US": 4
+    "US": 4,
+    "SA": 1
    },
    "topics": {},
    "sources": {
@@ -27120,7 +27151,9 @@
     "China Daily Global Edition": 1,
     "Critical Threats": 1,
     "BigGo Finance": 1,
-    "The Lufkin Daily News": 1
+    "The Lufkin Daily News": 1,
+    "BBC": 1,
+    "Arab News": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27214,6 +27247,16 @@
      0
     ],
     "The Lufkin Daily News": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
      0,
      1,
      0
