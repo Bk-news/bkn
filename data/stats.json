@@ -26386,26 +26386,26 @@
    }
   },
   "2026-11-30": {
-   "total": 642,
-   "news": 636,
+   "total": 655,
+   "news": 649,
    "articles": 6,
    "positive": 0,
-   "neutral": 642,
+   "neutral": 655,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 84,
-    "SA": 96,
+    "FR": 85,
+    "SA": 97,
     "US": 85,
-    "GB": 172,
+    "GB": 183,
     "JP": 5,
     "HK": 3,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 77,
-    "Arab News": 74,
+    "France 24": 78,
+    "Arab News": 75,
     "Israel National News": 1,
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
@@ -26432,11 +26432,11 @@
     "Demócrata": 1,
     "Saudi Gazette": 26,
     "Investing.com": 2,
-    "Financial Times": 89,
+    "Financial Times": 97,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 2,
-    "The Guardian": 16,
+    "The Guardian": 19,
     "Nikkei Asia": 5,
     "The New York Times": 3,
     "AP News": 3,
@@ -26561,12 +26561,12 @@
    "sourceTone": {
     "France 24": [
      0,
-     77,
+     78,
      0
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "Israel National News": [
@@ -26701,7 +26701,7 @@
     ],
     "Financial Times": [
      0,
-     89,
+     97,
      0
     ],
     "The Washington Post": [
@@ -26721,7 +26721,7 @@
     ],
     "The Guardian": [
      0,
-     16,
+     19,
      0
     ],
     "Nikkei Asia": [
@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 388,
-   "news": 385,
+   "total": 415,
+   "news": 412,
    "articles": 3,
    "positive": 0,
-   "neutral": 388,
+   "neutral": 415,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 59,
-    "GB": 120,
+    "FR": 65,
+    "GB": 129,
     "JP": 6,
-    "US": 69,
+    "US": 72,
     "SA": 70,
     "HK": 5,
     "DE": 2
@@ -27346,20 +27346,20 @@
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 2,
-    "France 24": 56,
-    "Reuters": 55,
+    "France 24": 62,
+    "Reuters": 63,
     "Financial Times": 19,
     "Nikkei Asia": 6,
     "WSJ": 13,
     "Bloomberg.com": 6,
     "AP News": 4,
-    "Al-Monitor": 28,
+    "Al-Monitor": 30,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
     "Yahoo Sports": 1,
     "https://houseofsaud.com/": 3,
-    "MMA Junkie": 4,
+    "MMA Junkie": 5,
     "China Daily Global Edition": 1,
     "Critical Threats": 1,
     "BigGo Finance": 1,
@@ -27367,8 +27367,8 @@
     "BBC": 14,
     "Arab News": 45,
     "The Washington Post": 2,
-    "The Guardian": 32,
-    "The New York Times": 10,
+    "The Guardian": 33,
+    "The New York Times": 11,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 2,
@@ -27397,15 +27397,21 @@
     "Semafor": 1,
     "Fox News": 1,
     "Breakingthenews.net": 1,
-    "UFC.com": 1,
+    "UFC.com": 2,
     "https://debuglies.com": 1,
-    "The Daily Star": 1,
+    "The Daily Star": 2,
     "thecradle.co": 1,
     "ASHARQ AL-AWSAT English": 1,
     "New Age BD": 2,
     "Nacionale": 1,
     "Legis1": 1,
-    "Phenomenal World": 1
+    "Phenomenal World": 1,
+    "Goal.com": 1,
+    "Dhaka Tribune": 1,
+    "The Conversation": 1,
+    "The National Interest": 1,
+    "Egypt Oil & Gas": 1,
+    "Houston Chronicle": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27415,12 +27421,12 @@
     ],
     "France 24": [
      0,
-     56,
+     62,
      0
     ],
     "Reuters": [
      0,
-     55,
+     63,
      0
     ],
     "Financial Times": [
@@ -27450,7 +27456,7 @@
     ],
     "Al-Monitor": [
      0,
-     28,
+     30,
      0
     ],
     "MMA Sucka": [
@@ -27480,7 +27486,7 @@
     ],
     "MMA Junkie": [
      0,
-     4,
+     5,
      0
     ],
     "China Daily Global Edition": [
@@ -27520,12 +27526,12 @@
     ],
     "The Guardian": [
      0,
-     32,
+     33,
      0
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "EnergyNow": [
@@ -27670,7 +27676,7 @@
     ],
     "UFC.com": [
      0,
-     1,
+     2,
      0
     ],
     "https://debuglies.com": [
@@ -27680,7 +27686,7 @@
     ],
     "The Daily Star": [
      0,
-     1,
+     2,
      0
     ],
     "thecradle.co": [
@@ -27709,6 +27715,36 @@
      0
     ],
     "Phenomenal World": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Dhaka Tribune": [
+     0,
+     1,
+     0
+    ],
+    "The Conversation": [
+     0,
+     1,
+     0
+    ],
+    "The National Interest": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Oil & Gas": [
+     0,
+     1,
+     0
+    ],
+    "Houston Chronicle": [
      0,
      1,
      0
