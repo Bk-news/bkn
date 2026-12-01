@@ -27327,30 +27327,30 @@
    }
   },
   "2026-12-01": {
-   "total": 259,
-   "news": 256,
+   "total": 299,
+   "news": 296,
    "articles": 3,
    "positive": 0,
-   "neutral": 259,
+   "neutral": 299,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 35,
-    "GB": 80,
+    "FR": 42,
+    "GB": 95,
     "JP": 6,
-    "US": 57,
-    "SA": 36,
-    "HK": 3,
+    "US": 58,
+    "SA": 51,
+    "HK": 5,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 2,
-    "France 24": 32,
-    "Reuters": 30,
+    "France 24": 39,
+    "Reuters": 38,
     "Financial Times": 18,
     "Nikkei Asia": 6,
-    "WSJ": 12,
+    "WSJ": 13,
     "Bloomberg.com": 5,
     "AP News": 3,
     "Al-Monitor": 18,
@@ -27365,9 +27365,9 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 23,
+    "Arab News": 31,
     "The Washington Post": 2,
-    "The Guardian": 18,
+    "The Guardian": 25,
     "The New York Times": 10,
     "EnergyNow": 2,
     "Al Jazeera": 1,
@@ -27376,10 +27376,10 @@
     "Middle East Eye": 1,
     "CNBC": 1,
     "Mezha.net": 2,
-    "Saudi Gazette": 15,
+    "Saudi Gazette": 22,
     "PBS": 1,
     "Le Monde.fr": 3,
-    "South China Morning Post": 3,
+    "South China Morning Post": 5,
     "Atlantic Council": 1,
     "The Economist": 1,
     "Spiegel": 2,
@@ -27406,12 +27406,12 @@
     ],
     "France 24": [
      0,
-     32,
+     39,
      0
     ],
     "Reuters": [
      0,
-     30,
+     38,
      0
     ],
     "Financial Times": [
@@ -27426,7 +27426,7 @@
     ],
     "WSJ": [
      0,
-     12,
+     13,
      0
     ],
     "Bloomberg.com": [
@@ -27501,7 +27501,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     31,
      0
     ],
     "The Washington Post": [
@@ -27511,7 +27511,7 @@
     ],
     "The Guardian": [
      0,
-     18,
+     25,
      0
     ],
     "The New York Times": [
@@ -27556,7 +27556,7 @@
     ],
     "Saudi Gazette": [
      0,
-     15,
+     22,
      0
     ],
     "PBS": [
@@ -27571,7 +27571,7 @@
     ],
     "South China Morning Post": [
      0,
-     3,
+     5,
      0
     ],
     "Atlantic Council": [
