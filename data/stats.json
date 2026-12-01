@@ -27327,11 +27327,11 @@
    }
   },
   "2026-12-01": {
-   "total": 487,
-   "news": 484,
+   "total": 489,
+   "news": 486,
    "articles": 3,
    "positive": 0,
-   "neutral": 487,
+   "neutral": 489,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27339,13 +27339,13 @@
     "GB": 139,
     "JP": 6,
     "US": 74,
-    "SA": 72,
+    "SA": 73,
     "HK": 5,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "Anadolu Ajansı": 3,
+    "Anadolu Ajansı": 4,
     "France 24": 63,
     "Reuters": 72,
     "Financial Times": 19,
@@ -27365,7 +27365,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 53,
+    "Arab News": 54,
     "The Washington Post": 2,
     "The Guardian": 34,
     "The New York Times": 11,
@@ -27449,7 +27449,7 @@
    "sourceTone": {
     "Anadolu Ajansı": [
      0,
-     3,
+     4,
      0
     ],
     "France 24": [
@@ -27549,7 +27549,7 @@
     ],
     "Arab News": [
      0,
-     53,
+     54,
      0
     ],
     "The Washington Post": [
