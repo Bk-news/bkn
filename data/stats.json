@@ -27327,19 +27327,19 @@
    }
   },
   "2026-12-01": {
-   "total": 492,
-   "news": 489,
+   "total": 500,
+   "news": 497,
    "articles": 3,
    "positive": 0,
-   "neutral": 492,
+   "neutral": 500,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 66,
-    "GB": 141,
+    "GB": 142,
     "JP": 6,
-    "US": 74,
-    "SA": 74,
+    "US": 75,
+    "SA": 79,
     "HK": 5,
     "DE": 2
    },
@@ -27350,7 +27350,7 @@
     "Reuters": 74,
     "Financial Times": 19,
     "Nikkei Asia": 6,
-    "WSJ": 14,
+    "WSJ": 15,
     "Bloomberg.com": 6,
     "AP News": 4,
     "Al-Monitor": 31,
@@ -27365,9 +27365,9 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 14,
-    "Arab News": 55,
+    "Arab News": 60,
     "The Washington Post": 2,
-    "The Guardian": 34,
+    "The Guardian": 35,
     "The New York Times": 11,
     "EnergyNow": 2,
     "Al Jazeera": 1,
@@ -27386,7 +27386,7 @@
     "CNN": 2,
     "Foreign Affairs": 1,
     "Middle East Monitor": 1,
-    "UA.NEWS": 1,
+    "UA.NEWS": 2,
     "Bloomberg": 3,
     "DNE Africa": 1,
     "Arms Control Association": 1,
@@ -27474,7 +27474,7 @@
     ],
     "WSJ": [
      0,
-     14,
+     15,
      0
     ],
     "Bloomberg.com": [
@@ -27549,7 +27549,7 @@
     ],
     "Arab News": [
      0,
-     55,
+     60,
      0
     ],
     "The Washington Post": [
@@ -27559,7 +27559,7 @@
     ],
     "The Guardian": [
      0,
-     34,
+     35,
      0
     ],
     "The New York Times": [
@@ -27654,7 +27654,7 @@
     ],
     "UA.NEWS": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg": [
