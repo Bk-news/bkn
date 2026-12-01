@@ -26386,36 +26386,36 @@
    }
   },
   "2026-11-30": {
-   "total": 394,
-   "news": 389,
+   "total": 433,
+   "news": 428,
    "articles": 5,
    "positive": 0,
-   "neutral": 394,
+   "neutral": 433,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 59,
-    "SA": 68,
-    "US": 68,
-    "GB": 63,
+    "FR": 66,
+    "SA": 74,
+    "US": 74,
+    "GB": 76,
     "JP": 5,
     "HK": 2,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 53,
-    "Arab News": 47,
+    "France 24": 60,
+    "Arab News": 53,
     "Israel National News": 1,
     "Bloomberg.com": 18,
-    "Al-Monitor": 26,
+    "Al-Monitor": 32,
     "BBC": 3,
-    "Reuters": 31,
+    "Reuters": 39,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
     "Crypto Briefing": 2,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Breakingthenews.net": 2,
     "LinkedIn": 1,
     "https://houseofsaud.com/": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 1,
-    "Financial Times": 26,
+    "Financial Times": 32,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26502,7 +26502,7 @@
     "ASHARQ AL-AWSAT English": 2,
     "Open Magazine": 1,
     "Egyptian Gazette": 1,
-    "UA.NEWS": 1,
+    "UA.NEWS": 2,
     "Asia News Network": 1,
     "Gulf Business": 1,
     "DNE Africa": 1,
@@ -26521,17 +26521,21 @@
     "Xinhua": 1,
     "MMA Fighting": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "IraqiNews": 1,
+    "Middle East Eye": 1,
+    "DatamarNews": 1,
+    "The National Interest": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     53,
+     60,
      0
     ],
     "Arab News": [
      0,
-     47,
+     53,
      0
     ],
     "Israel National News": [
@@ -26546,7 +26550,7 @@
     ],
     "Al-Monitor": [
      0,
-     26,
+     32,
      0
     ],
     "BBC": [
@@ -26556,7 +26560,7 @@
     ],
     "Reuters": [
      0,
-     31,
+     39,
      0
     ],
     "WSJ": [
@@ -26581,7 +26585,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Breakingthenews.net": [
@@ -26666,7 +26670,7 @@
     ],
     "Financial Times": [
      0,
-     26,
+     32,
      0
     ],
     "The Washington Post": [
@@ -27016,7 +27020,7 @@
     ],
     "UA.NEWS": [
      0,
-     1,
+     2,
      0
     ],
     "Asia News Network": [
@@ -27113,22 +27117,42 @@
      0,
      1,
      0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "DatamarNews": [
+     0,
+     1,
+     0
+    ],
+    "The National Interest": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-01": {
-   "total": 46,
-   "news": 46,
+   "total": 47,
+   "news": 47,
    "articles": 0,
    "positive": 0,
-   "neutral": 46,
+   "neutral": 47,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 11,
     "GB": 16,
     "JP": 1,
-    "US": 4,
+    "US": 5,
     "SA": 1
    },
    "topics": {},
@@ -27153,7 +27177,8 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 1,
-    "Arab News": 1
+    "Arab News": 1,
+    "The Washington Post": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27257,6 +27282,11 @@
      0
     ],
     "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
      0,
      1,
      0
