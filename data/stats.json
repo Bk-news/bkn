@@ -25367,15 +25367,15 @@
    }
   },
   "2026-11-29": {
-   "total": 492,
-   "news": 482,
+   "total": 493,
+   "news": 483,
    "articles": 10,
    "positive": 0,
-   "neutral": 492,
+   "neutral": 493,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 83,
+    "GB": 84,
     "SA": 84,
     "FR": 59,
     "US": 42,
@@ -25396,7 +25396,7 @@
     "BBC": 6,
     "AP News": 7,
     "Livemint": 1,
-    "Financial Times": 26,
+    "Financial Times": 27,
     "Saudi Gazette": 27,
     "ABNA English": 7,
     "Caterer Middle East": 1,
@@ -25610,7 +25610,7 @@
     ],
     "Financial Times": [
      0,
-     26,
+     27,
      0
     ],
     "Saudi Gazette": [
@@ -26386,17 +26386,17 @@
    }
   },
   "2026-11-30": {
-   "total": 585,
-   "news": 580,
+   "total": 587,
+   "news": 582,
    "articles": 5,
    "positive": 0,
-   "neutral": 585,
+   "neutral": 587,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 83,
     "SA": 86,
-    "US": 76,
+    "US": 77,
     "GB": 147,
     "JP": 5,
     "HK": 2,
@@ -26438,7 +26438,7 @@
     "CNN": 1,
     "The Guardian": 6,
     "Nikkei Asia": 5,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "AP News": 3,
     "Le Monde.fr": 6,
     "Investing.com UK": 1,
@@ -26523,7 +26523,7 @@
     "Goal.com": 1,
     "Anadolu Ajansı": 2,
     "IraqiNews": 1,
-    "Middle East Eye": 2,
+    "Middle East Eye": 3,
     "DatamarNews": 1,
     "The National Interest": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
@@ -26726,7 +26726,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "AP News": [
@@ -27151,7 +27151,7 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "DatamarNews": [
@@ -27297,18 +27297,18 @@
    }
   },
   "2026-12-01": {
-   "total": 48,
-   "news": 48,
+   "total": 49,
+   "news": 49,
    "articles": 0,
    "positive": 0,
-   "neutral": 48,
+   "neutral": 49,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 11,
     "GB": 17,
     "JP": 1,
-    "US": 5,
+    "US": 6,
     "SA": 1
    },
    "topics": {},
@@ -27335,7 +27335,8 @@
     "BBC": 1,
     "Arab News": 1,
     "The Washington Post": 1,
-    "The Guardian": 1
+    "The Guardian": 1,
+    "The New York Times": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27449,6 +27450,11 @@
      0
     ],
     "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
      0,
      1,
      0
