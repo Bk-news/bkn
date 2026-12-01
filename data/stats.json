@@ -26386,11 +26386,11 @@
    }
   },
   "2026-11-30": {
-   "total": 601,
-   "news": 596,
+   "total": 602,
+   "news": 597,
    "articles": 5,
    "positive": 0,
-   "neutral": 601,
+   "neutral": 602,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -26554,7 +26554,8 @@
     "The Arkansas Democrat-Gazette": 1,
     "The Times of India": 2,
     "EnergyNow": 1,
-    "Aviacionline": 1
+    "Aviacionline": 1,
+    "Forbes Middle East": 1
    },
    "sourceTone": {
     "France 24": [
@@ -27311,19 +27312,24 @@
      0,
      1,
      0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-01": {
-   "total": 62,
-   "news": 62,
+   "total": 64,
+   "news": 64,
    "articles": 0,
    "positive": 0,
-   "neutral": 62,
+   "neutral": 64,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 13,
+    "FR": 15,
     "GB": 19,
     "JP": 2,
     "US": 6,
@@ -27332,7 +27338,7 @@
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
-    "France 24": 13,
+    "France 24": 15,
     "Reuters": 13,
     "Financial Times": 4,
     "Nikkei Asia": 2,
@@ -27370,7 +27376,7 @@
     ],
     "France 24": [
      0,
-     13,
+     15,
      0
     ],
     "Reuters": [
