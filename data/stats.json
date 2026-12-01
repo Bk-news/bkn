@@ -27321,33 +27321,33 @@
    }
   },
   "2026-12-01": {
-   "total": 142,
-   "news": 139,
+   "total": 182,
+   "news": 179,
    "articles": 3,
    "positive": 0,
-   "neutral": 142,
+   "neutral": 182,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 23,
-    "GB": 38,
-    "JP": 5,
-    "US": 31,
-    "SA": 13,
+    "FR": 26,
+    "GB": 50,
+    "JP": 6,
+    "US": 44,
+    "SA": 20,
     "HK": 3,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
-    "France 24": 20,
-    "Reuters": 18,
-    "Financial Times": 8,
-    "Nikkei Asia": 5,
-    "WSJ": 6,
-    "Bloomberg.com": 4,
+    "France 24": 23,
+    "Reuters": 21,
+    "Financial Times": 11,
+    "Nikkei Asia": 6,
+    "WSJ": 9,
+    "Bloomberg.com": 5,
     "AP News": 3,
-    "Al-Monitor": 6,
+    "Al-Monitor": 10,
     "MMA Sucka": 1,
     "X": 1,
     "Modern Ghana": 1,
@@ -27358,11 +27358,11 @@
     "Critical Threats": 1,
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
-    "BBC": 5,
-    "Arab News": 8,
+    "BBC": 8,
+    "Arab News": 13,
     "The Washington Post": 2,
-    "The Guardian": 6,
-    "The New York Times": 5,
+    "The Guardian": 9,
+    "The New York Times": 8,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 2,
@@ -27370,7 +27370,7 @@
     "Middle East Eye": 1,
     "CNBC": 1,
     "Mezha.net": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 8,
     "PBS": 1,
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
@@ -27381,9 +27381,12 @@
     "Foreign Affairs": 1,
     "Middle East Monitor": 1,
     "UA.NEWS": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 3,
     "DNE Africa": 1,
-    "Arms Control Association": 1
+    "Arms Control Association": 1,
+    "The Times of Israel": 1,
+    "Business Insider Africa": 1,
+    "Sherdog": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27393,32 +27396,32 @@
     ],
     "France 24": [
      0,
-     20,
+     23,
      0
     ],
     "Reuters": [
      0,
-     18,
+     21,
      0
     ],
     "Financial Times": [
      0,
-     8,
+     11,
      0
     ],
     "Nikkei Asia": [
      0,
-     5,
+     6,
      0
     ],
     "WSJ": [
      0,
-     6,
+     9,
      0
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "AP News": [
@@ -27428,7 +27431,7 @@
     ],
     "Al-Monitor": [
      0,
-     6,
+     10,
      0
     ],
     "MMA Sucka": [
@@ -27483,12 +27486,12 @@
     ],
     "BBC": [
      0,
-     5,
+     8,
      0
     ],
     "Arab News": [
      0,
-     8,
+     13,
      0
     ],
     "The Washington Post": [
@@ -27498,12 +27501,12 @@
     ],
     "The Guardian": [
      0,
-     6,
+     9,
      0
     ],
     "The New York Times": [
      0,
-     5,
+     8,
      0
     ],
     "EnergyNow": [
@@ -27543,7 +27546,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     8,
      0
     ],
     "PBS": [
@@ -27598,7 +27601,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     3,
      0
     ],
     "DNE Africa": [
@@ -27607,6 +27610,21 @@
      0
     ],
     "Arms Control Association": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Business Insider Africa": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
      0,
      1,
      0
