@@ -27327,11 +27327,11 @@
    }
   },
   "2026-12-01": {
-   "total": 500,
-   "news": 497,
+   "total": 501,
+   "news": 498,
    "articles": 3,
    "positive": 0,
-   "neutral": 500,
+   "neutral": 501,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27444,7 +27444,8 @@
     "SammyGuru": 1,
     "Heavy.com": 1,
     "MMANews.com": 1,
-    "Firstpost": 1
+    "Firstpost": 1,
+    "اسلام تايمز": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27943,6 +27944,11 @@
      0
     ],
     "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
      0,
      1,
      0
