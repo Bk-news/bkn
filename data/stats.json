@@ -26386,31 +26386,31 @@
    }
   },
   "2026-11-30": {
-   "total": 433,
-   "news": 428,
+   "total": 473,
+   "news": 468,
    "articles": 5,
    "positive": 0,
-   "neutral": 433,
+   "neutral": 473,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 66,
-    "SA": 74,
-    "US": 74,
-    "GB": 76,
+    "FR": 74,
+    "SA": 82,
+    "US": 75,
+    "GB": 91,
     "JP": 5,
     "HK": 2,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "France 24": 60,
-    "Arab News": 53,
+    "France 24": 68,
+    "Arab News": 61,
     "Israel National News": 1,
     "Bloomberg.com": 18,
-    "Al-Monitor": 32,
+    "Al-Monitor": 33,
     "BBC": 3,
-    "Reuters": 39,
+    "Reuters": 47,
     "WSJ": 12,
     "The Express Tribune": 1,
     "Gulf News": 1,
@@ -26432,7 +26432,7 @@
     "Demócrata": 1,
     "Saudi Gazette": 25,
     "Investing.com": 1,
-    "Financial Times": 32,
+    "Financial Times": 39,
     "The Washington Post": 5,
     "NewsBytes": 1,
     "CNN": 1,
@@ -26464,7 +26464,7 @@
     "ICIS": 1,
     "MMA Sucka": 2,
     "El Paso Times": 1,
-    "Daily Sabah": 2,
+    "Daily Sabah": 3,
     "Magzter": 1,
     "Traders Union": 1,
     "Libya Herald": 1,
@@ -26494,7 +26494,7 @@
     "South China Morning Post": 3,
     "Korea JoongAng Daily": 1,
     "Ynetnews": 1,
-    "Sherdog": 1,
+    "Sherdog": 2,
     "Al Majalla": 1,
     "AeroTime": 1,
     "www.marketscreener.com": 1,
@@ -26507,7 +26507,7 @@
     "Gulf Business": 1,
     "DNE Africa": 1,
     "WE News English": 1,
-    "Sports Illustrated": 1,
+    "Sports Illustrated": 2,
     "ESPN India": 1,
     "صحيفة مال": 1,
     "reNEWS": 1,
@@ -26521,21 +26521,25 @@
     "Xinhua": 1,
     "MMA Fighting": 1,
     "Goal.com": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "IraqiNews": 1,
     "Middle East Eye": 1,
     "DatamarNews": 1,
-    "The National Interest": 1
+    "The National Interest": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "DW.com": 1,
+    "MMA Junkie": 1,
+    "US Muslims": 1
    },
    "sourceTone": {
     "France 24": [
      0,
-     60,
+     68,
      0
     ],
     "Arab News": [
      0,
-     53,
+     61,
      0
     ],
     "Israel National News": [
@@ -26550,7 +26554,7 @@
     ],
     "Al-Monitor": [
      0,
-     32,
+     33,
      0
     ],
     "BBC": [
@@ -26560,7 +26564,7 @@
     ],
     "Reuters": [
      0,
-     39,
+     47,
      0
     ],
     "WSJ": [
@@ -26670,7 +26674,7 @@
     ],
     "Financial Times": [
      0,
-     32,
+     39,
      0
     ],
     "The Washington Post": [
@@ -26830,7 +26834,7 @@
     ],
     "Daily Sabah": [
      0,
-     2,
+     3,
      0
     ],
     "Magzter": [
@@ -26980,7 +26984,7 @@
     ],
     "Sherdog": [
      0,
-     1,
+     2,
      0
     ],
     "Al Majalla": [
@@ -27045,7 +27049,7 @@
     ],
     "Sports Illustrated": [
      0,
-     1,
+     2,
      0
     ],
     "ESPN India": [
@@ -27115,7 +27119,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "IraqiNews": [
@@ -27134,6 +27138,26 @@
      0
     ],
     "The National Interest": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
      0,
      1,
      0
