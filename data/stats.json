@@ -27327,11 +27327,11 @@
    }
   },
   "2026-12-01": {
-   "total": 508,
-   "news": 505,
+   "total": 509,
+   "news": 506,
    "articles": 3,
    "positive": 0,
-   "neutral": 508,
+   "neutral": 509,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -27446,7 +27446,8 @@
     "MMANews.com": 1,
     "Firstpost": 1,
     "اسلام تايمز": 1,
-    "The Business Standard": 1
+    "The Business Standard": 1,
+    "VSiN": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -27955,6 +27956,11 @@
      0
     ],
     "The Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "VSiN": [
      0,
      1,
      0
