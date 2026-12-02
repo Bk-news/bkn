@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 525,
-   "news": 521,
+   "total": 536,
+   "news": 532,
    "articles": 4,
    "positive": 0,
-   "neutral": 525,
+   "neutral": 536,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 72,
+    "FR": 76,
     "GB": 146,
     "JP": 7,
-    "US": 81,
+    "US": 88,
     "SA": 80,
     "HK": 7,
     "DE": 3
@@ -27346,14 +27346,14 @@
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 4,
-    "France 24": 69,
+    "France 24": 73,
     "Reuters": 76,
     "Financial Times": 19,
     "Nikkei Asia": 7,
-    "WSJ": 16,
-    "Bloomberg.com": 7,
+    "WSJ": 18,
+    "Bloomberg.com": 10,
     "AP News": 4,
-    "Al-Monitor": 33,
+    "Al-Monitor": 34,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
@@ -27368,7 +27368,7 @@
     "Arab News": 60,
     "The Washington Post": 2,
     "The Guardian": 36,
-    "The New York Times": 12,
+    "The New York Times": 13,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 3,
@@ -27457,7 +27457,7 @@
     ],
     "France 24": [
      0,
-     69,
+     73,
      0
     ],
     "Reuters": [
@@ -27477,12 +27477,12 @@
     ],
     "WSJ": [
      0,
-     16,
+     18,
      0
     ],
     "Bloomberg.com": [
      0,
-     7,
+     10,
      0
     ],
     "AP News": [
@@ -27492,7 +27492,7 @@
     ],
     "Al-Monitor": [
      0,
-     33,
+     34,
      0
     ],
     "MMA Sucka": [
@@ -27567,7 +27567,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     13,
      0
     ],
     "EnergyNow": [
@@ -27968,40 +27968,40 @@
    }
   },
   "2026-12-02": {
-   "total": 147,
-   "news": 138,
+   "total": 176,
+   "news": 167,
    "articles": 9,
    "positive": 0,
-   "neutral": 147,
+   "neutral": 176,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 25,
-    "GB": 35,
-    "US": 57,
+    "SA": 34,
+    "GB": 45,
+    "US": 62,
     "FR": 8,
     "HK": 3,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 13,
+    "Arab News": 18,
     "A News": 1,
     "The Guardian": 5,
-    "Al-Monitor": 13,
+    "Al-Monitor": 17,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
     "BBC": 4,
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 16,
     "Atlantic Council": 4,
     "The New York Times": 8,
     "Foreign Policy": 1,
     "WSJ": 9,
     "AP News": 6,
-    "Bloomberg.com": 11,
-    "Reuters": 13,
+    "Bloomberg.com": 12,
+    "Reuters": 18,
     "Le Monde.fr": 3,
-    "Financial Times": 11,
+    "Financial Times": 16,
     "South China Morning Post": 3,
     "The Economist": 2,
     "Foreign Affairs": 2,
@@ -28022,12 +28022,17 @@
     "Valor International": 1,
     "The Nigerian Observer": 1,
     "Washington Examiner": 1,
-    "سانا": 1
+    "سانا": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Semafor": 1,
+    "Hospitality Net": 1,
+    "The National": 1,
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     13,
+     18,
      0
     ],
     "A News": [
@@ -28042,7 +28047,7 @@
     ],
     "Al-Monitor": [
      0,
-     13,
+     17,
      0
     ],
     "The Jerusalem Post": [
@@ -28062,7 +28067,7 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     16,
      0
     ],
     "Atlantic Council": [
@@ -28092,12 +28097,12 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     12,
      0
     ],
     "Reuters": [
      0,
-     13,
+     18,
      0
     ],
     "Le Monde.fr": [
@@ -28107,7 +28112,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     16,
      0
     ],
     "South China Morning Post": [
@@ -28211,6 +28216,31 @@
      0
     ],
     "سانا": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
+     0,
+     1,
+     0
+    ],
+    "Hospitality Net": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
      0,
      1,
      0
