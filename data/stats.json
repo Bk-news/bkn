@@ -26386,15 +26386,15 @@
    }
   },
   "2026-11-30": {
-   "total": 738,
-   "news": 732,
+   "total": 739,
+   "news": 733,
    "articles": 6,
    "positive": 0,
-   "neutral": 738,
+   "neutral": 739,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "FR": 85,
+    "FR": 86,
     "SA": 97,
     "US": 86,
     "GB": 264,
@@ -26404,7 +26404,7 @@
    },
    "topics": {},
    "sources": {
-    "France 24": 78,
+    "France 24": 79,
     "Arab News": 75,
     "Israel National News": 1,
     "Bloomberg.com": 18,
@@ -26561,7 +26561,7 @@
    "sourceTone": {
     "France 24": [
      0,
-     78,
+     79,
      0
     ],
     "Arab News": [
@@ -27327,30 +27327,30 @@
    }
   },
   "2026-12-01": {
-   "total": 545,
-   "news": 541,
+   "total": 567,
+   "news": 563,
    "articles": 4,
    "positive": 0,
-   "neutral": 545,
+   "neutral": 567,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 82,
-    "GB": 147,
+    "FR": 87,
+    "GB": 158,
     "JP": 7,
-    "US": 90,
-    "SA": 80,
+    "US": 91,
+    "SA": 85,
     "HK": 7,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 4,
-    "France 24": 79,
-    "Reuters": 77,
-    "Financial Times": 19,
+    "France 24": 84,
+    "Reuters": 85,
+    "Financial Times": 22,
     "Nikkei Asia": 7,
-    "WSJ": 18,
+    "WSJ": 19,
     "Bloomberg.com": 11,
     "AP News": 4,
     "Al-Monitor": 35,
@@ -27365,7 +27365,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 15,
-    "Arab News": 60,
+    "Arab News": 65,
     "The Washington Post": 2,
     "The Guardian": 36,
     "The New York Times": 13,
@@ -27457,17 +27457,17 @@
     ],
     "France 24": [
      0,
-     79,
+     84,
      0
     ],
     "Reuters": [
      0,
-     77,
+     85,
      0
     ],
     "Financial Times": [
      0,
-     19,
+     22,
      0
     ],
     "Nikkei Asia": [
@@ -27477,7 +27477,7 @@
     ],
     "WSJ": [
      0,
-     18,
+     19,
      0
     ],
     "Bloomberg.com": [
@@ -27552,7 +27552,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     65,
      0
     ],
     "The Washington Post": [
@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 207,
-   "news": 198,
-   "articles": 9,
+   "total": 224,
+   "news": 214,
+   "articles": 10,
    "positive": 0,
-   "neutral": 207,
+   "neutral": 224,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 46,
-    "GB": 57,
+    "SA": 49,
+    "GB": 63,
     "US": 62,
     "FR": 8,
     "HK": 3,
@@ -27985,7 +27985,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 25,
+    "Arab News": 29,
     "A News": 1,
     "The Guardian": 5,
     "Al-Monitor": 17,
@@ -28001,9 +28001,9 @@
     "Bloomberg.com": 12,
     "Reuters": 23,
     "Le Monde.fr": 3,
-    "Financial Times": 23,
+    "Financial Times": 28,
     "South China Morning Post": 3,
-    "The Economist": 2,
+    "The Economist": 3,
     "Foreign Affairs": 2,
     "France 24": 5,
     "CNN": 1,
@@ -28016,7 +28016,7 @@
     "DW.com": 1,
     "The National Interest": 1,
     "Business Insider Africa": 1,
-    "MMA Junkie": 1,
+    "MMA Junkie": 2,
     "Middle East Eye": 1,
     "Daily Sabah": 1,
     "Valor International": 1,
@@ -28026,18 +28026,22 @@
     "وكالة الأنباء السعودية": 1,
     "Semafor": 1,
     "Hospitality Net": 1,
-    "The National": 1,
+    "The National": 2,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
     "Goal.com": 1,
     "Arise News": 1,
     "Al Arabiya English": 1,
     "The New Arab": 1,
-    "www.marketscreener.com": 1
+    "www.marketscreener.com": 1,
+    "Anadolu Ajansı": 2,
+    "Modern Ghana": 1,
+    "World Grain": 1,
+    "marketscreener.com": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     25,
+     29,
      0
     ],
     "A News": [
@@ -28117,7 +28121,7 @@
     ],
     "Financial Times": [
      0,
-     23,
+     28,
      0
     ],
     "South China Morning Post": [
@@ -28127,7 +28131,7 @@
     ],
     "The Economist": [
      0,
-     2,
+     3,
      0
     ],
     "Foreign Affairs": [
@@ -28192,7 +28196,7 @@
     ],
     "MMA Junkie": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Eye": [
@@ -28242,7 +28246,7 @@
     ],
     "The National": [
      0,
-     1,
+     2,
      0
     ],
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
@@ -28271,6 +28275,26 @@
      0
     ],
     "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     2,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "World Grain": [
+     0,
+     1,
+     0
+    ],
+    "marketscreener.com": [
      0,
      1,
      0
