@@ -27968,11 +27968,11 @@
    }
   },
   "2026-12-02": {
-   "total": 325,
-   "news": 315,
+   "total": 326,
+   "news": 316,
    "articles": 10,
    "positive": 0,
-   "neutral": 325,
+   "neutral": 326,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -28086,7 +28086,8 @@
     "Türkiye Today": 1,
     "Daily Times Of Bangladesh": 1,
     "Defense Express": 1,
-    "www.taghribnews.com": 1
+    "www.taghribnews.com": 1,
+    "Libya Herald": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28595,6 +28596,11 @@
      0
     ],
     "www.taghribnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Libya Herald": [
      0,
      1,
      0
