@@ -27968,11 +27968,11 @@
    }
   },
   "2026-12-02": {
-   "total": 313,
-   "news": 303,
+   "total": 315,
+   "news": 305,
    "articles": 10,
    "positive": 0,
-   "neutral": 313,
+   "neutral": 315,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -28077,7 +28077,9 @@
     "The Sun": 1,
     "BigGo Finance": 2,
     "Mining.com.au": 1,
-    "Gulf News": 1
+    "Gulf News": 1,
+    "NDTV": 1,
+    "Tbreak UAE": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28541,6 +28543,16 @@
      0
     ],
     "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "Tbreak UAE": [
      0,
      1,
      0
