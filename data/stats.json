@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 536,
-   "news": 532,
+   "total": 545,
+   "news": 541,
    "articles": 4,
    "positive": 0,
-   "neutral": 536,
+   "neutral": 545,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 76,
-    "GB": 146,
+    "FR": 82,
+    "GB": 147,
     "JP": 7,
-    "US": 88,
+    "US": 90,
     "SA": 80,
     "HK": 7,
     "DE": 3
@@ -27346,14 +27346,14 @@
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 4,
-    "France 24": 73,
-    "Reuters": 76,
+    "France 24": 79,
+    "Reuters": 77,
     "Financial Times": 19,
     "Nikkei Asia": 7,
     "WSJ": 18,
-    "Bloomberg.com": 10,
+    "Bloomberg.com": 11,
     "AP News": 4,
-    "Al-Monitor": 34,
+    "Al-Monitor": 35,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
@@ -27457,12 +27457,12 @@
     ],
     "France 24": [
      0,
-     73,
+     79,
      0
     ],
     "Reuters": [
      0,
-     76,
+     77,
      0
     ],
     "Financial Times": [
@@ -27482,7 +27482,7 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     11,
      0
     ],
     "AP News": [
@@ -27492,7 +27492,7 @@
     ],
     "Al-Monitor": [
      0,
-     34,
+     35,
      0
     ],
     "MMA Sucka": [
@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 176,
-   "news": 167,
+   "total": 207,
+   "news": 198,
    "articles": 9,
    "positive": 0,
-   "neutral": 176,
+   "neutral": 207,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 34,
-    "GB": 45,
+    "SA": 46,
+    "GB": 57,
     "US": 62,
     "FR": 8,
     "HK": 3,
@@ -27985,23 +27985,23 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 18,
+    "Arab News": 25,
     "A News": 1,
     "The Guardian": 5,
     "Al-Monitor": 17,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
     "BBC": 4,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 21,
     "Atlantic Council": 4,
     "The New York Times": 8,
     "Foreign Policy": 1,
     "WSJ": 9,
     "AP News": 6,
     "Bloomberg.com": 12,
-    "Reuters": 18,
+    "Reuters": 23,
     "Le Monde.fr": 3,
-    "Financial Times": 16,
+    "Financial Times": 23,
     "South China Morning Post": 3,
     "The Economist": 2,
     "Foreign Affairs": 2,
@@ -28011,8 +28011,8 @@
     "Forbes Middle East": 1,
     "News of Bahrain": 1,
     "Tomorrow's Affairs": 1,
-    "https://houseofsaud.com/": 2,
-    "jawlah.co": 1,
+    "https://houseofsaud.com/": 3,
+    "jawlah.co": 2,
     "DW.com": 1,
     "The National Interest": 1,
     "Business Insider Africa": 1,
@@ -28027,12 +28027,17 @@
     "Semafor": 1,
     "Hospitality Net": 1,
     "The National": 1,
-    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
+    "Goal.com": 1,
+    "Arise News": 1,
+    "Al Arabiya English": 1,
+    "The New Arab": 1,
+    "www.marketscreener.com": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     18,
+     25,
      0
     ],
     "A News": [
@@ -28067,7 +28072,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     21,
      0
     ],
     "Atlantic Council": [
@@ -28102,7 +28107,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     23,
      0
     ],
     "Le Monde.fr": [
@@ -28112,7 +28117,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     23,
      0
     ],
     "South China Morning Post": [
@@ -28162,12 +28167,12 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     3,
      0
     ],
     "jawlah.co": [
      0,
-     1,
+     2,
      0
     ],
     "DW.com": [
@@ -28241,6 +28246,31 @@
      0
     ],
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Arise News": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
      0,
      1,
      0
