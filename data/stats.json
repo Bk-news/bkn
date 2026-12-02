@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 609,
-   "news": 605,
+   "total": 610,
+   "news": 606,
    "articles": 4,
    "positive": 0,
-   "neutral": 609,
+   "neutral": 610,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 89,
-    "GB": 184,
+    "GB": 185,
     "JP": 7,
     "US": 91,
     "SA": 96,
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 4,
     "France 24": 86,
-    "Reuters": 110,
+    "Reuters": 111,
     "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
@@ -27462,7 +27462,7 @@
     ],
     "Reuters": [
      0,
-     110,
+     111,
      0
     ],
     "Financial Times": [
@@ -27968,11 +27968,11 @@
    }
   },
   "2026-12-02": {
-   "total": 294,
-   "news": 284,
+   "total": 295,
+   "news": 285,
    "articles": 10,
    "positive": 0,
-   "neutral": 294,
+   "neutral": 295,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -28069,7 +28069,8 @@
     "Foundation for Defense of Democracies": 1,
     "Yahoo Sports": 1,
     "UFC.com": 2,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "MMA Mania": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28493,6 +28494,11 @@
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "MMA Mania": [
      0,
      1,
      0
