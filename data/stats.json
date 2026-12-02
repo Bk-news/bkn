@@ -27327,28 +27327,28 @@
    }
   },
   "2026-12-01": {
-   "total": 567,
-   "news": 563,
+   "total": 583,
+   "news": 579,
    "articles": 4,
    "positive": 0,
-   "neutral": 567,
+   "neutral": 583,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "FR": 87,
-    "GB": 158,
+    "FR": 88,
+    "GB": 163,
     "JP": 7,
     "US": 91,
-    "SA": 85,
+    "SA": 95,
     "HK": 7,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 4,
-    "France 24": 84,
-    "Reuters": 85,
-    "Financial Times": 22,
+    "France 24": 85,
+    "Reuters": 89,
+    "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
     "Bloomberg.com": 11,
@@ -27365,7 +27365,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 15,
-    "Arab News": 65,
+    "Arab News": 75,
     "The Washington Post": 2,
     "The Guardian": 36,
     "The New York Times": 13,
@@ -27457,17 +27457,17 @@
     ],
     "France 24": [
      0,
-     84,
+     85,
      0
     ],
     "Reuters": [
      0,
-     85,
+     89,
      0
     ],
     "Financial Times": [
      0,
-     22,
+     23,
      0
     ],
     "Nikkei Asia": [
@@ -27552,7 +27552,7 @@
     ],
     "Arab News": [
      0,
-     65,
+     75,
      0
     ],
     "The Washington Post": [
@@ -27968,40 +27968,40 @@
    }
   },
   "2026-12-02": {
-   "total": 224,
-   "news": 214,
+   "total": 248,
+   "news": 238,
    "articles": 10,
    "positive": 0,
-   "neutral": 224,
+   "neutral": 248,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 49,
-    "GB": 63,
-    "US": 62,
+    "GB": 72,
+    "US": 65,
     "FR": 8,
     "HK": 3,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 29,
+    "Arab News": 30,
     "A News": 1,
     "The Guardian": 5,
-    "Al-Monitor": 17,
+    "Al-Monitor": 20,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
     "BBC": 4,
-    "Saudi Gazette": 21,
+    "Saudi Gazette": 22,
     "Atlantic Council": 4,
     "The New York Times": 8,
     "Foreign Policy": 1,
     "WSJ": 9,
     "AP News": 6,
     "Bloomberg.com": 12,
-    "Reuters": 23,
+    "Reuters": 29,
     "Le Monde.fr": 3,
-    "Financial Times": 28,
+    "Financial Times": 31,
     "South China Morning Post": 3,
     "The Economist": 3,
     "Foreign Affairs": 2,
@@ -28030,18 +28030,26 @@
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
     "Goal.com": 1,
     "Arise News": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "The New Arab": 1,
     "www.marketscreener.com": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "Modern Ghana": 1,
     "World Grain": 1,
-    "marketscreener.com": 1
+    "marketscreener.com": 1,
+    "news.bet365.com": 1,
+    "المنصة | ما رواه الناس": 1,
+    "المتداول العربي": 1,
+    "Investing.com": 1,
+    "Wamda": 1,
+    "NewsCord": 1,
+    "Aluminium International Today": 1,
+    "Dealroom": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     29,
+     30,
      0
     ],
     "A News": [
@@ -28056,7 +28064,7 @@
     ],
     "Al-Monitor": [
      0,
-     17,
+     20,
      0
     ],
     "The Jerusalem Post": [
@@ -28076,7 +28084,7 @@
     ],
     "Saudi Gazette": [
      0,
-     21,
+     22,
      0
     ],
     "Atlantic Council": [
@@ -28111,7 +28119,7 @@
     ],
     "Reuters": [
      0,
-     23,
+     29,
      0
     ],
     "Le Monde.fr": [
@@ -28121,7 +28129,7 @@
     ],
     "Financial Times": [
      0,
-     28,
+     31,
      0
     ],
     "South China Morning Post": [
@@ -28266,7 +28274,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "The New Arab": [
@@ -28281,7 +28289,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Modern Ghana": [
@@ -28295,6 +28303,46 @@
      0
     ],
     "marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "news.bet365.com": [
+     0,
+     1,
+     0
+    ],
+    "المنصة | ما رواه الناس": [
+     0,
+     1,
+     0
+    ],
+    "المتداول العربي": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Wamda": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Aluminium International Today": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
      0,
      1,
      0
