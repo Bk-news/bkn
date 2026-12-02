@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 608,
-   "news": 604,
+   "total": 609,
+   "news": 605,
    "articles": 4,
    "positive": 0,
-   "neutral": 608,
+   "neutral": 609,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 89,
-    "GB": 183,
+    "GB": 184,
     "JP": 7,
     "US": 91,
     "SA": 96,
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 4,
     "France 24": 86,
-    "Reuters": 109,
+    "Reuters": 110,
     "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
@@ -27462,7 +27462,7 @@
     ],
     "Reuters": [
      0,
-     109,
+     110,
      0
     ],
     "Financial Times": [
@@ -27968,18 +27968,18 @@
    }
   },
   "2026-12-02": {
-   "total": 288,
-   "news": 278,
+   "total": 294,
+   "news": 284,
    "articles": 10,
    "positive": 0,
-   "neutral": 288,
+   "neutral": 294,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 49,
-    "GB": 74,
+    "GB": 75,
     "US": 65,
-    "FR": 8,
+    "FR": 9,
     "HK": 3,
     "JP": 1
    },
@@ -27999,13 +27999,13 @@
     "WSJ": 9,
     "AP News": 6,
     "Bloomberg.com": 12,
-    "Reuters": 29,
+    "Reuters": 30,
     "Le Monde.fr": 3,
     "Financial Times": 33,
     "South China Morning Post": 3,
     "The Economist": 3,
     "Foreign Affairs": 2,
-    "France 24": 5,
+    "France 24": 6,
     "CNN": 1,
     "Nikkei Asia": 1,
     "Forbes Middle East": 1,
@@ -28045,7 +28045,7 @@
     "NewsCord": 2,
     "Aluminium International Today": 1,
     "Dealroom": 2,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "New Age BD": 1,
     "ZME Science": 1,
     "The Independent": 2,
@@ -28067,7 +28067,9 @@
     "The SOFX Report": 1,
     "Al Jazeera": 1,
     "Foundation for Defense of Democracies": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "UFC.com": 2,
+    "Arab News PK": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28142,7 +28144,7 @@
     ],
     "Reuters": [
      0,
-     29,
+     30,
      0
     ],
     "Le Monde.fr": [
@@ -28172,7 +28174,7 @@
     ],
     "France 24": [
      0,
-     5,
+     6,
      0
     ],
     "CNN": [
@@ -28372,7 +28374,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "New Age BD": [
@@ -28481,6 +28483,16 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "UFC.com": [
+     0,
+     2,
+     0
+    ],
+    "Arab News PK": [
      0,
      1,
      0
