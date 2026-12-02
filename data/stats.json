@@ -26386,16 +26386,16 @@
    }
   },
   "2026-11-30": {
-   "total": 745,
-   "news": 739,
+   "total": 746,
+   "news": 740,
    "articles": 6,
    "positive": 0,
-   "neutral": 745,
+   "neutral": 746,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "FR": 86,
-    "SA": 97,
+    "SA": 98,
     "US": 86,
     "GB": 270,
     "JP": 5,
@@ -26405,7 +26405,7 @@
    "topics": {},
    "sources": {
     "France 24": 79,
-    "Arab News": 75,
+    "Arab News": 76,
     "Israel National News": 1,
     "Bloomberg.com": 18,
     "Al-Monitor": 41,
@@ -26566,7 +26566,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     76,
      0
     ],
     "Israel National News": [
@@ -27968,11 +27968,11 @@
    }
   },
   "2026-12-02": {
-   "total": 317,
-   "news": 307,
+   "total": 324,
+   "news": 314,
    "articles": 10,
    "positive": 0,
-   "neutral": 317,
+   "neutral": 324,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -28079,7 +28079,14 @@
     "Mining.com.au": 1,
     "Gulf News": 1,
     "NDTV": 1,
-    "Tbreak UAE": 1
+    "Tbreak UAE": 1,
+    "Sports Illustrated": 1,
+    "The Express Tribune": 1,
+    "Firstpost": 1,
+    "Türkiye Today": 1,
+    "Daily Times Of Bangladesh": 1,
+    "Defense Express": 1,
+    "www.taghribnews.com": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28553,6 +28560,41 @@
      0
     ],
     "Tbreak UAE": [
+     0,
+     1,
+     0
+    ],
+    "Sports Illustrated": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Daily Times Of Bangladesh": [
+     0,
+     1,
+     0
+    ],
+    "Defense Express": [
+     0,
+     1,
+     0
+    ],
+    "www.taghribnews.com": [
      0,
      1,
      0
