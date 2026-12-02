@@ -27327,19 +27327,19 @@
    }
   },
   "2026-12-01": {
-   "total": 583,
-   "news": 579,
+   "total": 603,
+   "news": 599,
    "articles": 4,
    "positive": 0,
-   "neutral": 583,
+   "neutral": 603,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 88,
-    "GB": 163,
+    "GB": 182,
     "JP": 7,
     "US": 91,
-    "SA": 95,
+    "SA": 96,
     "HK": 7,
     "DE": 3
    },
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 4,
     "France 24": 85,
-    "Reuters": 89,
+    "Reuters": 108,
     "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
@@ -27365,7 +27365,7 @@
     "BigGo Finance": 1,
     "The Lufkin Daily News": 1,
     "BBC": 15,
-    "Arab News": 75,
+    "Arab News": 76,
     "The Washington Post": 2,
     "The Guardian": 36,
     "The New York Times": 13,
@@ -27462,7 +27462,7 @@
     ],
     "Reuters": [
      0,
-     89,
+     108,
      0
     ],
     "Financial Times": [
@@ -27552,7 +27552,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     76,
      0
     ],
     "The Washington Post": [
@@ -27968,11 +27968,11 @@
    }
   },
   "2026-12-02": {
-   "total": 248,
-   "news": 238,
+   "total": 268,
+   "news": 258,
    "articles": 10,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 268,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -27985,8 +27985,8 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 30,
-    "A News": 1,
+    "Arab News": 32,
+    "A News": 2,
     "The Guardian": 5,
     "Al-Monitor": 20,
     "The Jerusalem Post": 1,
@@ -28015,10 +28015,10 @@
     "jawlah.co": 2,
     "DW.com": 1,
     "The National Interest": 1,
-    "Business Insider Africa": 1,
+    "Business Insider Africa": 2,
     "MMA Junkie": 2,
     "Middle East Eye": 1,
-    "Daily Sabah": 1,
+    "Daily Sabah": 2,
     "Valor International": 1,
     "The Nigerian Observer": 1,
     "Washington Examiner": 1,
@@ -28031,30 +28031,39 @@
     "Goal.com": 1,
     "Arise News": 1,
     "Al Arabiya English": 2,
-    "The New Arab": 1,
+    "The New Arab": 3,
     "www.marketscreener.com": 1,
     "Anadolu Ajansı": 3,
     "Modern Ghana": 1,
     "World Grain": 1,
-    "marketscreener.com": 1,
+    "marketscreener.com": 2,
     "news.bet365.com": 1,
     "المنصة | ما رواه الناس": 1,
     "المتداول العربي": 1,
     "Investing.com": 1,
     "Wamda": 1,
-    "NewsCord": 1,
+    "NewsCord": 2,
     "Aluminium International Today": 1,
-    "Dealroom": 1
+    "Dealroom": 2,
+    "Fana News -": 1,
+    "New Age BD": 1,
+    "ZME Science": 1,
+    "The Independent": 2,
+    "Free Press Kashmir": 1,
+    "ESPN Singapore": 1,
+    "Dhaka Tribune": 1,
+    "Shanghai Metals Market": 1,
+    "Asia Times": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     30,
+     32,
      0
     ],
     "A News": [
      0,
-     1,
+     2,
      0
     ],
     "The Guardian": [
@@ -28199,7 +28208,7 @@
     ],
     "Business Insider Africa": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Junkie": [
@@ -28214,7 +28223,7 @@
     ],
     "Daily Sabah": [
      0,
-     1,
+     2,
      0
     ],
     "Valor International": [
@@ -28279,7 +28288,7 @@
     ],
     "The New Arab": [
      0,
-     1,
+     3,
      0
     ],
     "www.marketscreener.com": [
@@ -28304,7 +28313,7 @@
     ],
     "marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "news.bet365.com": [
@@ -28334,7 +28343,7 @@
     ],
     "NewsCord": [
      0,
-     1,
+     2,
      0
     ],
     "Aluminium International Today": [
@@ -28343,6 +28352,51 @@
      0
     ],
     "Dealroom": [
+     0,
+     2,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "ZME Science": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
+     0,
+     2,
+     0
+    ],
+    "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "ESPN Singapore": [
+     0,
+     1,
+     0
+    ],
+    "Dhaka Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Shanghai Metals Market": [
+     0,
+     1,
+     0
+    ],
+    "Asia Times": [
      0,
      1,
      0
