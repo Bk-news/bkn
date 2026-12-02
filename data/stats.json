@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 615,
-   "news": 611,
+   "total": 617,
+   "news": 613,
    "articles": 4,
    "positive": 0,
-   "neutral": 615,
+   "neutral": 617,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 89,
     "GB": 187,
     "JP": 7,
-    "US": 93,
+    "US": 95,
     "SA": 97,
     "HK": 7,
     "DE": 3
@@ -27353,7 +27353,7 @@
     "WSJ": 19,
     "Bloomberg.com": 11,
     "AP News": 4,
-    "Al-Monitor": 37,
+    "Al-Monitor": 38,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
@@ -27368,7 +27368,7 @@
     "Arab News": 77,
     "The Washington Post": 2,
     "The Guardian": 36,
-    "The New York Times": 13,
+    "The New York Times": 14,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 3,
@@ -27492,7 +27492,7 @@
     ],
     "Al-Monitor": [
      0,
-     37,
+     38,
      0
     ],
     "MMA Sucka": [
@@ -27567,7 +27567,7 @@
     ],
     "The New York Times": [
      0,
-     13,
+     14,
      0
     ],
     "EnergyNow": [
