@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 611,
-   "news": 607,
+   "total": 614,
+   "news": 610,
    "articles": 4,
    "positive": 0,
-   "neutral": 611,
+   "neutral": 614,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 89,
-    "GB": 186,
+    "GB": 187,
     "JP": 7,
-    "US": 91,
+    "US": 93,
     "SA": 96,
     "HK": 7,
     "DE": 3
@@ -27347,13 +27347,13 @@
    "sources": {
     "Anadolu Ajansı": 4,
     "France 24": 86,
-    "Reuters": 112,
+    "Reuters": 113,
     "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
     "Bloomberg.com": 11,
     "AP News": 4,
-    "Al-Monitor": 35,
+    "Al-Monitor": 37,
     "MMA Sucka": 3,
     "X": 2,
     "Modern Ghana": 1,
@@ -27462,7 +27462,7 @@
     ],
     "Reuters": [
      0,
-     112,
+     113,
      0
     ],
     "Financial Times": [
@@ -27492,7 +27492,7 @@
     ],
     "Al-Monitor": [
      0,
-     35,
+     37,
      0
     ],
     "MMA Sucka": [
@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 299,
-   "news": 289,
+   "total": 313,
+   "news": 303,
    "articles": 10,
    "positive": 0,
-   "neutral": 299,
+   "neutral": 313,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 52,
-    "GB": 76,
+    "GB": 80,
     "US": 65,
     "FR": 9,
     "HK": 3,
@@ -28001,7 +28001,7 @@
     "Bloomberg.com": 12,
     "Reuters": 31,
     "Le Monde.fr": 3,
-    "Financial Times": 33,
+    "Financial Times": 37,
     "South China Morning Post": 3,
     "The Economist": 3,
     "Foreign Affairs": 2,
@@ -28041,7 +28041,7 @@
     "المنصة | ما رواه الناس": 1,
     "المتداول العربي": 1,
     "Investing.com": 1,
-    "Wamda": 1,
+    "Wamda": 2,
     "NewsCord": 2,
     "Aluminium International Today": 1,
     "Dealroom": 2,
@@ -28070,7 +28070,14 @@
     "Yahoo Sports": 1,
     "UFC.com": 2,
     "Arab News PK": 1,
-    "MMA Mania": 1
+    "MMA Mania": 1,
+    "The Daily Star": 2,
+    "The Times of Israel": 1,
+    "Daily Sun": 1,
+    "The Sun": 1,
+    "BigGo Finance": 2,
+    "Mining.com.au": 1,
+    "Gulf News": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -28155,7 +28162,7 @@
     ],
     "Financial Times": [
      0,
-     33,
+     37,
      0
     ],
     "South China Morning Post": [
@@ -28355,7 +28362,7 @@
     ],
     "Wamda": [
      0,
-     1,
+     2,
      0
     ],
     "NewsCord": [
@@ -28499,6 +28506,41 @@
      0
     ],
     "MMA Mania": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Star": [
+     0,
+     2,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sun": [
+     0,
+     1,
+     0
+    ],
+    "The Sun": [
+     0,
+     1,
+     0
+    ],
+    "BigGo Finance": [
+     0,
+     2,
+     0
+    ],
+    "Mining.com.au": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
      0,
      1,
      0
