@@ -27327,16 +27327,16 @@
    }
   },
   "2026-12-01": {
-   "total": 610,
-   "news": 606,
+   "total": 611,
+   "news": 607,
    "articles": 4,
    "positive": 0,
-   "neutral": 610,
+   "neutral": 611,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 89,
-    "GB": 185,
+    "GB": 186,
     "JP": 7,
     "US": 91,
     "SA": 96,
@@ -27347,7 +27347,7 @@
    "sources": {
     "Anadolu Ajansı": 4,
     "France 24": 86,
-    "Reuters": 111,
+    "Reuters": 112,
     "Financial Times": 23,
     "Nikkei Asia": 7,
     "WSJ": 19,
@@ -27462,7 +27462,7 @@
     ],
     "Reuters": [
      0,
-     111,
+     112,
      0
     ],
     "Financial Times": [
@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 295,
-   "news": 285,
+   "total": 299,
+   "news": 289,
    "articles": 10,
    "positive": 0,
-   "neutral": 295,
+   "neutral": 299,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 49,
-    "GB": 75,
+    "SA": 52,
+    "GB": 76,
     "US": 65,
     "FR": 9,
     "HK": 3,
@@ -27985,7 +27985,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 32,
+    "Arab News": 35,
     "A News": 2,
     "The Guardian": 5,
     "Al-Monitor": 20,
@@ -27999,7 +27999,7 @@
     "WSJ": 9,
     "AP News": 6,
     "Bloomberg.com": 12,
-    "Reuters": 30,
+    "Reuters": 31,
     "Le Monde.fr": 3,
     "Financial Times": 33,
     "South China Morning Post": 3,
@@ -28075,7 +28075,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     32,
+     35,
      0
     ],
     "A News": [
@@ -28145,7 +28145,7 @@
     ],
     "Reuters": [
      0,
-     30,
+     31,
      0
     ],
     "Le Monde.fr": [
