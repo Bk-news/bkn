@@ -28614,11 +28614,11 @@
    }
   },
   "2026-12-03": {
-   "total": 365,
-   "news": 355,
+   "total": 366,
+   "news": 356,
    "articles": 10,
    "positive": 0,
-   "neutral": 365,
+   "neutral": 366,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -28723,7 +28723,8 @@
     "marketscreener.com": 1,
     "ASHARQ AL-AWSAT English": 2,
     "سانا": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "Zawya": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -29182,6 +29183,11 @@
      0
     ],
     "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
      0,
      1,
      0
