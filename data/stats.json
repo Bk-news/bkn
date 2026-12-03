@@ -27968,18 +27968,18 @@
    }
   },
   "2026-12-02": {
-   "total": 346,
-   "news": 331,
+   "total": 351,
+   "news": 336,
    "articles": 15,
    "positive": 0,
-   "neutral": 346,
+   "neutral": 351,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 53,
-    "GB": 84,
-    "US": 76,
-    "FR": 10,
+    "GB": 85,
+    "US": 79,
+    "FR": 11,
     "HK": 3,
     "JP": 2
    },
@@ -27987,20 +27987,20 @@
    "sources": {
     "Arab News": 37,
     "A News": 2,
-    "The Guardian": 6,
+    "The Guardian": 7,
     "Al-Monitor": 21,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
     "BBC": 4,
     "Saudi Gazette": 22,
     "Atlantic Council": 7,
-    "The New York Times": 8,
+    "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 12,
     "AP News": 7,
     "Bloomberg.com": 12,
     "Reuters": 32,
-    "Le Monde.fr": 4,
+    "Le Monde.fr": 5,
     "Financial Times": 39,
     "South China Morning Post": 3,
     "The Economist": 3,
@@ -28102,7 +28102,7 @@
     ],
     "The Guardian": [
      0,
-     6,
+     7,
      0
     ],
     "Al-Monitor": [
@@ -28137,7 +28137,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     11,
      0
     ],
     "Foreign Policy": [
@@ -28167,7 +28167,7 @@
     ],
     "Le Monde.fr": [
      0,
-     4,
+     5,
      0
     ],
     "Financial Times": [
@@ -28608,18 +28608,18 @@
    }
   },
   "2026-12-03": {
-   "total": 108,
-   "news": 99,
+   "total": 143,
+   "news": 134,
    "articles": 9,
    "positive": 0,
-   "neutral": 108,
+   "neutral": 143,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 40,
-    "FR": 12,
-    "SA": 14,
-    "GB": 29,
+    "US": 49,
+    "FR": 16,
+    "SA": 21,
+    "GB": 39,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28628,18 +28628,18 @@
    "sources": {
     "Sherdog": 1,
     "The Washington Post": 5,
-    "France 24": 7,
-    "Arab News": 7,
-    "BBC": 6,
-    "AP News": 7,
+    "France 24": 11,
+    "Arab News": 11,
+    "BBC": 9,
+    "AP News": 10,
     "The Guardian": 5,
-    "Financial Times": 7,
-    "Saudi Gazette": 7,
-    "Reuters": 7,
-    "Al-Monitor": 8,
+    "Financial Times": 10,
+    "Saudi Gazette": 10,
+    "Reuters": 11,
+    "Al-Monitor": 11,
     "The New York Times": 6,
     "Le Monde.fr": 4,
-    "Bloomberg.com": 3,
+    "Bloomberg.com": 6,
     "WSJ": 3,
     "Atlantic Council": 1,
     "Spiegel": 2,
@@ -28655,7 +28655,12 @@
     "Bloomberg": 4,
     "MMA Junkie": 1,
     "Sports Illustrated": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "bdglobaltimes.com": 1,
+    "Al Jazeera": 1,
+    "Arab News PK": 1,
+    "Gulf News": 1,
+    "The Oakland Press": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28670,22 +28675,22 @@
     ],
     "France 24": [
      0,
-     7,
+     11,
      0
     ],
     "Arab News": [
      0,
-     7,
+     11,
      0
     ],
     "BBC": [
      0,
-     6,
+     9,
      0
     ],
     "AP News": [
      0,
-     7,
+     10,
      0
     ],
     "The Guardian": [
@@ -28695,22 +28700,22 @@
     ],
     "Financial Times": [
      0,
-     7,
+     10,
      0
     ],
     "Saudi Gazette": [
      0,
-     7,
+     10,
      0
     ],
     "Reuters": [
      0,
-     7,
+     11,
      0
     ],
     "Al-Monitor": [
      0,
-     8,
+     11,
      0
     ],
     "The New York Times": [
@@ -28725,7 +28730,7 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     6,
      0
     ],
     "WSJ": [
@@ -28804,6 +28809,31 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "bdglobaltimes.com": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "The Oakland Press": [
      0,
      1,
      0
