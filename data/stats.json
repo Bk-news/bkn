@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 476,
-   "news": 461,
+   "total": 482,
+   "news": 467,
    "articles": 15,
    "positive": 0,
-   "neutral": 476,
+   "neutral": 482,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 74,
-    "GB": 150,
+    "SA": 77,
+    "GB": 153,
     "US": 106,
     "FR": 21,
     "HK": 3,
@@ -27985,7 +27985,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 53,
+    "Arab News": 56,
     "A News": 2,
     "The Guardian": 7,
     "Al-Monitor": 35,
@@ -27999,7 +27999,7 @@
     "WSJ": 12,
     "AP News": 11,
     "Bloomberg.com": 17,
-    "Reuters": 66,
+    "Reuters": 69,
     "Le Monde.fr": 5,
     "Financial Times": 66,
     "South China Morning Post": 3,
@@ -28093,7 +28093,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     53,
+     56,
      0
     ],
     "A News": [
@@ -28163,7 +28163,7 @@
     ],
     "Reuters": [
      0,
-     66,
+     69,
      0
     ],
     "Le Monde.fr": [
@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 351,
-   "news": 341,
+   "total": 364,
+   "news": 354,
    "articles": 10,
    "positive": 0,
-   "neutral": 351,
+   "neutral": 364,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 81,
+    "US": 82,
     "FR": 37,
-    "SA": 65,
-    "GB": 66,
+    "SA": 71,
+    "GB": 71,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28635,13 +28635,13 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 32,
-    "Arab News": 50,
+    "Arab News": 56,
     "BBC": 12,
     "AP News": 11,
     "The Guardian": 6,
     "Financial Times": 17,
     "Saudi Gazette": 17,
-    "Reuters": 28,
+    "Reuters": 33,
     "Al-Monitor": 24,
     "The New York Times": 9,
     "Le Monde.fr": 4,
@@ -28658,7 +28658,7 @@
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 4,
     "Middle East Eye": 1,
-    "Bloomberg": 8,
+    "Bloomberg": 9,
     "MMA Junkie": 2,
     "Sports Illustrated": 1,
     "Anadolu Ajansı": 5,
@@ -28668,7 +28668,7 @@
     "Gulf News": 2,
     "The Oakland Press": 1,
     "RotoWire": 1,
-    "Yahoo Sports": 7,
+    "Yahoo Sports": 8,
     "1News": 1,
     "Latin Times": 1,
     "UFC.com": 1,
@@ -28743,7 +28743,7 @@
     ],
     "Arab News": [
      0,
-     50,
+     56,
      0
     ],
     "BBC": [
@@ -28773,7 +28773,7 @@
     ],
     "Reuters": [
      0,
-     28,
+     33,
      0
     ],
     "Al-Monitor": [
@@ -28858,7 +28858,7 @@
     ],
     "Bloomberg": [
      0,
-     8,
+     9,
      0
     ],
     "MMA Junkie": [
@@ -28908,7 +28908,7 @@
     ],
     "Yahoo Sports": [
      0,
-     7,
+     8,
      0
     ],
     "1News": [
