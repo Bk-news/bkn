@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 619,
-   "news": 615,
+   "total": 620,
+   "news": 616,
    "articles": 4,
    "positive": 0,
-   "neutral": 619,
+   "neutral": 620,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 90,
     "GB": 188,
     "JP": 7,
-    "US": 95,
+    "US": 96,
     "SA": 97,
     "HK": 7,
     "DE": 3
@@ -27368,7 +27368,7 @@
     "Arab News": 77,
     "The Washington Post": 2,
     "The Guardian": 36,
-    "The New York Times": 14,
+    "The New York Times": 15,
     "EnergyNow": 2,
     "Al Jazeera": 1,
     "The Jerusalem Post": 3,
@@ -27567,7 +27567,7 @@
     ],
     "The New York Times": [
      0,
-     14,
+     15,
      0
     ],
     "EnergyNow": [
@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 351,
-   "news": 336,
+   "total": 355,
+   "news": 340,
    "articles": 15,
    "positive": 0,
-   "neutral": 351,
+   "neutral": 355,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 53,
-    "GB": 85,
-    "US": 79,
+    "GB": 87,
+    "US": 81,
     "FR": 11,
     "HK": 3,
     "JP": 2
@@ -27991,13 +27991,13 @@
     "Al-Monitor": 21,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
-    "BBC": 4,
+    "BBC": 6,
     "Saudi Gazette": 22,
     "Atlantic Council": 7,
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 12,
-    "AP News": 7,
+    "AP News": 9,
     "Bloomberg.com": 12,
     "Reuters": 32,
     "Le Monde.fr": 5,
@@ -28122,7 +28122,7 @@
     ],
     "BBC": [
      0,
-     4,
+     6,
      0
     ],
     "Saudi Gazette": [
@@ -28152,7 +28152,7 @@
     ],
     "AP News": [
      0,
-     7,
+     9,
      0
     ],
     "Bloomberg.com": [
@@ -28608,18 +28608,18 @@
    }
   },
   "2026-12-03": {
-   "total": 143,
-   "news": 134,
+   "total": 178,
+   "news": 169,
    "articles": 9,
    "positive": 0,
-   "neutral": 143,
+   "neutral": 178,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 49,
-    "FR": 16,
-    "SA": 21,
-    "GB": 39,
+    "US": 58,
+    "FR": 20,
+    "SA": 29,
+    "GB": 49,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28628,19 +28628,19 @@
    "sources": {
     "Sherdog": 1,
     "The Washington Post": 5,
-    "France 24": 11,
-    "Arab News": 11,
-    "BBC": 9,
-    "AP News": 10,
+    "France 24": 15,
+    "Arab News": 15,
+    "BBC": 11,
+    "AP News": 11,
     "The Guardian": 5,
-    "Financial Times": 10,
-    "Saudi Gazette": 10,
-    "Reuters": 11,
-    "Al-Monitor": 11,
+    "Financial Times": 14,
+    "Saudi Gazette": 14,
+    "Reuters": 15,
+    "Al-Monitor": 15,
     "The New York Times": 6,
     "Le Monde.fr": 4,
-    "Bloomberg.com": 6,
-    "WSJ": 3,
+    "Bloomberg.com": 10,
+    "WSJ": 4,
     "Atlantic Council": 1,
     "Spiegel": 2,
     "Foreign Affairs": 3,
@@ -28660,7 +28660,10 @@
     "Al Jazeera": 1,
     "Arab News PK": 1,
     "Gulf News": 1,
-    "The Oakland Press": 1
+    "The Oakland Press": 1,
+    "RotoWire": 1,
+    "Yahoo Sports": 1,
+    "1News": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28675,22 +28678,22 @@
     ],
     "France 24": [
      0,
-     11,
+     15,
      0
     ],
     "Arab News": [
      0,
-     11,
+     15,
      0
     ],
     "BBC": [
      0,
-     9,
+     11,
      0
     ],
     "AP News": [
      0,
-     10,
+     11,
      0
     ],
     "The Guardian": [
@@ -28700,22 +28703,22 @@
     ],
     "Financial Times": [
      0,
-     10,
+     14,
      0
     ],
     "Saudi Gazette": [
      0,
-     10,
+     14,
      0
     ],
     "Reuters": [
      0,
-     11,
+     15,
      0
     ],
     "Al-Monitor": [
      0,
-     11,
+     15,
      0
     ],
     "The New York Times": [
@@ -28730,12 +28733,12 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     10,
      0
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Atlantic Council": [
@@ -28834,6 +28837,21 @@
      0
     ],
     "The Oakland Press": [
+     0,
+     1,
+     0
+    ],
+    "RotoWire": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "1News": [
      0,
      1,
      0
