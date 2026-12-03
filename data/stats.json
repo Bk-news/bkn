@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 484,
-   "news": 469,
+   "total": 487,
+   "news": 472,
    "articles": 15,
    "positive": 0,
-   "neutral": 484,
+   "neutral": 487,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 79,
-    "GB": 153,
+    "GB": 156,
     "US": 106,
     "FR": 21,
     "HK": 3,
@@ -28001,7 +28001,7 @@
     "Bloomberg.com": 17,
     "Reuters": 69,
     "Le Monde.fr": 5,
-    "Financial Times": 66,
+    "Financial Times": 69,
     "South China Morning Post": 3,
     "The Economist": 3,
     "Foreign Affairs": 2,
@@ -28173,7 +28173,7 @@
     ],
     "Financial Times": [
      0,
-     66,
+     69,
      0
     ],
     "South China Morning Post": [
@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 366,
-   "news": 356,
+   "total": 373,
+   "news": 363,
    "articles": 10,
    "positive": 0,
-   "neutral": 366,
+   "neutral": 373,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 83,
-    "FR": 37,
+    "US": 84,
+    "FR": 38,
     "SA": 71,
-    "GB": 71,
+    "GB": 74,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28634,12 +28634,12 @@
    "sources": {
     "Sherdog": 1,
     "The Washington Post": 5,
-    "France 24": 32,
+    "France 24": 33,
     "Arab News": 56,
     "BBC": 12,
     "AP News": 12,
     "The Guardian": 6,
-    "Financial Times": 17,
+    "Financial Times": 20,
     "Saudi Gazette": 17,
     "Reuters": 33,
     "Al-Monitor": 24,
@@ -28658,7 +28658,7 @@
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 4,
     "Middle East Eye": 1,
-    "Bloomberg": 9,
+    "Bloomberg": 10,
     "MMA Junkie": 2,
     "Sports Illustrated": 1,
     "Anadolu Ajansı": 5,
@@ -28724,7 +28724,9 @@
     "ASHARQ AL-AWSAT English": 2,
     "سانا": 1,
     "Yahoo Finance": 1,
-    "Zawya": 1
+    "Zawya": 1,
+    "Howl.Link": 1,
+    "Crypto Briefing": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28739,7 +28741,7 @@
     ],
     "France 24": [
      0,
-     32,
+     33,
      0
     ],
     "Arab News": [
@@ -28764,7 +28766,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     20,
      0
     ],
     "Saudi Gazette": [
@@ -28859,7 +28861,7 @@
     ],
     "Bloomberg": [
      0,
-     9,
+     10,
      0
     ],
     "MMA Junkie": [
@@ -29188,6 +29190,16 @@
      0
     ],
     "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
      0,
      1,
      0
