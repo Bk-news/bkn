@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 447,
-   "news": 432,
+   "total": 449,
+   "news": 434,
    "articles": 15,
    "positive": 0,
-   "neutral": 447,
+   "neutral": 449,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 74,
     "GB": 123,
-    "US": 105,
+    "US": 106,
     "FR": 21,
     "HK": 3,
     "JP": 2
@@ -27997,7 +27997,7 @@
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 12,
-    "AP News": 10,
+    "AP News": 11,
     "Bloomberg.com": 17,
     "Reuters": 64,
     "Le Monde.fr": 5,
@@ -28067,7 +28067,7 @@
     "The SOFX Report": 1,
     "Al Jazeera": 2,
     "Foundation for Defense of Democracies": 1,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 2,
     "UFC.com": 3,
     "Arab News PK": 1,
     "MMA Mania": 1,
@@ -28153,7 +28153,7 @@
     ],
     "AP News": [
      0,
-     10,
+     11,
      0
     ],
     "Bloomberg.com": [
@@ -28503,7 +28503,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     2,
      0
     ],
     "UFC.com": [
@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 328,
-   "news": 318,
+   "total": 342,
+   "news": 332,
    "articles": 10,
    "positive": 0,
-   "neutral": 328,
+   "neutral": 342,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 76,
+    "US": 77,
     "FR": 37,
     "SA": 64,
     "GB": 62,
@@ -28643,7 +28643,7 @@
     "Saudi Gazette": 17,
     "Reuters": 26,
     "Al-Monitor": 24,
-    "The New York Times": 8,
+    "The New York Times": 9,
     "Le Monde.fr": 4,
     "Bloomberg.com": 14,
     "WSJ": 5,
@@ -28661,7 +28661,7 @@
     "Bloomberg": 5,
     "MMA Junkie": 2,
     "Sports Illustrated": 1,
-    "Anadolu Ajansı": 4,
+    "Anadolu Ajansı": 5,
     "bdglobaltimes.com": 1,
     "Al Jazeera": 3,
     "Arab News PK": 1,
@@ -28678,11 +28678,11 @@
     "Ynetnews": 1,
     "The Media Line": 1,
     "Avi-Go": 1,
-    "The National": 2,
+    "The National": 3,
     "Drop Site News": 1,
     "Sportsnet.ca": 2,
     "Bleacher Report": 1,
-    "MMA Fighting": 2,
+    "MMA Fighting": 3,
     "The National Interest": 1,
     "The Independent": 1,
     "شبكة يافا الإخبارية": 1,
@@ -28700,7 +28700,7 @@
     "HITC": 1,
     "theScore": 1,
     "Yemen Online": 1,
-    "https://houseofsaud.com/": 1,
+    "https://houseofsaud.com/": 2,
     "Yahoo": 1,
     "アラブニュース": 2,
     "المنصة | ما رواه الناس": 1,
@@ -28716,7 +28716,14 @@
     "The New Arab": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "The Defense Post": 1,
-    "CNN": 1
+    "CNN": 1,
+    "news.bet365.com": 1,
+    "Dawn": 1,
+    "ABNA English": 2,
+    "marketscreener.com": 1,
+    "ASHARQ AL-AWSAT English": 2,
+    "سانا": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28776,7 +28783,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "Le Monde.fr": [
@@ -28866,7 +28873,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "bdglobaltimes.com": [
@@ -28951,7 +28958,7 @@
     ],
     "The National": [
      0,
-     2,
+     3,
      0
     ],
     "Drop Site News": [
@@ -28971,7 +28978,7 @@
     ],
     "MMA Fighting": [
      0,
-     2,
+     3,
      0
     ],
     "The National Interest": [
@@ -29061,7 +29068,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Yahoo": [
@@ -29140,6 +29147,41 @@
      0
     ],
     "CNN": [
+     0,
+     1,
+     0
+    ],
+    "news.bet365.com": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     2,
+     0
+    ],
+    "marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     2,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
