@@ -27968,20 +27968,20 @@
    }
   },
   "2026-12-02": {
-   "total": 336,
-   "news": 325,
-   "articles": 11,
+   "total": 342,
+   "news": 327,
+   "articles": 15,
    "positive": 0,
-   "neutral": 336,
+   "neutral": 342,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 53,
     "GB": 83,
-    "US": 69,
+    "US": 74,
     "FR": 9,
     "HK": 3,
-    "JP": 1
+    "JP": 2
    },
    "topics": {},
    "sources": {
@@ -27993,10 +27993,10 @@
     "The Washington Post": 2,
     "BBC": 4,
     "Saudi Gazette": 22,
-    "Atlantic Council": 5,
+    "Atlantic Council": 7,
     "The New York Times": 8,
-    "Foreign Policy": 1,
-    "WSJ": 9,
+    "Foreign Policy": 3,
+    "WSJ": 10,
     "AP News": 7,
     "Bloomberg.com": 12,
     "Reuters": 32,
@@ -28007,7 +28007,7 @@
     "Foreign Affairs": 2,
     "France 24": 6,
     "CNN": 2,
-    "Nikkei Asia": 1,
+    "Nikkei Asia": 2,
     "Forbes Middle East": 1,
     "News of Bahrain": 1,
     "Tomorrow's Affairs": 1,
@@ -28132,7 +28132,7 @@
     ],
     "Atlantic Council": [
      0,
-     5,
+     7,
      0
     ],
     "The New York Times": [
@@ -28142,12 +28142,12 @@
     ],
     "Foreign Policy": [
      0,
-     1,
+     3,
      0
     ],
     "WSJ": [
      0,
-     9,
+     10,
      0
     ],
     "AP News": [
@@ -28202,7 +28202,7 @@
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "Forbes Middle East": [
@@ -28608,48 +28608,51 @@
    }
   },
   "2026-12-03": {
-   "total": 38,
-   "news": 35,
-   "articles": 3,
+   "total": 72,
+   "news": 65,
+   "articles": 7,
    "positive": 0,
-   "neutral": 38,
+   "neutral": 72,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 15,
-    "FR": 4,
-    "SA": 4,
-    "GB": 8,
+    "US": 28,
+    "FR": 8,
+    "SA": 8,
+    "GB": 18,
     "DE": 2,
     "JP": 1,
-    "HK": 1
+    "HK": 2
    },
    "topics": {},
    "sources": {
     "Sherdog": 1,
-    "The Washington Post": 2,
-    "France 24": 2,
-    "Arab News": 2,
-    "BBC": 2,
-    "AP News": 2,
-    "The Guardian": 2,
-    "Financial Times": 2,
-    "Saudi Gazette": 2,
-    "Reuters": 2,
-    "Al-Monitor": 2,
-    "The New York Times": 2,
-    "Le Monde.fr": 1,
-    "Bloomberg.com": 2,
-    "WSJ": 2,
+    "The Washington Post": 4,
+    "France 24": 4,
+    "Arab News": 4,
+    "BBC": 4,
+    "AP News": 4,
+    "The Guardian": 4,
+    "Financial Times": 4,
+    "Saudi Gazette": 4,
+    "Reuters": 4,
+    "Al-Monitor": 5,
+    "The New York Times": 4,
+    "Le Monde.fr": 3,
+    "Bloomberg.com": 3,
+    "WSJ": 3,
     "Atlantic Council": 1,
     "Spiegel": 2,
-    "Foreign Affairs": 1,
+    "Foreign Affairs": 3,
     "Nikkei Asia": 1,
     "DD News": 1,
-    "South China Morning Post": 1,
+    "South China Morning Post": 2,
     "Foreign Policy": 1,
     "LowKickMMA.com": 1,
-    "Le Monde Evénements Abonnés": 1
+    "Le Monde Evénements Abonnés": 1,
+    "The Economist": 2,
+    "Middle East Eye": 1,
+    "Bloomberg": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28659,72 +28662,72 @@
     ],
     "The Washington Post": [
      0,
-     2,
+     4,
      0
     ],
     "France 24": [
      0,
-     2,
+     4,
      0
     ],
     "Arab News": [
      0,
-     2,
+     4,
      0
     ],
     "BBC": [
      0,
-     2,
+     4,
      0
     ],
     "AP News": [
      0,
-     2,
+     4,
      0
     ],
     "The Guardian": [
      0,
-     2,
+     4,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     4,
      0
     ],
     "Saudi Gazette": [
      0,
-     2,
+     4,
      0
     ],
     "Reuters": [
      0,
-     2,
+     4,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     5,
      0
     ],
     "The New York Times": [
      0,
-     2,
+     4,
      0
     ],
     "Le Monde.fr": [
      0,
-     1,
+     3,
      0
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -28739,7 +28742,7 @@
     ],
     "Foreign Affairs": [
      0,
-     1,
+     3,
      0
     ],
     "Nikkei Asia": [
@@ -28754,7 +28757,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     2,
      0
     ],
     "Foreign Policy": [
@@ -28768,6 +28771,21 @@
      0
     ],
     "Le Monde Evénements Abonnés": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     2,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
      0,
      1,
      0
