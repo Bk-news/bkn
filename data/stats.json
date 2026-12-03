@@ -28614,11 +28614,11 @@
    }
   },
   "2026-12-03": {
-   "total": 387,
-   "news": 377,
+   "total": 388,
+   "news": 378,
    "articles": 10,
    "positive": 0,
-   "neutral": 387,
+   "neutral": 388,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -28726,7 +28726,8 @@
     "Yahoo Finance": 1,
     "Zawya": 1,
     "Howl.Link": 1,
-    "Crypto Briefing": 1
+    "Crypto Briefing": 1,
+    "Fana News -": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -29200,6 +29201,11 @@
      0
     ],
     "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
      0,
      1,
      0
