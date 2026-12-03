@@ -27327,18 +27327,18 @@
    }
   },
   "2026-12-01": {
-   "total": 629,
-   "news": 625,
+   "total": 631,
+   "news": 627,
    "articles": 4,
    "positive": 0,
-   "neutral": 629,
+   "neutral": 631,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "FR": 93,
     "GB": 192,
     "JP": 7,
-    "US": 98,
+    "US": 100,
     "SA": 97,
     "HK": 7,
     "DE": 3
@@ -27350,7 +27350,7 @@
     "Reuters": 118,
     "Financial Times": 23,
     "Nikkei Asia": 7,
-    "WSJ": 19,
+    "WSJ": 20,
     "Bloomberg.com": 11,
     "AP News": 6,
     "Al-Monitor": 38,
@@ -27387,7 +27387,7 @@
     "Foreign Affairs": 1,
     "Middle East Monitor": 1,
     "UA.NEWS": 2,
-    "Bloomberg": 3,
+    "Bloomberg": 4,
     "DNE Africa": 1,
     "Arms Control Association": 1,
     "The Times of Israel": 2,
@@ -27477,7 +27477,7 @@
     ],
     "WSJ": [
      0,
-     19,
+     20,
      0
     ],
     "Bloomberg.com": [
@@ -27662,7 +27662,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     4,
      0
     ],
     "DNE Africa": [
