@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 326,
-   "news": 316,
+   "total": 328,
+   "news": 318,
    "articles": 10,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 328,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 75,
+    "US": 76,
     "FR": 37,
     "SA": 64,
-    "GB": 61,
+    "GB": 62,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28639,7 +28639,7 @@
     "BBC": 12,
     "AP News": 11,
     "The Guardian": 6,
-    "Financial Times": 14,
+    "Financial Times": 15,
     "Saudi Gazette": 17,
     "Reuters": 26,
     "Al-Monitor": 24,
@@ -28715,7 +28715,8 @@
     "Global Advisory Experts": 1,
     "The New Arab": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "CNN": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28755,7 +28756,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     15,
      0
     ],
     "Saudi Gazette": [
@@ -29134,6 +29135,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
      0,
      1,
      0
