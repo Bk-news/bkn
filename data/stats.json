@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 361,
-   "news": 346,
+   "total": 375,
+   "news": 360,
    "articles": 15,
    "positive": 0,
-   "neutral": 361,
+   "neutral": 375,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 55,
-    "GB": 90,
-    "US": 82,
+    "SA": 58,
+    "GB": 92,
+    "US": 91,
     "FR": 11,
     "HK": 3,
     "JP": 2
@@ -27988,18 +27988,18 @@
     "Arab News": 37,
     "A News": 2,
     "The Guardian": 7,
-    "Al-Monitor": 21,
+    "Al-Monitor": 24,
     "The Jerusalem Post": 1,
     "The Washington Post": 2,
     "BBC": 7,
-    "Saudi Gazette": 24,
+    "Saudi Gazette": 27,
     "Atlantic Council": 7,
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 12,
     "AP News": 9,
-    "Bloomberg.com": 13,
-    "Reuters": 32,
+    "Bloomberg.com": 15,
+    "Reuters": 34,
     "Le Monde.fr": 5,
     "Financial Times": 41,
     "South China Morning Post": 3,
@@ -28087,7 +28087,8 @@
     "Daily Times Of Bangladesh": 1,
     "Defense Express": 1,
     "www.taghribnews.com": 1,
-    "Libya Herald": 1
+    "Libya Herald": 1,
+    "Bloomberg": 4
    },
    "sourceTone": {
     "Arab News": [
@@ -28107,7 +28108,7 @@
     ],
     "Al-Monitor": [
      0,
-     21,
+     24,
      0
     ],
     "The Jerusalem Post": [
@@ -28127,7 +28128,7 @@
     ],
     "Saudi Gazette": [
      0,
-     24,
+     27,
      0
     ],
     "Atlantic Council": [
@@ -28157,12 +28158,12 @@
     ],
     "Bloomberg.com": [
      0,
-     13,
+     15,
      0
     ],
     "Reuters": [
      0,
-     32,
+     34,
      0
     ],
     "Le Monde.fr": [
@@ -28604,22 +28605,27 @@
      0,
      1,
      0
+    ],
+    "Bloomberg": [
+     0,
+     4,
+     0
     ]
    }
   },
   "2026-12-03": {
-   "total": 210,
-   "news": 201,
+   "total": 236,
+   "news": 227,
    "articles": 9,
    "positive": 0,
-   "neutral": 210,
+   "neutral": 236,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 67,
-    "FR": 25,
-    "SA": 37,
-    "GB": 54,
+    "US": 70,
+    "FR": 31,
+    "SA": 43,
+    "GB": 58,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28628,16 +28634,16 @@
    "sources": {
     "Sherdog": 1,
     "The Washington Post": 5,
-    "France 24": 20,
-    "Arab News": 20,
+    "France 24": 26,
+    "Arab News": 26,
     "BBC": 11,
     "AP News": 11,
     "The Guardian": 5,
     "Financial Times": 14,
     "Saudi Gazette": 17,
-    "Reuters": 20,
-    "Al-Monitor": 20,
-    "The New York Times": 6,
+    "Reuters": 24,
+    "Al-Monitor": 23,
+    "The New York Times": 7,
     "Le Monde.fr": 4,
     "Bloomberg.com": 13,
     "WSJ": 4,
@@ -28655,9 +28661,9 @@
     "Bloomberg": 5,
     "MMA Junkie": 1,
     "Sports Illustrated": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "bdglobaltimes.com": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "Arab News PK": 1,
     "Gulf News": 2,
     "The Oakland Press": 1,
@@ -28667,7 +28673,11 @@
     "Latin Times": 1,
     "UFC.com": 1,
     "Rudaw": 1,
-    "i24NEWS": 1
+    "i24NEWS": 1,
+    "Kurdistan24": 1,
+    "Ynetnews": 1,
+    "The Media Line": 1,
+    "Avi-Go": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28682,12 +28692,12 @@
     ],
     "France 24": [
      0,
-     20,
+     26,
      0
     ],
     "Arab News": [
      0,
-     20,
+     26,
      0
     ],
     "BBC": [
@@ -28717,17 +28727,17 @@
     ],
     "Reuters": [
      0,
-     20,
+     24,
      0
     ],
     "Al-Monitor": [
      0,
-     20,
+     23,
      0
     ],
     "The New York Times": [
      0,
-     6,
+     7,
      0
     ],
     "Le Monde.fr": [
@@ -28817,7 +28827,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "bdglobaltimes.com": [
@@ -28827,7 +28837,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News PK": [
@@ -28876,6 +28886,26 @@
      0
     ],
     "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
      0,
      1,
      0
