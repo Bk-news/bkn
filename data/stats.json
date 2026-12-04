@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 477,
-   "news": 472,
+   "total": 484,
+   "news": 479,
    "articles": 5,
    "positive": 0,
-   "neutral": 477,
+   "neutral": 484,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 47,
     "FR": 39,
     "GB": 65,
-    "US": 185,
+    "US": 187,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29274,7 +29274,7 @@
     "AP News": 91,
     "Foreign Affairs": 2,
     "BBC": 6,
-    "Al-Monitor": 27,
+    "Al-Monitor": 29,
     "The Guardian": 4,
     "France 24": 33,
     "Arab News": 34,
@@ -29365,7 +29365,8 @@
     "The Daily Star": 1,
     "FantasyLabs": 1,
     "MyMMANews": 1,
-    "Українська правда": 1
+    "Українська правда": 1,
+    "ClutchPoints": 5
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29405,7 +29406,7 @@
     ],
     "Al-Monitor": [
      0,
-     27,
+     29,
      0
     ],
     "The Guardian": [
@@ -29861,6 +29862,11 @@
     "Українська правда": [
      0,
      1,
+     0
+    ],
+    "ClutchPoints": [
+     0,
+     5,
      0
     ]
    }
