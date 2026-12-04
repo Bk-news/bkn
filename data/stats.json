@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 642,
-   "news": 624,
+   "total": 643,
+   "news": 625,
    "articles": 18,
    "positive": 0,
-   "neutral": 642,
+   "neutral": 643,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 223,
+    "US": 224,
     "FR": 57,
     "SA": 95,
     "GB": 138,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 77,
     "BBC": 16,
-    "AP News": 97,
+    "AP News": 98,
     "The Guardian": 6,
     "Financial Times": 49,
     "Saudi Gazette": 21,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     97,
+     98,
      0
     ],
     "The Guardian": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 456,
-   "news": 451,
+   "total": 462,
+   "news": 457,
    "articles": 5,
    "positive": 0,
-   "neutral": 456,
+   "neutral": 462,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 47,
     "FR": 39,
     "GB": 62,
-    "US": 175,
+    "US": 176,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29271,7 +29271,7 @@
     "Saudi Gazette": 17,
     "Le Monde.fr": 6,
     "Reuters": 43,
-    "AP News": 85,
+    "AP News": 86,
     "Foreign Affairs": 2,
     "BBC": 6,
     "Al-Monitor": 27,
@@ -29321,7 +29321,7 @@
     "chinadailyhk": 1,
     "www.marketscreener.com": 1,
     "WCTI": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "ESPN": 1,
     "Dawn": 1,
     "Spiegel": 1,
@@ -29337,7 +29337,7 @@
     "MARCA": 1,
     "Mining.com": 1,
     "ChemAnalyst": 1,
-    "Free Press Kashmir": 1,
+    "Free Press Kashmir": 2,
     "sports.betmgm.com": 15,
     "news.bet365.com": 2,
     "Enab Baladi": 1,
@@ -29359,7 +29359,10 @@
     "Middle East Monitor": 1,
     "The New Arab": 1,
     "شفق نيوز": 1,
-    "Consultancy-me.com": 1
+    "Consultancy-me.com": 1,
+    "Foundation for Defense of Democracies": 1,
+    "openDemocracy": 1,
+    "The Daily Star": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29384,7 +29387,7 @@
     ],
     "AP News": [
      0,
-     85,
+     86,
      0
     ],
     "Foreign Affairs": [
@@ -29634,7 +29637,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "ESPN": [
@@ -29714,7 +29717,7 @@
     ],
     "Free Press Kashmir": [
      0,
-     1,
+     2,
      0
     ],
     "sports.betmgm.com": [
@@ -29823,6 +29826,21 @@
      0
     ],
     "Consultancy-me.com": [
+     0,
+     1,
+     0
+    ],
+    "Foundation for Defense of Democracies": [
+     0,
+     1,
+     0
+    ],
+    "openDemocracy": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Star": [
      0,
      1,
      0
