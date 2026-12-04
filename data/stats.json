@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 599,
-   "news": 581,
+   "total": 603,
+   "news": 585,
    "articles": 18,
    "positive": 0,
-   "neutral": 599,
+   "neutral": 603,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "US": 197,
-    "FR": 56,
+    "FR": 57,
     "SA": 91,
-    "GB": 127,
+    "GB": 129,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28639,12 +28639,12 @@
     "BBC": 15,
     "AP News": 72,
     "The Guardian": 6,
-    "Financial Times": 46,
+    "Financial Times": 48,
     "Saudi Gazette": 21,
     "Reuters": 53,
     "Al-Monitor": 29,
     "The New York Times": 15,
-    "Le Monde.fr": 5,
+    "Le Monde.fr": 6,
     "Bloomberg.com": 29,
     "WSJ": 15,
     "Atlantic Council": 4,
@@ -28700,7 +28700,7 @@
     "HITC": 1,
     "theScore": 1,
     "Yemen Online": 1,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 3,
     "Yahoo": 1,
     "アラブニュース": 2,
     "المنصة | ما رواه الناس": 1,
@@ -28773,7 +28773,7 @@
     ],
     "Financial Times": [
      0,
-     46,
+     48,
      0
     ],
     "Saudi Gazette": [
@@ -28798,7 +28798,7 @@
     ],
     "Le Monde.fr": [
      0,
-     5,
+     6,
      0
     ],
     "Bloomberg.com": [
@@ -29078,7 +29078,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     3,
      0
     ],
     "Yahoo": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 248,
-   "news": 243,
+   "total": 284,
+   "news": 279,
    "articles": 5,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 284,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 25,
+    "SA": 33,
     "FR": 39,
-    "GB": 37,
-    "US": 81,
+    "GB": 44,
+    "US": 97,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29268,25 +29268,25 @@
    "topics": {},
    "sources": {
     "MMA Sucka": 1,
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 16,
     "Le Monde.fr": 6,
-    "Reuters": 20,
-    "AP News": 47,
+    "Reuters": 25,
+    "AP News": 51,
     "Foreign Affairs": 2,
     "BBC": 6,
-    "Al-Monitor": 7,
+    "Al-Monitor": 12,
     "The Guardian": 4,
     "France 24": 33,
-    "Arab News": 15,
-    "Bloomberg.com": 14,
+    "Arab News": 19,
+    "Bloomberg.com": 19,
     "Nikkei Asia": 3,
-    "Financial Times": 6,
-    "The New York Times": 5,
+    "Financial Times": 8,
+    "The New York Times": 6,
     "Atlantic Council": 2,
     "The Australian": 1,
     "Forbes": 1,
     "NPR": 1,
-    "WSJ": 5,
+    "WSJ": 6,
     "NDTV": 1,
     "UFC.com": 1,
     "Envanter Medya": 1,
@@ -29331,7 +29331,12 @@
     "South China Morning Post": 1,
     "The Economist": 1,
     "Time Magazine": 1,
-    "CarbonCredits.com": 1
+    "CarbonCredits.com": 1,
+    "International Service for Human Rights": 1,
+    "Arabian Business": 1,
+    "MARCA": 1,
+    "Mining.com": 1,
+    "ChemAnalyst": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29341,7 +29346,7 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     16,
      0
     ],
     "Le Monde.fr": [
@@ -29351,12 +29356,12 @@
     ],
     "Reuters": [
      0,
-     20,
+     25,
      0
     ],
     "AP News": [
      0,
-     47,
+     51,
      0
     ],
     "Foreign Affairs": [
@@ -29371,7 +29376,7 @@
     ],
     "Al-Monitor": [
      0,
-     7,
+     12,
      0
     ],
     "The Guardian": [
@@ -29386,12 +29391,12 @@
     ],
     "Arab News": [
      0,
-     15,
+     19,
      0
     ],
     "Bloomberg.com": [
      0,
-     14,
+     19,
      0
     ],
     "Nikkei Asia": [
@@ -29401,12 +29406,12 @@
     ],
     "Financial Times": [
      0,
-     6,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     5,
+     6,
      0
     ],
     "Atlantic Council": [
@@ -29431,7 +29436,7 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "NDTV": [
@@ -29655,6 +29660,31 @@
      0
     ],
     "CarbonCredits.com": [
+     0,
+     1,
+     0
+    ],
+    "International Service for Human Rights": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "MARCA": [
+     0,
+     1,
+     0
+    ],
+    "Mining.com": [
+     0,
+     1,
+     0
+    ],
+    "ChemAnalyst": [
      0,
      1,
      0
