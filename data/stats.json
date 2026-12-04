@@ -27968,18 +27968,18 @@
    }
   },
   "2026-12-02": {
-   "total": 513,
-   "news": 497,
+   "total": 520,
+   "news": 504,
    "articles": 16,
    "positive": 0,
-   "neutral": 513,
+   "neutral": 520,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 80,
-    "GB": 178,
+    "GB": 184,
     "US": 109,
-    "FR": 21,
+    "FR": 22,
     "HK": 3,
     "JP": 2
    },
@@ -27999,13 +27999,13 @@
     "WSJ": 14,
     "AP News": 11,
     "Bloomberg.com": 17,
-    "Reuters": 74,
+    "Reuters": 75,
     "Le Monde.fr": 5,
-    "Financial Times": 84,
+    "Financial Times": 89,
     "South China Morning Post": 3,
     "The Economist": 4,
     "Foreign Affairs": 2,
-    "France 24": 16,
+    "France 24": 17,
     "CNN": 2,
     "Nikkei Asia": 2,
     "Forbes Middle East": 1,
@@ -28163,7 +28163,7 @@
     ],
     "Reuters": [
      0,
-     74,
+     75,
      0
     ],
     "Le Monde.fr": [
@@ -28173,7 +28173,7 @@
     ],
     "Financial Times": [
      0,
-     84,
+     89,
      0
     ],
     "South China Morning Post": [
@@ -28193,7 +28193,7 @@
     ],
     "France 24": [
      0,
-     16,
+     17,
      0
     ],
     "CNN": [
@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 502,
-   "news": 485,
+   "total": 535,
+   "news": 518,
    "articles": 17,
    "positive": 0,
-   "neutral": 502,
+   "neutral": 535,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 144,
-    "FR": 46,
+    "US": 154,
+    "FR": 56,
     "SA": 87,
-    "GB": 112,
+    "GB": 114,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28634,14 +28634,14 @@
    "sources": {
     "Sherdog": 1,
     "The Washington Post": 5,
-    "France 24": 40,
+    "France 24": 51,
     "Arab News": 69,
     "BBC": 14,
-    "AP News": 25,
+    "AP News": 35,
     "The Guardian": 6,
     "Financial Times": 38,
     "Saudi Gazette": 21,
-    "Reuters": 48,
+    "Reuters": 50,
     "Al-Monitor": 29,
     "The New York Times": 14,
     "Le Monde.fr": 5,
@@ -28657,18 +28657,18 @@
     "LowKickMMA.com": 1,
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 8,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Bloomberg": 22,
-    "MMA Junkie": 2,
-    "Sports Illustrated": 1,
-    "Anadolu Ajansı": 5,
+    "MMA Junkie": 3,
+    "Sports Illustrated": 2,
+    "Anadolu Ajansı": 6,
     "bdglobaltimes.com": 1,
     "Al Jazeera": 3,
     "Arab News PK": 1,
     "Gulf News": 2,
     "The Oakland Press": 1,
     "RotoWire": 1,
-    "Yahoo Sports": 9,
+    "Yahoo Sports": 11,
     "1News": 1,
     "Latin Times": 1,
     "UFC.com": 1,
@@ -28693,7 +28693,7 @@
     "Central Oregon Daily": 1,
     "The Jerusalem Post": 1,
     "CBS Sports": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "The Journal": 1,
     "FightNews": 1,
     "ANHA": 1,
@@ -28728,7 +28728,10 @@
     "Howl.Link": 1,
     "Crypto Briefing": 1,
     "Fana News -": 1,
-    "اسلام تايمز": 1
+    "اسلام تايمز": 1,
+    "The Arab Weekly": 1,
+    "Business Insider Africa": 1,
+    "The Syrian Observer": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28743,7 +28746,7 @@
     ],
     "France 24": [
      0,
-     40,
+     51,
      0
     ],
     "Arab News": [
@@ -28758,7 +28761,7 @@
     ],
     "AP News": [
      0,
-     25,
+     35,
      0
     ],
     "The Guardian": [
@@ -28778,7 +28781,7 @@
     ],
     "Reuters": [
      0,
-     48,
+     50,
      0
     ],
     "Al-Monitor": [
@@ -28858,7 +28861,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg": [
@@ -28868,17 +28871,17 @@
     ],
     "MMA Junkie": [
      0,
-     2,
+     3,
      0
     ],
     "Sports Illustrated": [
      0,
-     1,
+     2,
      0
     ],
     "Anadolu Ajansı": [
      0,
-     5,
+     6,
      0
     ],
     "bdglobaltimes.com": [
@@ -28913,7 +28916,7 @@
     ],
     "Yahoo Sports": [
      0,
-     9,
+     11,
      0
     ],
     "1News": [
@@ -29038,7 +29041,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "The Journal": [
@@ -29212,6 +29215,21 @@
      0
     ],
     "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Business Insider Africa": [
+     0,
+     1,
+     0
+    ],
+    "The Syrian Observer": [
      0,
      1,
      0
