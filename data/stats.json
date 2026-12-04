@@ -28614,17 +28614,17 @@
    }
   },
   "2026-12-03": {
-   "total": 603,
-   "news": 585,
+   "total": 604,
+   "news": 586,
    "articles": 18,
    "positive": 0,
-   "neutral": 603,
+   "neutral": 604,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "US": 197,
     "FR": 57,
-    "SA": 91,
+    "SA": 92,
     "GB": 129,
     "DE": 2,
     "JP": 1,
@@ -28635,7 +28635,7 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 51,
-    "Arab News": 73,
+    "Arab News": 74,
     "BBC": 15,
     "AP News": 72,
     "The Guardian": 6,
@@ -28753,7 +28753,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     74,
      0
     ],
     "BBC": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 324,
-   "news": 319,
+   "total": 363,
+   "news": 358,
    "articles": 5,
    "positive": 0,
-   "neutral": 324,
+   "neutral": 363,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 40,
+    "SA": 47,
     "FR": 39,
-    "GB": 50,
-    "US": 116,
+    "GB": 58,
+    "US": 132,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29270,14 +29270,14 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 17,
     "Le Monde.fr": 6,
-    "Reuters": 31,
-    "AP News": 57,
+    "Reuters": 39,
+    "AP News": 65,
     "Foreign Affairs": 2,
     "BBC": 6,
-    "Al-Monitor": 18,
+    "Al-Monitor": 26,
     "The Guardian": 4,
     "France 24": 33,
-    "Arab News": 25,
+    "Arab News": 32,
     "Bloomberg.com": 26,
     "Nikkei Asia": 3,
     "Financial Times": 8,
@@ -29300,7 +29300,7 @@
     "شبكة يافا الإخبارية": 1,
     "Balkan Insight": 1,
     "Yahoo": 1,
-    "Yahoo Sports": 7,
+    "Yahoo Sports": 13,
     "Middle East Eye": 1,
     "MMA Mania": 3,
     "https://houseofsaud.com/": 2,
@@ -29312,7 +29312,7 @@
     "The Jerusalem Post": 1,
     "The Arab Weekly": 1,
     "Anadolu Ajansı": 2,
-    "MMA Fighting": 1,
+    "MMA Fighting": 2,
     "صوت الإمارات": 1,
     "The Times of India": 2,
     "سانا": 2,
@@ -29338,7 +29338,7 @@
     "Mining.com": 1,
     "ChemAnalyst": 1,
     "Free Press Kashmir": 1,
-    "sports.betmgm.com": 2,
+    "sports.betmgm.com": 3,
     "news.bet365.com": 1
    },
    "sourceTone": {
@@ -29359,12 +29359,12 @@
     ],
     "Reuters": [
      0,
-     31,
+     39,
      0
     ],
     "AP News": [
      0,
-     57,
+     65,
      0
     ],
     "Foreign Affairs": [
@@ -29379,7 +29379,7 @@
     ],
     "Al-Monitor": [
      0,
-     18,
+     26,
      0
     ],
     "The Guardian": [
@@ -29394,7 +29394,7 @@
     ],
     "Arab News": [
      0,
-     25,
+     32,
      0
     ],
     "Bloomberg.com": [
@@ -29509,7 +29509,7 @@
     ],
     "Yahoo Sports": [
      0,
-     7,
+     13,
      0
     ],
     "Middle East Eye": [
@@ -29569,7 +29569,7 @@
     ],
     "MMA Fighting": [
      0,
-     1,
+     2,
      0
     ],
     "صوت الإمارات": [
@@ -29699,7 +29699,7 @@
     ],
     "sports.betmgm.com": [
      0,
-     2,
+     3,
      0
     ],
     "news.bet365.com": [
