@@ -27968,24 +27968,24 @@
    }
   },
   "2026-12-02": {
-   "total": 553,
-   "news": 537,
+   "total": 558,
+   "news": 542,
    "articles": 16,
    "positive": 0,
-   "neutral": 553,
+   "neutral": 558,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 80,
+    "SA": 84,
     "GB": 193,
-    "US": 133,
+    "US": 134,
     "FR": 22,
     "HK": 3,
     "JP": 2
    },
    "topics": {},
    "sources": {
-    "Arab News": 59,
+    "Arab News": 63,
     "A News": 2,
     "The Guardian": 9,
     "Al-Monitor": 35,
@@ -27997,7 +27997,7 @@
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 14,
-    "AP News": 35,
+    "AP News": 36,
     "Bloomberg.com": 17,
     "Reuters": 75,
     "Le Monde.fr": 5,
@@ -28093,7 +28093,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     59,
+     63,
      0
     ],
     "A News": [
@@ -28153,7 +28153,7 @@
     ],
     "AP News": [
      0,
-     35,
+     36,
      0
     ],
     "Bloomberg.com": [
@@ -28614,17 +28614,17 @@
    }
   },
   "2026-12-03": {
-   "total": 592,
-   "news": 575,
+   "total": 595,
+   "news": 578,
    "articles": 17,
    "positive": 0,
-   "neutral": 592,
+   "neutral": 595,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
     "US": 196,
     "FR": 56,
-    "SA": 87,
+    "SA": 90,
     "GB": 125,
     "DE": 2,
     "JP": 1,
@@ -28635,7 +28635,7 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 51,
-    "Arab News": 69,
+    "Arab News": 72,
     "BBC": 14,
     "AP News": 71,
     "The Guardian": 6,
@@ -28753,7 +28753,7 @@
     ],
     "Arab News": [
      0,
-     69,
+     72,
      0
     ],
     "BBC": [
@@ -29249,15 +29249,15 @@
    }
   },
   "2026-12-04": {
-   "total": 198,
-   "news": 195,
+   "total": 203,
+   "news": 200,
    "articles": 3,
    "positive": 0,
-   "neutral": 198,
+   "neutral": 203,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 17,
+    "SA": 20,
     "FR": 35,
     "GB": 28,
     "US": 63,
@@ -29275,7 +29275,7 @@
     "Al-Monitor": 4,
     "The Guardian": 4,
     "France 24": 31,
-    "Arab News": 9,
+    "Arab News": 12,
     "Bloomberg.com": 11,
     "Nikkei Asia": 3,
     "Financial Times": 4,
@@ -29309,10 +29309,10 @@
     "Asia News Network": 1,
     "The Jerusalem Post": 1,
     "The Arab Weekly": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "MMA Fighting": 1,
     "صوت الإمارات": 1,
-    "The Times of India": 1,
+    "The Times of India": 2,
     "سانا": 1,
     "Central Oregon Daily": 1,
     "Baird Maritime": 1,
@@ -29374,7 +29374,7 @@
     ],
     "Arab News": [
      0,
-     9,
+     12,
      0
     ],
     "Bloomberg.com": [
@@ -29544,7 +29544,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Fighting": [
@@ -29559,7 +29559,7 @@
     ],
     "The Times of India": [
      0,
-     1,
+     2,
      0
     ],
     "سانا": [
