@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 626,
-   "news": 608,
+   "total": 628,
+   "news": 610,
    "articles": 18,
    "positive": 0,
-   "neutral": 626,
+   "neutral": 628,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 210,
+    "US": 212,
     "FR": 57,
     "SA": 94,
     "GB": 136,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 76,
     "BBC": 15,
-    "AP News": 84,
+    "AP News": 86,
     "The Guardian": 6,
     "Financial Times": 49,
     "Saudi Gazette": 21,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     84,
+     86,
      0
     ],
     "The Guardian": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 409,
-   "news": 404,
+   "total": 432,
+   "news": 427,
    "articles": 5,
    "positive": 0,
-   "neutral": 409,
+   "neutral": 432,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 47,
     "FR": 39,
     "GB": 61,
-    "US": 153,
+    "US": 154,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29278,7 +29278,7 @@
     "The Guardian": 4,
     "France 24": 33,
     "Arab News": 34,
-    "Bloomberg.com": 44,
+    "Bloomberg.com": 45,
     "Nikkei Asia": 3,
     "Financial Times": 8,
     "The New York Times": 6,
@@ -29300,19 +29300,19 @@
     "شبكة يافا الإخبارية": 1,
     "Balkan Insight": 1,
     "Yahoo": 1,
-    "Yahoo Sports": 13,
+    "Yahoo Sports": 14,
     "Middle East Eye": 1,
-    "MMA Mania": 3,
+    "MMA Mania": 4,
     "https://houseofsaud.com/": 3,
     "TodayPress.tv": 1,
     "Cageside Press": 1,
     "The SOFX Report": 1,
-    "BVM Sports": 1,
+    "BVM Sports": 2,
     "Asia News Network": 1,
     "The Jerusalem Post": 1,
     "The Arab Weekly": 1,
     "Anadolu Ajansı": 2,
-    "MMA Fighting": 2,
+    "MMA Fighting": 3,
     "صوت الإمارات": 1,
     "The Times of India": 2,
     "سانا": 2,
@@ -29338,13 +29338,28 @@
     "Mining.com": 1,
     "ChemAnalyst": 1,
     "Free Press Kashmir": 1,
-    "sports.betmgm.com": 14,
+    "sports.betmgm.com": 15,
     "news.bet365.com": 2,
     "Enab Baladi": 1,
     "RotoBaller": 1,
     "The Maritime Executive": 1,
     "Facebook": 1,
-    "Наша Ніва": 1
+    "Наша Ніва": 1,
+    "El Constitucional": 1,
+    "KWSN": 1,
+    "Euronews.com": 1,
+    "Turkish Minute": 2,
+    "thenationalnews.com": 1,
+    "Idaho State Journal": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "Al Arabiya English": 2,
+    "Al Jazeera": 1,
+    "The Defense Post": 1,
+    "The Circuit": 1,
+    "Middle East Monitor": 1,
+    "The New Arab": 1,
+    "شفق نيوز": 1,
+    "Consultancy-me.com": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29404,7 +29419,7 @@
     ],
     "Bloomberg.com": [
      0,
-     44,
+     45,
      0
     ],
     "Nikkei Asia": [
@@ -29514,7 +29529,7 @@
     ],
     "Yahoo Sports": [
      0,
-     13,
+     14,
      0
     ],
     "Middle East Eye": [
@@ -29524,7 +29539,7 @@
     ],
     "MMA Mania": [
      0,
-     3,
+     4,
      0
     ],
     "https://houseofsaud.com/": [
@@ -29549,7 +29564,7 @@
     ],
     "BVM Sports": [
      0,
-     1,
+     2,
      0
     ],
     "Asia News Network": [
@@ -29574,7 +29589,7 @@
     ],
     "MMA Fighting": [
      0,
-     2,
+     3,
      0
     ],
     "صوت الإمارات": [
@@ -29704,7 +29719,7 @@
     ],
     "sports.betmgm.com": [
      0,
-     14,
+     15,
      0
     ],
     "news.bet365.com": [
@@ -29733,6 +29748,81 @@
      0
     ],
     "Наша Ніва": [
+     0,
+     1,
+     0
+    ],
+    "El Constitucional": [
+     0,
+     1,
+     0
+    ],
+    "KWSN": [
+     0,
+     1,
+     0
+    ],
+    "Euronews.com": [
+     0,
+     1,
+     0
+    ],
+    "Turkish Minute": [
+     0,
+     2,
+     0
+    ],
+    "thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Idaho State Journal": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     2,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Consultancy-me.com": [
      0,
      1,
      0
