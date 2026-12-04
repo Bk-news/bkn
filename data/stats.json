@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 563,
-   "news": 547,
+   "total": 564,
+   "news": 548,
    "articles": 16,
    "positive": 0,
-   "neutral": 563,
+   "neutral": 564,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 87,
-    "GB": 194,
+    "GB": 195,
     "US": 135,
     "FR": 22,
     "HK": 3,
@@ -28001,7 +28001,7 @@
     "Bloomberg.com": 17,
     "Reuters": 75,
     "Le Monde.fr": 5,
-    "Financial Times": 97,
+    "Financial Times": 98,
     "South China Morning Post": 3,
     "The Economist": 4,
     "Foreign Affairs": 2,
@@ -28173,7 +28173,7 @@
     ],
     "Financial Times": [
      0,
-     97,
+     98,
      0
     ],
     "South China Morning Post": [
@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 604,
-   "news": 586,
+   "total": 619,
+   "news": 601,
    "articles": 18,
    "positive": 0,
-   "neutral": 604,
+   "neutral": 619,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 197,
+    "US": 203,
     "FR": 57,
-    "SA": 92,
-    "GB": 129,
+    "SA": 94,
+    "GB": 136,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28635,13 +28635,13 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 51,
-    "Arab News": 74,
+    "Arab News": 76,
     "BBC": 15,
-    "AP News": 72,
+    "AP News": 78,
     "The Guardian": 6,
-    "Financial Times": 48,
+    "Financial Times": 49,
     "Saudi Gazette": 21,
-    "Reuters": 53,
+    "Reuters": 59,
     "Al-Monitor": 29,
     "The New York Times": 15,
     "Le Monde.fr": 6,
@@ -28753,7 +28753,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     76,
      0
     ],
     "BBC": [
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     72,
+     78,
      0
     ],
     "The Guardian": [
@@ -28773,7 +28773,7 @@
     ],
     "Financial Times": [
      0,
-     48,
+     49,
      0
     ],
     "Saudi Gazette": [
@@ -28783,7 +28783,7 @@
     ],
     "Reuters": [
      0,
-     53,
+     59,
      0
     ],
     "Al-Monitor": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 363,
-   "news": 358,
+   "total": 387,
+   "news": 382,
    "articles": 5,
    "positive": 0,
-   "neutral": 363,
+   "neutral": 387,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 47,
     "FR": 39,
-    "GB": 58,
-    "US": 132,
+    "GB": 61,
+    "US": 144,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29270,15 +29270,15 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 17,
     "Le Monde.fr": 6,
-    "Reuters": 39,
-    "AP News": 65,
+    "Reuters": 42,
+    "AP News": 68,
     "Foreign Affairs": 2,
     "BBC": 6,
     "Al-Monitor": 26,
     "The Guardian": 4,
     "France 24": 33,
-    "Arab News": 32,
-    "Bloomberg.com": 26,
+    "Arab News": 33,
+    "Bloomberg.com": 35,
     "Nikkei Asia": 3,
     "Financial Times": 8,
     "The New York Times": 6,
@@ -29303,7 +29303,7 @@
     "Yahoo Sports": 13,
     "Middle East Eye": 1,
     "MMA Mania": 3,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 3,
     "TodayPress.tv": 1,
     "Cageside Press": 1,
     "The SOFX Report": 1,
@@ -29338,8 +29338,9 @@
     "Mining.com": 1,
     "ChemAnalyst": 1,
     "Free Press Kashmir": 1,
-    "sports.betmgm.com": 3,
-    "news.bet365.com": 1
+    "sports.betmgm.com": 8,
+    "news.bet365.com": 2,
+    "Enab Baladi": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29359,12 +29360,12 @@
     ],
     "Reuters": [
      0,
-     39,
+     42,
      0
     ],
     "AP News": [
      0,
-     65,
+     68,
      0
     ],
     "Foreign Affairs": [
@@ -29394,12 +29395,12 @@
     ],
     "Arab News": [
      0,
-     32,
+     33,
      0
     ],
     "Bloomberg.com": [
      0,
-     26,
+     35,
      0
     ],
     "Nikkei Asia": [
@@ -29524,7 +29525,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     3,
      0
     ],
     "TodayPress.tv": [
@@ -29699,10 +29700,15 @@
     ],
     "sports.betmgm.com": [
      0,
-     3,
+     8,
      0
     ],
     "news.bet365.com": [
+     0,
+     2,
+     0
+    ],
+    "Enab Baladi": [
      0,
      1,
      0
