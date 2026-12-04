@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 575,
-   "news": 559,
+   "total": 577,
+   "news": 561,
    "articles": 16,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 577,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 87,
     "GB": 198,
-    "US": 143,
+    "US": 145,
     "FR": 22,
     "HK": 3,
     "JP": 2
@@ -27997,7 +27997,7 @@
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 15,
-    "AP News": 43,
+    "AP News": 45,
     "Bloomberg.com": 18,
     "Reuters": 78,
     "Le Monde.fr": 5,
@@ -28153,7 +28153,7 @@
     ],
     "AP News": [
      0,
-     43,
+     45,
      0
     ],
     "Bloomberg.com": [
@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 644,
-   "news": 626,
+   "total": 647,
+   "news": 629,
    "articles": 18,
    "positive": 0,
-   "neutral": 644,
+   "neutral": 647,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 225,
+    "US": 228,
     "FR": 57,
     "SA": 95,
     "GB": 138,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 77,
     "BBC": 16,
-    "AP News": 99,
+    "AP News": 101,
     "The Guardian": 6,
     "Financial Times": 49,
     "Saudi Gazette": 21,
@@ -28646,7 +28646,7 @@
     "The New York Times": 15,
     "Le Monde.fr": 6,
     "Bloomberg.com": 30,
-    "WSJ": 15,
+    "WSJ": 16,
     "Atlantic Council": 4,
     "Spiegel": 2,
     "Foreign Affairs": 3,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     99,
+     101,
      0
     ],
     "The Guardian": [
@@ -28808,7 +28808,7 @@
     ],
     "WSJ": [
      0,
-     15,
+     16,
      0
     ],
     "Atlantic Council": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 470,
-   "news": 465,
+   "total": 477,
+   "news": 472,
    "articles": 5,
    "positive": 0,
-   "neutral": 470,
+   "neutral": 477,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 47,
     "FR": 39,
-    "GB": 64,
-    "US": 181,
+    "GB": 65,
+    "US": 185,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29271,16 +29271,16 @@
     "Saudi Gazette": 17,
     "Le Monde.fr": 6,
     "Reuters": 45,
-    "AP News": 89,
+    "AP News": 91,
     "Foreign Affairs": 2,
     "BBC": 6,
     "Al-Monitor": 27,
     "The Guardian": 4,
     "France 24": 33,
     "Arab News": 34,
-    "Bloomberg.com": 50,
+    "Bloomberg.com": 52,
     "Nikkei Asia": 3,
-    "Financial Times": 8,
+    "Financial Times": 9,
     "The New York Times": 6,
     "Atlantic Council": 2,
     "The Australian": 1,
@@ -29363,7 +29363,9 @@
     "Foundation for Defense of Democracies": 1,
     "openDemocracy": 1,
     "The Daily Star": 1,
-    "FantasyLabs": 1
+    "FantasyLabs": 1,
+    "MyMMANews": 1,
+    "Українська правда": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29388,7 +29390,7 @@
     ],
     "AP News": [
      0,
-     89,
+     91,
      0
     ],
     "Foreign Affairs": [
@@ -29423,7 +29425,7 @@
     ],
     "Bloomberg.com": [
      0,
-     50,
+     52,
      0
     ],
     "Nikkei Asia": [
@@ -29433,7 +29435,7 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "The New York Times": [
@@ -29847,6 +29849,16 @@
      0
     ],
     "FantasyLabs": [
+     0,
+     1,
+     0
+    ],
+    "MyMMANews": [
+     0,
+     1,
+     0
+    ],
+    "Українська правда": [
      0,
      1,
      0
