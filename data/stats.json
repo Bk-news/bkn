@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 532,
-   "news": 516,
+   "total": 539,
+   "news": 523,
    "articles": 16,
    "positive": 0,
-   "neutral": 532,
+   "neutral": 539,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 80,
     "GB": 185,
-    "US": 120,
+    "US": 127,
     "FR": 22,
     "HK": 3,
     "JP": 2
@@ -27997,7 +27997,7 @@
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 14,
-    "AP News": 22,
+    "AP News": 29,
     "Bloomberg.com": 17,
     "Reuters": 75,
     "Le Monde.fr": 5,
@@ -28153,7 +28153,7 @@
     ],
     "AP News": [
      0,
-     22,
+     29,
      0
     ],
     "Bloomberg.com": [
@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 563,
-   "news": 546,
+   "total": 568,
+   "news": 551,
    "articles": 17,
    "positive": 0,
-   "neutral": 563,
+   "neutral": 568,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 178,
+    "US": 183,
     "FR": 56,
     "SA": 87,
     "GB": 114,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 69,
     "BBC": 14,
-    "AP News": 59,
+    "AP News": 60,
     "The Guardian": 6,
     "Financial Times": 38,
     "Saudi Gazette": 21,
@@ -28645,8 +28645,8 @@
     "Al-Monitor": 29,
     "The New York Times": 14,
     "Le Monde.fr": 5,
-    "Bloomberg.com": 28,
-    "WSJ": 14,
+    "Bloomberg.com": 29,
+    "WSJ": 15,
     "Atlantic Council": 4,
     "Spiegel": 2,
     "Foreign Affairs": 3,
@@ -28658,7 +28658,7 @@
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 8,
     "Middle East Eye": 2,
-    "Bloomberg": 22,
+    "Bloomberg": 24,
     "MMA Junkie": 3,
     "Sports Illustrated": 2,
     "Anadolu Ajansı": 6,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     59,
+     60,
      0
     ],
     "The Guardian": [
@@ -28803,12 +28803,12 @@
     ],
     "Bloomberg.com": [
      0,
-     28,
+     29,
      0
     ],
     "WSJ": [
      0,
-     14,
+     15,
      0
     ],
     "Atlantic Council": [
@@ -28868,7 +28868,7 @@
     ],
     "Bloomberg": [
      0,
-     22,
+     24,
      0
     ],
     "MMA Junkie": [
@@ -29249,11 +29249,11 @@
    }
   },
   "2026-12-04": {
-   "total": 155,
-   "news": 152,
+   "total": 156,
+   "news": 153,
    "articles": 3,
    "positive": 0,
-   "neutral": 155,
+   "neutral": 156,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -29310,7 +29310,8 @@
     "The Jerusalem Post": 1,
     "The Arab Weekly": 1,
     "Anadolu Ajansı": 1,
-    "MMA Fighting": 1
+    "MMA Fighting": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29539,6 +29540,11 @@
      0
     ],
     "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
