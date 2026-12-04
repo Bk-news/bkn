@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 172,
-   "news": 169,
+   "total": 174,
+   "news": 171,
    "articles": 3,
    "positive": 0,
-   "neutral": 172,
+   "neutral": 174,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
     "SA": 15,
     "FR": 35,
     "GB": 26,
-    "US": 44,
+    "US": 45,
     "JP": 3
    },
    "topics": {},
@@ -29279,7 +29279,7 @@
     "Bloomberg.com": 11,
     "Nikkei Asia": 3,
     "Financial Times": 4,
-    "The New York Times": 1,
+    "The New York Times": 2,
     "Atlantic Council": 1,
     "The Australian": 1,
     "Forbes": 1,
@@ -29317,7 +29317,8 @@
     "Central Oregon Daily": 1,
     "Baird Maritime": 1,
     "chinadailyhk": 1,
-    "www.marketscreener.com": 1
+    "www.marketscreener.com": 1,
+    "WCTI": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29392,7 +29393,7 @@
     ],
     "The New York Times": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
@@ -29581,6 +29582,11 @@
      0
     ],
     "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "WCTI": [
      0,
      1,
      0
