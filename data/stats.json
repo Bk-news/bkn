@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 568,
-   "news": 551,
+   "total": 570,
+   "news": 553,
    "articles": 17,
    "positive": 0,
-   "neutral": 568,
+   "neutral": 570,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 183,
+    "US": 184,
     "FR": 56,
     "SA": 87,
-    "GB": 114,
+    "GB": 115,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28641,7 +28641,7 @@
     "The Guardian": 6,
     "Financial Times": 38,
     "Saudi Gazette": 21,
-    "Reuters": 50,
+    "Reuters": 51,
     "Al-Monitor": 29,
     "The New York Times": 14,
     "Le Monde.fr": 5,
@@ -28658,7 +28658,7 @@
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 8,
     "Middle East Eye": 2,
-    "Bloomberg": 24,
+    "Bloomberg": 25,
     "MMA Junkie": 3,
     "Sports Illustrated": 2,
     "Anadolu Ajansı": 6,
@@ -28783,7 +28783,7 @@
     ],
     "Reuters": [
      0,
-     50,
+     51,
      0
     ],
     "Al-Monitor": [
@@ -28868,7 +28868,7 @@
     ],
     "Bloomberg": [
      0,
-     24,
+     25,
      0
     ],
     "MMA Junkie": [
@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 158,
-   "news": 155,
+   "total": 166,
+   "news": 163,
    "articles": 3,
    "positive": 0,
-   "neutral": 158,
+   "neutral": 166,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 13,
-    "FR": 34,
-    "GB": 23,
+    "FR": 35,
+    "GB": 24,
     "US": 43,
     "JP": 3
    },
@@ -29267,15 +29267,15 @@
    "sources": {
     "MMA Sucka": 1,
     "Saudi Gazette": 8,
-    "Le Monde.fr": 3,
-    "Reuters": 13,
+    "Le Monde.fr": 4,
+    "Reuters": 14,
     "AP News": 26,
     "Foreign Affairs": 2,
     "BBC": 3,
     "Al-Monitor": 3,
     "The Guardian": 3,
     "France 24": 31,
-    "Arab News": 5,
+    "Arab News": 7,
     "Bloomberg.com": 10,
     "Nikkei Asia": 3,
     "Financial Times": 4,
@@ -29312,7 +29312,11 @@
     "Anadolu Ajansı": 1,
     "MMA Fighting": 1,
     "صوت الإمارات": 1,
-    "The Times of India": 1
+    "The Times of India": 1,
+    "سانا": 1,
+    "Central Oregon Daily": 1,
+    "Baird Maritime": 1,
+    "chinadailyhk": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29327,12 +29331,12 @@
     ],
     "Le Monde.fr": [
      0,
-     3,
+     4,
      0
     ],
     "Reuters": [
      0,
-     13,
+     14,
      0
     ],
     "AP News": [
@@ -29367,7 +29371,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     7,
      0
     ],
     "Bloomberg.com": [
@@ -29551,6 +29555,26 @@
      0
     ],
     "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Central Oregon Daily": [
+     0,
+     1,
+     0
+    ],
+    "Baird Maritime": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
      0,
      1,
      0
