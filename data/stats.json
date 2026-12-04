@@ -27968,15 +27968,15 @@
    }
   },
   "2026-12-02": {
-   "total": 577,
-   "news": 561,
+   "total": 578,
+   "news": 562,
    "articles": 16,
    "positive": 0,
-   "neutral": 577,
+   "neutral": 578,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 87,
+    "SA": 88,
     "GB": 198,
     "US": 145,
     "FR": 22,
@@ -27985,7 +27985,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 66,
+    "Arab News": 67,
     "A News": 2,
     "The Guardian": 9,
     "Al-Monitor": 35,
@@ -28093,7 +28093,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     66,
+     67,
      0
     ],
     "A News": [
@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 655,
-   "news": 637,
+   "total": 656,
+   "news": 638,
    "articles": 18,
    "positive": 0,
-   "neutral": 655,
+   "neutral": 656,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 235,
+    "US": 236,
     "FR": 57,
     "SA": 95,
     "GB": 139,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 77,
     "BBC": 16,
-    "AP News": 108,
+    "AP News": 109,
     "The Guardian": 6,
     "Financial Times": 50,
     "Saudi Gazette": 21,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     108,
+     109,
      0
     ],
     "The Guardian": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 499,
-   "news": 494,
-   "articles": 5,
+   "total": 502,
+   "news": 496,
+   "articles": 6,
    "positive": 0,
-   "neutral": 499,
+   "neutral": 502,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 48,
     "FR": 39,
     "GB": 69,
-    "US": 196,
+    "US": 197,
     "JP": 3,
     "DE": 1,
     "HK": 1
@@ -29282,7 +29282,7 @@
     "Nikkei Asia": 3,
     "Financial Times": 9,
     "The New York Times": 6,
-    "Atlantic Council": 2,
+    "Atlantic Council": 3,
     "The Australian": 1,
     "Forbes": 1,
     "NPR": 1,
@@ -29366,7 +29366,9 @@
     "FantasyLabs": 1,
     "MyMMANews": 1,
     "Українська правда": 1,
-    "ClutchPoints": 5
+    "ClutchPoints": 5,
+    "Modern Ghana": 1,
+    "Business Today": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29446,7 +29448,7 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     3,
      0
     ],
     "The Australian": [
@@ -29867,6 +29869,16 @@
     "ClutchPoints": [
      0,
      5,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Business Today": [
+     0,
+     1,
      0
     ]
    }
