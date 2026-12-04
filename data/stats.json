@@ -29249,11 +29249,11 @@
    }
   },
   "2026-12-04": {
-   "total": 157,
-   "news": 154,
+   "total": 158,
+   "news": 155,
    "articles": 3,
    "positive": 0,
-   "neutral": 157,
+   "neutral": 158,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -29311,7 +29311,8 @@
     "The Arab Weekly": 1,
     "Anadolu Ajansı": 1,
     "MMA Fighting": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "The Times of India": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29545,6 +29546,11 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
      0,
      1,
      0
