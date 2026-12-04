@@ -28614,17 +28614,17 @@
    }
   },
   "2026-12-03": {
-   "total": 596,
-   "news": 579,
+   "total": 597,
+   "news": 580,
    "articles": 17,
    "positive": 0,
-   "neutral": 596,
+   "neutral": 597,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "US": 197,
     "FR": 56,
-    "SA": 90,
+    "SA": 91,
     "GB": 125,
     "DE": 2,
     "JP": 1,
@@ -28635,7 +28635,7 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 51,
-    "Arab News": 72,
+    "Arab News": 73,
     "BBC": 14,
     "AP News": 72,
     "The Guardian": 6,
@@ -28753,7 +28753,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "BBC": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 207,
-   "news": 204,
+   "total": 209,
+   "news": 206,
    "articles": 3,
    "positive": 0,
-   "neutral": 207,
+   "neutral": 209,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 20,
     "FR": 35,
     "GB": 29,
-    "US": 65,
+    "US": 66,
     "JP": 3
    },
    "topics": {},
@@ -29279,7 +29279,7 @@
     "Bloomberg.com": 11,
     "Nikkei Asia": 3,
     "Financial Times": 4,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "Atlantic Council": 1,
     "The Australian": 1,
     "Forbes": 1,
@@ -29320,7 +29320,8 @@
     "www.marketscreener.com": 1,
     "WCTI": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "ESPN": 1
+    "ESPN": 1,
+    "Dawn": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29395,7 +29396,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -29599,6 +29600,11 @@
      0
     ],
     "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
      0,
      1,
      0
