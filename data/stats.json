@@ -27968,16 +27968,16 @@
    }
   },
   "2026-12-02": {
-   "total": 493,
+   "total": 494,
    "news": 478,
-   "articles": 15,
+   "articles": 16,
    "positive": 0,
-   "neutral": 493,
+   "neutral": 494,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 80,
-    "GB": 159,
+    "GB": 160,
     "US": 108,
     "FR": 21,
     "HK": 3,
@@ -28003,7 +28003,7 @@
     "Le Monde.fr": 5,
     "Financial Times": 70,
     "South China Morning Post": 3,
-    "The Economist": 3,
+    "The Economist": 4,
     "Foreign Affairs": 2,
     "France 24": 16,
     "CNN": 2,
@@ -28183,7 +28183,7 @@
     ],
     "The Economist": [
      0,
-     3,
+     4,
      0
     ],
     "Foreign Affairs": [
@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 418,
-   "news": 401,
+   "total": 436,
+   "news": 419,
    "articles": 17,
    "positive": 0,
-   "neutral": 418,
+   "neutral": 436,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 105,
+    "US": 113,
     "FR": 40,
-    "SA": 75,
-    "GB": 86,
+    "SA": 81,
+    "GB": 90,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28635,18 +28635,18 @@
     "Sherdog": 1,
     "The Washington Post": 5,
     "France 24": 34,
-    "Arab News": 60,
+    "Arab News": 64,
     "BBC": 14,
     "AP News": 14,
     "The Guardian": 6,
-    "Financial Times": 23,
-    "Saudi Gazette": 18,
+    "Financial Times": 27,
+    "Saudi Gazette": 20,
     "Reuters": 37,
-    "Al-Monitor": 27,
+    "Al-Monitor": 29,
     "The New York Times": 14,
     "Le Monde.fr": 5,
-    "Bloomberg.com": 20,
-    "WSJ": 6,
+    "Bloomberg.com": 21,
+    "WSJ": 10,
     "Atlantic Council": 4,
     "Spiegel": 2,
     "Foreign Affairs": 3,
@@ -28658,7 +28658,7 @@
     "Le Monde Evénements Abonnés": 1,
     "The Economist": 8,
     "Middle East Eye": 1,
-    "Bloomberg": 12,
+    "Bloomberg": 13,
     "MMA Junkie": 2,
     "Sports Illustrated": 1,
     "Anadolu Ajansı": 5,
@@ -28747,7 +28747,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     64,
      0
     ],
     "BBC": [
@@ -28767,12 +28767,12 @@
     ],
     "Financial Times": [
      0,
-     23,
+     27,
      0
     ],
     "Saudi Gazette": [
      0,
-     18,
+     20,
      0
     ],
     "Reuters": [
@@ -28782,7 +28782,7 @@
     ],
     "Al-Monitor": [
      0,
-     27,
+     29,
      0
     ],
     "The New York Times": [
@@ -28797,12 +28797,12 @@
     ],
     "Bloomberg.com": [
      0,
-     20,
+     21,
      0
     ],
     "WSJ": [
      0,
-     6,
+     10,
      0
     ],
     "Atlantic Council": [
@@ -28862,7 +28862,7 @@
     ],
     "Bloomberg": [
      0,
-     12,
+     13,
      0
     ],
     "MMA Junkie": [
@@ -29213,34 +29213,34 @@
    }
   },
   "2026-12-04": {
-   "total": 59,
-   "news": 56,
+   "total": 80,
+   "news": 77,
    "articles": 3,
    "positive": 0,
-   "neutral": 59,
+   "neutral": 80,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 9,
-    "FR": 8,
-    "GB": 14,
-    "US": 19,
+    "SA": 11,
+    "FR": 12,
+    "GB": 18,
+    "US": 25,
     "JP": 2
    },
    "topics": {},
    "sources": {
     "MMA Sucka": 1,
-    "Saudi Gazette": 6,
+    "Saudi Gazette": 8,
     "Le Monde.fr": 3,
-    "Reuters": 6,
-    "AP News": 6,
+    "Reuters": 10,
+    "AP News": 10,
     "Foreign Affairs": 2,
     "BBC": 2,
     "Al-Monitor": 2,
     "The Guardian": 2,
-    "France 24": 5,
+    "France 24": 9,
     "Arab News": 3,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 8,
     "Nikkei Asia": 2,
     "Financial Times": 4,
     "The New York Times": 1,
@@ -29250,7 +29250,12 @@
     "NPR": 1,
     "WSJ": 2,
     "NDTV": 1,
-    "UFC.com": 1
+    "UFC.com": 1,
+    "Envanter Medya": 1,
+    "Sherdog": 1,
+    "Mid-Day": 1,
+    "The Business Standard": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29260,7 +29265,7 @@
     ],
     "Saudi Gazette": [
      0,
-     6,
+     8,
      0
     ],
     "Le Monde.fr": [
@@ -29270,12 +29275,12 @@
     ],
     "Reuters": [
      0,
-     6,
+     10,
      0
     ],
     "AP News": [
      0,
-     6,
+     10,
      0
     ],
     "Foreign Affairs": [
@@ -29300,7 +29305,7 @@
     ],
     "France 24": [
      0,
-     5,
+     9,
      0
     ],
     "Arab News": [
@@ -29310,7 +29315,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     8,
      0
     ],
     "Nikkei Asia": [
@@ -29359,6 +29364,31 @@
      0
     ],
     "UFC.com": [
+     0,
+     1,
+     0
+    ],
+    "Envanter Medya": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "Mid-Day": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
