@@ -27968,17 +27968,17 @@
    }
   },
   "2026-12-02": {
-   "total": 520,
-   "news": 504,
+   "total": 532,
+   "news": 516,
    "articles": 16,
    "positive": 0,
-   "neutral": 520,
+   "neutral": 532,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 80,
-    "GB": 184,
-    "US": 109,
+    "GB": 185,
+    "US": 120,
     "FR": 22,
     "HK": 3,
     "JP": 2
@@ -27997,11 +27997,11 @@
     "The New York Times": 11,
     "Foreign Policy": 3,
     "WSJ": 14,
-    "AP News": 11,
+    "AP News": 22,
     "Bloomberg.com": 17,
     "Reuters": 75,
     "Le Monde.fr": 5,
-    "Financial Times": 89,
+    "Financial Times": 90,
     "South China Morning Post": 3,
     "The Economist": 4,
     "Foreign Affairs": 2,
@@ -28153,7 +28153,7 @@
     ],
     "AP News": [
      0,
-     11,
+     22,
      0
     ],
     "Bloomberg.com": [
@@ -28173,7 +28173,7 @@
     ],
     "Financial Times": [
      0,
-     89,
+     90,
      0
     ],
     "South China Morning Post": [
@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 535,
-   "news": 518,
+   "total": 563,
+   "news": 546,
    "articles": 17,
    "positive": 0,
-   "neutral": 535,
+   "neutral": 563,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 154,
+    "US": 178,
     "FR": 56,
     "SA": 87,
     "GB": 114,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 69,
     "BBC": 14,
-    "AP News": 35,
+    "AP News": 59,
     "The Guardian": 6,
     "Financial Times": 38,
     "Saudi Gazette": 21,
@@ -28668,7 +28668,7 @@
     "Gulf News": 2,
     "The Oakland Press": 1,
     "RotoWire": 1,
-    "Yahoo Sports": 11,
+    "Yahoo Sports": 12,
     "1News": 1,
     "Latin Times": 1,
     "UFC.com": 1,
@@ -28713,7 +28713,7 @@
     "Xinhua": 1,
     "https://internationalfinance.com/": 1,
     "Global Advisory Experts": 1,
-    "The New Arab": 1,
+    "The New Arab": 2,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "The Defense Post": 1,
     "CNN": 1,
@@ -28731,7 +28731,9 @@
     "اسلام تايمز": 1,
     "The Arab Weekly": 1,
     "Business Insider Africa": 1,
-    "The Syrian Observer": 1
+    "The Syrian Observer": 1,
+    "الحرة": 1,
+    "Мілітарний": 1
    },
    "sourceTone": {
     "Sherdog": [
@@ -28761,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     35,
+     59,
      0
     ],
     "The Guardian": [
@@ -28916,7 +28918,7 @@
     ],
     "Yahoo Sports": [
      0,
-     11,
+     12,
      0
     ],
     "1News": [
@@ -29141,7 +29143,7 @@
     ],
     "The New Arab": [
      0,
-     1,
+     2,
      0
     ],
     "Crude Oil Prices Today | OilPrice.com": [
@@ -29230,6 +29232,16 @@
      0
     ],
     "The Syrian Observer": [
+     0,
+     1,
+     0
+    ],
+    "الحرة": [
+     0,
+     1,
+     0
+    ],
+    "Мілітарний": [
      0,
      1,
      0
