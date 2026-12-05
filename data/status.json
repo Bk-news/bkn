@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T01:44:34.685Z",
+ "run": "2026-12-05T01:45:34.645Z",
  "key": true,
  "model": "claude-haiku-5-5",
  "feedsOk": 24,
@@ -9,7 +9,7 @@
  "world": 1,
  "analyzed": 0,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhjSMJBsYwz7wyBhXCxx\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhjWiDtzpa8KSnfpHAWz\"}",
  "telegram": 20,
  "royal": 0,
  "mt": 1,

@@ -29974,16 +29974,16 @@
    }
   },
   "2026-12-05": {
-   "total": 19,
-   "news": 19,
+   "total": 20,
+   "news": 20,
    "articles": 0,
    "positive": 0,
-   "neutral": 19,
+   "neutral": 20,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "DE": 1,
-    "US": 6,
+    "US": 7,
     "GB": 3,
     "SA": 3,
     "FR": 1
@@ -30001,7 +30001,8 @@
     "Sherdog": 1,
     "Geomechanics.io": 1,
     "Yahoo Sports": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 1,
+    "WSJ": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30060,6 +30061,11 @@
      0
     ],
     "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
      0,
      1,
      0
