@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 633,
-   "news": 624,
+   "total": 638,
+   "news": 629,
    "articles": 9,
    "positive": 0,
-   "neutral": 633,
+   "neutral": 638,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 61,
+    "SA": 64,
     "FR": 40,
-    "GB": 117,
+    "GB": 118,
     "US": 236,
     "JP": 3,
     "DE": 2,
@@ -29270,14 +29270,14 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 18,
     "Le Monde.fr": 6,
-    "Reuters": 92,
+    "Reuters": 93,
     "AP News": 107,
     "Foreign Affairs": 2,
     "BBC": 10,
     "Al-Monitor": 33,
     "The Guardian": 4,
     "France 24": 34,
-    "Arab News": 48,
+    "Arab News": 51,
     "Bloomberg.com": 71,
     "Nikkei Asia": 3,
     "Financial Times": 10,
@@ -29382,7 +29382,8 @@
     "DAZN": 1,
     "FightNews": 1,
     "Overt Defense -": 1,
-    "Aviation Week": 1
+    "Aviation Week": 1,
+    "Nessma TV": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29402,7 +29403,7 @@
     ],
     "Reuters": [
      0,
-     92,
+     93,
      0
     ],
     "AP News": [
@@ -29437,7 +29438,7 @@
     ],
     "Arab News": [
      0,
-     48,
+     51,
      0
     ],
     "Bloomberg.com": [
@@ -29964,22 +29965,27 @@
      0,
      1,
      0
+    ],
+    "Nessma TV": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-05": {
-   "total": 15,
-   "news": 15,
+   "total": 17,
+   "news": 17,
    "articles": 0,
    "positive": 0,
-   "neutral": 15,
+   "neutral": 17,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "DE": 1,
     "US": 5,
     "GB": 3,
-    "SA": 2
+    "SA": 3
    },
    "topics": {},
    "sources": {
@@ -29988,11 +29994,12 @@
     "RotoWire": 1,
     "Bloomberg.com": 3,
     "Financial Times": 1,
-    "Arab News": 2,
+    "Arab News": 3,
     "Reuters": 2,
     "IDNFinancials": 1,
     "Sherdog": 1,
-    "Geomechanics.io": 1
+    "Geomechanics.io": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30022,7 +30029,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     3,
      0
     ],
     "Reuters": [
@@ -30041,6 +30048,11 @@
      0
     ],
     "Geomechanics.io": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
