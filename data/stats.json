@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 709,
-   "news": 691,
+   "total": 720,
+   "news": 702,
    "articles": 18,
    "positive": 0,
-   "neutral": 709,
+   "neutral": 720,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 258,
+    "US": 265,
     "FR": 58,
     "SA": 103,
-    "GB": 161,
+    "GB": 165,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28637,11 +28637,11 @@
     "France 24": 51,
     "Arab News": 85,
     "BBC": 16,
-    "AP News": 124,
+    "AP News": 131,
     "The Guardian": 6,
     "Financial Times": 50,
     "Saudi Gazette": 21,
-    "Reuters": 82,
+    "Reuters": 86,
     "Al-Monitor": 30,
     "The New York Times": 16,
     "Le Monde.fr": 7,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     124,
+     131,
      0
     ],
     "The Guardian": [
@@ -28783,7 +28783,7 @@
     ],
     "Reuters": [
      0,
-     82,
+     86,
      0
     ],
     "Al-Monitor": [
@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 702,
-   "news": 692,
+   "total": 708,
+   "news": 698,
    "articles": 10,
    "positive": 0,
-   "neutral": 702,
+   "neutral": 708,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 73,
     "FR": 43,
-    "GB": 133,
+    "GB": 135,
     "US": 267,
     "JP": 3,
     "DE": 3,
@@ -29270,7 +29270,7 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 18,
     "Le Monde.fr": 6,
-    "Reuters": 107,
+    "Reuters": 109,
     "AP News": 123,
     "Foreign Affairs": 2,
     "BBC": 10,
@@ -29300,9 +29300,9 @@
     "شبكة يافا الإخبارية": 1,
     "Balkan Insight": 1,
     "Yahoo": 1,
-    "Yahoo Sports": 17,
+    "Yahoo Sports": 18,
     "Middle East Eye": 2,
-    "MMA Mania": 5,
+    "MMA Mania": 6,
     "https://houseofsaud.com/": 3,
     "TodayPress.tv": 1,
     "Cageside Press": 1,
@@ -29388,7 +29388,9 @@
     "Dosya Haber": 1,
     "Bugün Kıbrıs": 1,
     "Jewish News": 1,
-    "ProPakistani": 1
+    "ProPakistani": 1,
+    "98.5 The Sports Hub": 1,
+    "The Times of Israel": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29408,7 +29410,7 @@
     ],
     "Reuters": [
      0,
-     107,
+     109,
      0
     ],
     "AP News": [
@@ -29558,7 +29560,7 @@
     ],
     "Yahoo Sports": [
      0,
-     17,
+     18,
      0
     ],
     "Middle East Eye": [
@@ -29568,7 +29570,7 @@
     ],
     "MMA Mania": [
      0,
-     5,
+     6,
      0
     ],
     "https://houseofsaud.com/": [
@@ -30000,15 +30002,25 @@
      0,
      1,
      0
+    ],
+    "98.5 The Sports Hub": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-05": {
-   "total": 89,
-   "news": 89,
+   "total": 99,
+   "news": 99,
    "articles": 0,
    "positive": 0,
-   "neutral": 89,
+   "neutral": 99,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30054,7 +30066,13 @@
     "Daily Sun": 1,
     "Breakingthenews.net": 1,
     "MMA Fighting": 1,
-    "MMA Junkie": 1
+    "MMA Junkie": 5,
+    "Malay Mail": 1,
+    "Middle East Eye": 1,
+    "Sporting News AU": 1,
+    "Action Network": 1,
+    "Gulf News": 1,
+    "CBS Sports": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30223,6 +30241,36 @@
      0
     ],
     "MMA Junkie": [
+     0,
+     5,
+     0
+    ],
+    "Malay Mail": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Sporting News AU": [
+     0,
+     1,
+     0
+    ],
+    "Action Network": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "CBS Sports": [
      0,
      1,
      0
