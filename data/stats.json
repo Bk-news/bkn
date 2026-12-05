@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 743,
-   "news": 725,
+   "total": 744,
+   "news": 726,
    "articles": 18,
    "positive": 0,
-   "neutral": 743,
+   "neutral": 744,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 272,
+    "US": 273,
     "FR": 62,
     "SA": 107,
     "GB": 173,
@@ -28642,7 +28642,7 @@
     "Financial Times": 52,
     "Saudi Gazette": 21,
     "Reuters": 90,
-    "Al-Monitor": 33,
+    "Al-Monitor": 34,
     "The New York Times": 16,
     "Le Monde.fr": 7,
     "Bloomberg.com": 33,
@@ -28788,7 +28788,7 @@
     ],
     "Al-Monitor": [
      0,
-     33,
+     34,
      0
     ],
     "The New York Times": [
@@ -30034,11 +30034,11 @@
    }
   },
   "2026-12-05": {
-   "total": 326,
-   "news": 326,
+   "total": 327,
+   "news": 327,
    "articles": 0,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 327,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30141,7 +30141,8 @@
     "TRT World": 1,
     "شبكة يافا الإخبارية": 1,
     "The Express Tribune": 1,
-    "The Economic Times": 1
+    "The Economic Times": 1,
+    "news.sbs.co.kr": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30590,6 +30591,11 @@
      0
     ],
     "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "news.sbs.co.kr": [
      0,
      1,
      0
