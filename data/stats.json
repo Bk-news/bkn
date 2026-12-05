@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 799,
-   "news": 788,
+   "total": 800,
+   "news": 789,
    "articles": 11,
    "positive": 0,
-   "neutral": 799,
+   "neutral": 800,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 91,
     "FR": 43,
-    "GB": 162,
+    "GB": 163,
     "US": 310,
     "JP": 3,
     "DE": 3,
@@ -29270,7 +29270,7 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 19,
     "Le Monde.fr": 6,
-    "Reuters": 134,
+    "Reuters": 135,
     "AP News": 160,
     "Foreign Affairs": 2,
     "BBC": 11,
@@ -29412,7 +29412,7 @@
     ],
     "Reuters": [
      0,
-     134,
+     135,
      0
     ],
     "AP News": [
@@ -30028,18 +30028,18 @@
    }
   },
   "2026-12-05": {
-   "total": 314,
-   "news": 314,
+   "total": 321,
+   "news": 321,
    "articles": 0,
    "positive": 0,
-   "neutral": 314,
+   "neutral": 321,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 4,
-    "US": 69,
+    "US": 71,
     "GB": 22,
-    "SA": 49,
+    "SA": 50,
     "FR": 36,
     "HK": 2,
     "JP": 1
@@ -30049,7 +30049,7 @@
     "Spiegel": 4,
     "The New York Times": 8,
     "RotoWire": 1,
-    "Bloomberg.com": 32,
+    "Bloomberg.com": 34,
     "Financial Times": 3,
     "Arab News": 38,
     "Reuters": 12,
@@ -30059,7 +30059,7 @@
     "Yahoo Sports": 5,
     "Le Monde.fr": 6,
     "WSJ": 7,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 17,
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
@@ -30101,7 +30101,7 @@
     "MMAWeekly.com": 1,
     "LowKickMMA.com": 2,
     "The Jerusalem Post": 1,
-    "cwibc.co.id": 1,
+    "cwibc.co.id": 3,
     "سانا": 1,
     "Egyptian Gazette": 1,
     "Cageside Press": 3,
@@ -30133,7 +30133,9 @@
     "Türkiye Today": 1,
     "Fightful": 1,
     "TRT World": 1,
-    "شبكة يافا الإخبارية": 1
+    "شبكة يافا الإخبارية": 1,
+    "The Express Tribune": 1,
+    "The Economic Times": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30153,7 +30155,7 @@
     ],
     "Bloomberg.com": [
      0,
-     32,
+     34,
      0
     ],
     "Financial Times": [
@@ -30203,7 +30205,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     17,
      0
     ],
     "South China Morning Post": [
@@ -30413,7 +30415,7 @@
     ],
     "cwibc.co.id": [
      0,
-     1,
+     3,
      0
     ],
     "سانا": [
@@ -30572,6 +30574,16 @@
      0
     ],
     "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
      0,
      1,
      0
