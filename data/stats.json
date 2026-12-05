@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 721,
-   "news": 703,
+   "total": 726,
+   "news": 708,
    "articles": 18,
    "positive": 0,
-   "neutral": 721,
+   "neutral": 726,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 265,
+    "US": 268,
     "FR": 58,
     "SA": 104,
-    "GB": 165,
+    "GB": 167,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28638,15 +28638,15 @@
     "Arab News": 86,
     "BBC": 16,
     "AP News": 131,
-    "The Guardian": 6,
-    "Financial Times": 50,
+    "The Guardian": 7,
+    "Financial Times": 51,
     "Saudi Gazette": 21,
     "Reuters": 86,
-    "Al-Monitor": 30,
+    "Al-Monitor": 31,
     "The New York Times": 16,
     "Le Monde.fr": 7,
-    "Bloomberg.com": 32,
-    "WSJ": 17,
+    "Bloomberg.com": 33,
+    "WSJ": 18,
     "Atlantic Council": 4,
     "Spiegel": 2,
     "Foreign Affairs": 3,
@@ -28768,12 +28768,12 @@
     ],
     "The Guardian": [
      0,
-     6,
+     7,
      0
     ],
     "Financial Times": [
      0,
-     50,
+     51,
      0
     ],
     "Saudi Gazette": [
@@ -28788,7 +28788,7 @@
     ],
     "Al-Monitor": [
      0,
-     30,
+     31,
      0
     ],
     "The New York Times": [
@@ -28803,12 +28803,12 @@
     ],
     "Bloomberg.com": [
      0,
-     32,
+     33,
      0
     ],
     "WSJ": [
      0,
-     17,
+     18,
      0
     ],
     "Atlantic Council": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 728,
-   "news": 718,
+   "total": 741,
+   "news": 731,
    "articles": 10,
    "positive": 0,
-   "neutral": 728,
+   "neutral": 741,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 73,
     "FR": 43,
-    "GB": 144,
-    "US": 275,
+    "GB": 150,
+    "US": 282,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29270,15 +29270,15 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 18,
     "Le Monde.fr": 6,
-    "Reuters": 118,
-    "AP News": 130,
+    "Reuters": 123,
+    "AP News": 135,
     "Foreign Affairs": 2,
-    "BBC": 10,
+    "BBC": 11,
     "Al-Monitor": 33,
     "The Guardian": 4,
     "France 24": 37,
     "Arab News": 60,
-    "Bloomberg.com": 81,
+    "Bloomberg.com": 82,
     "Nikkei Asia": 3,
     "Financial Times": 10,
     "The New York Times": 13,
@@ -29391,7 +29391,8 @@
     "ProPakistani": 1,
     "98.5 The Sports Hub": 1,
     "The Times of Israel": 1,
-    "cwibc.co.id": 1
+    "cwibc.co.id": 1,
+    "The Washington Post": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29411,12 +29412,12 @@
     ],
     "Reuters": [
      0,
-     118,
+     123,
      0
     ],
     "AP News": [
      0,
-     130,
+     135,
      0
     ],
     "Foreign Affairs": [
@@ -29426,7 +29427,7 @@
     ],
     "BBC": [
      0,
-     10,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -29451,7 +29452,7 @@
     ],
     "Bloomberg.com": [
      0,
-     81,
+     82,
      0
     ],
     "Nikkei Asia": [
@@ -30018,37 +30019,42 @@
      0,
      1,
      0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-05": {
-   "total": 192,
-   "news": 192,
+   "total": 214,
+   "news": 214,
    "articles": 0,
    "positive": 0,
-   "neutral": 192,
+   "neutral": 214,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "DE": 3,
-    "US": 54,
+    "DE": 4,
+    "US": 57,
     "GB": 19,
-    "SA": 34,
-    "FR": 26,
+    "SA": 40,
+    "FR": 32,
     "HK": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Spiegel": 3,
+    "Spiegel": 4,
     "The New York Times": 7,
     "RotoWire": 1,
-    "Bloomberg.com": 21,
+    "Bloomberg.com": 24,
     "Financial Times": 3,
-    "Arab News": 23,
+    "Arab News": 29,
     "Reuters": 10,
     "IDNFinancials": 1,
-    "Sherdog": 2,
+    "Sherdog": 3,
     "Geomechanics.io": 1,
     "Yahoo Sports": 2,
     "Le Monde.fr": 5,
@@ -30057,7 +30063,7 @@
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
-    "France 24": 21,
+    "France 24": 27,
     "Al-Monitor": 12,
     "BBC": 5,
     "AP News": 5,
@@ -30073,7 +30079,7 @@
     "Daily Sun": 1,
     "Breakingthenews.net": 1,
     "MMA Fighting": 1,
-    "MMA Junkie": 6,
+    "MMA Junkie": 7,
     "Malay Mail": 1,
     "Middle East Eye": 1,
     "Sporting News AU": 1,
@@ -30091,12 +30097,16 @@
     "MMA Mania": 2,
     "شبكة تواصل الإخبارية": 1,
     "Yemen Online": 1,
-    "Opinion Nigeria": 1
+    "Opinion Nigeria": 1,
+    "MMAWeekly.com": 1,
+    "LowKickMMA.com": 1,
+    "The Jerusalem Post": 1,
+    "cwibc.co.id": 1
    },
    "sourceTone": {
     "Spiegel": [
      0,
-     3,
+     4,
      0
     ],
     "The New York Times": [
@@ -30111,7 +30121,7 @@
     ],
     "Bloomberg.com": [
      0,
-     21,
+     24,
      0
     ],
     "Financial Times": [
@@ -30121,7 +30131,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     29,
      0
     ],
     "Reuters": [
@@ -30136,7 +30146,7 @@
     ],
     "Sherdog": [
      0,
-     2,
+     3,
      0
     ],
     "Geomechanics.io": [
@@ -30181,7 +30191,7 @@
     ],
     "France 24": [
      0,
-     21,
+     27,
      0
     ],
     "Al-Monitor": [
@@ -30261,7 +30271,7 @@
     ],
     "MMA Junkie": [
      0,
-     6,
+     7,
      0
     ],
     "Malay Mail": [
@@ -30350,6 +30360,26 @@
      0
     ],
     "Opinion Nigeria": [
+     0,
+     1,
+     0
+    ],
+    "MMAWeekly.com": [
+     0,
+     1,
+     0
+    ],
+    "LowKickMMA.com": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "cwibc.co.id": [
      0,
      1,
      0
