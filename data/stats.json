@@ -30016,18 +30016,18 @@
    }
   },
   "2026-12-05": {
-   "total": 105,
-   "news": 105,
+   "total": 109,
+   "news": 109,
    "articles": 0,
    "positive": 0,
-   "neutral": 105,
+   "neutral": 109,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 3,
     "US": 24,
     "GB": 13,
-    "SA": 11,
+    "SA": 12,
     "FR": 16,
     "HK": 2
    },
@@ -30036,7 +30036,7 @@
     "Spiegel": 3,
     "The New York Times": 3,
     "RotoWire": 1,
-    "Bloomberg.com": 12,
+    "Bloomberg.com": 13,
     "Financial Times": 2,
     "Arab News": 11,
     "Reuters": 8,
@@ -30046,7 +30046,7 @@
     "Yahoo Sports": 1,
     "Le Monde.fr": 3,
     "WSJ": 3,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 4,
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
@@ -30056,7 +30056,7 @@
     "AP News": 1,
     "ИФЗ РАН": 1,
     "Middle East Online": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Al Arabiya English": 1,
     "UFC.com": 4,
     "marketscreener.com": 1,
@@ -30072,7 +30072,8 @@
     "Sporting News AU": 1,
     "Action Network": 1,
     "Gulf News": 1,
-    "CBS Sports": 1
+    "CBS Sports": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30092,7 +30093,7 @@
     ],
     "Bloomberg.com": [
      0,
-     12,
+     13,
      0
     ],
     "Financial Times": [
@@ -30142,7 +30143,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     4,
      0
     ],
     "South China Morning Post": [
@@ -30192,7 +30193,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Al Arabiya English": [
@@ -30271,6 +30272,11 @@
      0
     ],
     "CBS Sports": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
