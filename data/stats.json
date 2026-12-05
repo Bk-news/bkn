@@ -30016,11 +30016,11 @@
    }
   },
   "2026-12-05": {
-   "total": 109,
-   "news": 109,
+   "total": 110,
+   "news": 110,
    "articles": 0,
    "positive": 0,
-   "neutral": 109,
+   "neutral": 110,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30073,7 +30073,8 @@
     "Action Network": 1,
     "Gulf News": 1,
     "CBS Sports": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30277,6 +30278,11 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
