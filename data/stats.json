@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 733,
-   "news": 715,
+   "total": 735,
+   "news": 717,
    "articles": 18,
    "positive": 0,
-   "neutral": 733,
+   "neutral": 735,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 269,
+    "US": 270,
     "FR": 61,
     "SA": 106,
-    "GB": 168,
+    "GB": 169,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28641,8 +28641,8 @@
     "The Guardian": 7,
     "Financial Times": 51,
     "Saudi Gazette": 21,
-    "Reuters": 86,
-    "Al-Monitor": 32,
+    "Reuters": 87,
+    "Al-Monitor": 33,
     "The New York Times": 16,
     "Le Monde.fr": 7,
     "Bloomberg.com": 33,
@@ -28783,12 +28783,12 @@
     ],
     "Reuters": [
      0,
-     86,
+     87,
      0
     ],
     "Al-Monitor": [
      0,
-     32,
+     33,
      0
     ],
     "The New York Times": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 758,
-   "news": 747,
+   "total": 778,
+   "news": 767,
    "articles": 11,
    "positive": 0,
-   "neutral": 758,
+   "neutral": 778,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 76,
     "FR": 43,
-    "GB": 157,
-    "US": 289,
+    "GB": 160,
+    "US": 306,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29270,8 +29270,8 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 19,
     "Le Monde.fr": 6,
-    "Reuters": 129,
-    "AP News": 141,
+    "Reuters": 132,
+    "AP News": 158,
     "Foreign Affairs": 2,
     "BBC": 11,
     "Al-Monitor": 33,
@@ -29412,12 +29412,12 @@
     ],
     "Reuters": [
      0,
-     129,
+     132,
      0
     ],
     "AP News": [
      0,
-     141,
+     158,
      0
     ],
     "Foreign Affairs": [
@@ -30028,11 +30028,11 @@
    }
   },
   "2026-12-05": {
-   "total": 230,
-   "news": 230,
+   "total": 248,
+   "news": 248,
    "articles": 0,
    "positive": 0,
-   "neutral": 230,
+   "neutral": 248,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30066,12 +30066,12 @@
     "France 24": 30,
     "Al-Monitor": 12,
     "BBC": 5,
-    "AP News": 5,
+    "AP News": 6,
     "ИФЗ РАН": 1,
     "Middle East Online": 2,
-    "Anadolu Ajansı": 2,
-    "Al Arabiya English": 1,
-    "UFC.com": 4,
+    "Anadolu Ajansı": 3,
+    "Al Arabiya English": 2,
+    "UFC.com": 5,
     "marketscreener.com": 1,
     "The National": 1,
     "TSS.IB.TV": 1,
@@ -30094,18 +30094,27 @@
     "The Washington Post": 5,
     "Adda247": 1,
     "Nikkei Asia": 1,
-    "MMA Mania": 2,
+    "MMA Mania": 4,
     "شبكة تواصل الإخبارية": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Opinion Nigeria": 1,
     "MMAWeekly.com": 1,
-    "LowKickMMA.com": 1,
+    "LowKickMMA.com": 2,
     "The Jerusalem Post": 1,
     "cwibc.co.id": 1,
     "سانا": 1,
     "Egyptian Gazette": 1,
-    "Cageside Press": 1,
-    "BVM Sports": 1
+    "Cageside Press": 2,
+    "BVM Sports": 1,
+    "Kurdistan24": 1,
+    "The New Arab": 1,
+    "Fox News": 1,
+    "MyMMANews": 1,
+    "Sports Betting Dime": 1,
+    "CNBC": 1,
+    "Yahoo": 1,
+    "https://houseofsaud.com/": 1,
+    "Balochistan Pulse": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30210,7 +30219,7 @@
     ],
     "AP News": [
      0,
-     5,
+     6,
      0
     ],
     "ИФЗ РАН": [
@@ -30225,17 +30234,17 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "UFC.com": [
      0,
-     4,
+     5,
      0
     ],
     "marketscreener.com": [
@@ -30350,7 +30359,7 @@
     ],
     "MMA Mania": [
      0,
-     2,
+     4,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -30360,7 +30369,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Opinion Nigeria": [
@@ -30375,7 +30384,7 @@
     ],
     "LowKickMMA.com": [
      0,
-     1,
+     2,
      0
     ],
     "The Jerusalem Post": [
@@ -30400,10 +30409,55 @@
     ],
     "Cageside Press": [
      0,
-     1,
+     2,
      0
     ],
     "BVM Sports": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
+     0,
+     1,
+     0
+    ],
+    "MyMMANews": [
+     0,
+     1,
+     0
+    ],
+    "Sports Betting Dime": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Balochistan Pulse": [
      0,
      1,
      0
