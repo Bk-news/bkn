@@ -29249,15 +29249,15 @@
    }
   },
   "2026-12-04": {
-   "total": 789,
-   "news": 778,
+   "total": 798,
+   "news": 787,
    "articles": 11,
    "positive": 0,
-   "neutral": 789,
+   "neutral": 798,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 82,
+    "SA": 91,
     "FR": 43,
     "GB": 162,
     "US": 309,
@@ -29277,7 +29277,7 @@
     "Al-Monitor": 33,
     "The Guardian": 4,
     "France 24": 37,
-    "Arab News": 68,
+    "Arab News": 77,
     "Bloomberg.com": 82,
     "Nikkei Asia": 3,
     "Financial Times": 10,
@@ -29447,7 +29447,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     77,
      0
     ],
     "Bloomberg.com": [
@@ -30028,18 +30028,18 @@
    }
   },
   "2026-12-05": {
-   "total": 304,
-   "news": 304,
+   "total": 306,
+   "news": 306,
    "articles": 0,
    "positive": 0,
-   "neutral": 304,
+   "neutral": 306,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 4,
     "US": 65,
     "GB": 22,
-    "SA": 48,
+    "SA": 49,
     "FR": 36,
     "HK": 2,
     "JP": 1
@@ -30051,7 +30051,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 29,
     "Financial Times": 3,
-    "Arab News": 37,
+    "Arab News": 38,
     "Reuters": 12,
     "IDNFinancials": 1,
     "Sherdog": 4,
@@ -30130,7 +30130,8 @@
     "Firstpost": 1,
     "MMANews.com": 5,
     "Deadspin": 1,
-    "Türkiye Today": 1
+    "Türkiye Today": 1,
+    "Fightful": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30160,7 +30161,7 @@
     ],
     "Arab News": [
      0,
-     37,
+     38,
      0
     ],
     "Reuters": [
@@ -30554,6 +30555,11 @@
      0
     ],
     "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Fightful": [
      0,
      1,
      0
