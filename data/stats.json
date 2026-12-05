@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 810,
-   "news": 799,
+   "total": 812,
+   "news": 801,
    "articles": 11,
    "positive": 0,
-   "neutral": 810,
+   "neutral": 812,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 91,
     "FR": 43,
     "GB": 169,
-    "US": 313,
+    "US": 315,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29278,7 +29278,7 @@
     "The Guardian": 4,
     "France 24": 37,
     "Arab News": 77,
-    "Bloomberg.com": 84,
+    "Bloomberg.com": 85,
     "Nikkei Asia": 3,
     "Financial Times": 10,
     "The New York Times": 14,
@@ -29392,7 +29392,8 @@
     "98.5 The Sports Hub": 1,
     "The Times of Israel": 1,
     "cwibc.co.id": 1,
-    "The Washington Post": 2
+    "The Washington Post": 2,
+    "Bloomberg": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29452,7 +29453,7 @@
     ],
     "Bloomberg.com": [
      0,
-     84,
+     85,
      0
     ],
     "Nikkei Asia": [
@@ -30024,15 +30025,20 @@
      0,
      2,
      0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-05": {
-   "total": 322,
-   "news": 322,
+   "total": 323,
+   "news": 323,
    "articles": 0,
    "positive": 0,
-   "neutral": 322,
+   "neutral": 323,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30105,7 +30111,7 @@
     "سانا": 1,
     "Egyptian Gazette": 1,
     "Cageside Press": 3,
-    "BVM Sports": 2,
+    "BVM Sports": 3,
     "Kurdistan24": 1,
     "The New Arab": 1,
     "Fox News": 1,
@@ -30435,7 +30441,7 @@
     ],
     "BVM Sports": [
      0,
-     2,
+     3,
      0
     ],
     "Kurdistan24": [
