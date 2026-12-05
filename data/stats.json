@@ -28614,17 +28614,17 @@
    }
   },
   "2026-12-03": {
-   "total": 720,
-   "news": 702,
+   "total": 721,
+   "news": 703,
    "articles": 18,
    "positive": 0,
-   "neutral": 720,
+   "neutral": 721,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "US": 265,
     "FR": 58,
-    "SA": 103,
+    "SA": 104,
     "GB": 165,
     "DE": 2,
     "JP": 1,
@@ -28635,7 +28635,7 @@
     "Sherdog": 1,
     "The Washington Post": 6,
     "France 24": 51,
-    "Arab News": 85,
+    "Arab News": 86,
     "BBC": 16,
     "AP News": 131,
     "The Guardian": 6,
@@ -28753,7 +28753,7 @@
     ],
     "Arab News": [
      0,
-     85,
+     86,
      0
     ],
     "BBC": [
@@ -30022,18 +30022,18 @@
    }
   },
   "2026-12-05": {
-   "total": 112,
-   "news": 112,
+   "total": 114,
+   "news": 114,
    "articles": 0,
    "positive": 0,
-   "neutral": 112,
+   "neutral": 114,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 3,
     "US": 25,
     "GB": 13,
-    "SA": 13,
+    "SA": 14,
     "FR": 16,
     "HK": 2
    },
@@ -30044,7 +30044,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 13,
     "Financial Times": 2,
-    "Arab News": 11,
+    "Arab News": 12,
     "Reuters": 8,
     "IDNFinancials": 1,
     "Sherdog": 1,
@@ -30080,7 +30080,8 @@
     "Gulf News": 1,
     "CBS Sports": 1,
     "DW.com": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "Crypto Briefing": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30110,7 +30111,7 @@
     ],
     "Arab News": [
      0,
-     11,
+     12,
      0
     ],
     "Reuters": [
@@ -30289,6 +30290,11 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
      0,
      1,
      0
