@@ -30022,11 +30022,11 @@
    }
   },
   "2026-12-05": {
-   "total": 114,
-   "news": 114,
+   "total": 115,
+   "news": 115,
    "articles": 0,
    "positive": 0,
-   "neutral": 114,
+   "neutral": 115,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30081,7 +30081,8 @@
     "CBS Sports": 1,
     "DW.com": 1,
     "صوت الإمارات": 1,
-    "Crypto Briefing": 1
+    "Crypto Briefing": 1,
+    "Investing.com": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30295,6 +30296,11 @@
      0
     ],
     "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
      0,
      1,
      0
