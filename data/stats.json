@@ -30022,18 +30022,18 @@
    }
   },
   "2026-12-05": {
-   "total": 115,
-   "news": 115,
+   "total": 117,
+   "news": 117,
    "articles": 0,
    "positive": 0,
-   "neutral": 115,
+   "neutral": 117,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 3,
     "US": 25,
     "GB": 13,
-    "SA": 14,
+    "SA": 16,
     "FR": 16,
     "HK": 2
    },
@@ -30052,7 +30052,7 @@
     "Yahoo Sports": 1,
     "Le Monde.fr": 3,
     "WSJ": 3,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 7,
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
@@ -30152,7 +30152,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     7,
      0
     ],
     "South China Morning Post": [
