@@ -30034,16 +30034,16 @@
    }
   },
   "2026-12-05": {
-   "total": 427,
-   "news": 427,
+   "total": 434,
+   "news": 434,
    "articles": 0,
    "positive": 0,
-   "neutral": 427,
+   "neutral": 434,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 4,
-    "US": 89,
+    "US": 92,
     "GB": 29,
     "SA": 61,
     "FR": 38,
@@ -30055,14 +30055,14 @@
     "Spiegel": 4,
     "The New York Times": 12,
     "RotoWire": 1,
-    "Bloomberg.com": 43,
+    "Bloomberg.com": 46,
     "Financial Times": 3,
     "Arab News": 48,
     "Reuters": 17,
     "IDNFinancials": 1,
-    "Sherdog": 7,
+    "Sherdog": 8,
     "Geomechanics.io": 1,
-    "Yahoo Sports": 11,
+    "Yahoo Sports": 12,
     "Le Monde.fr": 6,
     "WSJ": 8,
     "Saudi Gazette": 18,
@@ -30148,7 +30148,9 @@
     "Sportsnet.ca": 1,
     "theScore": 2,
     "The Times of Israel": 1,
-    "Britannica": 1
+    "Britannica": 1,
+    "BodySlam.net": 1,
+    "Heavy.com": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30168,7 +30170,7 @@
     ],
     "Bloomberg.com": [
      0,
-     43,
+     46,
      0
     ],
     "Financial Times": [
@@ -30193,7 +30195,7 @@
     ],
     "Sherdog": [
      0,
-     7,
+     8,
      0
     ],
     "Geomechanics.io": [
@@ -30203,7 +30205,7 @@
     ],
     "Yahoo Sports": [
      0,
-     11,
+     12,
      0
     ],
     "Le Monde.fr": [
@@ -30632,6 +30634,16 @@
      0
     ],
     "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "BodySlam.net": [
+     0,
+     1,
+     0
+    ],
+    "Heavy.com": [
      0,
      1,
      0
