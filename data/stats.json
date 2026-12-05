@@ -29249,11 +29249,11 @@
    }
   },
   "2026-12-04": {
-   "total": 712,
-   "news": 702,
+   "total": 713,
+   "news": 703,
    "articles": 10,
    "positive": 0,
-   "neutral": 712,
+   "neutral": 713,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -29390,7 +29390,8 @@
     "Jewish News": 1,
     "ProPakistani": 1,
     "98.5 The Sports Hub": 1,
-    "The Times of Israel": 1
+    "The Times of Israel": 1,
+    "cwibc.co.id": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -30009,6 +30010,11 @@
      0
     ],
     "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "cwibc.co.id": [
      0,
      1,
      0
