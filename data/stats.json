@@ -29249,11 +29249,11 @@
    }
   },
   "2026-12-04": {
-   "total": 652,
-   "news": 643,
+   "total": 653,
+   "news": 644,
    "articles": 9,
    "positive": 0,
-   "neutral": 652,
+   "neutral": 653,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -29383,7 +29383,8 @@
     "FightNews": 1,
     "Overt Defense -": 1,
     "Aviation Week": 1,
-    "Nessma TV": 1
+    "Nessma TV": 1,
+    "Cureus": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -29970,22 +29971,27 @@
      0,
      1,
      0
+    ],
+    "Cureus": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-05": {
-   "total": 20,
-   "news": 20,
+   "total": 21,
+   "news": 21,
    "articles": 0,
    "positive": 0,
-   "neutral": 20,
+   "neutral": 21,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "DE": 1,
     "US": 7,
     "GB": 3,
-    "SA": 3,
+    "SA": 4,
     "FR": 1
    },
    "topics": {},
@@ -29995,7 +30001,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 4,
     "Financial Times": 1,
-    "Arab News": 3,
+    "Arab News": 4,
     "Reuters": 2,
     "IDNFinancials": 1,
     "Sherdog": 1,
@@ -30032,7 +30038,7 @@
     ],
     "Arab News": [
      0,
-     3,
+     4,
      0
     ],
     "Reuters": [
