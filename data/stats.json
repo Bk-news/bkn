@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 814,
-   "news": 803,
+   "total": 822,
+   "news": 811,
    "articles": 11,
    "positive": 0,
-   "neutral": 814,
+   "neutral": 822,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 91,
     "FR": 43,
-    "GB": 169,
-    "US": 317,
+    "GB": 171,
+    "US": 323,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29270,8 +29270,8 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 19,
     "Le Monde.fr": 6,
-    "Reuters": 141,
-    "AP News": 161,
+    "Reuters": 143,
+    "AP News": 166,
     "Foreign Affairs": 2,
     "BBC": 11,
     "Al-Monitor": 34,
@@ -29326,7 +29326,7 @@
     "Dawn": 1,
     "Spiegel": 3,
     "The National Law Review": 1,
-    "CNN": 4,
+    "CNN": 5,
     "EU Reporter": 1,
     "South China Morning Post": 1,
     "The Economist": 3,
@@ -29413,12 +29413,12 @@
     ],
     "Reuters": [
      0,
-     141,
+     143,
      0
     ],
     "AP News": [
      0,
-     161,
+     166,
      0
     ],
     "Foreign Affairs": [
@@ -29693,7 +29693,7 @@
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "EU Reporter": [
@@ -30034,44 +30034,44 @@
    }
   },
   "2026-12-05": {
-   "total": 335,
-   "news": 335,
+   "total": 367,
+   "news": 367,
    "articles": 0,
    "positive": 0,
-   "neutral": 335,
+   "neutral": 367,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "DE": 4,
-    "US": 75,
-    "GB": 24,
-    "SA": 51,
-    "FR": 37,
+    "US": 88,
+    "GB": 29,
+    "SA": 57,
+    "FR": 38,
     "HK": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Spiegel": 4,
-    "The New York Times": 9,
+    "The New York Times": 11,
     "RotoWire": 1,
-    "Bloomberg.com": 37,
+    "Bloomberg.com": 42,
     "Financial Times": 3,
-    "Arab News": 39,
-    "Reuters": 14,
+    "Arab News": 44,
+    "Reuters": 17,
     "IDNFinancials": 1,
     "Sherdog": 5,
     "Geomechanics.io": 1,
-    "Yahoo Sports": 5,
+    "Yahoo Sports": 7,
     "Le Monde.fr": 6,
-    "WSJ": 7,
-    "Saudi Gazette": 17,
+    "WSJ": 8,
+    "Saudi Gazette": 18,
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
-    "France 24": 31,
-    "Al-Monitor": 13,
-    "BBC": 6,
+    "France 24": 32,
+    "Al-Monitor": 18,
+    "BBC": 8,
     "AP News": 7,
     "ИФЗ РАН": 1,
     "Middle East Online": 2,
@@ -30084,8 +30084,8 @@
     "adigitalboom.com": 1,
     "Daily Sun": 1,
     "Breakingthenews.net": 2,
-    "MMA Fighting": 1,
-    "MMA Junkie": 9,
+    "MMA Fighting": 2,
+    "MMA Junkie": 11,
     "Malay Mail": 1,
     "Middle East Eye": 2,
     "Sporting News AU": 1,
@@ -30142,7 +30142,9 @@
     "شبكة يافا الإخبارية": 1,
     "The Express Tribune": 1,
     "The Economic Times": 1,
-    "news.sbs.co.kr": 1
+    "news.sbs.co.kr": 1,
+    "EADaily": 1,
+    "Field Level Media": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30152,7 +30154,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     11,
      0
     ],
     "RotoWire": [
@@ -30162,7 +30164,7 @@
     ],
     "Bloomberg.com": [
      0,
-     37,
+     42,
      0
     ],
     "Financial Times": [
@@ -30172,12 +30174,12 @@
     ],
     "Arab News": [
      0,
-     39,
+     44,
      0
     ],
     "Reuters": [
      0,
-     14,
+     17,
      0
     ],
     "IDNFinancials": [
@@ -30197,7 +30199,7 @@
     ],
     "Yahoo Sports": [
      0,
-     5,
+     7,
      0
     ],
     "Le Monde.fr": [
@@ -30207,12 +30209,12 @@
     ],
     "WSJ": [
      0,
-     7,
+     8,
      0
     ],
     "Saudi Gazette": [
      0,
-     17,
+     18,
      0
     ],
     "South China Morning Post": [
@@ -30232,17 +30234,17 @@
     ],
     "France 24": [
      0,
-     31,
+     32,
      0
     ],
     "Al-Monitor": [
      0,
-     13,
+     18,
      0
     ],
     "BBC": [
      0,
-     6,
+     8,
      0
     ],
     "AP News": [
@@ -30307,12 +30309,12 @@
     ],
     "MMA Fighting": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Junkie": [
      0,
-     9,
+     11,
      0
     ],
     "Malay Mail": [
@@ -30596,6 +30598,16 @@
      0
     ],
     "news.sbs.co.kr": [
+     0,
+     1,
+     0
+    ],
+    "EADaily": [
+     0,
+     1,
+     0
+    ],
+    "Field Level Media": [
      0,
      1,
      0
