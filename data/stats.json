@@ -28614,18 +28614,18 @@
    }
   },
   "2026-12-03": {
-   "total": 740,
-   "news": 722,
+   "total": 741,
+   "news": 723,
    "articles": 18,
    "positive": 0,
-   "neutral": 740,
+   "neutral": 741,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "US": 272,
     "FR": 62,
     "SA": 107,
-    "GB": 170,
+    "GB": 171,
     "DE": 2,
     "JP": 1,
     "HK": 2
@@ -28639,7 +28639,7 @@
     "BBC": 17,
     "AP News": 132,
     "The Guardian": 7,
-    "Financial Times": 51,
+    "Financial Times": 52,
     "Saudi Gazette": 21,
     "Reuters": 88,
     "Al-Monitor": 33,
@@ -28773,7 +28773,7 @@
     ],
     "Financial Times": [
      0,
-     51,
+     52,
      0
     ],
     "Saudi Gazette": [
@@ -30028,11 +30028,11 @@
    }
   },
   "2026-12-05": {
-   "total": 276,
-   "news": 276,
+   "total": 290,
+   "news": 290,
    "articles": 0,
    "positive": 0,
-   "neutral": 276,
+   "neutral": 290,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30087,14 +30087,14 @@
     "Gulf News": 2,
     "CBS Sports": 1,
     "DW.com": 1,
-    "صوت الإمارات": 1,
+    "صوت الإمارات": 3,
     "Crypto Briefing": 2,
     "Investing.com": 1,
     "EA WorldView": 1,
     "The Washington Post": 5,
     "Adda247": 1,
     "Nikkei Asia": 1,
-    "MMA Mania": 5,
+    "MMA Mania": 6,
     "شبكة تواصل الإخبارية": 1,
     "Yemen Online": 2,
     "Opinion Nigeria": 1,
@@ -30124,7 +30124,13 @@
     "懂球帝": 1,
     "RNZ": 1,
     "FightNews": 1,
-    "Modern Ghana": 1
+    "Modern Ghana": 1,
+    "F4W/WON": 1,
+    "Bloody Elbow": 2,
+    "Firstpost": 1,
+    "MMANews.com": 5,
+    "Deadspin": 1,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30334,7 +30340,7 @@
     ],
     "صوت الإمارات": [
      0,
-     1,
+     3,
      0
     ],
     "Crypto Briefing": [
@@ -30369,7 +30375,7 @@
     ],
     "MMA Mania": [
      0,
-     5,
+     6,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -30518,6 +30524,36 @@
      0
     ],
     "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "F4W/WON": [
+     0,
+     1,
+     0
+    ],
+    "Bloody Elbow": [
+     0,
+     2,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "MMANews.com": [
+     0,
+     5,
+     0
+    ],
+    "Deadspin": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
      0,
      1,
      0
