@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 708,
-   "news": 690,
+   "total": 709,
+   "news": 691,
    "articles": 18,
    "positive": 0,
-   "neutral": 708,
+   "neutral": 709,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 257,
+    "US": 258,
     "FR": 58,
     "SA": 103,
     "GB": 161,
@@ -28637,7 +28637,7 @@
     "France 24": 51,
     "Arab News": 85,
     "BBC": 16,
-    "AP News": 123,
+    "AP News": 124,
     "The Guardian": 6,
     "Financial Times": 50,
     "Saudi Gazette": 21,
@@ -28763,7 +28763,7 @@
     ],
     "AP News": [
      0,
-     123,
+     124,
      0
     ],
     "The Guardian": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 676,
-   "news": 666,
+   "total": 702,
+   "news": 692,
    "articles": 10,
    "positive": 0,
-   "neutral": 676,
+   "neutral": 702,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 73,
-    "FR": 40,
-    "GB": 124,
-    "US": 253,
+    "FR": 43,
+    "GB": 133,
+    "US": 267,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29270,15 +29270,15 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 18,
     "Le Monde.fr": 6,
-    "Reuters": 98,
-    "AP News": 115,
+    "Reuters": 107,
+    "AP News": 123,
     "Foreign Affairs": 2,
     "BBC": 10,
     "Al-Monitor": 33,
     "The Guardian": 4,
-    "France 24": 34,
+    "France 24": 37,
     "Arab News": 60,
-    "Bloomberg.com": 75,
+    "Bloomberg.com": 81,
     "Nikkei Asia": 3,
     "Financial Times": 10,
     "The New York Times": 12,
@@ -29408,12 +29408,12 @@
     ],
     "Reuters": [
      0,
-     98,
+     107,
      0
     ],
     "AP News": [
      0,
-     115,
+     123,
      0
     ],
     "Foreign Affairs": [
@@ -29438,7 +29438,7 @@
     ],
     "France 24": [
      0,
-     34,
+     37,
      0
     ],
     "Arab News": [
@@ -29448,7 +29448,7 @@
     ],
     "Bloomberg.com": [
      0,
-     75,
+     81,
      0
     ],
     "Nikkei Asia": [
@@ -30004,11 +30004,11 @@
    }
   },
   "2026-12-05": {
-   "total": 76,
-   "news": 76,
+   "total": 89,
+   "news": 89,
    "articles": 0,
    "positive": 0,
-   "neutral": 76,
+   "neutral": 89,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30016,7 +30016,7 @@
     "US": 23,
     "GB": 11,
     "SA": 11,
-    "FR": 11,
+    "FR": 14,
     "HK": 2
    },
    "topics": {},
@@ -30038,7 +30038,7 @@
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 1,
-    "France 24": 8,
+    "France 24": 11,
     "Al-Monitor": 6,
     "BBC": 2,
     "AP News": 1,
@@ -30046,7 +30046,15 @@
     "Middle East Online": 1,
     "Anadolu Ajansı": 1,
     "Al Arabiya English": 1,
-    "UFC.com": 2
+    "UFC.com": 4,
+    "marketscreener.com": 1,
+    "The National": 1,
+    "TSS.IB.TV": 1,
+    "adigitalboom.com": 1,
+    "Daily Sun": 1,
+    "Breakingthenews.net": 1,
+    "MMA Fighting": 1,
+    "MMA Junkie": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30136,7 +30144,7 @@
     ],
     "France 24": [
      0,
-     8,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -30176,7 +30184,47 @@
     ],
     "UFC.com": [
      0,
-     2,
+     4,
+     0
+    ],
+    "marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "TSS.IB.TV": [
+     0,
+     1,
+     0
+    ],
+    "adigitalboom.com": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sun": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
      0
     ]
    }
