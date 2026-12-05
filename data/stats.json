@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 841,
+   "total": 842,
    "news": 830,
-   "articles": 11,
+   "articles": 12,
    "positive": 0,
-   "neutral": 841,
+   "neutral": 842,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 96,
     "FR": 43,
     "GB": 171,
-    "US": 337,
+    "US": 338,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29393,7 +29393,8 @@
     "The Times of Israel": 1,
     "cwibc.co.id": 1,
     "The Washington Post": 2,
-    "Bloomberg": 1
+    "Bloomberg": 1,
+    "Foreign Policy": 1
    },
    "sourceTone": {
     "MMA Sucka": [
@@ -30027,6 +30028,11 @@
      0
     ],
     "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
      0,
      1,
      0
