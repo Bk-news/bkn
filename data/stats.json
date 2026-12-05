@@ -29974,18 +29974,19 @@
    }
   },
   "2026-12-05": {
-   "total": 17,
-   "news": 17,
+   "total": 18,
+   "news": 18,
    "articles": 0,
    "positive": 0,
-   "neutral": 17,
+   "neutral": 18,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "DE": 1,
     "US": 5,
     "GB": 3,
-    "SA": 3
+    "SA": 3,
+    "FR": 1
    },
    "topics": {},
    "sources": {
@@ -29999,7 +30000,8 @@
     "IDNFinancials": 1,
     "Sherdog": 1,
     "Geomechanics.io": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "Le Monde.fr": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30053,6 +30055,11 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
      0,
      1,
      0
