@@ -30028,11 +30028,11 @@
    }
   },
   "2026-12-05": {
-   "total": 306,
-   "news": 306,
+   "total": 309,
+   "news": 309,
    "articles": 0,
    "positive": 0,
-   "neutral": 306,
+   "neutral": 309,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30104,7 +30104,7 @@
     "cwibc.co.id": 1,
     "سانا": 1,
     "Egyptian Gazette": 1,
-    "Cageside Press": 2,
+    "Cageside Press": 3,
     "BVM Sports": 2,
     "Kurdistan24": 1,
     "The New Arab": 1,
@@ -30131,7 +30131,9 @@
     "MMANews.com": 5,
     "Deadspin": 1,
     "Türkiye Today": 1,
-    "Fightful": 1
+    "Fightful": 1,
+    "TRT World": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30426,7 +30428,7 @@
     ],
     "Cageside Press": [
      0,
-     2,
+     3,
      0
     ],
     "BVM Sports": [
@@ -30560,6 +30562,16 @@
      0
     ],
     "Fightful": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
