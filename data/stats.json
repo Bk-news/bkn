@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 923,
-   "news": 911,
+   "total": 925,
+   "news": 913,
    "articles": 12,
    "positive": 0,
-   "neutral": 923,
+   "neutral": 925,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 99,
     "FR": 43,
-    "GB": 216,
+    "GB": 218,
     "US": 371,
     "JP": 3,
     "DE": 3,
@@ -29270,12 +29270,12 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 19,
     "Le Monde.fr": 6,
-    "Reuters": 166,
+    "Reuters": 167,
     "AP News": 207,
     "Foreign Affairs": 2,
     "BBC": 13,
     "Al-Monitor": 34,
-    "The Guardian": 5,
+    "The Guardian": 6,
     "France 24": 37,
     "Arab News": 85,
     "Bloomberg.com": 88,
@@ -29414,7 +29414,7 @@
     ],
     "Reuters": [
      0,
-     166,
+     167,
      0
     ],
     "AP News": [
@@ -29439,7 +29439,7 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "France 24": [
@@ -30699,16 +30699,16 @@
    }
   },
   "2026-12-06": {
-   "total": 387,
-   "news": 385,
+   "total": 393,
+   "news": 391,
    "articles": 2,
    "positive": 0,
-   "neutral": 387,
+   "neutral": 393,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 60,
-    "GB": 69,
+    "GB": 73,
     "US": 83,
     "HK": 2,
     "FR": 52,
@@ -30734,7 +30734,7 @@
     "AOL.com": 1,
     "South China Morning Post": 2,
     "France 24": 50,
-    "Reuters": 26,
+    "Reuters": 30,
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 3,
     "The New York Times": 6,
@@ -30801,7 +30801,9 @@
     "The Times of India": 1,
     "مركز سوث24": 1,
     "KELOLAND.com": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "Sportsnaut": 1,
+    "The Economic Times": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30891,7 +30893,7 @@
     ],
     "Reuters": [
      0,
-     26,
+     30,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -31225,6 +31227,16 @@
      0
     ],
     "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "Sportsnaut": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
      0,
      1,
      0
