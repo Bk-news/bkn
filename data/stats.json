@@ -30699,11 +30699,11 @@
    }
   },
   "2026-12-06": {
-   "total": 435,
-   "news": 433,
+   "total": 436,
+   "news": 434,
    "articles": 2,
    "positive": 0,
-   "neutral": 435,
+   "neutral": 436,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -30808,7 +30808,8 @@
     "Stuff": 1,
     "investingLive": 1,
     "PBS": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "https://hrtoday.in/": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -31267,6 +31268,11 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "https://hrtoday.in/": [
      0,
      1,
      0
