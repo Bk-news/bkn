@@ -30040,11 +30040,11 @@
    }
   },
   "2026-12-05": {
-   "total": 465,
-   "news": 465,
+   "total": 466,
+   "news": 466,
    "articles": 0,
    "positive": 0,
-   "neutral": 465,
+   "neutral": 466,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30161,7 +30161,8 @@
     "Howl.Link": 1,
     "Luxurylaunches": 1,
     "وكالة الأنباء السعودية": 1,
-    "The Media Line": 1
+    "The Media Line": 1,
+    "Times of Islamabad": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30680,6 +30681,11 @@
      0
     ],
     "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "Times of Islamabad": [
      0,
      1,
      0
