@@ -30687,11 +30687,11 @@
    }
   },
   "2026-12-06": {
-   "total": 21,
-   "news": 21,
+   "total": 22,
+   "news": 22,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 22,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -30713,7 +30713,8 @@
     "MMA Mania": 1,
     "MMA Sucka": 1,
     "Yahoo Sports": 1,
-    "Nation Thailand": 1
+    "Nation Thailand": 1,
+    "CGTN": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30777,6 +30778,11 @@
      0
     ],
     "Nation Thailand": [
+     0,
+     1,
+     0
+    ],
+    "CGTN": [
      0,
      1,
      0
