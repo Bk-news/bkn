@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 879,
-   "news": 867,
+   "total": 887,
+   "news": 875,
    "articles": 12,
    "positive": 0,
-   "neutral": 879,
+   "neutral": 887,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 98,
+    "SA": 99,
     "FR": 43,
-    "GB": 176,
+    "GB": 183,
     "US": 368,
     "JP": 3,
     "DE": 3,
@@ -29270,14 +29270,14 @@
     "MMA Sucka": 1,
     "Saudi Gazette": 19,
     "Le Monde.fr": 6,
-    "Reuters": 147,
+    "Reuters": 153,
     "AP News": 206,
     "Foreign Affairs": 2,
     "BBC": 12,
     "Al-Monitor": 34,
-    "The Guardian": 4,
+    "The Guardian": 5,
     "France 24": 37,
-    "Arab News": 84,
+    "Arab News": 85,
     "Bloomberg.com": 88,
     "Nikkei Asia": 3,
     "Financial Times": 10,
@@ -29414,7 +29414,7 @@
     ],
     "Reuters": [
      0,
-     147,
+     153,
      0
     ],
     "AP News": [
@@ -29439,7 +29439,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     5,
      0
     ],
     "France 24": [
@@ -29449,7 +29449,7 @@
     ],
     "Arab News": [
      0,
-     84,
+     85,
      0
     ],
     "Bloomberg.com": [
@@ -30040,19 +30040,19 @@
    }
   },
   "2026-12-05": {
-   "total": 480,
-   "news": 480,
+   "total": 489,
+   "news": 489,
    "articles": 0,
    "positive": 0,
-   "neutral": 480,
+   "neutral": 489,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 99,
-    "GB": 45,
-    "SA": 73,
-    "FR": 38,
+    "GB": 47,
+    "SA": 76,
+    "FR": 42,
     "HK": 2,
     "JP": 1
    },
@@ -30063,19 +30063,19 @@
     "RotoWire": 1,
     "Bloomberg.com": 49,
     "Financial Times": 4,
-    "Arab News": 60,
-    "Reuters": 30,
+    "Arab News": 63,
+    "Reuters": 32,
     "IDNFinancials": 1,
     "Sherdog": 9,
     "Geomechanics.io": 1,
     "Yahoo Sports": 12,
-    "Le Monde.fr": 6,
+    "Le Monde.fr": 7,
     "WSJ": 8,
     "Saudi Gazette": 18,
     "South China Morning Post": 2,
     "The Business Times": 1,
     "The Guardian": 2,
-    "France 24": 32,
+    "France 24": 35,
     "Al-Monitor": 18,
     "BBC": 9,
     "AP News": 8,
@@ -30193,12 +30193,12 @@
     ],
     "Arab News": [
      0,
-     60,
+     63,
      0
     ],
     "Reuters": [
      0,
-     30,
+     32,
      0
     ],
     "IDNFinancials": [
@@ -30223,7 +30223,7 @@
     ],
     "Le Monde.fr": [
      0,
-     6,
+     7,
      0
     ],
     "WSJ": [
@@ -30253,7 +30253,7 @@
     ],
     "France 24": [
      0,
-     32,
+     35,
      0
     ],
     "Al-Monitor": [
@@ -30699,28 +30699,28 @@
    }
   },
   "2026-12-06": {
-   "total": 137,
-   "news": 136,
+   "total": 160,
+   "news": 159,
    "articles": 1,
    "positive": 0,
-   "neutral": 137,
+   "neutral": 160,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 28,
-    "GB": 23,
-    "US": 34,
+    "GB": 31,
+    "US": 38,
     "HK": 2,
-    "FR": 19,
+    "FR": 22,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 23,
+    "Arab News": 25,
     "Around Prague": 1,
-    "Financial Times": 16,
+    "Financial Times": 24,
     "Saudi Gazette": 8,
     "Bloomberg.com": 6,
     "Al-Monitor": 13,
@@ -30733,29 +30733,33 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 18,
+    "France 24": 21,
     "Reuters": 5,
     "وكالة الأنباء السعودية": 1,
     "Anadolu Ajansı": 2,
-    "The New York Times": 1,
-    "Bloomberg": 7,
-    "WSJ": 2,
+    "The New York Times": 2,
+    "Bloomberg": 9,
+    "WSJ": 3,
     "BBC": 2,
     "AP News": 3,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 1,
     "Atlantic Council": 1,
-    "Le Monde.fr": 1,
+    "Le Monde.fr": 2,
     "Celebplanes": 1,
     "MMA Fighting": 1,
     "Investing.com": 1,
-    "https://houseofsaud.com/": 1,
+    "https://houseofsaud.com/": 2,
     "Arabian Business": 1,
     "Zoom News": 1,
     "TRT World": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "CairoScene": 1
+    "CairoScene": 1,
+    "WANA News Agency": 1,
+    "Newsweek": 1,
+    "BVM Sports": 1,
+    "The Jerusalem Post": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30765,7 +30769,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     25,
      0
     ],
     "Around Prague": [
@@ -30775,7 +30779,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     24,
      0
     ],
     "Saudi Gazette": [
@@ -30840,7 +30844,7 @@
     ],
     "France 24": [
      0,
-     18,
+     21,
      0
     ],
     "Reuters": [
@@ -30860,17 +30864,17 @@
     ],
     "The New York Times": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg": [
      0,
-     7,
+     9,
      0
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
@@ -30905,7 +30909,7 @@
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "Celebplanes": [
@@ -30925,7 +30929,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Arabian Business": [
@@ -30949,6 +30953,26 @@
      0
     ],
     "CairoScene": [
+     0,
+     1,
+     0
+    ],
+    "WANA News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "BVM Sports": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
      0,
      1,
      0
