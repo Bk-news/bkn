@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 922,
-   "news": 910,
+   "total": 923,
+   "news": 911,
    "articles": 12,
    "positive": 0,
-   "neutral": 922,
+   "neutral": 923,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 99,
     "FR": 43,
     "GB": 216,
-    "US": 370,
+    "US": 371,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29286,7 +29286,7 @@
     "The Australian": 1,
     "Forbes": 1,
     "NPR": 1,
-    "WSJ": 8,
+    "WSJ": 9,
     "NDTV": 1,
     "UFC.com": 1,
     "Envanter Medya": 1,
@@ -29494,7 +29494,7 @@
     ],
     "WSJ": [
      0,
-     8,
+     9,
      0
     ],
     "NDTV": [
@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 554,
-   "news": 554,
+   "total": 560,
+   "news": 560,
    "articles": 0,
    "positive": 0,
-   "neutral": 554,
+   "neutral": 560,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 105,
-    "GB": 100,
-    "SA": 78,
+    "GB": 105,
+    "SA": 79,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30063,8 +30063,8 @@
     "RotoWire": 1,
     "Bloomberg.com": 50,
     "Financial Times": 49,
-    "Arab News": 65,
-    "Reuters": 40,
+    "Arab News": 66,
+    "Reuters": 45,
     "IDNFinancials": 1,
     "Sherdog": 9,
     "Geomechanics.io": 1,
@@ -30193,12 +30193,12 @@
     ],
     "Arab News": [
      0,
-     65,
+     66,
      0
     ],
     "Reuters": [
      0,
-     40,
+     45,
      0
     ],
     "IDNFinancials": [
@@ -30699,49 +30699,49 @@
    }
   },
   "2026-12-06": {
-   "total": 360,
-   "news": 358,
+   "total": 387,
+   "news": 385,
    "articles": 2,
    "positive": 0,
-   "neutral": 360,
+   "neutral": 387,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 60,
-    "GB": 67,
-    "US": 82,
+    "GB": 69,
+    "US": 83,
     "HK": 2,
-    "FR": 51,
+    "FR": 52,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 52,
+    "Arab News": 53,
     "Around Prague": 1,
     "Financial Times": 38,
     "Saudi Gazette": 16,
     "Bloomberg.com": 9,
     "Al-Monitor": 20,
     "GreekReporter.com": 1,
-    "MMA Junkie": 6,
-    "MMA Mania": 4,
+    "MMA Junkie": 7,
+    "MMA Mania": 5,
     "MMA Sucka": 2,
-    "Yahoo Sports": 4,
+    "Yahoo Sports": 6,
     "Nation Thailand": 1,
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 49,
-    "Reuters": 24,
+    "France 24": 50,
+    "Reuters": 26,
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 3,
     "The New York Times": 6,
     "Bloomberg": 34,
     "WSJ": 5,
     "BBC": 3,
-    "AP News": 7,
+    "AP News": 8,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 1,
@@ -30750,11 +30750,11 @@
     "Celebplanes": 1,
     "MMA Fighting": 2,
     "Investing.com": 1,
-    "https://houseofsaud.com/": 7,
+    "https://houseofsaud.com/": 8,
     "Arabian Business": 1,
     "Zoom News": 1,
     "TRT World": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 4,
     "CairoScene": 1,
     "WANA News Agency": 1,
     "Newsweek": 1,
@@ -30766,7 +30766,7 @@
     "RG.org": 1,
     "CounterPunch.org": 1,
     "FightNews": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
     "The Guardian": 3,
@@ -30787,9 +30787,21 @@
     "The Business Standard": 1,
     "News On AIR": 1,
     "India Today": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "Construction Week Online": 1,
-    "Haaretz": 1
+    "Haaretz": 1,
+    "news.sbs.co.kr": 1,
+    "شبكة يافا الإخبارية": 1,
+    "104.5 WOKV": 1,
+    "New York Post": 1,
+    "TodayPress.tv": 1,
+    "Yemen Online": 1,
+    "Oskaloosa Herald": 2,
+    "Yahoo": 1,
+    "The Times of India": 1,
+    "مركز سوث24": 1,
+    "KELOLAND.com": 1,
+    "Iran International": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30799,7 +30811,7 @@
     ],
     "Arab News": [
      0,
-     52,
+     53,
      0
     ],
     "Around Prague": [
@@ -30834,12 +30846,12 @@
     ],
     "MMA Junkie": [
      0,
-     6,
+     7,
      0
     ],
     "MMA Mania": [
      0,
-     4,
+     5,
      0
     ],
     "MMA Sucka": [
@@ -30849,7 +30861,7 @@
     ],
     "Yahoo Sports": [
      0,
-     4,
+     6,
      0
     ],
     "Nation Thailand": [
@@ -30874,12 +30886,12 @@
     ],
     "France 24": [
      0,
-     49,
+     50,
      0
     ],
     "Reuters": [
      0,
-     24,
+     26,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30914,7 +30926,7 @@
     ],
     "AP News": [
      0,
-     7,
+     8,
      0
     ],
     "The Washington Post": [
@@ -30959,7 +30971,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     7,
+     8,
      0
     ],
     "Arabian Business": [
@@ -30979,7 +30991,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     4,
      0
     ],
     "CairoScene": [
@@ -31039,7 +31051,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "The Defense Post": [
@@ -31144,7 +31156,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "Construction Week Online": [
@@ -31153,6 +31165,66 @@
      0
     ],
     "Haaretz": [
+     0,
+     1,
+     0
+    ],
+    "news.sbs.co.kr": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "104.5 WOKV": [
+     0,
+     1,
+     0
+    ],
+    "New York Post": [
+     0,
+     1,
+     0
+    ],
+    "TodayPress.tv": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Oskaloosa Herald": [
+     0,
+     2,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "مركز سوث24": [
+     0,
+     1,
+     0
+    ],
+    "KELOLAND.com": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
      0,
      1,
      0
