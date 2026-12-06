@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 921,
-   "news": 909,
+   "total": 922,
+   "news": 910,
    "articles": 12,
    "positive": 0,
-   "neutral": 921,
+   "neutral": 922,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 99,
     "FR": 43,
-    "GB": 215,
+    "GB": 216,
     "US": 370,
     "JP": 3,
     "DE": 3,
@@ -29280,7 +29280,7 @@
     "Arab News": 85,
     "Bloomberg.com": 88,
     "Nikkei Asia": 3,
-    "Financial Times": 28,
+    "Financial Times": 29,
     "The New York Times": 17,
     "Atlantic Council": 6,
     "The Australian": 1,
@@ -29464,7 +29464,7 @@
     ],
     "Financial Times": [
      0,
-     28,
+     29,
      0
     ],
     "The New York Times": [
@@ -30040,17 +30040,17 @@
    }
   },
   "2026-12-05": {
-   "total": 543,
-   "news": 543,
+   "total": 544,
+   "news": 544,
    "articles": 0,
    "positive": 0,
-   "neutral": 543,
+   "neutral": 544,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 104,
-    "GB": 91,
+    "GB": 92,
     "SA": 77,
     "FR": 42,
     "HK": 2,
@@ -30062,7 +30062,7 @@
     "The New York Times": 16,
     "RotoWire": 1,
     "Bloomberg.com": 49,
-    "Financial Times": 48,
+    "Financial Times": 49,
     "Arab News": 64,
     "Reuters": 32,
     "IDNFinancials": 1,
@@ -30188,7 +30188,7 @@
     ],
     "Financial Times": [
      0,
-     48,
+     49,
      0
     ],
     "Arab News": [
@@ -30699,33 +30699,33 @@
    }
   },
   "2026-12-06": {
-   "total": 292,
-   "news": 290,
+   "total": 330,
+   "news": 328,
    "articles": 2,
    "positive": 0,
-   "neutral": 292,
+   "neutral": 330,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 53,
-    "GB": 58,
-    "US": 66,
+    "SA": 60,
+    "GB": 65,
+    "US": 74,
     "HK": 2,
-    "FR": 33,
+    "FR": 41,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 44,
+    "Arab News": 52,
     "Around Prague": 1,
     "Financial Times": 38,
     "Saudi Gazette": 16,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 8,
     "Al-Monitor": 20,
     "GreekReporter.com": 1,
-    "MMA Junkie": 4,
+    "MMA Junkie": 5,
     "MMA Mania": 3,
     "MMA Sucka": 2,
     "Yahoo Sports": 4,
@@ -30733,12 +30733,12 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 31,
-    "Reuters": 15,
+    "France 24": 39,
+    "Reuters": 22,
     "وكالة الأنباء السعودية": 2,
     "Anadolu Ajansı": 3,
     "The New York Times": 6,
-    "Bloomberg": 20,
+    "Bloomberg": 26,
     "WSJ": 5,
     "BBC": 3,
     "AP News": 7,
@@ -30750,7 +30750,7 @@
     "Celebplanes": 1,
     "MMA Fighting": 2,
     "Investing.com": 1,
-    "https://houseofsaud.com/": 6,
+    "https://houseofsaud.com/": 7,
     "Arabian Business": 1,
     "Zoom News": 1,
     "TRT World": 1,
@@ -30779,7 +30779,12 @@
     "The Times of Israel": 1,
     "LowKickMMA.com": 1,
     "Al Jazeera": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "Sherdog": 1,
+    "Investing.com India": 1,
+    "News-Press NOW": 1,
+    "Modern Diplomacy": 1,
+    "The Business Standard": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30789,7 +30794,7 @@
     ],
     "Arab News": [
      0,
-     44,
+     52,
      0
     ],
     "Around Prague": [
@@ -30809,7 +30814,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     8,
      0
     ],
     "Al-Monitor": [
@@ -30824,7 +30829,7 @@
     ],
     "MMA Junkie": [
      0,
-     4,
+     5,
      0
     ],
     "MMA Mania": [
@@ -30864,12 +30869,12 @@
     ],
     "France 24": [
      0,
-     31,
+     39,
      0
     ],
     "Reuters": [
      0,
-     15,
+     22,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30889,7 +30894,7 @@
     ],
     "Bloomberg": [
      0,
-     20,
+     26,
      0
     ],
     "WSJ": [
@@ -30949,7 +30954,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     6,
+     7,
      0
     ],
     "Arabian Business": [
@@ -31093,6 +31098,31 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com India": [
+     0,
+     1,
+     0
+    ],
+    "News-Press NOW": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
      0,
      1,
      0
