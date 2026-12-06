@@ -30040,11 +30040,11 @@
    }
   },
   "2026-12-05": {
-   "total": 454,
-   "news": 454,
+   "total": 455,
+   "news": 455,
    "articles": 0,
    "positive": 0,
-   "neutral": 454,
+   "neutral": 455,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30156,7 +30156,8 @@
     "The Times of Israel": 1,
     "Britannica": 1,
     "BodySlam.net": 1,
-    "Heavy.com": 1
+    "Heavy.com": 1,
+    "WTOP News": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30650,6 +30651,11 @@
      0
     ],
     "Heavy.com": [
+     0,
+     1,
+     0
+    ],
+    "WTOP News": [
      0,
      1,
      0
