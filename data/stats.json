@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 565,
-   "news": 565,
+   "total": 566,
+   "news": 566,
    "articles": 0,
    "positive": 0,
-   "neutral": 565,
+   "neutral": 566,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 106,
     "GB": 108,
-    "SA": 80,
+    "SA": 81,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30063,7 +30063,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 51,
     "Financial Times": 51,
-    "Arab News": 67,
+    "Arab News": 68,
     "Reuters": 46,
     "IDNFinancials": 1,
     "Sherdog": 9,
@@ -30193,7 +30193,7 @@
     ],
     "Arab News": [
      0,
-     67,
+     68,
      0
     ],
     "Reuters": [
@@ -30699,17 +30699,17 @@
    }
   },
   "2026-12-06": {
-   "total": 411,
-   "news": 409,
+   "total": 416,
+   "news": 414,
    "articles": 2,
    "positive": 0,
-   "neutral": 411,
+   "neutral": 416,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 62,
-    "GB": 78,
-    "US": 87,
+    "SA": 63,
+    "GB": 79,
+    "US": 88,
     "HK": 2,
     "FR": 52,
     "DE": 1,
@@ -30718,7 +30718,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 54,
+    "Arab News": 55,
     "Around Prague": 1,
     "Financial Times": 40,
     "Saudi Gazette": 17,
@@ -30738,9 +30738,9 @@
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 6,
-    "Bloomberg": 36,
+    "Bloomberg": 37,
     "WSJ": 5,
-    "BBC": 4,
+    "BBC": 5,
     "AP News": 8,
     "The Washington Post": 1,
     "Spiegel": 1,
@@ -30770,7 +30770,7 @@
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
     "The Guardian": 3,
-    "懂球帝": 2,
+    "懂球帝": 3,
     "Bloody Elbow": 4,
     "Heavy.com": 2,
     "EADaily": 1,
@@ -30805,7 +30805,8 @@
     "Sportsnaut": 1,
     "The Economic Times": 1,
     "wmor": 1,
-    "Stuff": 1
+    "Stuff": 1,
+    "investingLive": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30815,7 +30816,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     55,
      0
     ],
     "Around Prague": [
@@ -30915,7 +30916,7 @@
     ],
     "Bloomberg": [
      0,
-     36,
+     37,
      0
     ],
     "WSJ": [
@@ -30925,7 +30926,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "AP News": [
@@ -31075,7 +31076,7 @@
     ],
     "懂球帝": [
      0,
-     2,
+     3,
      0
     ],
     "Bloody Elbow": [
@@ -31249,6 +31250,11 @@
      0
     ],
     "Stuff": [
+     0,
+     1,
+     0
+    ],
+    "investingLive": [
      0,
      1,
      0
