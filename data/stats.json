@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 542,
-   "news": 542,
+   "total": 543,
+   "news": 543,
    "articles": 0,
    "positive": 0,
-   "neutral": 542,
+   "neutral": 543,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 103,
+    "US": 104,
     "GB": 91,
     "SA": 77,
     "FR": 42,
@@ -30078,7 +30078,7 @@
     "France 24": 35,
     "Al-Monitor": 18,
     "BBC": 9,
-    "AP News": 9,
+    "AP News": 10,
     "ИФЗ РАН": 1,
     "Middle East Online": 2,
     "Anadolu Ajansı": 3,
@@ -30268,7 +30268,7 @@
     ],
     "AP News": [
      0,
-     9,
+     10,
      0
     ],
     "ИФЗ РАН": [
@@ -30699,33 +30699,33 @@
    }
   },
   "2026-12-06": {
-   "total": 253,
-   "news": 251,
+   "total": 292,
+   "news": 290,
    "articles": 2,
    "positive": 0,
-   "neutral": 253,
+   "neutral": 292,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 45,
-    "GB": 48,
-    "US": 57,
+    "SA": 53,
+    "GB": 58,
+    "US": 66,
     "HK": 2,
-    "FR": 27,
+    "FR": 33,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 38,
+    "Arab News": 44,
     "Around Prague": 1,
-    "Financial Times": 33,
-    "Saudi Gazette": 14,
+    "Financial Times": 38,
+    "Saudi Gazette": 16,
     "Bloomberg.com": 6,
-    "Al-Monitor": 16,
+    "Al-Monitor": 20,
     "GreekReporter.com": 1,
-    "MMA Junkie": 3,
+    "MMA Junkie": 4,
     "MMA Mania": 3,
     "MMA Sucka": 2,
     "Yahoo Sports": 4,
@@ -30733,12 +30733,12 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 25,
-    "Reuters": 10,
+    "France 24": 31,
+    "Reuters": 15,
     "وكالة الأنباء السعودية": 2,
     "Anadolu Ajansı": 3,
-    "The New York Times": 5,
-    "Bloomberg": 15,
+    "The New York Times": 6,
+    "Bloomberg": 20,
     "WSJ": 5,
     "BBC": 3,
     "AP News": 7,
@@ -30775,7 +30775,11 @@
     "Heavy.com": 2,
     "EADaily": 1,
     "SBS": 1,
-    "Murphy.Senate.Gov (.gov)": 1
+    "Murphy.Senate.Gov (.gov)": 1,
+    "The Times of Israel": 1,
+    "LowKickMMA.com": 1,
+    "Al Jazeera": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30785,7 +30789,7 @@
     ],
     "Arab News": [
      0,
-     38,
+     44,
      0
     ],
     "Around Prague": [
@@ -30795,12 +30799,12 @@
     ],
     "Financial Times": [
      0,
-     33,
+     38,
      0
     ],
     "Saudi Gazette": [
      0,
-     14,
+     16,
      0
     ],
     "Bloomberg.com": [
@@ -30810,7 +30814,7 @@
     ],
     "Al-Monitor": [
      0,
-     16,
+     20,
      0
     ],
     "GreekReporter.com": [
@@ -30820,7 +30824,7 @@
     ],
     "MMA Junkie": [
      0,
-     3,
+     4,
      0
     ],
     "MMA Mania": [
@@ -30860,12 +30864,12 @@
     ],
     "France 24": [
      0,
-     25,
+     31,
      0
     ],
     "Reuters": [
      0,
-     10,
+     15,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30880,12 +30884,12 @@
     ],
     "The New York Times": [
      0,
-     5,
+     6,
      0
     ],
     "Bloomberg": [
      0,
-     15,
+     20,
      0
     ],
     "WSJ": [
@@ -31069,6 +31073,26 @@
      0
     ],
     "Murphy.Senate.Gov (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "LowKickMMA.com": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
