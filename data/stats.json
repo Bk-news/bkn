@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 537,
-   "news": 537,
+   "total": 538,
+   "news": 538,
    "articles": 0,
    "positive": 0,
-   "neutral": 537,
+   "neutral": 538,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 101,
     "GB": 90,
-    "SA": 76,
+    "SA": 77,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30063,7 +30063,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 49,
     "Financial Times": 47,
-    "Arab News": 63,
+    "Arab News": 64,
     "Reuters": 32,
     "IDNFinancials": 1,
     "Sherdog": 9,
@@ -30193,7 +30193,7 @@
     ],
     "Arab News": [
      0,
-     63,
+     64,
      0
     ],
     "Reuters": [
@@ -30699,15 +30699,15 @@
    }
   },
   "2026-12-06": {
-   "total": 199,
-   "news": 197,
+   "total": 205,
+   "news": 203,
    "articles": 2,
    "positive": 0,
-   "neutral": 199,
+   "neutral": 205,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 33,
+    "SA": 37,
     "GB": 38,
     "US": 45,
     "HK": 2,
@@ -30718,14 +30718,14 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 29,
+    "Arab News": 33,
     "Around Prague": 1,
     "Financial Times": 29,
     "Saudi Gazette": 9,
     "Bloomberg.com": 6,
     "Al-Monitor": 13,
     "GreekReporter.com": 1,
-    "MMA Junkie": 2,
+    "MMA Junkie": 3,
     "MMA Mania": 3,
     "MMA Sucka": 2,
     "Yahoo Sports": 4,
@@ -30754,7 +30754,7 @@
     "Arabian Business": 1,
     "Zoom News": 1,
     "TRT World": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "CairoScene": 1,
     "WANA News Agency": 1,
     "Newsweek": 1,
@@ -30780,7 +30780,7 @@
     ],
     "Arab News": [
      0,
-     29,
+     33,
      0
     ],
     "Around Prague": [
@@ -30815,7 +30815,7 @@
     ],
     "MMA Junkie": [
      0,
-     2,
+     3,
      0
     ],
     "MMA Mania": [
@@ -30960,7 +30960,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "CairoScene": [
