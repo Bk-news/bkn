@@ -30687,17 +30687,18 @@
    }
   },
   "2026-12-06": {
-   "total": 24,
-   "news": 24,
+   "total": 25,
+   "news": 25,
    "articles": 0,
    "positive": 0,
-   "neutral": 24,
+   "neutral": 25,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 7,
     "GB": 1,
-    "US": 6
+    "US": 6,
+    "HK": 1
    },
    "topics": {},
    "sources": {
@@ -30715,7 +30716,8 @@
     "Yahoo Sports": 1,
     "Nation Thailand": 1,
     "CGTN": 1,
-    "AOL.com": 1
+    "AOL.com": 1,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30789,6 +30791,11 @@
      0
     ],
     "AOL.com": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
      0,
      1,
      0
