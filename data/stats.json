@@ -29249,17 +29249,17 @@
    }
   },
   "2026-12-04": {
-   "total": 877,
-   "news": 865,
+   "total": 878,
+   "news": 866,
    "articles": 12,
    "positive": 0,
-   "neutral": 877,
+   "neutral": 878,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 98,
     "FR": 43,
-    "GB": 175,
+    "GB": 176,
     "US": 367,
     "JP": 3,
     "DE": 3,
@@ -29273,7 +29273,7 @@
     "Reuters": 147,
     "AP News": 206,
     "Foreign Affairs": 2,
-    "BBC": 11,
+    "BBC": 12,
     "Al-Monitor": 34,
     "The Guardian": 4,
     "France 24": 37,
@@ -29429,7 +29429,7 @@
     ],
     "BBC": [
      0,
-     11,
+     12,
      0
     ],
     "Al-Monitor": [
@@ -30040,17 +30040,17 @@
    }
   },
   "2026-12-05": {
-   "total": 469,
-   "news": 469,
+   "total": 472,
+   "news": 472,
    "articles": 0,
    "positive": 0,
-   "neutral": 469,
+   "neutral": 472,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 97,
-    "GB": 37,
+    "US": 98,
+    "GB": 39,
     "SA": 72,
     "FR": 38,
     "HK": 2,
@@ -30064,7 +30064,7 @@
     "Bloomberg.com": 49,
     "Financial Times": 4,
     "Arab News": 59,
-    "Reuters": 22,
+    "Reuters": 24,
     "IDNFinancials": 1,
     "Sherdog": 9,
     "Geomechanics.io": 1,
@@ -30078,7 +30078,7 @@
     "France 24": 32,
     "Al-Monitor": 18,
     "BBC": 9,
-    "AP News": 7,
+    "AP News": 8,
     "ИФЗ РАН": 1,
     "Middle East Online": 2,
     "Anadolu Ajansı": 3,
@@ -30197,7 +30197,7 @@
     ],
     "Reuters": [
      0,
-     22,
+     24,
      0
     ],
     "IDNFinancials": [
@@ -30267,7 +30267,7 @@
     ],
     "AP News": [
      0,
-     7,
+     8,
      0
     ],
     "ИФЗ РАН": [
@@ -30693,55 +30693,58 @@
    }
   },
   "2026-12-06": {
-   "total": 70,
-   "news": 69,
+   "total": 106,
+   "news": 105,
    "articles": 1,
    "positive": 0,
-   "neutral": 70,
+   "neutral": 106,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 14,
-    "GB": 9,
-    "US": 19,
+    "SA": 23,
+    "GB": 16,
+    "US": 29,
     "HK": 2,
-    "FR": 8,
+    "FR": 13,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 12,
+    "Arab News": 18,
     "Around Prague": 1,
-    "Financial Times": 4,
-    "Saudi Gazette": 4,
+    "Financial Times": 9,
+    "Saudi Gazette": 8,
     "Bloomberg.com": 6,
-    "Al-Monitor": 3,
+    "Al-Monitor": 8,
     "GreekReporter.com": 1,
     "MMA Junkie": 2,
     "MMA Mania": 1,
-    "MMA Sucka": 1,
+    "MMA Sucka": 2,
     "Yahoo Sports": 1,
     "Nation Thailand": 1,
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 7,
-    "Reuters": 3,
+    "France 24": 12,
+    "Reuters": 5,
     "وكالة الأنباء السعودية": 1,
     "Anadolu Ajansı": 1,
     "The New York Times": 1,
-    "Bloomberg": 3,
+    "Bloomberg": 7,
     "WSJ": 2,
     "BBC": 2,
-    "AP News": 2,
+    "AP News": 3,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 1,
     "Atlantic Council": 1,
     "Le Monde.fr": 1,
-    "Celebplanes": 1
+    "Celebplanes": 1,
+    "MMA Fighting": 1,
+    "Investing.com": 1,
+    "https://houseofsaud.com/": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30751,7 +30754,7 @@
     ],
     "Arab News": [
      0,
-     12,
+     18,
      0
     ],
     "Around Prague": [
@@ -30761,12 +30764,12 @@
     ],
     "Financial Times": [
      0,
-     4,
+     9,
      0
     ],
     "Saudi Gazette": [
      0,
-     4,
+     8,
      0
     ],
     "Bloomberg.com": [
@@ -30776,7 +30779,7 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     8,
      0
     ],
     "GreekReporter.com": [
@@ -30796,7 +30799,7 @@
     ],
     "MMA Sucka": [
      0,
-     1,
+     2,
      0
     ],
     "Yahoo Sports": [
@@ -30826,12 +30829,12 @@
     ],
     "France 24": [
      0,
-     7,
+     12,
      0
     ],
     "Reuters": [
      0,
-     3,
+     5,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30851,7 +30854,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     7,
      0
     ],
     "WSJ": [
@@ -30866,7 +30869,7 @@
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "The Washington Post": [
@@ -30895,6 +30898,21 @@
      0
     ],
     "Celebplanes": [
+     0,
+     1,
+     0
+    ],
+    "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
      0,
      1,
      0
