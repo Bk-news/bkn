@@ -30699,11 +30699,11 @@
    }
   },
   "2026-12-06": {
-   "total": 198,
-   "news": 196,
+   "total": 199,
+   "news": 197,
    "articles": 2,
    "positive": 0,
-   "neutral": 198,
+   "neutral": 199,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30769,7 +30769,8 @@
     "Middle East Eye": 1,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 1
+    "The Guardian": 1,
+    "懂球帝": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -31033,6 +31034,11 @@
      0
     ],
     "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
      0,
      1,
      0
