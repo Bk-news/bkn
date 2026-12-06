@@ -30699,11 +30699,11 @@
    }
   },
   "2026-12-06": {
-   "total": 439,
-   "news": 437,
+   "total": 440,
+   "news": 438,
    "articles": 2,
    "positive": 0,
-   "neutral": 439,
+   "neutral": 440,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -30810,7 +30810,8 @@
     "PBS": 1,
     "صوت الإمارات": 1,
     "https://hrtoday.in/": 1,
-    "يمن مونيتور": 1
+    "يمن مونيتور": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -31279,6 +31280,11 @@
      0
     ],
     "يمن مونيتور": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
