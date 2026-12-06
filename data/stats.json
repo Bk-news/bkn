@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 566,
-   "news": 566,
+   "total": 567,
+   "news": 567,
    "articles": 0,
    "positive": 0,
-   "neutral": 566,
+   "neutral": 567,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 106,
+    "US": 107,
     "GB": 108,
     "SA": 81,
     "FR": 42,
@@ -30070,7 +30070,7 @@
     "Geomechanics.io": 1,
     "Yahoo Sports": 12,
     "Le Monde.fr": 7,
-    "WSJ": 8,
+    "WSJ": 9,
     "Saudi Gazette": 18,
     "South China Morning Post": 2,
     "The Business Times": 1,
@@ -30228,7 +30228,7 @@
     ],
     "WSJ": [
      0,
-     8,
+     9,
      0
     ],
     "Saudi Gazette": [
@@ -30699,19 +30699,19 @@
    }
   },
   "2026-12-06": {
-   "total": 416,
-   "news": 414,
+   "total": 421,
+   "news": 419,
    "articles": 2,
    "positive": 0,
-   "neutral": 416,
+   "neutral": 421,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 63,
     "GB": 79,
-    "US": 88,
+    "US": 89,
     "HK": 2,
-    "FR": 52,
+    "FR": 55,
     "DE": 1,
     "JP": 1
    },
@@ -30733,12 +30733,12 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 50,
+    "France 24": 53,
     "Reuters": 32,
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 6,
-    "Bloomberg": 37,
+    "Bloomberg": 38,
     "WSJ": 5,
     "BBC": 5,
     "AP News": 8,
@@ -30806,7 +30806,8 @@
     "The Economic Times": 1,
     "wmor": 1,
     "Stuff": 1,
-    "investingLive": 1
+    "investingLive": 1,
+    "PBS": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30891,7 +30892,7 @@
     ],
     "France 24": [
      0,
-     50,
+     53,
      0
     ],
     "Reuters": [
@@ -30916,7 +30917,7 @@
     ],
     "Bloomberg": [
      0,
-     37,
+     38,
      0
     ],
     "WSJ": [
@@ -31255,6 +31256,11 @@
      0
     ],
     "investingLive": [
+     0,
+     1,
+     0
+    ],
+    "PBS": [
      0,
      1,
      0
