@@ -30699,16 +30699,16 @@
    }
   },
   "2026-12-06": {
-   "total": 191,
-   "news": 189,
+   "total": 193,
+   "news": 191,
    "articles": 2,
    "positive": 0,
-   "neutral": 191,
+   "neutral": 193,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 31,
-    "GB": 36,
+    "SA": 32,
+    "GB": 37,
     "US": 43,
     "HK": 2,
     "FR": 22,
@@ -30718,7 +30718,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 28,
+    "Arab News": 29,
     "Around Prague": 1,
     "Financial Times": 29,
     "Saudi Gazette": 8,
@@ -30768,7 +30768,8 @@
     "FightNews": 1,
     "Middle East Eye": 1,
     "The Defense Post": 1,
-    "Opinion Nigeria": 1
+    "Opinion Nigeria": 1,
+    "The Guardian": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30778,7 +30779,7 @@
     ],
     "Arab News": [
      0,
-     28,
+     29,
      0
     ],
     "Around Prague": [
@@ -31027,6 +31028,11 @@
      0
     ],
     "Opinion Nigeria": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
      0,
      1,
      0
