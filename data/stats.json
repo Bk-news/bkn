@@ -30687,18 +30687,19 @@
    }
   },
   "2026-12-06": {
-   "total": 26,
-   "news": 26,
+   "total": 30,
+   "news": 30,
    "articles": 0,
    "positive": 0,
-   "neutral": 26,
+   "neutral": 30,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 7,
     "GB": 1,
     "US": 7,
-    "HK": 1
+    "HK": 1,
+    "FR": 4
    },
    "topics": {},
    "sources": {
@@ -30717,7 +30718,8 @@
     "Nation Thailand": 1,
     "CGTN": 1,
     "AOL.com": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "France 24": 4
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30798,6 +30800,11 @@
     "South China Morning Post": [
      0,
      1,
+     0
+    ],
+    "France 24": [
+     0,
+     4,
      0
     ]
    }
