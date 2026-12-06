@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 535,
-   "news": 535,
+   "total": 537,
+   "news": 537,
    "articles": 0,
    "positive": 0,
-   "neutral": 535,
+   "neutral": 537,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 99,
+    "US": 101,
     "GB": 90,
     "SA": 76,
     "FR": 42,
@@ -30059,7 +30059,7 @@
    "topics": {},
    "sources": {
     "Spiegel": 4,
-    "The New York Times": 14,
+    "The New York Times": 15,
     "RotoWire": 1,
     "Bloomberg.com": 49,
     "Financial Times": 47,
@@ -30163,7 +30163,7 @@
     "وكالة الأنباء السعودية": 1,
     "The Media Line": 2,
     "Times of Islamabad": 1,
-    "Bloomberg": 1
+    "Bloomberg": 2
    },
    "sourceTone": {
     "Spiegel": [
@@ -30173,7 +30173,7 @@
     ],
     "The New York Times": [
      0,
-     14,
+     15,
      0
     ],
     "RotoWire": [
@@ -30693,7 +30693,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ]
    }
