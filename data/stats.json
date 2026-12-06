@@ -30699,15 +30699,15 @@
    }
   },
   "2026-12-06": {
-   "total": 424,
-   "news": 422,
+   "total": 426,
+   "news": 424,
    "articles": 2,
    "positive": 0,
-   "neutral": 424,
+   "neutral": 426,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 63,
+    "SA": 64,
     "GB": 80,
     "US": 91,
     "HK": 2,
@@ -30718,7 +30718,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 55,
+    "Arab News": 56,
     "Around Prague": 1,
     "Financial Times": 41,
     "Saudi Gazette": 17,
@@ -30807,7 +30807,8 @@
     "wmor": 1,
     "Stuff": 1,
     "investingLive": 1,
-    "PBS": 1
+    "PBS": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30817,7 +30818,7 @@
     ],
     "Arab News": [
      0,
-     55,
+     56,
      0
     ],
     "Around Prague": [
@@ -31261,6 +31262,11 @@
      0
     ],
     "PBS": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
