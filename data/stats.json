@@ -28614,15 +28614,15 @@
    }
   },
   "2026-12-03": {
-   "total": 744,
-   "news": 726,
+   "total": 745,
+   "news": 727,
    "articles": 18,
    "positive": 0,
-   "neutral": 744,
+   "neutral": 745,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 273,
+    "US": 274,
     "FR": 62,
     "SA": 107,
     "GB": 173,
@@ -28642,7 +28642,7 @@
     "Financial Times": 52,
     "Saudi Gazette": 21,
     "Reuters": 90,
-    "Al-Monitor": 34,
+    "Al-Monitor": 35,
     "The New York Times": 16,
     "Le Monde.fr": 7,
     "Bloomberg.com": 33,
@@ -28788,7 +28788,7 @@
     ],
     "Al-Monitor": [
      0,
-     34,
+     35,
      0
     ],
     "The New York Times": [
@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 900,
-   "news": 888,
+   "total": 901,
+   "news": 889,
    "articles": 12,
    "positive": 0,
-   "neutral": 900,
+   "neutral": 901,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 99,
     "FR": 43,
     "GB": 195,
-    "US": 369,
+    "US": 370,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29281,7 +29281,7 @@
     "Bloomberg.com": 88,
     "Nikkei Asia": 3,
     "Financial Times": 10,
-    "The New York Times": 16,
+    "The New York Times": 17,
     "Atlantic Council": 6,
     "The Australian": 1,
     "Forbes": 1,
@@ -29469,7 +29469,7 @@
     ],
     "The New York Times": [
      0,
-     16,
+     17,
      0
     ],
     "Atlantic Council": [
@@ -30040,17 +30040,17 @@
    }
   },
   "2026-12-05": {
-   "total": 496,
-   "news": 496,
+   "total": 528,
+   "news": 528,
    "articles": 0,
    "positive": 0,
-   "neutral": 496,
+   "neutral": 528,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 99,
-    "GB": 54,
+    "GB": 85,
     "SA": 76,
     "FR": 42,
     "HK": 2,
@@ -30062,7 +30062,7 @@
     "The New York Times": 14,
     "RotoWire": 1,
     "Bloomberg.com": 49,
-    "Financial Times": 11,
+    "Financial Times": 42,
     "Arab News": 63,
     "Reuters": 32,
     "IDNFinancials": 1,
@@ -30116,7 +30116,7 @@
     "cwibc.co.id": 3,
     "سانا": 1,
     "Egyptian Gazette": 1,
-    "Cageside Press": 14,
+    "Cageside Press": 15,
     "BVM Sports": 9,
     "Kurdistan24": 1,
     "The New Arab": 1,
@@ -30188,7 +30188,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     42,
      0
     ],
     "Arab News": [
@@ -30458,7 +30458,7 @@
     ],
     "Cageside Press": [
      0,
-     14,
+     15,
      0
     ],
     "BVM Sports": [
@@ -30699,17 +30699,17 @@
    }
   },
   "2026-12-06": {
-   "total": 180,
-   "news": 178,
+   "total": 186,
+   "news": 184,
    "articles": 2,
    "positive": 0,
-   "neutral": 180,
+   "neutral": 186,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 28,
     "GB": 36,
-    "US": 40,
+    "US": 42,
     "HK": 2,
     "FR": 22,
     "DE": 1,
@@ -30726,7 +30726,7 @@
     "Al-Monitor": 13,
     "GreekReporter.com": 1,
     "MMA Junkie": 2,
-    "MMA Mania": 2,
+    "MMA Mania": 3,
     "MMA Sucka": 2,
     "Yahoo Sports": 4,
     "Nation Thailand": 1,
@@ -30739,7 +30739,7 @@
     "Anadolu Ajansı": 3,
     "The New York Times": 3,
     "Bloomberg": 9,
-    "WSJ": 3,
+    "WSJ": 5,
     "BBC": 2,
     "AP News": 3,
     "The Washington Post": 1,
@@ -30750,7 +30750,7 @@
     "Celebplanes": 1,
     "MMA Fighting": 1,
     "Investing.com": 1,
-    "https://houseofsaud.com/": 4,
+    "https://houseofsaud.com/": 5,
     "Arabian Business": 1,
     "Zoom News": 1,
     "TRT World": 1,
@@ -30765,7 +30765,9 @@
     "The Arab Weekly": 1,
     "RG.org": 1,
     "CounterPunch.org": 1,
-    "FightNews": 1
+    "FightNews": 1,
+    "Middle East Eye": 1,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30815,7 +30817,7 @@
     ],
     "MMA Mania": [
      0,
-     2,
+     3,
      0
     ],
     "MMA Sucka": [
@@ -30880,7 +30882,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     5,
      0
     ],
     "BBC": [
@@ -30935,7 +30937,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     5,
      0
     ],
     "Arabian Business": [
@@ -31009,6 +31011,16 @@
      0
     ],
     "FightNews": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
      0,
      1,
      0
