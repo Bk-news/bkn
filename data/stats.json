@@ -30687,22 +30687,22 @@
    }
   },
   "2026-12-06": {
-   "total": 22,
-   "news": 22,
+   "total": 24,
+   "news": 24,
    "articles": 0,
    "positive": 0,
-   "neutral": 22,
+   "neutral": 24,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 6,
+    "SA": 7,
     "GB": 1,
     "US": 6
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 5,
+    "Arab News": 6,
     "Around Prague": 1,
     "Financial Times": 1,
     "Saudi Gazette": 1,
@@ -30714,7 +30714,8 @@
     "MMA Sucka": 1,
     "Yahoo Sports": 1,
     "Nation Thailand": 1,
-    "CGTN": 1
+    "CGTN": 1,
+    "AOL.com": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30724,7 +30725,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     6,
      0
     ],
     "Around Prague": [
@@ -30783,6 +30784,11 @@
      0
     ],
     "CGTN": [
+     0,
+     1,
+     0
+    ],
+    "AOL.com": [
      0,
      1,
      0
