@@ -30699,17 +30699,17 @@
    }
   },
   "2026-12-06": {
-   "total": 398,
-   "news": 396,
+   "total": 402,
+   "news": 400,
    "articles": 2,
    "positive": 0,
-   "neutral": 398,
+   "neutral": 402,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 60,
+    "SA": 61,
     "GB": 77,
-    "US": 83,
+    "US": 85,
     "HK": 2,
     "FR": 52,
     "DE": 1,
@@ -30721,9 +30721,9 @@
     "Arab News": 53,
     "Around Prague": 1,
     "Financial Times": 39,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 17,
     "Bloomberg.com": 9,
-    "Al-Monitor": 20,
+    "Al-Monitor": 22,
     "GreekReporter.com": 1,
     "MMA Junkie": 7,
     "MMA Mania": 5,
@@ -30803,7 +30803,8 @@
     "KELOLAND.com": 1,
     "Iran International": 1,
     "Sportsnaut": 1,
-    "The Economic Times": 1
+    "The Economic Times": 1,
+    "wmor": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30828,7 +30829,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     17,
      0
     ],
     "Bloomberg.com": [
@@ -30838,7 +30839,7 @@
     ],
     "Al-Monitor": [
      0,
-     20,
+     22,
      0
     ],
     "GreekReporter.com": [
@@ -31237,6 +31238,11 @@
      0
     ],
     "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "wmor": [
      0,
      1,
      0
