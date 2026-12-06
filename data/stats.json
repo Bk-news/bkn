@@ -30699,11 +30699,11 @@
    }
   },
   "2026-12-06": {
-   "total": 210,
-   "news": 208,
+   "total": 217,
+   "news": 215,
    "articles": 2,
    "positive": 0,
-   "neutral": 210,
+   "neutral": 217,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -30770,7 +30770,10 @@
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
     "The Guardian": 1,
-    "懂球帝": 1
+    "懂球帝": 1,
+    "Bloody Elbow": 4,
+    "Heavy.com": 2,
+    "EADaily": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -31039,6 +31042,21 @@
      0
     ],
     "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "Bloody Elbow": [
+     0,
+     4,
+     0
+    ],
+    "Heavy.com": [
+     0,
+     2,
+     0
+    ],
+    "EADaily": [
      0,
      1,
      0
