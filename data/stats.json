@@ -30699,17 +30699,17 @@
    }
   },
   "2026-12-06": {
-   "total": 402,
-   "news": 400,
+   "total": 407,
+   "news": 405,
    "articles": 2,
    "positive": 0,
-   "neutral": 402,
+   "neutral": 407,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 61,
-    "GB": 77,
-    "US": 85,
+    "GB": 78,
+    "US": 87,
     "HK": 2,
     "FR": 52,
     "DE": 1,
@@ -30720,7 +30720,7 @@
     "Awful Announcing": 1,
     "Arab News": 53,
     "Around Prague": 1,
-    "Financial Times": 39,
+    "Financial Times": 40,
     "Saudi Gazette": 17,
     "Bloomberg.com": 9,
     "Al-Monitor": 22,
@@ -30728,7 +30728,7 @@
     "MMA Junkie": 7,
     "MMA Mania": 5,
     "MMA Sucka": 2,
-    "Yahoo Sports": 6,
+    "Yahoo Sports": 7,
     "Nation Thailand": 1,
     "CGTN": 1,
     "AOL.com": 1,
@@ -30738,7 +30738,7 @@
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 3,
     "The New York Times": 6,
-    "Bloomberg": 34,
+    "Bloomberg": 36,
     "WSJ": 5,
     "BBC": 4,
     "AP News": 8,
@@ -30804,7 +30804,8 @@
     "Iran International": 1,
     "Sportsnaut": 1,
     "The Economic Times": 1,
-    "wmor": 1
+    "wmor": 1,
+    "Stuff": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30824,7 +30825,7 @@
     ],
     "Financial Times": [
      0,
-     39,
+     40,
      0
     ],
     "Saudi Gazette": [
@@ -30864,7 +30865,7 @@
     ],
     "Yahoo Sports": [
      0,
-     6,
+     7,
      0
     ],
     "Nation Thailand": [
@@ -30914,7 +30915,7 @@
     ],
     "Bloomberg": [
      0,
-     34,
+     36,
      0
     ],
     "WSJ": [
@@ -31243,6 +31244,11 @@
      0
     ],
     "wmor": [
+     0,
+     1,
+     0
+    ],
+    "Stuff": [
      0,
      1,
      0
