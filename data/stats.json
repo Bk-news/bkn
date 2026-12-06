@@ -30040,11 +30040,11 @@
    }
   },
   "2026-12-05": {
-   "total": 534,
-   "news": 534,
+   "total": 535,
+   "news": 535,
    "articles": 0,
    "positive": 0,
-   "neutral": 534,
+   "neutral": 535,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -30161,7 +30161,7 @@
     "Howl.Link": 1,
     "Luxurylaunches": 1,
     "وكالة الأنباء السعودية": 1,
-    "The Media Line": 1,
+    "The Media Line": 2,
     "Times of Islamabad": 1,
     "Bloomberg": 1
    },
@@ -30683,7 +30683,7 @@
     ],
     "The Media Line": [
      0,
-     1,
+     2,
      0
     ],
     "Times of Islamabad": [
@@ -30699,17 +30699,17 @@
    }
   },
   "2026-12-06": {
-   "total": 187,
-   "news": 185,
+   "total": 189,
+   "news": 187,
    "articles": 2,
    "positive": 0,
-   "neutral": 187,
+   "neutral": 189,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 29,
     "GB": 36,
-    "US": 42,
+    "US": 43,
     "HK": 2,
     "FR": 22,
     "DE": 1,
@@ -30738,7 +30738,7 @@
     "وكالة الأنباء السعودية": 1,
     "Anadolu Ajansı": 3,
     "The New York Times": 3,
-    "Bloomberg": 9,
+    "Bloomberg": 10,
     "WSJ": 5,
     "BBC": 2,
     "AP News": 3,
@@ -30767,7 +30767,8 @@
     "CounterPunch.org": 1,
     "FightNews": 1,
     "Middle East Eye": 1,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "Opinion Nigeria": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30877,7 +30878,7 @@
     ],
     "Bloomberg": [
      0,
-     9,
+     10,
      0
     ],
     "WSJ": [
@@ -31021,6 +31022,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Opinion Nigeria": [
      0,
      1,
      0
