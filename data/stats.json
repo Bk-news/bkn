@@ -29249,18 +29249,18 @@
    }
   },
   "2026-12-04": {
-   "total": 878,
-   "news": 866,
+   "total": 879,
+   "news": 867,
    "articles": 12,
    "positive": 0,
-   "neutral": 878,
+   "neutral": 879,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 98,
     "FR": 43,
     "GB": 176,
-    "US": 367,
+    "US": 368,
     "JP": 3,
     "DE": 3,
     "HK": 1
@@ -29393,7 +29393,7 @@
     "The Times of Israel": 1,
     "cwibc.co.id": 1,
     "The Washington Post": 2,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "Foreign Policy": 1
    },
    "sourceTone": {
@@ -30029,7 +30029,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "Foreign Policy": [
@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 472,
-   "news": 472,
+   "total": 480,
+   "news": 480,
    "articles": 0,
    "positive": 0,
-   "neutral": 472,
+   "neutral": 480,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 98,
-    "GB": 39,
-    "SA": 72,
+    "US": 99,
+    "GB": 45,
+    "SA": 73,
     "FR": 38,
     "HK": 2,
     "JP": 1
@@ -30063,8 +30063,8 @@
     "RotoWire": 1,
     "Bloomberg.com": 49,
     "Financial Times": 4,
-    "Arab News": 59,
-    "Reuters": 24,
+    "Arab News": 60,
+    "Reuters": 30,
     "IDNFinancials": 1,
     "Sherdog": 9,
     "Geomechanics.io": 1,
@@ -30162,7 +30162,8 @@
     "Luxurylaunches": 1,
     "وكالة الأنباء السعودية": 1,
     "The Media Line": 1,
-    "Times of Islamabad": 1
+    "Times of Islamabad": 1,
+    "Bloomberg": 1
    },
    "sourceTone": {
     "Spiegel": [
@@ -30192,12 +30193,12 @@
     ],
     "Arab News": [
      0,
-     59,
+     60,
      0
     ],
     "Reuters": [
      0,
-     24,
+     30,
      0
     ],
     "IDNFinancials": [
@@ -30689,48 +30690,53 @@
      0,
      1,
      0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-06": {
-   "total": 106,
-   "news": 105,
+   "total": 137,
+   "news": 136,
    "articles": 1,
    "positive": 0,
-   "neutral": 106,
+   "neutral": 137,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 23,
-    "GB": 16,
-    "US": 29,
+    "SA": 28,
+    "GB": 23,
+    "US": 34,
     "HK": 2,
-    "FR": 13,
+    "FR": 19,
     "DE": 1,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 18,
+    "Arab News": 23,
     "Around Prague": 1,
-    "Financial Times": 9,
+    "Financial Times": 16,
     "Saudi Gazette": 8,
     "Bloomberg.com": 6,
-    "Al-Monitor": 8,
+    "Al-Monitor": 13,
     "GreekReporter.com": 1,
     "MMA Junkie": 2,
     "MMA Mania": 1,
     "MMA Sucka": 2,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 3,
     "Nation Thailand": 1,
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 2,
-    "France 24": 12,
+    "France 24": 18,
     "Reuters": 5,
     "وكالة الأنباء السعودية": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "The New York Times": 1,
     "Bloomberg": 7,
     "WSJ": 2,
@@ -30744,7 +30750,12 @@
     "Celebplanes": 1,
     "MMA Fighting": 1,
     "Investing.com": 1,
-    "https://houseofsaud.com/": 1
+    "https://houseofsaud.com/": 1,
+    "Arabian Business": 1,
+    "Zoom News": 1,
+    "TRT World": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "CairoScene": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30754,7 +30765,7 @@
     ],
     "Arab News": [
      0,
-     18,
+     23,
      0
     ],
     "Around Prague": [
@@ -30764,7 +30775,7 @@
     ],
     "Financial Times": [
      0,
-     9,
+     16,
      0
     ],
     "Saudi Gazette": [
@@ -30779,7 +30790,7 @@
     ],
     "Al-Monitor": [
      0,
-     8,
+     13,
      0
     ],
     "GreekReporter.com": [
@@ -30804,7 +30815,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     3,
      0
     ],
     "Nation Thailand": [
@@ -30829,7 +30840,7 @@
     ],
     "France 24": [
      0,
-     12,
+     18,
      0
     ],
     "Reuters": [
@@ -30844,7 +30855,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
@@ -30913,6 +30924,31 @@
      0
     ],
     "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "Zoom News": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "CairoScene": [
      0,
      1,
      0
