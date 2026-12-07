@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 572,
-   "news": 572,
+   "total": 575,
+   "news": 575,
    "articles": 0,
    "positive": 0,
-   "neutral": 572,
+   "neutral": 575,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 108,
-    "GB": 110,
-    "SA": 83,
+    "GB": 111,
+    "SA": 85,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30062,8 +30062,8 @@
     "The New York Times": 16,
     "RotoWire": 1,
     "Bloomberg.com": 51,
-    "Financial Times": 51,
-    "Arab News": 70,
+    "Financial Times": 52,
+    "Arab News": 72,
     "Reuters": 48,
     "IDNFinancials": 1,
     "Sherdog": 9,
@@ -30189,12 +30189,12 @@
     ],
     "Financial Times": [
      0,
-     51,
+     52,
      0
     ],
     "Arab News": [
      0,
-     70,
+     72,
      0
     ],
     "Reuters": [
@@ -30705,33 +30705,33 @@
    }
   },
   "2026-12-06": {
-   "total": 449,
-   "news": 447,
+   "total": 468,
+   "news": 466,
    "articles": 2,
    "positive": 0,
-   "neutral": 449,
+   "neutral": 468,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 70,
-    "GB": 82,
-    "US": 100,
+    "SA": 73,
+    "GB": 85,
+    "US": 103,
     "HK": 3,
-    "FR": 56,
+    "FR": 62,
     "DE": 1,
     "JP": 2
    },
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 61,
+    "Arab News": 64,
     "Around Prague": 1,
-    "Financial Times": 41,
+    "Financial Times": 44,
     "Saudi Gazette": 18,
     "Bloomberg.com": 9,
     "Al-Monitor": 23,
     "GreekReporter.com": 1,
-    "MMA Junkie": 7,
+    "MMA Junkie": 8,
     "MMA Mania": 5,
     "MMA Sucka": 2,
     "Yahoo Sports": 7,
@@ -30739,12 +30739,12 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 3,
-    "France 24": 53,
+    "France 24": 59,
     "Reuters": 34,
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
-    "Bloomberg": 44,
+    "Bloomberg": 47,
     "WSJ": 6,
     "BBC": 5,
     "AP News": 9,
@@ -30777,7 +30777,7 @@
     "Opinion Nigeria": 1,
     "The Guardian": 3,
     "懂球帝": 3,
-    "Bloody Elbow": 4,
+    "Bloody Elbow": 5,
     "Heavy.com": 2,
     "EADaily": 1,
     "SBS": 1,
@@ -30817,7 +30817,9 @@
     "صوت الإمارات": 1,
     "https://hrtoday.in/": 1,
     "يمن مونيتور": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "Inquirer.net": 1,
+    "The Big Lead": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30827,7 +30829,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     64,
      0
     ],
     "Around Prague": [
@@ -30837,7 +30839,7 @@
     ],
     "Financial Times": [
      0,
-     41,
+     44,
      0
     ],
     "Saudi Gazette": [
@@ -30862,7 +30864,7 @@
     ],
     "MMA Junkie": [
      0,
-     7,
+     8,
      0
     ],
     "MMA Mania": [
@@ -30902,7 +30904,7 @@
     ],
     "France 24": [
      0,
-     53,
+     59,
      0
     ],
     "Reuters": [
@@ -30927,7 +30929,7 @@
     ],
     "Bloomberg": [
      0,
-     44,
+     47,
      0
     ],
     "WSJ": [
@@ -31092,7 +31094,7 @@
     ],
     "Bloody Elbow": [
      0,
-     4,
+     5,
      0
     ],
     "Heavy.com": [
@@ -31294,32 +31296,42 @@
      0,
      1,
      0
+    ],
+    "Inquirer.net": [
+     0,
+     1,
+     0
+    ],
+    "The Big Lead": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-07": {
-   "total": 29,
-   "news": 27,
+   "total": 47,
+   "news": 45,
    "articles": 2,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 47,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 9,
-    "FR": 5,
-    "GB": 6,
+    "US": 14,
+    "FR": 8,
+    "GB": 11,
     "JP": 1,
     "SA": 3
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 5,
+    "Bloomberg": 10,
     "Atlantic Council": 2,
-    "France 24": 5,
+    "France 24": 8,
     "The Guardian": 1,
     "The Rising Nepal": 1,
-    "Financial Times": 4,
+    "Financial Times": 9,
     "Nikkei Asia": 1,
     "BBC": 1,
     "Arab News": 3,
@@ -31328,12 +31340,17 @@
     "WSJ": 1,
     "Wamda": 1,
     "Yahoo Sports": 1,
-    "MMA Junkie": 1
+    "MMA Junkie": 1,
+    "Livemint": 1,
+    "TVC News": 1,
+    "South China Morning Post": 1,
+    "ANI News": 1,
+    "MMA Mania": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     5,
+     10,
      0
     ],
     "Atlantic Council": [
@@ -31343,7 +31360,7 @@
     ],
     "France 24": [
      0,
-     5,
+     8,
      0
     ],
     "The Guardian": [
@@ -31358,7 +31375,7 @@
     ],
     "Financial Times": [
      0,
-     4,
+     9,
      0
     ],
     "Nikkei Asia": [
@@ -31402,6 +31419,31 @@
      0
     ],
     "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "Livemint": [
+     0,
+     1,
+     0
+    ],
+    "TVC News": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "ANI News": [
+     0,
+     1,
+     0
+    ],
+    "MMA Mania": [
      0,
      1,
      0
