@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 610,
-   "news": 610,
+   "total": 611,
+   "news": 611,
    "articles": 0,
    "positive": 0,
-   "neutral": 610,
+   "neutral": 611,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 123,
     "GB": 128,
-    "SA": 88,
+    "SA": 89,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30063,7 +30063,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 53,
     "Financial Times": 56,
-    "Arab News": 75,
+    "Arab News": 76,
     "Reuters": 49,
     "IDNFinancials": 1,
     "Sherdog": 9,
@@ -30194,7 +30194,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     76,
      0
     ],
     "Reuters": [
@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 579,
-   "news": 577,
+   "total": 581,
+   "news": 579,
    "articles": 2,
    "positive": 0,
-   "neutral": 579,
+   "neutral": 581,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 80,
-    "GB": 132,
+    "SA": 81,
+    "GB": 133,
     "US": 146,
     "HK": 3,
     "FR": 64,
@@ -30724,7 +30724,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 71,
+    "Arab News": 72,
     "Around Prague": 1,
     "Financial Times": 46,
     "Saudi Gazette": 18,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 40,
+    "The Guardian": 41,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30835,7 +30835,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "Around Prague": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     40,
+     41,
      0
     ],
     "懂球帝": [
@@ -31346,17 +31346,17 @@
    }
   },
   "2026-12-07": {
-   "total": 356,
-   "news": 352,
+   "total": 362,
+   "news": 358,
    "articles": 4,
    "positive": 0,
-   "neutral": 356,
+   "neutral": 362,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "US": 103,
+    "US": 107,
     "FR": 39,
-    "GB": 90,
+    "GB": 91,
     "JP": 1,
     "SA": 30,
     "DE": 2,
@@ -31364,7 +31364,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 46,
+    "Bloomberg": 47,
     "Atlantic Council": 2,
     "France 24": 37,
     "The Guardian": 33,
@@ -31373,7 +31373,7 @@
     "Nikkei Asia": 1,
     "BBC": 4,
     "Arab News": 22,
-    "Reuters": 21,
+    "Reuters": 22,
     "The Washington Post": 2,
     "WSJ": 5,
     "Wamda": 1,
@@ -31395,7 +31395,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 32,
+    "AP News": 35,
     "TravelMole": 1,
     "Saudi Gazette": 12,
     "Al-Monitor": 5,
@@ -31451,12 +31451,13 @@
     "Organiser": 1,
     "EssentiallySports": 2,
     "Daily Express": 1,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "International Policy Digest": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     46,
+     47,
      0
     ],
     "Atlantic Council": [
@@ -31501,7 +31502,7 @@
     ],
     "Reuters": [
      0,
-     21,
+     22,
      0
     ],
     "The Washington Post": [
@@ -31611,7 +31612,7 @@
     ],
     "AP News": [
      0,
-     32,
+     35,
      0
     ],
     "TravelMole": [
@@ -31890,6 +31891,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "International Policy Digest": [
      0,
      1,
      0
