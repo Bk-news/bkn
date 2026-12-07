@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 569,
-   "news": 567,
+   "total": 573,
+   "news": 571,
    "articles": 2,
    "positive": 0,
-   "neutral": 569,
+   "neutral": 573,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 79,
-    "GB": 129,
-    "US": 140,
+    "SA": 80,
+    "GB": 130,
+    "US": 142,
     "HK": 3,
     "FR": 64,
     "DE": 1,
@@ -30724,7 +30724,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 70,
+    "Arab News": 71,
     "Around Prague": 1,
     "Financial Times": 46,
     "Saudi Gazette": 18,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 34,
+    "AP News": 36,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 37,
+    "The Guardian": 38,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30835,7 +30835,7 @@
     ],
     "Arab News": [
      0,
-     70,
+     71,
      0
     ],
     "Around Prague": [
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     34,
+     36,
      0
     ],
     "The Washington Post": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     37,
+     38,
      0
     ],
     "懂球帝": [
@@ -31346,17 +31346,17 @@
    }
   },
   "2026-12-07": {
-   "total": 333,
-   "news": 329,
+   "total": 346,
+   "news": 342,
    "articles": 4,
    "positive": 0,
-   "neutral": 333,
+   "neutral": 346,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 94,
+    "US": 97,
     "FR": 39,
-    "GB": 84,
+    "GB": 88,
     "JP": 1,
     "SA": 29,
     "DE": 2,
@@ -31364,12 +31364,12 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 43,
+    "Bloomberg": 45,
     "Atlantic Council": 2,
     "France 24": 37,
-    "The Guardian": 30,
+    "The Guardian": 32,
     "The Rising Nepal": 1,
-    "Financial Times": 32,
+    "Financial Times": 34,
     "Nikkei Asia": 1,
     "BBC": 4,
     "Arab News": 21,
@@ -31395,7 +31395,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 26,
+    "AP News": 27,
     "TravelMole": 1,
     "Saudi Gazette": 12,
     "Al-Monitor": 5,
@@ -31445,12 +31445,17 @@
     "www.marketscreener.com": 2,
     "The Star": 1,
     "finway.com.ua": 1,
-    "ucanews.com": 1
+    "ucanews.com": 1,
+    "www.inss.org.il": 1,
+    "SPORTbible": 1,
+    "Organiser": 1,
+    "EssentiallySports": 2,
+    "Daily Express": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     43,
+     45,
      0
     ],
     "Atlantic Council": [
@@ -31465,7 +31470,7 @@
     ],
     "The Guardian": [
      0,
-     30,
+     32,
      0
     ],
     "The Rising Nepal": [
@@ -31475,7 +31480,7 @@
     ],
     "Financial Times": [
      0,
-     32,
+     34,
      0
     ],
     "Nikkei Asia": [
@@ -31605,7 +31610,7 @@
     ],
     "AP News": [
      0,
-     26,
+     27,
      0
     ],
     "TravelMole": [
@@ -31854,6 +31859,31 @@
      0
     ],
     "ucanews.com": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "SPORTbible": [
+     0,
+     1,
+     0
+    ],
+    "Organiser": [
+     0,
+     1,
+     0
+    ],
+    "EssentiallySports": [
+     0,
+     2,
+     0
+    ],
+    "Daily Express": [
      0,
      1,
      0
