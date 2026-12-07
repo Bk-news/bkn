@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 583,
-   "news": 583,
+   "total": 584,
+   "news": 584,
    "articles": 0,
    "positive": 0,
-   "neutral": 583,
+   "neutral": 584,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 108,
+    "US": 109,
     "GB": 119,
     "SA": 85,
     "FR": 42,
@@ -30059,7 +30059,7 @@
    "topics": {},
    "sources": {
     "Spiegel": 4,
-    "The New York Times": 16,
+    "The New York Times": 17,
     "RotoWire": 1,
     "Bloomberg.com": 51,
     "Financial Times": 55,
@@ -30174,7 +30174,7 @@
     ],
     "The New York Times": [
      0,
-     16,
+     17,
      0
     ],
     "RotoWire": [
@@ -30705,19 +30705,19 @@
    }
   },
   "2026-12-06": {
-   "total": 498,
-   "news": 496,
+   "total": 500,
+   "news": 498,
    "articles": 2,
    "positive": 0,
-   "neutral": 498,
+   "neutral": 500,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 73,
     "GB": 94,
-    "US": 112,
+    "US": 113,
     "HK": 3,
-    "FR": 62,
+    "FR": 63,
     "DE": 1,
     "JP": 2
    },
@@ -30745,14 +30745,14 @@
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
     "Bloomberg": 56,
-    "WSJ": 6,
+    "WSJ": 7,
     "BBC": 6,
     "AP News": 9,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
     "Atlantic Council": 2,
-    "Le Monde.fr": 4,
+    "Le Monde.fr": 5,
     "Celebplanes": 1,
     "MMA Fighting": 2,
     "Investing.com": 1,
@@ -30940,7 +30940,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "BBC": [
@@ -30975,7 +30975,7 @@
     ],
     "Le Monde.fr": [
      0,
-     4,
+     5,
      0
     ],
     "Celebplanes": [
@@ -31346,42 +31346,42 @@
    }
   },
   "2026-12-07": {
-   "total": 116,
-   "news": 112,
+   "total": 153,
+   "news": 149,
    "articles": 4,
    "positive": 0,
-   "neutral": 116,
+   "neutral": 153,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 35,
-    "FR": 16,
-    "GB": 25,
+    "US": 47,
+    "FR": 19,
+    "GB": 35,
     "JP": 1,
-    "SA": 8,
+    "SA": 14,
     "DE": 2,
-    "HK": 2
+    "HK": 5
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 18,
+    "Bloomberg": 21,
     "Atlantic Council": 2,
-    "France 24": 14,
-    "The Guardian": 6,
+    "France 24": 17,
+    "The Guardian": 9,
     "The Rising Nepal": 1,
-    "Financial Times": 12,
+    "Financial Times": 15,
     "Nikkei Asia": 1,
-    "BBC": 3,
-    "Arab News": 7,
-    "Reuters": 5,
+    "BBC": 4,
+    "Arab News": 10,
+    "Reuters": 8,
     "The Washington Post": 2,
-    "WSJ": 3,
+    "WSJ": 4,
     "Wamda": 1,
     "Yahoo Sports": 1,
     "MMA Junkie": 1,
     "Livemint": 1,
     "TVC News": 1,
-    "South China Morning Post": 3,
+    "South China Morning Post": 6,
     "ANI News": 1,
     "MMA Mania": 1,
     "Malay Mail": 1,
@@ -31395,23 +31395,26 @@
     "The Independent": 1,
     "Facebook": 1,
     "Spiegel": 2,
-    "AP News": 3,
+    "AP News": 6,
     "TravelMole": 1,
-    "Saudi Gazette": 2,
-    "Al-Monitor": 2,
+    "Saudi Gazette": 5,
+    "Al-Monitor": 5,
     "Le Monde.fr": 2,
-    "The New York Times": 2,
+    "The New York Times": 4,
     "CNN": 1,
     "Britannica": 1,
     "Foreign Affairs": 2,
     "FF News": 1,
     "Bota Sot": 1,
-    "سانا": 1
+    "سانا": 1,
+    "Aviation International News": 1,
+    "StreetInsider": 1,
+    "The Times of India": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     18,
+     21,
      0
     ],
     "Atlantic Council": [
@@ -31421,12 +31424,12 @@
     ],
     "France 24": [
      0,
-     14,
+     17,
      0
     ],
     "The Guardian": [
      0,
-     6,
+     9,
      0
     ],
     "The Rising Nepal": [
@@ -31436,7 +31439,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     15,
      0
     ],
     "Nikkei Asia": [
@@ -31446,17 +31449,17 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News": [
      0,
-     7,
+     10,
      0
     ],
     "Reuters": [
      0,
-     5,
+     8,
      0
     ],
     "The Washington Post": [
@@ -31466,7 +31469,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Wamda": [
@@ -31496,7 +31499,7 @@
     ],
     "South China Morning Post": [
      0,
-     3,
+     6,
      0
     ],
     "ANI News": [
@@ -31566,7 +31569,7 @@
     ],
     "AP News": [
      0,
-     3,
+     6,
      0
     ],
     "TravelMole": [
@@ -31576,12 +31579,12 @@
     ],
     "Saudi Gazette": [
      0,
-     2,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     5,
      0
     ],
     "Le Monde.fr": [
@@ -31591,7 +31594,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     4,
      0
     ],
     "CNN": [
@@ -31620,6 +31623,21 @@
      0
     ],
     "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Aviation International News": [
+     0,
+     1,
+     0
+    ],
+    "StreetInsider": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
      0,
      1,
      0
