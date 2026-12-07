@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 614,
-   "news": 614,
+   "total": 615,
+   "news": 615,
    "articles": 0,
    "positive": 0,
-   "neutral": 614,
+   "neutral": 615,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 124,
+    "US": 125,
     "GB": 130,
     "SA": 89,
     "FR": 42,
@@ -30163,7 +30163,7 @@
     "وكالة الأنباء السعودية": 2,
     "The Media Line": 2,
     "Times of Islamabad": 1,
-    "Bloomberg": 3,
+    "Bloomberg": 4,
     "CNN": 1
    },
    "sourceTone": {
@@ -30694,7 +30694,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     4,
      0
     ],
     "CNN": [
@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 394,
-   "news": 390,
+   "total": 396,
+   "news": 392,
    "articles": 4,
    "positive": 0,
-   "neutral": 394,
+   "neutral": 396,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 124,
-    "FR": 39,
-    "GB": 99,
+    "FR": 40,
+    "GB": 100,
     "JP": 1,
     "SA": 33,
     "DE": 2,
@@ -31384,10 +31384,10 @@
    "sources": {
     "Bloomberg": 52,
     "Atlantic Council": 2,
-    "France 24": 37,
+    "France 24": 38,
     "The Guardian": 40,
     "The Rising Nepal": 1,
-    "Financial Times": 35,
+    "Financial Times": 36,
     "Nikkei Asia": 1,
     "BBC": 4,
     "Arab News": 24,
@@ -31489,7 +31489,7 @@
     ],
     "France 24": [
      0,
-     37,
+     38,
      0
     ],
     "The Guardian": [
@@ -31504,7 +31504,7 @@
     ],
     "Financial Times": [
      0,
-     35,
+     36,
      0
     ],
     "Nikkei Asia": [
