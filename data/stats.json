@@ -30705,11 +30705,11 @@
    }
   },
   "2026-12-06": {
-   "total": 613,
-   "news": 611,
+   "total": 614,
+   "news": 612,
    "articles": 2,
    "positive": 0,
-   "neutral": 613,
+   "neutral": 614,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -30827,7 +30827,8 @@
     "Nacionale": 1,
     "NDTV Sports": 1,
     "MMA Crossfire": 1,
-    "WJSU": 1
+    "WJSU": 1,
+    "TradingView": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -31354,21 +31355,26 @@
      0,
      1,
      0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-07": {
-   "total": 393,
-   "news": 389,
+   "total": 394,
+   "news": 390,
    "articles": 4,
    "positive": 0,
-   "neutral": 393,
+   "neutral": 394,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 124,
     "FR": 39,
-    "GB": 98,
+    "GB": 99,
     "JP": 1,
     "SA": 33,
     "DE": 2,
@@ -31379,7 +31385,7 @@
     "Bloomberg": 52,
     "Atlantic Council": 2,
     "France 24": 37,
-    "The Guardian": 39,
+    "The Guardian": 40,
     "The Rising Nepal": 1,
     "Financial Times": 35,
     "Nikkei Asia": 1,
@@ -31488,7 +31494,7 @@
     ],
     "The Guardian": [
      0,
-     39,
+     40,
      0
     ],
     "The Rising Nepal": [
