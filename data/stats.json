@@ -31346,17 +31346,17 @@
    }
   },
   "2026-12-07": {
-   "total": 55,
-   "news": 53,
+   "total": 57,
+   "news": 55,
    "articles": 2,
    "positive": 0,
-   "neutral": 55,
+   "neutral": 57,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 15,
     "FR": 11,
-    "GB": 11,
+    "GB": 12,
     "JP": 1,
     "SA": 3
    },
@@ -31365,7 +31365,7 @@
     "Bloomberg": 11,
     "Atlantic Council": 2,
     "France 24": 11,
-    "The Guardian": 1,
+    "The Guardian": 2,
     "The Rising Nepal": 1,
     "Financial Times": 9,
     "Nikkei Asia": 1,
@@ -31385,7 +31385,8 @@
     "Malay Mail": 1,
     "Cebu Daily News": 1,
     "파이낸셜뉴스": 1,
-    "懂球帝": 1
+    "懂球帝": 1,
+    "Gulf Business": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31405,7 +31406,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "The Rising Nepal": [
@@ -31504,6 +31505,11 @@
      0
     ],
     "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
      0,
      1,
      0
