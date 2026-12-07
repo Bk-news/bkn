@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 487,
-   "news": 485,
+   "total": 488,
+   "news": 486,
    "articles": 2,
    "positive": 0,
-   "neutral": 487,
+   "neutral": 488,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 73,
     "GB": 87,
-    "US": 110,
+    "US": 111,
     "HK": 3,
     "FR": 62,
     "DE": 1,
@@ -30744,7 +30744,7 @@
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
-    "Bloomberg": 54,
+    "Bloomberg": 55,
     "WSJ": 6,
     "BBC": 6,
     "AP News": 9,
@@ -30935,7 +30935,7 @@
     ],
     "Bloomberg": [
      0,
-     54,
+     55,
      0
     ],
     "WSJ": [
@@ -31346,25 +31346,25 @@
    }
   },
   "2026-12-07": {
-   "total": 50,
-   "news": 48,
+   "total": 55,
+   "news": 53,
    "articles": 2,
    "positive": 0,
-   "neutral": 50,
+   "neutral": 55,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 14,
-    "FR": 8,
+    "US": 15,
+    "FR": 11,
     "GB": 11,
     "JP": 1,
     "SA": 3
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 10,
+    "Bloomberg": 11,
     "Atlantic Council": 2,
-    "France 24": 8,
+    "France 24": 11,
     "The Guardian": 1,
     "The Rising Nepal": 1,
     "Financial Times": 9,
@@ -31384,12 +31384,13 @@
     "MMA Mania": 1,
     "Malay Mail": 1,
     "Cebu Daily News": 1,
-    "파이낸셜뉴스": 1
+    "파이낸셜뉴스": 1,
+    "懂球帝": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     10,
+     11,
      0
     ],
     "Atlantic Council": [
@@ -31399,7 +31400,7 @@
     ],
     "France 24": [
      0,
-     8,
+     11,
      0
     ],
     "The Guardian": [
@@ -31498,6 +31499,11 @@
      0
     ],
     "파이낸셜뉴스": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
      0,
      1,
      0
