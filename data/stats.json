@@ -31346,34 +31346,34 @@
    }
   },
   "2026-12-07": {
-   "total": 153,
-   "news": 149,
+   "total": 193,
+   "news": 189,
    "articles": 4,
    "positive": 0,
-   "neutral": 153,
+   "neutral": 193,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 47,
-    "FR": 19,
-    "GB": 35,
+    "US": 57,
+    "FR": 23,
+    "GB": 48,
     "JP": 1,
-    "SA": 14,
+    "SA": 22,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 21,
+    "Bloomberg": 25,
     "Atlantic Council": 2,
-    "France 24": 17,
-    "The Guardian": 9,
+    "France 24": 21,
+    "The Guardian": 13,
     "The Rising Nepal": 1,
-    "Financial Times": 15,
+    "Financial Times": 19,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 10,
-    "Reuters": 8,
+    "Arab News": 15,
+    "Reuters": 13,
     "The Washington Post": 2,
     "WSJ": 4,
     "Wamda": 1,
@@ -31395,9 +31395,9 @@
     "The Independent": 1,
     "Facebook": 1,
     "Spiegel": 2,
-    "AP News": 6,
+    "AP News": 11,
     "TravelMole": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 9,
     "Al-Monitor": 5,
     "Le Monde.fr": 2,
     "The New York Times": 4,
@@ -31408,13 +31408,17 @@
     "Bota Sot": 1,
     "سانا": 1,
     "Aviation International News": 1,
-    "StreetInsider": 1,
-    "The Times of India": 1
+    "StreetInsider": 2,
+    "The Times of India": 1,
+    "Egypt Today": 1,
+    "Stock Titan": 1,
+    "Bloomberg.com": 1,
+    "Port Technology": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     21,
+     25,
      0
     ],
     "Atlantic Council": [
@@ -31424,12 +31428,12 @@
     ],
     "France 24": [
      0,
-     17,
+     21,
      0
     ],
     "The Guardian": [
      0,
-     9,
+     13,
      0
     ],
     "The Rising Nepal": [
@@ -31439,7 +31443,7 @@
     ],
     "Financial Times": [
      0,
-     15,
+     19,
      0
     ],
     "Nikkei Asia": [
@@ -31454,12 +31458,12 @@
     ],
     "Arab News": [
      0,
-     10,
+     15,
      0
     ],
     "Reuters": [
      0,
-     8,
+     13,
      0
     ],
     "The Washington Post": [
@@ -31569,7 +31573,7 @@
     ],
     "AP News": [
      0,
-     6,
+     11,
      0
     ],
     "TravelMole": [
@@ -31579,7 +31583,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     9,
      0
     ],
     "Al-Monitor": [
@@ -31634,10 +31638,30 @@
     ],
     "StreetInsider": [
      0,
-     1,
+     2,
      0
     ],
     "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Today": [
+     0,
+     1,
+     0
+    ],
+    "Stock Titan": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Port Technology": [
      0,
      1,
      0
