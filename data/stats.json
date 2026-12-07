@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 589,
-   "news": 589,
+   "total": 592,
+   "news": 592,
    "articles": 0,
    "positive": 0,
-   "neutral": 589,
+   "neutral": 592,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 109,
+    "US": 112,
     "GB": 121,
     "SA": 88,
     "FR": 42,
@@ -30061,7 +30061,7 @@
     "Spiegel": 4,
     "The New York Times": 17,
     "RotoWire": 1,
-    "Bloomberg.com": 51,
+    "Bloomberg.com": 53,
     "Financial Times": 56,
     "Arab News": 75,
     "Reuters": 49,
@@ -30163,7 +30163,7 @@
     "وكالة الأنباء السعودية": 2,
     "The Media Line": 2,
     "Times of Islamabad": 1,
-    "Bloomberg": 2,
+    "Bloomberg": 3,
     "CNN": 1
    },
    "sourceTone": {
@@ -30184,7 +30184,7 @@
     ],
     "Bloomberg.com": [
      0,
-     51,
+     53,
      0
     ],
     "Financial Times": [
@@ -30694,7 +30694,7 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     3,
      0
     ],
     "CNN": [
@@ -30705,19 +30705,19 @@
    }
   },
   "2026-12-06": {
-   "total": 518,
-   "news": 516,
+   "total": 541,
+   "news": 539,
    "articles": 2,
    "positive": 0,
-   "neutral": 518,
+   "neutral": 541,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 79,
-    "GB": 99,
-    "US": 120,
+    "GB": 109,
+    "US": 132,
     "HK": 3,
-    "FR": 63,
+    "FR": 64,
     "DE": 1,
     "JP": 2
    },
@@ -30728,7 +30728,7 @@
     "Around Prague": 1,
     "Financial Times": 46,
     "Saudi Gazette": 18,
-    "Bloomberg.com": 9,
+    "Bloomberg.com": 10,
     "Al-Monitor": 23,
     "GreekReporter.com": 1,
     "MMA Junkie": 8,
@@ -30739,15 +30739,15 @@
     "CGTN": 1,
     "AOL.com": 1,
     "South China Morning Post": 3,
-    "France 24": 59,
+    "France 24": 60,
     "Reuters": 39,
     "وكالة الأنباء السعودية": 4,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
-    "Bloomberg": 56,
+    "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 16,
+    "AP News": 26,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 9,
+    "The Guardian": 19,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30855,7 +30855,7 @@
     ],
     "Bloomberg.com": [
      0,
-     9,
+     10,
      0
     ],
     "Al-Monitor": [
@@ -30910,7 +30910,7 @@
     ],
     "France 24": [
      0,
-     59,
+     60,
      0
     ],
     "Reuters": [
@@ -30935,7 +30935,7 @@
     ],
     "Bloomberg": [
      0,
-     56,
+     57,
      0
     ],
     "WSJ": [
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     16,
+     26,
      0
     ],
     "The Washington Post": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     9,
+     19,
      0
     ],
     "懂球帝": [
@@ -31346,17 +31346,17 @@
    }
   },
   "2026-12-07": {
-   "total": 290,
-   "news": 286,
+   "total": 304,
+   "news": 300,
    "articles": 4,
    "positive": 0,
-   "neutral": 290,
+   "neutral": 304,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 85,
+    "US": 86,
     "FR": 39,
-    "GB": 77,
+    "GB": 79,
     "JP": 1,
     "SA": 28,
     "DE": 2,
@@ -31369,11 +31369,11 @@
     "France 24": 37,
     "The Guardian": 28,
     "The Rising Nepal": 1,
-    "Financial Times": 28,
+    "Financial Times": 29,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 20,
-    "Reuters": 18,
+    "Arab News": 21,
+    "Reuters": 20,
     "The Washington Post": 2,
     "WSJ": 5,
     "Wamda": 1,
@@ -31406,13 +31406,13 @@
     "Foreign Affairs": 2,
     "FF News": 2,
     "Bota Sot": 1,
-    "سانا": 1,
+    "سانا": 2,
     "Aviation International News": 1,
     "StreetInsider": 2,
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 3,
+    "Bloomberg.com": 4,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31428,7 +31428,14 @@
     "The National": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Norton Rose Fulbright": 1,
-    "Crux Investor": 1
+    "Crux Investor": 1,
+    "Maersk": 1,
+    "NDTV": 1,
+    "Telecompaper": 1,
+    "GlobeNewswire": 1,
+    "شبكة يافا الإخبارية": 2,
+    "https://houseofsaud.com/": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31458,7 +31465,7 @@
     ],
     "Financial Times": [
      0,
-     28,
+     29,
      0
     ],
     "Nikkei Asia": [
@@ -31473,12 +31480,12 @@
     ],
     "Arab News": [
      0,
-     20,
+     21,
      0
     ],
     "Reuters": [
      0,
-     18,
+     20,
      0
     ],
     "The Washington Post": [
@@ -31643,7 +31650,7 @@
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "Aviation International News": [
@@ -31673,7 +31680,7 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "Port Technology": [
@@ -31752,6 +31759,41 @@
      0
     ],
     "Crux Investor": [
+     0,
+     1,
+     0
+    ],
+    "Maersk": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "Telecompaper": [
+     0,
+     1,
+     0
+    ],
+    "GlobeNewswire": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     2,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
