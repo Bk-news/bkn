@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 468,
-   "news": 466,
+   "total": 483,
+   "news": 481,
    "articles": 2,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 483,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 73,
     "GB": 85,
-    "US": 103,
+    "US": 110,
     "HK": 3,
     "FR": 62,
     "DE": 1,
@@ -30732,7 +30732,7 @@
     "Al-Monitor": 23,
     "GreekReporter.com": 1,
     "MMA Junkie": 8,
-    "MMA Mania": 5,
+    "MMA Mania": 6,
     "MMA Sucka": 2,
     "Yahoo Sports": 7,
     "Nation Thailand": 1,
@@ -30744,7 +30744,7 @@
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
-    "Bloomberg": 47,
+    "Bloomberg": 54,
     "WSJ": 6,
     "BBC": 5,
     "AP News": 9,
@@ -30777,7 +30777,7 @@
     "Opinion Nigeria": 1,
     "The Guardian": 3,
     "懂球帝": 3,
-    "Bloody Elbow": 5,
+    "Bloody Elbow": 8,
     "Heavy.com": 2,
     "EADaily": 1,
     "SBS": 1,
@@ -30819,7 +30819,11 @@
     "يمن مونيتور": 1,
     "houseofsaud.com": 1,
     "Inquirer.net": 1,
-    "The Big Lead": 1
+    "The Big Lead": 1,
+    "NDTV Profit": 1,
+    "NewsCord": 1,
+    "Firstpost": 1,
+    "Kurdistan24": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30869,7 +30873,7 @@
     ],
     "MMA Mania": [
      0,
-     5,
+     6,
      0
     ],
     "MMA Sucka": [
@@ -30929,7 +30933,7 @@
     ],
     "Bloomberg": [
      0,
-     47,
+     54,
      0
     ],
     "WSJ": [
@@ -31094,7 +31098,7 @@
     ],
     "Bloody Elbow": [
      0,
-     5,
+     8,
      0
     ],
     "Heavy.com": [
@@ -31303,6 +31307,26 @@
      0
     ],
     "The Big Lead": [
+     0,
+     1,
+     0
+    ],
+    "NDTV Profit": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
      0,
      1,
      0
