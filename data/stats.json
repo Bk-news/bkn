@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 500,
-   "news": 498,
+   "total": 502,
+   "news": 500,
    "articles": 2,
    "positive": 0,
-   "neutral": 500,
+   "neutral": 502,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 73,
-    "GB": 94,
+    "SA": 74,
+    "GB": 95,
     "US": 113,
     "HK": 3,
     "FR": 63,
@@ -30724,9 +30724,9 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 64,
+    "Arab News": 65,
     "Around Prague": 1,
-    "Financial Times": 45,
+    "Financial Times": 46,
     "Saudi Gazette": 18,
     "Bloomberg.com": 9,
     "Al-Monitor": 23,
@@ -30835,7 +30835,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "Around Prague": [
@@ -30845,7 +30845,7 @@
     ],
     "Financial Times": [
      0,
-     45,
+     46,
      0
     ],
     "Saudi Gazette": [
@@ -31346,36 +31346,36 @@
    }
   },
   "2026-12-07": {
-   "total": 193,
-   "news": 189,
+   "total": 231,
+   "news": 227,
    "articles": 4,
    "positive": 0,
-   "neutral": 193,
+   "neutral": 231,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 57,
-    "FR": 23,
-    "GB": 48,
+    "US": 68,
+    "FR": 27,
+    "GB": 60,
     "JP": 1,
-    "SA": 22,
+    "SA": 27,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 25,
+    "Bloomberg": 29,
     "Atlantic Council": 2,
-    "France 24": 21,
-    "The Guardian": 13,
+    "France 24": 25,
+    "The Guardian": 18,
     "The Rising Nepal": 1,
-    "Financial Times": 19,
+    "Financial Times": 22,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 15,
-    "Reuters": 13,
+    "Arab News": 18,
+    "Reuters": 17,
     "The Washington Post": 2,
-    "WSJ": 4,
+    "WSJ": 5,
     "Wamda": 1,
     "Yahoo Sports": 1,
     "MMA Junkie": 1,
@@ -31388,16 +31388,16 @@
     "Cebu Daily News": 1,
     "파이낸셜뉴스": 1,
     "懂球帝": 2,
-    "Gulf Business": 1,
+    "Gulf Business": 2,
     "Business Standard": 1,
     "Yemen Online": 1,
     "The Express Tribune": 1,
     "The Independent": 1,
     "Facebook": 1,
     "Spiegel": 2,
-    "AP News": 11,
+    "AP News": 16,
     "TravelMole": 1,
-    "Saudi Gazette": 9,
+    "Saudi Gazette": 11,
     "Al-Monitor": 5,
     "Le Monde.fr": 2,
     "The New York Times": 4,
@@ -31412,13 +31412,18 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 1,
-    "Port Technology": 1
+    "Bloomberg.com": 2,
+    "Port Technology": 1,
+    "Partnerships Bulletin": 1,
+    "Canadian Lawyer": 1,
+    "Live and Let's Fly": 1,
+    "Middle East Online": 1,
+    "Egyptian Gazette": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     25,
+     29,
      0
     ],
     "Atlantic Council": [
@@ -31428,12 +31433,12 @@
     ],
     "France 24": [
      0,
-     21,
+     25,
      0
     ],
     "The Guardian": [
      0,
-     13,
+     18,
      0
     ],
     "The Rising Nepal": [
@@ -31443,7 +31448,7 @@
     ],
     "Financial Times": [
      0,
-     19,
+     22,
      0
     ],
     "Nikkei Asia": [
@@ -31458,12 +31463,12 @@
     ],
     "Arab News": [
      0,
-     15,
+     18,
      0
     ],
     "Reuters": [
      0,
-     13,
+     17,
      0
     ],
     "The Washington Post": [
@@ -31473,7 +31478,7 @@
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "Wamda": [
@@ -31538,7 +31543,7 @@
     ],
     "Gulf Business": [
      0,
-     1,
+     2,
      0
     ],
     "Business Standard": [
@@ -31573,7 +31578,7 @@
     ],
     "AP News": [
      0,
-     11,
+     16,
      0
     ],
     "TravelMole": [
@@ -31583,7 +31588,7 @@
     ],
     "Saudi Gazette": [
      0,
-     9,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -31658,10 +31663,35 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "Port Technology": [
+     0,
+     1,
+     0
+    ],
+    "Partnerships Bulletin": [
+     0,
+     1,
+     0
+    ],
+    "Canadian Lawyer": [
+     0,
+     1,
+     0
+    ],
+    "Live and Let's Fly": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
      0,
      1,
      0
