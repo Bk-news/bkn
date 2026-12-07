@@ -30040,17 +30040,17 @@
    }
   },
   "2026-12-05": {
-   "total": 575,
-   "news": 575,
+   "total": 577,
+   "news": 577,
    "articles": 0,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 577,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 108,
-    "GB": 111,
+    "GB": 113,
     "SA": 85,
     "FR": 42,
     "HK": 2,
@@ -30062,7 +30062,7 @@
     "The New York Times": 16,
     "RotoWire": 1,
     "Bloomberg.com": 51,
-    "Financial Times": 52,
+    "Financial Times": 54,
     "Arab News": 72,
     "Reuters": 48,
     "IDNFinancials": 1,
@@ -30189,7 +30189,7 @@
     ],
     "Financial Times": [
      0,
-     52,
+     54,
      0
     ],
     "Arab News": [
@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 486,
-   "news": 484,
+   "total": 487,
+   "news": 485,
    "articles": 2,
    "positive": 0,
-   "neutral": 486,
+   "neutral": 487,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 73,
-    "GB": 86,
+    "GB": 87,
     "US": 110,
     "HK": 3,
     "FR": 62,
@@ -30746,7 +30746,7 @@
     "The New York Times": 8,
     "Bloomberg": 54,
     "WSJ": 6,
-    "BBC": 5,
+    "BBC": 6,
     "AP News": 9,
     "The Washington Post": 1,
     "Spiegel": 1,
@@ -30945,7 +30945,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "AP News": [
@@ -31346,11 +31346,11 @@
    }
   },
   "2026-12-07": {
-   "total": 49,
-   "news": 47,
+   "total": 50,
+   "news": 48,
    "articles": 2,
    "positive": 0,
-   "neutral": 49,
+   "neutral": 50,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -31383,7 +31383,8 @@
     "ANI News": 1,
     "MMA Mania": 1,
     "Malay Mail": 1,
-    "Cebu Daily News": 1
+    "Cebu Daily News": 1,
+    "파이낸셜뉴스": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31492,6 +31493,11 @@
      0
     ],
     "Cebu Daily News": [
+     0,
+     1,
+     0
+    ],
+    "파이낸셜뉴스": [
      0,
      1,
      0
