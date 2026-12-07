@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 598,
-   "news": 596,
+   "total": 599,
+   "news": 597,
    "articles": 2,
    "positive": 0,
-   "neutral": 598,
+   "neutral": 599,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
-    "GB": 142,
+    "GB": 143,
     "US": 152,
     "HK": 3,
     "FR": 64,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 49,
+    "The Guardian": 50,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -31091,7 +31091,7 @@
     ],
     "The Guardian": [
      0,
-     49,
+     50,
      0
     ],
     "懂球帝": [
@@ -31352,17 +31352,17 @@
    }
   },
   "2026-12-07": {
-   "total": 371,
-   "news": 367,
+   "total": 374,
+   "news": 370,
    "articles": 4,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 374,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 111,
     "FR": 39,
-    "GB": 95,
+    "GB": 97,
     "JP": 1,
     "SA": 31,
     "DE": 2,
@@ -31373,7 +31373,7 @@
     "Bloomberg": 48,
     "Atlantic Council": 2,
     "France 24": 37,
-    "The Guardian": 36,
+    "The Guardian": 38,
     "The Rising Nepal": 1,
     "Financial Times": 35,
     "Nikkei Asia": 1,
@@ -31458,7 +31458,8 @@
     "EssentiallySports": 2,
     "Daily Express": 1,
     "The Defense Post": 1,
-    "International Policy Digest": 1
+    "International Policy Digest": 1,
+    "MMA Sucka": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31478,7 +31479,7 @@
     ],
     "The Guardian": [
      0,
-     36,
+     38,
      0
     ],
     "The Rising Nepal": [
@@ -31902,6 +31903,11 @@
      0
     ],
     "International Policy Digest": [
+     0,
+     1,
+     0
+    ],
+    "MMA Sucka": [
      0,
      1,
      0
