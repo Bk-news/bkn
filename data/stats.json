@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 568,
-   "news": 566,
+   "total": 569,
+   "news": 567,
    "articles": 2,
    "positive": 0,
-   "neutral": 568,
+   "neutral": 569,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 79,
     "GB": 129,
-    "US": 139,
+    "US": 140,
     "HK": 3,
     "FR": 64,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 33,
+    "AP News": 34,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     33,
+     34,
      0
     ],
     "The Washington Post": [
@@ -31346,30 +31346,30 @@
    }
   },
   "2026-12-07": {
-   "total": 326,
-   "news": 322,
+   "total": 333,
+   "news": 329,
    "articles": 4,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 333,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 91,
+    "US": 94,
     "FR": 39,
-    "GB": 83,
+    "GB": 84,
     "JP": 1,
-    "SA": 28,
+    "SA": 29,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 42,
+    "Bloomberg": 43,
     "Atlantic Council": 2,
     "France 24": 37,
     "The Guardian": 30,
     "The Rising Nepal": 1,
-    "Financial Times": 31,
+    "Financial Times": 32,
     "Nikkei Asia": 1,
     "BBC": 4,
     "Arab News": 21,
@@ -31395,9 +31395,9 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 24,
+    "AP News": 26,
     "TravelMole": 1,
-    "Saudi Gazette": 11,
+    "Saudi Gazette": 12,
     "Al-Monitor": 5,
     "Le Monde.fr": 2,
     "The New York Times": 4,
@@ -31442,14 +31442,15 @@
     "NY Fights": 1,
     "Zawya": 2,
     "アラブニュース": 1,
-    "www.marketscreener.com": 1,
+    "www.marketscreener.com": 2,
     "The Star": 1,
-    "finway.com.ua": 1
+    "finway.com.ua": 1,
+    "ucanews.com": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     42,
+     43,
      0
     ],
     "Atlantic Council": [
@@ -31474,7 +31475,7 @@
     ],
     "Financial Times": [
      0,
-     31,
+     32,
      0
     ],
     "Nikkei Asia": [
@@ -31604,7 +31605,7 @@
     ],
     "AP News": [
      0,
-     24,
+     26,
      0
     ],
     "TravelMole": [
@@ -31614,7 +31615,7 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     12,
      0
     ],
     "Al-Monitor": [
@@ -31839,7 +31840,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "The Star": [
@@ -31848,6 +31849,11 @@
      0
     ],
     "finway.com.ua": [
+     0,
+     1,
+     0
+    ],
+    "ucanews.com": [
      0,
      1,
      0
