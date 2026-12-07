@@ -30705,11 +30705,11 @@
    }
   },
   "2026-12-06": {
-   "total": 490,
-   "news": 488,
+   "total": 492,
+   "news": 490,
    "articles": 2,
    "positive": 0,
-   "neutral": 490,
+   "neutral": 492,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -30741,7 +30741,7 @@
     "South China Morning Post": 3,
     "France 24": 59,
     "Reuters": 35,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
     "Bloomberg": 56,
@@ -30776,7 +30776,7 @@
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
     "The Guardian": 3,
-    "懂球帝": 3,
+    "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
     "EADaily": 1,
@@ -30920,7 +30920,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "Anadolu Ajansı": [
@@ -31095,7 +31095,7 @@
     ],
     "懂球帝": [
      0,
-     3,
+     4,
      0
     ],
     "Bloody Elbow": [
@@ -31346,11 +31346,11 @@
    }
   },
   "2026-12-07": {
-   "total": 58,
-   "news": 56,
+   "total": 59,
+   "news": 57,
    "articles": 2,
    "positive": 0,
-   "neutral": 58,
+   "neutral": 59,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -31386,7 +31386,8 @@
     "Cebu Daily News": 1,
     "파이낸셜뉴스": 1,
     "懂球帝": 1,
-    "Gulf Business": 1
+    "Gulf Business": 1,
+    "Business Standard": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31510,6 +31511,11 @@
      0
     ],
     "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "Business Standard": [
      0,
      1,
      0
