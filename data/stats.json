@@ -31352,11 +31352,11 @@
    }
   },
   "2026-12-07": {
-   "total": 384,
-   "news": 380,
+   "total": 385,
+   "news": 381,
    "articles": 4,
    "positive": 0,
-   "neutral": 384,
+   "neutral": 385,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -31459,7 +31459,8 @@
     "Daily Express": 1,
     "The Defense Post": 1,
     "International Policy Digest": 1,
-    "MMA Sucka": 1
+    "MMA Sucka": 1,
+    "Investing.com": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31908,6 +31909,11 @@
      0
     ],
     "MMA Sucka": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
      0,
      1,
      0
