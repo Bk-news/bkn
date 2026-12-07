@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 483,
-   "news": 481,
+   "total": 486,
+   "news": 484,
    "articles": 2,
    "positive": 0,
-   "neutral": 483,
+   "neutral": 486,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 73,
-    "GB": 85,
+    "GB": 86,
     "US": 110,
     "HK": 3,
     "FR": 62,
@@ -30740,7 +30740,7 @@
     "AOL.com": 1,
     "South China Morning Post": 3,
     "France 24": 59,
-    "Reuters": 34,
+    "Reuters": 35,
     "وكالة الأنباء السعودية": 3,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
@@ -30823,7 +30823,9 @@
     "NDTV Profit": 1,
     "NewsCord": 1,
     "Firstpost": 1,
-    "Kurdistan24": 1
+    "Kurdistan24": 1,
+    "Nacionale": 1,
+    "NDTV Sports": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30913,7 +30915,7 @@
     ],
     "Reuters": [
      0,
-     34,
+     35,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -31330,15 +31332,25 @@
      0,
      1,
      0
+    ],
+    "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "NDTV Sports": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-07": {
-   "total": 47,
-   "news": 45,
+   "total": 49,
+   "news": 47,
    "articles": 2,
    "positive": 0,
-   "neutral": 47,
+   "neutral": 49,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -31369,7 +31381,9 @@
     "TVC News": 1,
     "South China Morning Post": 1,
     "ANI News": 1,
-    "MMA Mania": 1
+    "MMA Mania": 1,
+    "Malay Mail": 1,
+    "Cebu Daily News": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31468,6 +31482,16 @@
      0
     ],
     "MMA Mania": [
+     0,
+     1,
+     0
+    ],
+    "Malay Mail": [
+     0,
+     1,
+     0
+    ],
+    "Cebu Daily News": [
      0,
      1,
      0
