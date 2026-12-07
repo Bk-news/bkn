@@ -30040,16 +30040,16 @@
    }
   },
   "2026-12-05": {
-   "total": 592,
-   "news": 592,
+   "total": 600,
+   "news": 600,
    "articles": 0,
    "positive": 0,
-   "neutral": 592,
+   "neutral": 600,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
-    "US": 112,
+    "US": 120,
     "GB": 121,
     "SA": 88,
     "FR": 42,
@@ -30078,7 +30078,7 @@
     "France 24": 35,
     "Al-Monitor": 18,
     "BBC": 9,
-    "AP News": 10,
+    "AP News": 18,
     "ИФЗ РАН": 1,
     "Middle East Online": 2,
     "Anadolu Ajansı": 3,
@@ -30269,7 +30269,7 @@
     ],
     "AP News": [
      0,
-     10,
+     18,
      0
     ],
     "ИФЗ РАН": [
@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 541,
-   "news": 539,
+   "total": 563,
+   "news": 561,
    "articles": 2,
    "positive": 0,
-   "neutral": 541,
+   "neutral": 563,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 79,
-    "GB": 109,
-    "US": 132,
+    "GB": 124,
+    "US": 139,
     "HK": 3,
     "FR": 64,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 26,
+    "AP News": 33,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 19,
+    "The Guardian": 34,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     26,
+     33,
      0
     ],
     "The Washington Post": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     19,
+     34,
      0
     ],
     "懂球帝": [
@@ -31346,11 +31346,11 @@
    }
   },
   "2026-12-07": {
-   "total": 304,
-   "news": 300,
+   "total": 314,
+   "news": 310,
    "articles": 4,
    "positive": 0,
-   "neutral": 304,
+   "neutral": 314,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -31393,7 +31393,7 @@
     "Yemen Online": 1,
     "The Express Tribune": 1,
     "The Independent": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "Spiegel": 2,
     "AP News": 21,
     "TravelMole": 1,
@@ -31420,7 +31420,7 @@
     "Middle East Online": 1,
     "Egyptian Gazette": 1,
     "Public Investment Fund": 1,
-    "Intelligence Online": 1,
+    "Intelligence Online": 2,
     "Tamil Guardian": 1,
     "Construction Week Online": 1,
     "Fruitnet": 1,
@@ -31434,8 +31434,14 @@
     "Telecompaper": 1,
     "GlobeNewswire": 1,
     "شبكة يافا الإخبارية": 2,
-    "https://houseofsaud.com/": 1,
-    "Condé Nast Traveller Middle East": 1
+    "https://houseofsaud.com/": 2,
+    "Condé Nast Traveller Middle East": 1,
+    "EIN News": 1,
+    "Dealroom": 1,
+    "巴士的報": 1,
+    "NY Fights": 1,
+    "Zawya": 2,
+    "アラブニュース": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31585,7 +31591,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "Spiegel": [
@@ -31720,7 +31726,7 @@
     ],
     "Intelligence Online": [
      0,
-     1,
+     2,
      0
     ],
     "Tamil Guardian": [
@@ -31790,10 +31796,40 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "EIN News": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "NY Fights": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     2,
+     0
+    ],
+    "アラブニュース": [
      0,
      1,
      0
