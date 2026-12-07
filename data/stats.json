@@ -31346,24 +31346,24 @@
    }
   },
   "2026-12-07": {
-   "total": 73,
-   "news": 71,
+   "total": 76,
+   "news": 74,
    "articles": 2,
    "positive": 0,
-   "neutral": 73,
+   "neutral": 76,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 19,
+    "US": 21,
     "FR": 12,
-    "GB": 15,
+    "GB": 16,
     "JP": 1,
     "SA": 3,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 15,
+    "Bloomberg": 16,
     "Atlantic Council": 2,
     "France 24": 12,
     "The Guardian": 3,
@@ -31372,7 +31372,7 @@
     "Nikkei Asia": 1,
     "BBC": 1,
     "Arab News": 4,
-    "Reuters": 2,
+    "Reuters": 3,
     "The Washington Post": 1,
     "WSJ": 1,
     "Wamda": 1,
@@ -31393,12 +31393,13 @@
     "The Express Tribune": 1,
     "The Independent": 1,
     "Facebook": 1,
-    "Spiegel": 1
+    "Spiegel": 1,
+    "AP News": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     15,
+     16,
      0
     ],
     "Atlantic Council": [
@@ -31443,7 +31444,7 @@
     ],
     "Reuters": [
      0,
-     2,
+     3,
      0
     ],
     "The Washington Post": [
@@ -31547,6 +31548,11 @@
      0
     ],
     "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
      0,
      1,
      0
