@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 581,
-   "news": 579,
+   "total": 587,
+   "news": 585,
    "articles": 2,
    "positive": 0,
-   "neutral": 581,
+   "neutral": 587,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 81,
-    "GB": 133,
-    "US": 146,
+    "SA": 82,
+    "GB": 134,
+    "US": 149,
     "HK": 3,
     "FR": 64,
     "DE": 1,
@@ -30724,7 +30724,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 72,
+    "Arab News": 73,
     "Around Prague": 1,
     "Financial Times": 46,
     "Saudi Gazette": 18,
@@ -30740,14 +30740,14 @@
     "AOL.com": 1,
     "South China Morning Post": 3,
     "France 24": 60,
-    "Reuters": 41,
+    "Reuters": 42,
     "وكالة الأنباء السعودية": 4,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 40,
+    "AP News": 43,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30825,7 +30825,8 @@
     "Firstpost": 1,
     "Kurdistan24": 1,
     "Nacionale": 1,
-    "NDTV Sports": 1
+    "NDTV Sports": 1,
+    "MMA Crossfire": 1
    },
    "sourceTone": {
     "Awful Announcing": [
@@ -30835,7 +30836,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "Around Prague": [
@@ -30915,7 +30916,7 @@
     ],
     "Reuters": [
      0,
-     41,
+     42,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30950,7 +30951,7 @@
     ],
     "AP News": [
      0,
-     40,
+     43,
      0
     ],
     "The Washington Post": [
@@ -31342,19 +31343,24 @@
      0,
      1,
      0
+    ],
+    "MMA Crossfire": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-07": {
-   "total": 362,
-   "news": 358,
+   "total": 364,
+   "news": 360,
    "articles": 4,
    "positive": 0,
-   "neutral": 362,
+   "neutral": 364,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 107,
+    "US": 109,
     "FR": 39,
     "GB": 91,
     "JP": 1,
@@ -31364,7 +31370,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 47,
+    "Bloomberg": 48,
     "Atlantic Council": 2,
     "France 24": 37,
     "The Guardian": 33,
@@ -31395,7 +31401,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 35,
+    "AP News": 36,
     "TravelMole": 1,
     "Saudi Gazette": 12,
     "Al-Monitor": 5,
@@ -31457,7 +31463,7 @@
    "sourceTone": {
     "Bloomberg": [
      0,
-     47,
+     48,
      0
     ],
     "Atlantic Council": [
@@ -31612,7 +31618,7 @@
     ],
     "AP News": [
      0,
-     35,
+     36,
      0
     ],
     "TravelMole": [
