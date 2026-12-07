@@ -31346,15 +31346,15 @@
    }
   },
   "2026-12-07": {
-   "total": 66,
-   "news": 64,
+   "total": 69,
+   "news": 67,
    "articles": 2,
    "positive": 0,
-   "neutral": 66,
+   "neutral": 69,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 17,
+    "US": 18,
     "FR": 12,
     "GB": 14,
     "JP": 1,
@@ -31362,7 +31362,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 13,
+    "Bloomberg": 14,
     "Atlantic Council": 2,
     "France 24": 12,
     "The Guardian": 3,
@@ -31389,12 +31389,14 @@
     "Gulf Business": 1,
     "Business Standard": 1,
     "Yemen Online": 1,
-    "The Express Tribune": 1
+    "The Express Tribune": 1,
+    "The Independent": 1,
+    "Facebook": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     13,
+     14,
      0
     ],
     "Atlantic Council": [
@@ -31528,6 +31530,16 @@
      0
     ],
     "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
      0,
      1,
      0
