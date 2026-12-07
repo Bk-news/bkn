@@ -31346,11 +31346,11 @@
    }
   },
   "2026-12-07": {
-   "total": 71,
-   "news": 69,
+   "total": 72,
+   "news": 70,
    "articles": 2,
    "positive": 0,
-   "neutral": 71,
+   "neutral": 72,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -31358,7 +31358,8 @@
     "FR": 12,
     "GB": 15,
     "JP": 1,
-    "SA": 3
+    "SA": 3,
+    "DE": 1
    },
    "topics": {},
    "sources": {
@@ -31391,7 +31392,8 @@
     "Yemen Online": 1,
     "The Express Tribune": 1,
     "The Independent": 1,
-    "Facebook": 1
+    "Facebook": 1,
+    "Spiegel": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31540,6 +31542,11 @@
      0
     ],
     "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
      0,
      1,
      0
