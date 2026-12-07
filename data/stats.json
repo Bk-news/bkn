@@ -30040,18 +30040,18 @@
    }
   },
   "2026-12-05": {
-   "total": 588,
-   "news": 588,
+   "total": 589,
+   "news": 589,
    "articles": 0,
    "positive": 0,
-   "neutral": 588,
+   "neutral": 589,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "DE": 4,
     "US": 109,
     "GB": 121,
-    "SA": 87,
+    "SA": 88,
     "FR": 42,
     "HK": 2,
     "JP": 1
@@ -30063,7 +30063,7 @@
     "RotoWire": 1,
     "Bloomberg.com": 51,
     "Financial Times": 56,
-    "Arab News": 74,
+    "Arab News": 75,
     "Reuters": 49,
     "IDNFinancials": 1,
     "Sherdog": 9,
@@ -30194,7 +30194,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "Reuters": [
@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 509,
-   "news": 507,
+   "total": 518,
+   "news": 516,
    "articles": 2,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 518,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 78,
-    "GB": 96,
-    "US": 115,
+    "SA": 79,
+    "GB": 99,
+    "US": 120,
     "HK": 3,
     "FR": 63,
     "DE": 1,
@@ -30724,7 +30724,7 @@
    "topics": {},
    "sources": {
     "Awful Announcing": 1,
-    "Arab News": 69,
+    "Arab News": 70,
     "Around Prague": 1,
     "Financial Times": 46,
     "Saudi Gazette": 18,
@@ -30740,14 +30740,14 @@
     "AOL.com": 1,
     "South China Morning Post": 3,
     "France 24": 59,
-    "Reuters": 38,
+    "Reuters": 39,
     "وكالة الأنباء السعودية": 4,
     "Anadolu Ajansı": 4,
     "The New York Times": 8,
     "Bloomberg": 56,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 11,
+    "AP News": 16,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 7,
+    "The Guardian": 9,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30835,7 +30835,7 @@
     ],
     "Arab News": [
      0,
-     69,
+     70,
      0
     ],
     "Around Prague": [
@@ -30915,7 +30915,7 @@
     ],
     "Reuters": [
      0,
-     38,
+     39,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     11,
+     16,
      0
     ],
     "The Washington Post": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     7,
+     9,
      0
     ],
     "懂球帝": [
@@ -31346,33 +31346,33 @@
    }
   },
   "2026-12-07": {
-   "total": 260,
-   "news": 256,
+   "total": 290,
+   "news": 286,
    "articles": 4,
    "positive": 0,
-   "neutral": 260,
+   "neutral": 290,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 78,
-    "FR": 33,
-    "GB": 67,
+    "US": 85,
+    "FR": 39,
+    "GB": 77,
     "JP": 1,
-    "SA": 27,
+    "SA": 28,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 34,
+    "Bloomberg": 40,
     "Atlantic Council": 2,
-    "France 24": 31,
-    "The Guardian": 24,
+    "France 24": 37,
+    "The Guardian": 28,
     "The Rising Nepal": 1,
-    "Financial Times": 22,
+    "Financial Times": 28,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 18,
+    "Arab News": 20,
     "Reuters": 18,
     "The Washington Post": 2,
     "WSJ": 5,
@@ -31395,7 +31395,7 @@
     "The Independent": 1,
     "Facebook": 1,
     "Spiegel": 2,
-    "AP News": 20,
+    "AP News": 21,
     "TravelMole": 1,
     "Saudi Gazette": 11,
     "Al-Monitor": 5,
@@ -31423,12 +31423,17 @@
     "Intelligence Online": 1,
     "Tamil Guardian": 1,
     "Construction Week Online": 1,
-    "Fruitnet": 1
+    "Fruitnet": 1,
+    "Gotrade": 1,
+    "The National": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Norton Rose Fulbright": 1,
+    "Crux Investor": 1
    },
    "sourceTone": {
     "Bloomberg": [
      0,
-     34,
+     40,
      0
     ],
     "Atlantic Council": [
@@ -31438,12 +31443,12 @@
     ],
     "France 24": [
      0,
-     31,
+     37,
      0
     ],
     "The Guardian": [
      0,
-     24,
+     28,
      0
     ],
     "The Rising Nepal": [
@@ -31453,7 +31458,7 @@
     ],
     "Financial Times": [
      0,
-     22,
+     28,
      0
     ],
     "Nikkei Asia": [
@@ -31468,7 +31473,7 @@
     ],
     "Arab News": [
      0,
-     18,
+     20,
      0
     ],
     "Reuters": [
@@ -31583,7 +31588,7 @@
     ],
     "AP News": [
      0,
-     20,
+     21,
      0
     ],
     "TravelMole": [
@@ -31722,6 +31727,31 @@
      0
     ],
     "Fruitnet": [
+     0,
+     1,
+     0
+    ],
+    "Gotrade": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Norton Rose Fulbright": [
+     0,
+     1,
+     0
+    ],
+    "Crux Investor": [
      0,
      1,
      0
