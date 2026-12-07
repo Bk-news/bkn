@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 575,
-   "news": 573,
+   "total": 579,
+   "news": 577,
    "articles": 2,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 579,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 80,
-    "GB": 131,
-    "US": 143,
+    "GB": 132,
+    "US": 146,
     "HK": 3,
     "FR": 64,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 37,
+    "AP News": 40,
     "The Washington Post": 1,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30775,7 +30775,7 @@
     "Middle East Eye": 2,
     "The Defense Post": 1,
     "Opinion Nigeria": 1,
-    "The Guardian": 39,
+    "The Guardian": 40,
     "懂球帝": 4,
     "Bloody Elbow": 8,
     "Heavy.com": 2,
@@ -30950,7 +30950,7 @@
     ],
     "AP News": [
      0,
-     37,
+     40,
      0
     ],
     "The Washington Post": [
@@ -31090,7 +31090,7 @@
     ],
     "The Guardian": [
      0,
-     39,
+     40,
      0
     ],
     "懂球帝": [
@@ -31346,19 +31346,19 @@
    }
   },
   "2026-12-07": {
-   "total": 351,
-   "news": 347,
+   "total": 356,
+   "news": 352,
    "articles": 4,
    "positive": 0,
-   "neutral": 351,
+   "neutral": 356,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "US": 100,
+    "US": 103,
     "FR": 39,
     "GB": 90,
     "JP": 1,
-    "SA": 29,
+    "SA": 30,
     "DE": 2,
     "HK": 5
    },
@@ -31372,7 +31372,7 @@
     "Financial Times": 34,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 21,
+    "Arab News": 22,
     "Reuters": 21,
     "The Washington Post": 2,
     "WSJ": 5,
@@ -31395,7 +31395,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 29,
+    "AP News": 32,
     "TravelMole": 1,
     "Saudi Gazette": 12,
     "Al-Monitor": 5,
@@ -31450,7 +31450,8 @@
     "SPORTbible": 1,
     "Organiser": 1,
     "EssentiallySports": 2,
-    "Daily Express": 1
+    "Daily Express": 1,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31495,7 +31496,7 @@
     ],
     "Arab News": [
      0,
-     21,
+     22,
      0
     ],
     "Reuters": [
@@ -31610,7 +31611,7 @@
     ],
     "AP News": [
      0,
-     29,
+     32,
      0
     ],
     "TravelMole": [
@@ -31884,6 +31885,11 @@
      0
     ],
     "Daily Express": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
      0,
      1,
      0
