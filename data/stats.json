@@ -31346,11 +31346,11 @@
    }
   },
   "2026-12-07": {
-   "total": 64,
-   "news": 62,
+   "total": 66,
+   "news": 64,
    "articles": 2,
    "positive": 0,
-   "neutral": 64,
+   "neutral": 66,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -31387,7 +31387,9 @@
     "파이낸셜뉴스": 1,
     "懂球帝": 1,
     "Gulf Business": 1,
-    "Business Standard": 1
+    "Business Standard": 1,
+    "Yemen Online": 1,
+    "The Express Tribune": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31516,6 +31518,16 @@
      0
     ],
     "Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
      0,
      1,
      0
