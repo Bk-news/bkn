@@ -31352,11 +31352,11 @@
    }
   },
   "2026-12-07": {
-   "total": 385,
-   "news": 381,
+   "total": 387,
+   "news": 383,
    "articles": 4,
    "positive": 0,
-   "neutral": 385,
+   "neutral": 387,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -31364,7 +31364,7 @@
     "FR": 39,
     "GB": 98,
     "JP": 1,
-    "SA": 31,
+    "SA": 32,
     "DE": 2,
     "HK": 5
    },
@@ -31378,7 +31378,7 @@
     "Financial Times": 35,
     "Nikkei Asia": 1,
     "BBC": 4,
-    "Arab News": 23,
+    "Arab News": 24,
     "Reuters": 22,
     "The Washington Post": 2,
     "WSJ": 6,
@@ -31460,7 +31460,8 @@
     "The Defense Post": 1,
     "International Policy Digest": 1,
     "MMA Sucka": 1,
-    "Investing.com": 1
+    "Investing.com": 1,
+    "World Organisation Against Torture | OMCT": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31505,7 +31506,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     24,
      0
     ],
     "Reuters": [
@@ -31914,6 +31915,11 @@
      0
     ],
     "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "World Organisation Against Torture | OMCT": [
      0,
      1,
      0
