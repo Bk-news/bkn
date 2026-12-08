@@ -31364,11 +31364,11 @@
    }
   },
   "2026-12-07": {
-   "total": 726,
-   "news": 716,
+   "total": 727,
+   "news": 717,
    "articles": 10,
    "positive": 0,
-   "neutral": 726,
+   "neutral": 727,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -31520,7 +31520,8 @@
     "Yahoo": 1,
     "SFG Media": 1,
     "MMANews.com": 1,
-    "Iraqi News": 1
+    "Iraqi News": 1,
+    "Fighters Only": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -32214,6 +32215,11 @@
      0
     ],
     "Iraqi News": [
+     0,
+     1,
+     0
+    ],
+    "Fighters Only": [
      0,
      1,
      0
