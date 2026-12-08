@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 856,
-   "news": 846,
+   "total": 859,
+   "news": 849,
    "articles": 10,
    "positive": 0,
-   "neutral": 856,
+   "neutral": 859,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 320,
+    "US": 321,
     "FR": 77,
-    "GB": 193,
+    "GB": 195,
     "JP": 2,
     "SA": 87,
     "DE": 2,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 2,
     "BBC": 9,
     "Arab News": 65,
-    "Reuters": 96,
+    "Reuters": 98,
     "The Washington Post": 2,
     "WSJ": 13,
     "Wamda": 1,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 89,
+    "Bloomberg.com": 90,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     96,
+     98,
      0
     ],
     "The Washington Post": [
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     89,
+     90,
      0
     ],
     "Port Technology": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 554,
-   "news": 542,
+   "total": 560,
+   "news": 548,
    "articles": 12,
    "positive": 0,
-   "neutral": 554,
+   "neutral": 560,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 84,
+    "SA": 86,
     "FR": 57,
     "US": 96,
-    "GB": 147,
+    "GB": 150,
     "HK": 4,
     "JP": 1
    },
@@ -32259,10 +32259,10 @@
     "Saudi Gazette": 23,
     "Chron": 1,
     "France 24": 55,
-    "Arab News": 71,
+    "Arab News": 73,
     "Bloomberg.com": 15,
     "WSJ": 15,
-    "Reuters": 110,
+    "Reuters": 113,
     "https://houseofsaud.com/": 9,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32378,7 +32378,8 @@
     "Defense Express": 1,
     "The Nigerian Observer": 1,
     "WTOP News": 1,
-    "Al Jazeera": 1
+    "Al Jazeera": 1,
+    "The Joplin Globe": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32398,7 +32399,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     73,
      0
     ],
     "Bloomberg.com": [
@@ -32413,7 +32414,7 @@
     ],
     "Reuters": [
      0,
-     110,
+     113,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32992,6 +32993,11 @@
      0
     ],
     "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "The Joplin Globe": [
      0,
      1,
      0
