@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 552,
-   "news": 540,
+   "total": 553,
+   "news": 541,
    "articles": 12,
    "positive": 0,
-   "neutral": 552,
+   "neutral": 553,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32377,7 +32377,8 @@
     "Sportsnaut": 1,
     "Defense Express": 1,
     "The Nigerian Observer": 1,
-    "WTOP News": 1
+    "WTOP News": 1,
+    "Al Jazeera": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32986,6 +32987,11 @@
      0
     ],
     "WTOP News": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
      0,
      1,
      0
