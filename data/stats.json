@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 637,
-   "news": 635,
+   "total": 638,
+   "news": 636,
    "articles": 2,
    "positive": 0,
-   "neutral": 637,
+   "neutral": 638,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
     "GB": 153,
-    "US": 177,
+    "US": 178,
     "HK": 3,
     "FR": 65,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 70,
+    "AP News": 71,
     "The Washington Post": 2,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30953,7 +30953,7 @@
     ],
     "AP News": [
      0,
-     70,
+     71,
      0
     ],
     "The Washington Post": [
@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 715,
-   "news": 705,
+   "total": 718,
+   "news": 708,
    "articles": 10,
    "positive": 0,
-   "neutral": 715,
+   "neutral": 718,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 257,
+    "US": 258,
     "FR": 73,
     "GB": 131,
     "JP": 2,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 58,
+    "Bloomberg.com": 59,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31518,7 +31518,9 @@
     "TradingView": 1,
     "Yahoo Finance": 1,
     "Yahoo": 1,
-    "SFG Media": 1
+    "SFG Media": 1,
+    "MMANews.com": 1,
+    "Iraqi News": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31763,7 +31765,7 @@
     ],
     "Bloomberg.com": [
      0,
-     58,
+     59,
      0
     ],
     "Port Technology": [
@@ -32202,6 +32204,16 @@
      0
     ],
     "SFG Media": [
+     0,
+     1,
+     0
+    ],
+    "MMANews.com": [
+     0,
+     1,
+     0
+    ],
+    "Iraqi News": [
      0,
      1,
      0
