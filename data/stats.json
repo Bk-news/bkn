@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 786,
-   "news": 776,
+   "total": 787,
+   "news": 777,
    "articles": 10,
    "positive": 0,
-   "neutral": 786,
+   "neutral": 787,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 302,
+    "US": 303,
     "FR": 74,
     "GB": 146,
     "JP": 2,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 82,
+    "Bloomberg.com": 83,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     82,
+     83,
      0
     ],
     "Port Technology": [
@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 234,
-   "news": 230,
+   "total": 235,
+   "news": 231,
    "articles": 4,
    "positive": 0,
-   "neutral": 234,
+   "neutral": 235,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32320,7 +32320,8 @@
     "巴士的報": 1,
     "صوت الإمارات": 1,
     "The Lufkin Daily News": 1,
-    "Cageside Press": 1
+    "Cageside Press": 1,
+    "www.inss.org.il": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32644,6 +32645,11 @@
      0
     ],
     "Cageside Press": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
      0,
      1,
      0
