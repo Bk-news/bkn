@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 639,
-   "news": 637,
+   "total": 640,
+   "news": 638,
    "articles": 2,
    "positive": 0,
-   "neutral": 639,
+   "neutral": 640,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
     "GB": 153,
-    "US": 179,
+    "US": 180,
     "HK": 3,
     "FR": 65,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 72,
+    "AP News": 73,
     "The Washington Post": 2,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30953,7 +30953,7 @@
     ],
     "AP News": [
      0,
-     72,
+     73,
      0
     ],
     "The Washington Post": [
@@ -32227,11 +32227,11 @@
    }
   },
   "2026-12-08": {
-   "total": 29,
-   "news": 28,
+   "total": 30,
+   "news": 29,
    "articles": 1,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 30,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -32257,7 +32257,8 @@
     "Yonhap News Agency": 1,
     "The Arab Weekly": 1,
     "The Economist": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "EFE - Agencia de noticias": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32331,6 +32332,11 @@
      0
     ],
     "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "EFE - Agencia de noticias": [
      0,
      1,
      0
