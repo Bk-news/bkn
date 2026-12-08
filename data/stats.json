@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 527,
-   "news": 515,
+   "total": 533,
+   "news": 521,
    "articles": 12,
    "positive": 0,
-   "neutral": 527,
+   "neutral": 533,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 74,
     "FR": 57,
     "US": 94,
-    "GB": 143,
+    "GB": 144,
     "HK": 4,
     "JP": 1
    },
@@ -32262,7 +32262,7 @@
     "Arab News": 61,
     "Bloomberg.com": 14,
     "WSJ": 15,
-    "Reuters": 107,
+    "Reuters": 108,
     "https://houseofsaud.com/": 9,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32318,7 +32318,7 @@
     "AzerNews": 1,
     "FWDStart": 1,
     "巴士的報": 1,
-    "صوت الإمارات": 1,
+    "صوت الإمارات": 2,
     "The Lufkin Daily News": 1,
     "Cageside Press": 1,
     "www.inss.org.il": 1,
@@ -32352,7 +32352,7 @@
     "Mugglehead Investment Magazine": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Chief Investment Officer": 1,
-    "Middle East Monitor": 1,
+    "Middle East Monitor": 2,
     "US Muslims": 2,
     "MMA Sucka": 1,
     "Goal.com": 2,
@@ -32373,7 +32373,10 @@
     "RG.org": 1,
     "BigGo Finance": 1,
     "Egypt Today": 1,
-    "New York Post": 1
+    "New York Post": 1,
+    "Sportsnaut": 1,
+    "Defense Express": 1,
+    "The Nigerian Observer": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32408,7 +32411,7 @@
     ],
     "Reuters": [
      0,
-     107,
+     108,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32688,7 +32691,7 @@
     ],
     "صوت الإمارات": [
      0,
-     1,
+     2,
      0
     ],
     "The Lufkin Daily News": [
@@ -32858,7 +32861,7 @@
     ],
     "Middle East Monitor": [
      0,
-     1,
+     2,
      0
     ],
     "US Muslims": [
@@ -32962,6 +32965,21 @@
      0
     ],
     "New York Post": [
+     0,
+     1,
+     0
+    ],
+    "Sportsnaut": [
+     0,
+     1,
+     0
+    ],
+    "Defense Express": [
+     0,
+     1,
+     0
+    ],
+    "The Nigerian Observer": [
      0,
      1,
      0
