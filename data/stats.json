@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 251,
-   "news": 247,
+   "total": 257,
+   "news": 253,
    "articles": 4,
    "positive": 0,
-   "neutral": 251,
+   "neutral": 257,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32288,7 +32288,7 @@
     "Howl.Link": 2,
     "Gulf News": 1,
     "The National": 3,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "سانا": 2,
     "وكالة الأنباء السعودية": 1,
     "Middle East Online": 1,
@@ -32321,7 +32321,12 @@
     "صوت الإمارات": 1,
     "The Lufkin Daily News": 1,
     "Cageside Press": 1,
-    "www.inss.org.il": 1
+    "www.inss.org.il": 1,
+    "Investing.com": 1,
+    "The Big Lead": 1,
+    "MENAFN.com": 1,
+    "Türkiye Today": 1,
+    "Manchester Evening News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32486,7 +32491,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "سانا": [
@@ -32650,6 +32655,31 @@
      0
     ],
     "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "The Big Lead": [
+     0,
+     1,
+     0
+    ],
+    "MENAFN.com": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Manchester Evening News": [
      0,
      1,
      0
