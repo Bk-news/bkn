@@ -31364,11 +31364,11 @@
    }
   },
   "2026-12-07": {
-   "total": 784,
-   "news": 774,
+   "total": 786,
+   "news": 776,
    "articles": 10,
    "positive": 0,
-   "neutral": 784,
+   "neutral": 786,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -31401,7 +31401,7 @@
     "TVC News": 1,
     "South China Morning Post": 6,
     "ANI News": 1,
-    "MMA Mania": 2,
+    "MMA Mania": 3,
     "Malay Mail": 1,
     "Cebu Daily News": 1,
     "파이낸셜뉴스": 1,
@@ -31522,7 +31522,8 @@
     "MMANews.com": 1,
     "Iraqi News": 1,
     "Fighters Only": 1,
-    "A&E Magazine": 1
+    "A&E Magazine": 1,
+    "CGEP": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31622,7 +31623,7 @@
     ],
     "MMA Mania": [
      0,
-     2,
+     3,
      0
     ],
     "Malay Mail": [
@@ -32229,22 +32230,27 @@
      0,
      1,
      0
+    ],
+    "CGEP": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-08": {
-   "total": 213,
-   "news": 209,
+   "total": 226,
+   "news": 222,
    "articles": 4,
    "positive": 0,
-   "neutral": 213,
+   "neutral": 226,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 29,
     "FR": 30,
-    "US": 35,
-    "GB": 61,
+    "US": 36,
+    "GB": 64,
     "HK": 2,
     "JP": 1
    },
@@ -32253,21 +32259,21 @@
     "Saudi Gazette": 7,
     "Chron": 1,
     "France 24": 29,
-    "Arab News": 26,
+    "Arab News": 28,
     "Bloomberg.com": 6,
     "WSJ": 9,
-    "Reuters": 40,
-    "https://houseofsaud.com/": 4,
+    "Reuters": 43,
+    "https://houseofsaud.com/": 5,
     "CNN": 1,
     "South China Morning Post": 2,
-    "MMA Junkie": 1,
+    "MMA Junkie": 2,
     "Yonhap News Agency": 1,
     "The Arab Weekly": 1,
     "The Economist": 1,
     "houseofsaud.com": 1,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 1,
-    "The New York Times": 5,
+    "The New York Times": 6,
     "BBC": 7,
     "Il Sole 24 ORE": 1,
     "The Guardian": 11,
@@ -32296,7 +32302,7 @@
     "chinadailyhk": 1,
     "Dealroom": 1,
     "Hiiraan Online": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Transformer Magazine": 1,
     "Shabelle Media Network": 1,
     "MMA Mania": 1,
@@ -32309,7 +32315,11 @@
     "Kurdistan24": 1,
     "Global Times": 1,
     "Fix The News": 1,
-    "AzerNews": 1
+    "AzerNews": 1,
+    "FWDStart": 1,
+    "巴士的報": 1,
+    "صوت الإمارات": 1,
+    "The Lufkin Daily News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32329,7 +32339,7 @@
     ],
     "Arab News": [
      0,
-     26,
+     28,
      0
     ],
     "Bloomberg.com": [
@@ -32344,12 +32354,12 @@
     ],
     "Reuters": [
      0,
-     40,
+     43,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -32364,7 +32374,7 @@
     ],
     "MMA Junkie": [
      0,
-     1,
+     2,
      0
     ],
     "Yonhap News Agency": [
@@ -32399,7 +32409,7 @@
     ],
     "The New York Times": [
      0,
-     5,
+     6,
      0
     ],
     "BBC": [
@@ -32544,7 +32554,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Transformer Magazine": [
@@ -32608,6 +32618,26 @@
      0
     ],
     "AzerNews": [
+     0,
+     1,
+     0
+    ],
+    "FWDStart": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "The Lufkin Daily News": [
      0,
      1,
      0
