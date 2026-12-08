@@ -31364,36 +31364,36 @@
    }
   },
   "2026-12-07": {
-   "total": 396,
-   "news": 392,
-   "articles": 4,
+   "total": 420,
+   "news": 413,
+   "articles": 7,
    "positive": 0,
-   "neutral": 396,
+   "neutral": 420,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 124,
-    "FR": 40,
-    "GB": 100,
-    "JP": 1,
-    "SA": 33,
+    "US": 134,
+    "FR": 43,
+    "GB": 105,
+    "JP": 2,
+    "SA": 37,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "Bloomberg": 52,
-    "Atlantic Council": 2,
-    "France 24": 38,
-    "The Guardian": 40,
+    "Atlantic Council": 4,
+    "France 24": 39,
+    "The Guardian": 42,
     "The Rising Nepal": 1,
-    "Financial Times": 36,
-    "Nikkei Asia": 1,
-    "BBC": 4,
-    "Arab News": 24,
+    "Financial Times": 37,
+    "Nikkei Asia": 2,
+    "BBC": 6,
+    "Arab News": 26,
     "Reuters": 22,
     "The Washington Post": 2,
-    "WSJ": 6,
+    "WSJ": 7,
     "Wamda": 1,
     "Yahoo Sports": 1,
     "MMA Junkie": 1,
@@ -31413,13 +31413,13 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 45,
+    "AP News": 47,
     "TravelMole": 1,
-    "Saudi Gazette": 13,
-    "Al-Monitor": 6,
-    "Le Monde.fr": 2,
-    "The New York Times": 4,
-    "CNN": 1,
+    "Saudi Gazette": 15,
+    "Al-Monitor": 8,
+    "Le Monde.fr": 4,
+    "The New York Times": 5,
+    "CNN": 2,
     "Britannica": 1,
     "Foreign Affairs": 2,
     "FF News": 2,
@@ -31474,7 +31474,9 @@
     "MMA Sucka": 1,
     "Investing.com": 1,
     "World Organisation Against Torture | OMCT": 1,
-    "Breakbulk.News": 1
+    "Breakbulk.News": 1,
+    "Foreign Policy": 1,
+    "Luxurylaunches": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31484,17 +31486,17 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "France 24": [
      0,
-     38,
+     39,
      0
     ],
     "The Guardian": [
      0,
-     40,
+     42,
      0
     ],
     "The Rising Nepal": [
@@ -31504,22 +31506,22 @@
     ],
     "Financial Times": [
      0,
-     36,
+     37,
      0
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "BBC": [
      0,
-     4,
+     6,
      0
     ],
     "Arab News": [
      0,
-     24,
+     26,
      0
     ],
     "Reuters": [
@@ -31534,7 +31536,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Wamda": [
@@ -31634,7 +31636,7 @@
     ],
     "AP News": [
      0,
-     45,
+     47,
      0
     ],
     "TravelMole": [
@@ -31644,27 +31646,27 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     15,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     8,
      0
     ],
     "Le Monde.fr": [
      0,
-     2,
+     4,
      0
     ],
     "The New York Times": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
      0,
-     1,
+     2,
      0
     ],
     "Britannica": [
@@ -31938,6 +31940,109 @@
      0
     ],
     "Breakbulk.News": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "Luxurylaunches": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-08": {
+   "total": 16,
+   "news": 16,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 16,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "SA": 2,
+    "FR": 2,
+    "US": 5,
+    "GB": 2,
+    "HK": 1
+   },
+   "topics": {},
+   "sources": {
+    "Saudi Gazette": 1,
+    "Chron": 1,
+    "France 24": 2,
+    "Arab News": 1,
+    "Bloomberg.com": 3,
+    "WSJ": 1,
+    "Reuters": 2,
+    "https://houseofsaud.com/": 1,
+    "CNN": 1,
+    "South China Morning Post": 1,
+    "MMA Junkie": 1,
+    "Yonhap News Agency": 1
+   },
+   "sourceTone": {
+    "Saudi Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Chron": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     3,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     2,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "Yonhap News Agency": [
      0,
      1,
      0
