@@ -32239,15 +32239,15 @@
    }
   },
   "2026-12-08": {
-   "total": 228,
-   "news": 224,
+   "total": 231,
+   "news": 227,
    "articles": 4,
    "positive": 0,
-   "neutral": 228,
+   "neutral": 231,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 29,
+    "SA": 30,
     "FR": 30,
     "US": 36,
     "GB": 65,
@@ -32256,7 +32256,7 @@
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 7,
+    "Saudi Gazette": 8,
     "Chron": 1,
     "France 24": 29,
     "Arab News": 29,
@@ -32272,7 +32272,7 @@
     "The Economist": 1,
     "houseofsaud.com": 1,
     "EFE - Agencia de noticias": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "The New York Times": 6,
     "BBC": 7,
     "Il Sole 24 ORE": 1,
@@ -32319,12 +32319,13 @@
     "FWDStart": 1,
     "巴士的報": 1,
     "صوت الإمارات": 1,
-    "The Lufkin Daily News": 1
+    "The Lufkin Daily News": 1,
+    "Cageside Press": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     7,
+     8,
      0
     ],
     "Chron": [
@@ -32404,7 +32405,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
@@ -32638,6 +32639,11 @@
      0
     ],
     "The Lufkin Daily News": [
+     0,
+     1,
+     0
+    ],
+    "Cageside Press": [
      0,
      1,
      0
