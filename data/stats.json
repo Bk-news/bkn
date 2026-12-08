@@ -31364,19 +31364,19 @@
    }
   },
   "2026-12-07": {
-   "total": 533,
-   "news": 523,
+   "total": 573,
+   "news": 563,
    "articles": 10,
    "positive": 0,
-   "neutral": 533,
+   "neutral": 573,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 175,
-    "FR": 56,
-    "GB": 122,
+    "US": 190,
+    "FR": 64,
+    "GB": 124,
     "JP": 2,
-    "SA": 63,
+    "SA": 70,
     "DE": 2,
     "HK": 5
    },
@@ -31384,18 +31384,18 @@
    "sources": {
     "Bloomberg": 52,
     "Atlantic Council": 6,
-    "France 24": 52,
+    "France 24": 60,
     "The Guardian": 44,
     "The Rising Nepal": 1,
     "Financial Times": 37,
     "Nikkei Asia": 2,
     "BBC": 8,
-    "Arab News": 41,
-    "Reuters": 34,
+    "Arab News": 48,
+    "Reuters": 36,
     "The Washington Post": 2,
     "WSJ": 11,
     "Wamda": 1,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 2,
     "MMA Junkie": 3,
     "Livemint": 1,
     "TVC News": 1,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 60,
+    "AP News": 67,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 16,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 18,
+    "Bloomberg.com": 26,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31452,7 +31452,7 @@
     "Telecompaper": 1,
     "GlobeNewswire": 1,
     "شبكة يافا الإخبارية": 2,
-    "https://houseofsaud.com/": 4,
+    "https://houseofsaud.com/": 5,
     "Condé Nast Traveller Middle East": 1,
     "EIN News": 1,
     "Dealroom": 1,
@@ -31485,7 +31485,13 @@
     "Sports Illustrated": 1,
     "Hiiraan Online": 1,
     "Anadolu Ajansı": 1,
-    "Digital Boom": 3
+    "Digital Boom": 3,
+    "US Muslims": 1,
+    "Al Arabiya English": 1,
+    "Arabian Business": 1,
+    "pragmatika.media": 1,
+    "The Spectator": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31500,7 +31506,7 @@
     ],
     "France 24": [
      0,
-     52,
+     60,
      0
     ],
     "The Guardian": [
@@ -31530,12 +31536,12 @@
     ],
     "Arab News": [
      0,
-     41,
+     48,
      0
     ],
     "Reuters": [
      0,
-     34,
+     36,
      0
     ],
     "The Washington Post": [
@@ -31555,7 +31561,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Junkie": [
@@ -31645,7 +31651,7 @@
     ],
     "AP News": [
      0,
-     60,
+     67,
      0
     ],
     "TravelMole": [
@@ -31730,7 +31736,7 @@
     ],
     "Bloomberg.com": [
      0,
-     18,
+     26,
      0
     ],
     "Port Technology": [
@@ -31840,7 +31846,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     5,
      0
     ],
     "Condé Nast Traveller Middle East": [
@@ -32006,6 +32012,36 @@
     "Digital Boom": [
      0,
      3,
+     0
+    ],
+    "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "pragmatika.media": [
+     0,
+     1,
+     0
+    ],
+    "The Spectator": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
      0
     ]
    }
