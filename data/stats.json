@@ -31364,16 +31364,16 @@
    }
   },
   "2026-12-07": {
-   "total": 816,
-   "news": 806,
+   "total": 819,
+   "news": 809,
    "articles": 10,
    "positive": 0,
-   "neutral": 816,
+   "neutral": 819,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 318,
-    "FR": 75,
+    "US": 319,
+    "FR": 77,
     "GB": 159,
     "JP": 2,
     "SA": 85,
@@ -31384,7 +31384,7 @@
    "sources": {
     "Bloomberg": 52,
     "Atlantic Council": 6,
-    "France 24": 70,
+    "France 24": 72,
     "The Guardian": 49,
     "The Rising Nepal": 1,
     "Financial Times": 40,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 88,
+    "Bloomberg.com": 89,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31538,7 +31538,7 @@
     ],
     "France 24": [
      0,
-     70,
+     72,
      0
     ],
     "The Guardian": [
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     88,
+     89,
      0
     ],
     "Port Technology": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 439,
-   "news": 428,
+   "total": 476,
+   "news": 465,
    "articles": 11,
    "positive": 0,
-   "neutral": 439,
+   "neutral": 476,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 63,
-    "FR": 52,
-    "US": 86,
-    "GB": 131,
+    "SA": 72,
+    "FR": 56,
+    "US": 93,
+    "GB": 139,
     "HK": 4,
     "JP": 1
    },
@@ -32258,17 +32258,17 @@
    "sources": {
     "Saudi Gazette": 23,
     "Chron": 1,
-    "France 24": 50,
-    "Arab News": 47,
+    "France 24": 54,
+    "Arab News": 56,
     "Bloomberg.com": 13,
     "WSJ": 15,
-    "Reuters": 96,
-    "https://houseofsaud.com/": 7,
+    "Reuters": 104,
+    "https://houseofsaud.com/": 8,
     "CNN": 1,
     "South China Morning Post": 4,
     "MMA Junkie": 3,
     "Yonhap News Agency": 1,
-    "The Arab Weekly": 2,
+    "The Arab Weekly": 3,
     "The Economist": 2,
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
@@ -32278,7 +32278,7 @@
     "Il Sole 24 ORE": 1,
     "The Guardian": 15,
     "AP News": 14,
-    "Al-Monitor": 25,
+    "Al-Monitor": 32,
     "Atlantic Council": 7,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
@@ -32328,7 +32328,7 @@
     "Türkiye Today": 1,
     "Manchester Evening News": 1,
     "Investing.com UK": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Deadline": 1,
     "Hortidaily": 1,
     "Construction Review": 1,
@@ -32340,12 +32340,17 @@
     "Українські Національні Новини (УНН)": 1,
     "Arabian Business": 1,
     "شفق نيوز": 1,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "The Oakland Press": 1,
     "Haberler.com": 1,
     "Crypto Briefing": 1,
     "Yahoo Sports": 1,
-    "Sportico.com": 1
+    "Sportico.com": 1,
+    "Investor's Business Daily": 1,
+    "Sports Illustrated": 1,
+    "A News": 1,
+    "Mugglehead Investment Magazine": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32360,12 +32365,12 @@
     ],
     "France 24": [
      0,
-     50,
+     54,
      0
     ],
     "Arab News": [
      0,
-     47,
+     56,
      0
     ],
     "Bloomberg.com": [
@@ -32380,12 +32385,12 @@
     ],
     "Reuters": [
      0,
-     96,
+     104,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     7,
+     8,
      0
     ],
     "CNN": [
@@ -32410,7 +32415,7 @@
     ],
     "The Arab Weekly": [
      0,
-     2,
+     3,
      0
     ],
     "The Economist": [
@@ -32460,7 +32465,7 @@
     ],
     "Al-Monitor": [
      0,
-     25,
+     32,
      0
     ],
     "Atlantic Council": [
@@ -32710,7 +32715,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Deadline": [
@@ -32770,7 +32775,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "The Oakland Press": [
@@ -32794,6 +32799,31 @@
      0
     ],
     "Sportico.com": [
+     0,
+     1,
+     0
+    ],
+    "Investor's Business Daily": [
+     0,
+     1,
+     0
+    ],
+    "Sports Illustrated": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "Mugglehead Investment Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
      0,
      1,
      0
