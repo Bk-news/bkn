@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 850,
-   "news": 840,
+   "total": 851,
+   "news": 841,
    "articles": 10,
    "positive": 0,
-   "neutral": 850,
+   "neutral": 851,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 319,
     "FR": 77,
-    "GB": 189,
+    "GB": 190,
     "JP": 2,
     "SA": 86,
     "DE": 2,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 2,
     "BBC": 9,
     "Arab News": 64,
-    "Reuters": 92,
+    "Reuters": 93,
     "The Washington Post": 2,
     "WSJ": 13,
     "Wamda": 1,
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     92,
+     93,
      0
     ],
     "The Washington Post": [
@@ -32239,17 +32239,17 @@
    }
   },
   "2026-12-08": {
-   "total": 523,
-   "news": 512,
-   "articles": 11,
+   "total": 527,
+   "news": 515,
+   "articles": 12,
    "positive": 0,
-   "neutral": 523,
+   "neutral": 527,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 73,
-    "FR": 56,
-    "US": 93,
+    "SA": 74,
+    "FR": 57,
+    "US": 94,
     "GB": 143,
     "HK": 4,
     "JP": 1
@@ -32258,8 +32258,8 @@
    "sources": {
     "Saudi Gazette": 23,
     "Chron": 1,
-    "France 24": 54,
-    "Arab News": 60,
+    "France 24": 55,
+    "Arab News": 61,
     "Bloomberg.com": 14,
     "WSJ": 15,
     "Reuters": 107,
@@ -32279,7 +32279,7 @@
     "The Guardian": 16,
     "AP News": 14,
     "Al-Monitor": 32,
-    "Atlantic Council": 7,
+    "Atlantic Council": 8,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
     "Financial Times": 9,
@@ -32372,7 +32372,8 @@
     "Al Arabiya English": 1,
     "RG.org": 1,
     "BigGo Finance": 1,
-    "Egypt Today": 1
+    "Egypt Today": 1,
+    "New York Post": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32387,12 +32388,12 @@
     ],
     "France 24": [
      0,
-     54,
+     55,
      0
     ],
     "Arab News": [
      0,
-     60,
+     61,
      0
     ],
     "Bloomberg.com": [
@@ -32492,7 +32493,7 @@
     ],
     "Atlantic Council": [
      0,
-     7,
+     8,
      0
     ],
     "Le Monde.fr": [
@@ -32956,6 +32957,11 @@
      0
     ],
     "Egypt Today": [
+     0,
+     1,
+     0
+    ],
+    "New York Post": [
      0,
      1,
      0
