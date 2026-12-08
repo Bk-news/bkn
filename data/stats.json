@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 273,
-   "news": 269,
+   "total": 275,
+   "news": 271,
    "articles": 4,
    "positive": 0,
-   "neutral": 273,
+   "neutral": 275,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32329,7 +32329,9 @@
     "Manchester Evening News": 1,
     "Investing.com UK": 1,
     "Middle East Eye": 1,
-    "Deadline": 1
+    "Deadline": 1,
+    "Hortidaily": 1,
+    "Construction Review": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32698,6 +32700,16 @@
      0
     ],
     "Deadline": [
+     0,
+     1,
+     0
+    ],
+    "Hortidaily": [
+     0,
+     1,
+     0
+    ],
+    "Construction Review": [
      0,
      1,
      0
