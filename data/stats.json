@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 640,
-   "news": 638,
+   "total": 641,
+   "news": 639,
    "articles": 2,
    "positive": 0,
-   "neutral": 640,
+   "neutral": 641,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
     "GB": 153,
-    "US": 180,
+    "US": 181,
     "HK": 3,
     "FR": 65,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 73,
+    "AP News": 74,
     "The Washington Post": 2,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30953,7 +30953,7 @@
     ],
     "AP News": [
      0,
-     73,
+     74,
      0
     ],
     "The Washington Post": [
@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 736,
-   "news": 726,
+   "total": 739,
+   "news": 729,
    "articles": 10,
    "positive": 0,
-   "neutral": 736,
+   "neutral": 739,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 267,
+    "US": 269,
     "FR": 74,
     "GB": 137,
     "JP": 2,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 108,
+    "AP News": 110,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31521,7 +31521,8 @@
     "SFG Media": 1,
     "MMANews.com": 1,
     "Iraqi News": 1,
-    "Fighters Only": 1
+    "Fighters Only": 1,
+    "A&E Magazine": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31681,7 +31682,7 @@
     ],
     "AP News": [
      0,
-     108,
+     110,
      0
     ],
     "TravelMole": [
@@ -32220,6 +32221,11 @@
      0
     ],
     "Fighters Only": [
+     0,
+     1,
+     0
+    ],
+    "A&E Magazine": [
      0,
      1,
      0
