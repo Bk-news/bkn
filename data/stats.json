@@ -31364,16 +31364,16 @@
    }
   },
   "2026-12-07": {
-   "total": 612,
-   "news": 602,
+   "total": 652,
+   "news": 642,
    "articles": 10,
    "positive": 0,
-   "neutral": 612,
+   "neutral": 652,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 206,
-    "FR": 72,
+    "US": 232,
+    "FR": 73,
     "GB": 127,
     "JP": 2,
     "SA": 73,
@@ -31384,7 +31384,7 @@
    "sources": {
     "Bloomberg": 52,
     "Atlantic Council": 6,
-    "France 24": 68,
+    "France 24": 69,
     "The Guardian": 44,
     "The Rising Nepal": 1,
     "Financial Times": 39,
@@ -31413,10 +31413,10 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 75,
+    "AP News": 88,
     "TravelMole": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 16,
+    "Al-Monitor": 17,
     "Le Monde.fr": 4,
     "The New York Times": 5,
     "CNN": 3,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 34,
+    "Bloomberg.com": 48,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31443,7 +31443,7 @@
     "Construction Week Online": 1,
     "Fruitnet": 1,
     "Gotrade": 1,
-    "The National": 1,
+    "The National": 2,
     "ASHARQ AL-AWSAT English": 1,
     "Norton Rose Fulbright": 1,
     "Crux Investor": 1,
@@ -31493,10 +31493,18 @@
     "The Spectator": 1,
     "Middle East Eye": 1,
     "Rigzone": 1,
-    "Goal.com": 1,
+    "Goal.com": 2,
     "Startup Fortune": 1,
     "Law.com": 1,
-    "MMA Fighting": 1
+    "MMA Fighting": 2,
+    "Newser": 1,
+    "POST Wrestling": 1,
+    "Mehr News Agency": 1,
+    "IndulgExpress": 1,
+    "Washington Times": 1,
+    "bet365": 1,
+    "Energy Intelligence": 1,
+    "The Foundation for Defense of Democracies": 1
    },
    "sourceTone": {
     "Bloomberg": [
@@ -31511,7 +31519,7 @@
     ],
     "France 24": [
      0,
-     68,
+     69,
      0
     ],
     "The Guardian": [
@@ -31656,7 +31664,7 @@
     ],
     "AP News": [
      0,
-     75,
+     88,
      0
     ],
     "TravelMole": [
@@ -31671,7 +31679,7 @@
     ],
     "Al-Monitor": [
      0,
-     16,
+     17,
      0
     ],
     "Le Monde.fr": [
@@ -31741,7 +31749,7 @@
     ],
     "Bloomberg.com": [
      0,
-     34,
+     48,
      0
     ],
     "Port Technology": [
@@ -31806,7 +31814,7 @@
     ],
     "The National": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -32056,7 +32064,7 @@
     ],
     "Goal.com": [
      0,
-     1,
+     2,
      0
     ],
     "Startup Fortune": [
@@ -32070,6 +32078,46 @@
      0
     ],
     "MMA Fighting": [
+     0,
+     2,
+     0
+    ],
+    "Newser": [
+     0,
+     1,
+     0
+    ],
+    "POST Wrestling": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "IndulgExpress": [
+     0,
+     1,
+     0
+    ],
+    "Washington Times": [
+     0,
+     1,
+     0
+    ],
+    "bet365": [
+     0,
+     1,
+     0
+    ],
+    "Energy Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "The Foundation for Defense of Democracies": [
      0,
      1,
      0
