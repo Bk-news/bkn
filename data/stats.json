@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 805,
-   "news": 795,
+   "total": 807,
+   "news": 797,
    "articles": 10,
    "positive": 0,
-   "neutral": 805,
+   "neutral": 807,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 307,
+    "US": 309,
     "FR": 75,
     "GB": 159,
     "JP": 2,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 84,
+    "Bloomberg.com": 86,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     84,
+     86,
      0
     ],
     "Port Technology": [
@@ -32239,30 +32239,30 @@
    }
   },
   "2026-12-08": {
-   "total": 330,
-   "news": 323,
-   "articles": 7,
+   "total": 368,
+   "news": 358,
+   "articles": 10,
    "positive": 0,
-   "neutral": 330,
+   "neutral": 368,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 37,
-    "FR": 37,
-    "US": 54,
-    "GB": 110,
+    "SA": 44,
+    "FR": 41,
+    "US": 69,
+    "GB": 118,
     "HK": 4,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 15,
     "Chron": 1,
-    "France 24": 35,
-    "Arab News": 32,
-    "Bloomberg.com": 11,
-    "WSJ": 12,
-    "Reuters": 79,
+    "France 24": 39,
+    "Arab News": 36,
+    "Bloomberg.com": 12,
+    "WSJ": 15,
+    "Reuters": 84,
     "https://houseofsaud.com/": 6,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32273,16 +32273,16 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 2,
-    "The New York Times": 8,
-    "BBC": 10,
+    "The New York Times": 9,
+    "BBC": 11,
     "Il Sole 24 ORE": 1,
     "The Guardian": 14,
-    "AP News": 7,
-    "Al-Monitor": 10,
-    "Atlantic Council": 3,
+    "AP News": 10,
+    "Al-Monitor": 14,
+    "Atlantic Council": 6,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
-    "Financial Times": 6,
+    "Financial Times": 9,
     "Nikkei Asia": 1,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32337,12 +32337,15 @@
     "eia.media": 1,
     "MLQ.ai": 1,
     "India Today": 1,
-    "Українські Національні Новини (УНН)": 1
+    "Українські Національні Новини (УНН)": 1,
+    "Arabian Business": 1,
+    "شفق نيوز": 1,
+    "Fana News -": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     12,
+     15,
      0
     ],
     "Chron": [
@@ -32352,27 +32355,27 @@
     ],
     "France 24": [
      0,
-     35,
+     39,
      0
     ],
     "Arab News": [
      0,
-     32,
+     36,
      0
     ],
     "Bloomberg.com": [
      0,
-     11,
+     12,
      0
     ],
     "WSJ": [
      0,
-     12,
+     15,
      0
     ],
     "Reuters": [
      0,
-     79,
+     84,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32427,12 +32430,12 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "BBC": [
      0,
-     10,
+     11,
      0
     ],
     "Il Sole 24 ORE": [
@@ -32447,17 +32450,17 @@
     ],
     "AP News": [
      0,
-     7,
+     10,
      0
     ],
     "Al-Monitor": [
      0,
-     10,
+     14,
      0
     ],
     "Atlantic Council": [
      0,
-     3,
+     6,
      0
     ],
     "Le Monde.fr": [
@@ -32472,7 +32475,7 @@
     ],
     "Financial Times": [
      0,
-     6,
+     9,
      0
     ],
     "Nikkei Asia": [
@@ -32746,6 +32749,21 @@
      0
     ],
     "Українські Національні Новини (УНН)": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
      0,
      1,
      0
