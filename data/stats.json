@@ -32227,18 +32227,18 @@
    }
   },
   "2026-12-08": {
-   "total": 26,
-   "news": 25,
+   "total": 29,
+   "news": 28,
    "articles": 1,
    "positive": 0,
-   "neutral": 26,
+   "neutral": 29,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 2,
     "FR": 4,
-    "US": 5,
-    "GB": 9,
+    "US": 6,
+    "GB": 10,
     "HK": 1
    },
    "topics": {},
@@ -32248,15 +32248,16 @@
     "France 24": 4,
     "Arab News": 1,
     "Bloomberg.com": 3,
-    "WSJ": 1,
-    "Reuters": 8,
+    "WSJ": 2,
+    "Reuters": 9,
     "https://houseofsaud.com/": 1,
     "CNN": 1,
     "South China Morning Post": 1,
     "MMA Junkie": 1,
     "Yonhap News Agency": 1,
     "The Arab Weekly": 1,
-    "The Economist": 1
+    "The Economist": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32286,12 +32287,12 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Reuters": [
      0,
-     8,
+     9,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32325,6 +32326,11 @@
      0
     ],
     "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
