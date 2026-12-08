@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 268,
-   "news": 264,
+   "total": 269,
+   "news": 265,
    "articles": 4,
    "positive": 0,
-   "neutral": 268,
+   "neutral": 269,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32327,7 +32327,8 @@
     "MENAFN.com": 1,
     "Türkiye Today": 1,
     "Manchester Evening News": 1,
-    "Investing.com UK": 1
+    "Investing.com UK": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32686,6 +32687,11 @@
      0
     ],
     "Investing.com UK": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
