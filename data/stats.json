@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 812,
-   "news": 802,
+   "total": 816,
+   "news": 806,
    "articles": 10,
    "positive": 0,
-   "neutral": 812,
+   "neutral": 816,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 314,
+    "US": 318,
     "FR": 75,
     "GB": 159,
     "JP": 2,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 125,
+    "AP News": 129,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31683,7 +31683,7 @@
     ],
     "AP News": [
      0,
-     125,
+     129,
      0
     ],
     "TravelMole": [
@@ -32239,46 +32239,46 @@
    }
   },
   "2026-12-08": {
-   "total": 403,
-   "news": 392,
+   "total": 439,
+   "news": 428,
    "articles": 11,
    "positive": 0,
-   "neutral": 403,
+   "neutral": 439,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 54,
-    "FR": 46,
-    "US": 79,
-    "GB": 123,
+    "SA": 63,
+    "FR": 52,
+    "US": 86,
+    "GB": 131,
     "HK": 4,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 20,
+    "Saudi Gazette": 23,
     "Chron": 1,
-    "France 24": 44,
-    "Arab News": 41,
-    "Bloomberg.com": 12,
+    "France 24": 50,
+    "Arab News": 47,
+    "Bloomberg.com": 13,
     "WSJ": 15,
-    "Reuters": 89,
-    "https://houseofsaud.com/": 6,
+    "Reuters": 96,
+    "https://houseofsaud.com/": 7,
     "CNN": 1,
     "South China Morning Post": 4,
-    "MMA Junkie": 2,
+    "MMA Junkie": 3,
     "Yonhap News Agency": 1,
-    "The Arab Weekly": 1,
+    "The Arab Weekly": 2,
     "The Economist": 2,
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "The New York Times": 9,
     "BBC": 11,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 14,
+    "The Guardian": 15,
     "AP News": 14,
-    "Al-Monitor": 19,
+    "Al-Monitor": 25,
     "Atlantic Council": 7,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
@@ -32343,12 +32343,14 @@
     "Fana News -": 1,
     "The Oakland Press": 1,
     "Haberler.com": 1,
-    "Crypto Briefing": 1
+    "Crypto Briefing": 1,
+    "Yahoo Sports": 1,
+    "Sportico.com": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     20,
+     23,
      0
     ],
     "Chron": [
@@ -32358,17 +32360,17 @@
     ],
     "France 24": [
      0,
-     44,
+     50,
      0
     ],
     "Arab News": [
      0,
-     41,
+     47,
      0
     ],
     "Bloomberg.com": [
      0,
-     12,
+     13,
      0
     ],
     "WSJ": [
@@ -32378,12 +32380,12 @@
     ],
     "Reuters": [
      0,
-     89,
+     96,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     6,
+     7,
      0
     ],
     "CNN": [
@@ -32398,7 +32400,7 @@
     ],
     "MMA Junkie": [
      0,
-     2,
+     3,
      0
     ],
     "Yonhap News Agency": [
@@ -32408,7 +32410,7 @@
     ],
     "The Arab Weekly": [
      0,
-     1,
+     2,
      0
     ],
     "The Economist": [
@@ -32428,7 +32430,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
@@ -32448,7 +32450,7 @@
     ],
     "The Guardian": [
      0,
-     14,
+     15,
      0
     ],
     "AP News": [
@@ -32458,7 +32460,7 @@
     ],
     "Al-Monitor": [
      0,
-     19,
+     25,
      0
     ],
     "Atlantic Council": [
@@ -32782,6 +32784,16 @@
      0
     ],
     "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Sportico.com": [
      0,
      1,
      0
