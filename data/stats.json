@@ -30705,16 +30705,16 @@
    }
   },
   "2026-12-06": {
-   "total": 648,
-   "news": 646,
+   "total": 649,
+   "news": 647,
    "articles": 2,
    "positive": 0,
-   "neutral": 648,
+   "neutral": 649,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
-    "GB": 154,
+    "GB": 155,
     "US": 187,
     "HK": 3,
     "FR": 65,
@@ -30740,7 +30740,7 @@
     "AOL.com": 1,
     "South China Morning Post": 3,
     "France 24": 60,
-    "Reuters": 44,
+    "Reuters": 45,
     "وكالة الأنباء السعودية": 4,
     "Anadolu Ajansı": 4,
     "The New York Times": 9,
@@ -30918,7 +30918,7 @@
     ],
     "Reuters": [
      0,
-     44,
+     45,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -32239,24 +32239,24 @@
    }
   },
   "2026-12-08": {
-   "total": 258,
-   "news": 254,
+   "total": 260,
+   "news": 256,
    "articles": 4,
    "positive": 0,
-   "neutral": 258,
+   "neutral": 260,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 30,
+    "SA": 31,
     "FR": 31,
-    "US": 37,
+    "US": 38,
     "GB": 82,
     "HK": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 8,
+    "Saudi Gazette": 9,
     "Chron": 1,
     "France 24": 30,
     "Arab News": 29,
@@ -32277,7 +32277,7 @@
     "BBC": 8,
     "Il Sole 24 ORE": 1,
     "The Guardian": 12,
-    "AP News": 4,
+    "AP News": 5,
     "Al-Monitor": 7,
     "Atlantic Council": 1,
     "Le Monde.fr": 1,
@@ -32331,7 +32331,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     8,
+     9,
      0
     ],
     "Chron": [
@@ -32436,7 +32436,7 @@
     ],
     "AP News": [
      0,
-     4,
+     5,
      0
     ],
     "Al-Monitor": [
