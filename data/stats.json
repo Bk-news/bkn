@@ -31364,11 +31364,11 @@
    }
   },
   "2026-12-07": {
-   "total": 851,
-   "news": 841,
+   "total": 852,
+   "news": 842,
    "articles": 10,
    "positive": 0,
-   "neutral": 851,
+   "neutral": 852,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -31376,7 +31376,7 @@
     "FR": 77,
     "GB": 190,
     "JP": 2,
-    "SA": 86,
+    "SA": 87,
     "DE": 2,
     "HK": 5
    },
@@ -31390,7 +31390,7 @@
     "Financial Times": 40,
     "Nikkei Asia": 2,
     "BBC": 9,
-    "Arab News": 64,
+    "Arab News": 65,
     "Reuters": 93,
     "The Washington Post": 2,
     "WSJ": 13,
@@ -31568,7 +31568,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "Reuters": [
@@ -32239,15 +32239,15 @@
    }
   },
   "2026-12-08": {
-   "total": 535,
-   "news": 523,
+   "total": 548,
+   "news": 536,
    "articles": 12,
    "positive": 0,
-   "neutral": 535,
+   "neutral": 548,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 74,
+    "SA": 84,
     "FR": 57,
     "US": 95,
     "GB": 144,
@@ -32259,7 +32259,7 @@
     "Saudi Gazette": 23,
     "Chron": 1,
     "France 24": 55,
-    "Arab News": 61,
+    "Arab News": 71,
     "Bloomberg.com": 15,
     "WSJ": 15,
     "Reuters": 108,
@@ -32272,8 +32272,8 @@
     "The Economist": 2,
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
-    "Anadolu Ajansı": 3,
-    "The New York Times": 9,
+    "Anadolu Ajansı": 4,
+    "The New York Times": 10,
     "BBC": 11,
     "Il Sole 24 ORE": 1,
     "The Guardian": 16,
@@ -32376,7 +32376,8 @@
     "New York Post": 1,
     "Sportsnaut": 1,
     "Defense Express": 1,
-    "The Nigerian Observer": 1
+    "The Nigerian Observer": 1,
+    "WTOP News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32396,7 +32397,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     71,
      0
     ],
     "Bloomberg.com": [
@@ -32461,12 +32462,12 @@
     ],
     "Anadolu Ajansı": [
      0,
-     3,
+     4,
      0
     ],
     "The New York Times": [
      0,
-     9,
+     10,
      0
     ],
     "BBC": [
@@ -32980,6 +32981,11 @@
      0
     ],
     "The Nigerian Observer": [
+     0,
+     1,
+     0
+    ],
+    "WTOP News": [
      0,
      1,
      0
