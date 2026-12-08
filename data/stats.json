@@ -32233,43 +32233,59 @@
    }
   },
   "2026-12-08": {
-   "total": 32,
-   "news": 31,
-   "articles": 1,
+   "total": 72,
+   "news": 68,
+   "articles": 4,
    "positive": 0,
-   "neutral": 32,
+   "neutral": 72,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 2,
    "countries": {
-    "SA": 2,
-    "FR": 6,
-    "US": 6,
-    "GB": 10,
-    "HK": 1
+    "SA": 7,
+    "FR": 10,
+    "US": 20,
+    "GB": 20,
+    "HK": 2,
+    "JP": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 1,
+    "Saudi Gazette": 3,
     "Chron": 1,
-    "France 24": 6,
-    "Arab News": 1,
-    "Bloomberg.com": 3,
-    "WSJ": 2,
-    "Reuters": 9,
+    "France 24": 9,
+    "Arab News": 4,
+    "Bloomberg.com": 5,
+    "WSJ": 4,
+    "Reuters": 12,
     "https://houseofsaud.com/": 1,
     "CNN": 1,
-    "South China Morning Post": 1,
+    "South China Morning Post": 2,
     "MMA Junkie": 1,
     "Yonhap News Agency": 1,
     "The Arab Weekly": 1,
     "The Economist": 1,
     "houseofsaud.com": 1,
-    "EFE - Agencia de noticias": 1
+    "EFE - Agencia de noticias": 1,
+    "Anadolu Ajansı": 1,
+    "The New York Times": 3,
+    "BBC": 3,
+    "Il Sole 24 ORE": 1,
+    "The Guardian": 2,
+    "AP News": 2,
+    "Al-Monitor": 2,
+    "Atlantic Council": 1,
+    "Le Monde.fr": 1,
+    "Foreign Affairs": 2,
+    "Financial Times": 2,
+    "Nikkei Asia": 1,
+    "Drop Site News": 1,
+    "Howl.Link": 1,
+    "Gulf News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     1,
+     3,
      0
     ],
     "Chron": [
@@ -32279,27 +32295,27 @@
     ],
     "France 24": [
      0,
-     6,
+     9,
      0
     ],
     "Arab News": [
      0,
-     1,
+     4,
      0
     ],
     "Bloomberg.com": [
      0,
-     3,
+     5,
      0
     ],
     "WSJ": [
      0,
-     2,
+     4,
      0
     ],
     "Reuters": [
      0,
-     9,
+     12,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32314,7 +32330,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Junkie": [
@@ -32343,6 +32359,81 @@
      0
     ],
     "EFE - Agencia de noticias": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     3,
+     0
+    ],
+    "BBC": [
+     0,
+     3,
+     0
+    ],
+    "Il Sole 24 ORE": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Drop Site News": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
      0,
      1,
      0
