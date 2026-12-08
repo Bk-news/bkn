@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 807,
-   "news": 797,
+   "total": 812,
+   "news": 802,
    "articles": 10,
    "positive": 0,
-   "neutral": 807,
+   "neutral": 812,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 309,
+    "US": 314,
     "FR": 75,
     "GB": 159,
     "JP": 2,
@@ -31393,7 +31393,7 @@
     "Arab News": 63,
     "Reuters": 62,
     "The Washington Post": 2,
-    "WSJ": 11,
+    "WSJ": 13,
     "Wamda": 1,
     "Yahoo Sports": 2,
     "MMA Junkie": 6,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 124,
+    "AP News": 125,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 86,
+    "Bloomberg.com": 88,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31583,7 +31583,7 @@
     ],
     "WSJ": [
      0,
-     11,
+     13,
      0
     ],
     "Wamda": [
@@ -31683,7 +31683,7 @@
     ],
     "AP News": [
      0,
-     124,
+     125,
      0
     ],
     "TravelMole": [
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     86,
+     88,
      0
     ],
     "Port Technology": [
@@ -32239,30 +32239,30 @@
    }
   },
   "2026-12-08": {
-   "total": 368,
-   "news": 358,
-   "articles": 10,
+   "total": 403,
+   "news": 392,
+   "articles": 11,
    "positive": 0,
-   "neutral": 368,
+   "neutral": 403,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 44,
-    "FR": 41,
-    "US": 69,
-    "GB": 118,
+    "SA": 54,
+    "FR": 46,
+    "US": 79,
+    "GB": 123,
     "HK": 4,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 15,
+    "Saudi Gazette": 20,
     "Chron": 1,
-    "France 24": 39,
-    "Arab News": 36,
+    "France 24": 44,
+    "Arab News": 41,
     "Bloomberg.com": 12,
     "WSJ": 15,
-    "Reuters": 84,
+    "Reuters": 89,
     "https://houseofsaud.com/": 6,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32277,9 +32277,9 @@
     "BBC": 11,
     "Il Sole 24 ORE": 1,
     "The Guardian": 14,
-    "AP News": 10,
-    "Al-Monitor": 14,
-    "Atlantic Council": 6,
+    "AP News": 14,
+    "Al-Monitor": 19,
+    "Atlantic Council": 7,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
     "Financial Times": 9,
@@ -32288,9 +32288,9 @@
     "Howl.Link": 2,
     "Gulf News": 1,
     "The National": 3,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 4,
     "سانا": 2,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "Middle East Online": 1,
     "The Art Journal": 1,
     "The Independent": 1,
@@ -32340,12 +32340,15 @@
     "Українські Національні Новини (УНН)": 1,
     "Arabian Business": 1,
     "شفق نيوز": 1,
-    "Fana News -": 1
+    "Fana News -": 1,
+    "The Oakland Press": 1,
+    "Haberler.com": 1,
+    "Crypto Briefing": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     15,
+     20,
      0
     ],
     "Chron": [
@@ -32355,12 +32358,12 @@
     ],
     "France 24": [
      0,
-     39,
+     44,
      0
     ],
     "Arab News": [
      0,
-     36,
+     41,
      0
     ],
     "Bloomberg.com": [
@@ -32375,7 +32378,7 @@
     ],
     "Reuters": [
      0,
-     84,
+     89,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32450,17 +32453,17 @@
     ],
     "AP News": [
      0,
-     10,
+     14,
      0
     ],
     "Al-Monitor": [
      0,
-     14,
+     19,
      0
     ],
     "Atlantic Council": [
      0,
-     6,
+     7,
      0
     ],
     "Le Monde.fr": [
@@ -32505,7 +32508,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "سانا": [
@@ -32515,7 +32518,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Online": [
@@ -32764,6 +32767,21 @@
      0
     ],
     "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "The Oakland Press": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
      0,
      1,
      0
