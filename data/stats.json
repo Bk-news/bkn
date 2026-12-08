@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 752,
-   "news": 742,
+   "total": 765,
+   "news": 755,
    "articles": 10,
    "positive": 0,
-   "neutral": 752,
+   "neutral": 765,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 280,
+    "US": 292,
     "FR": 74,
-    "GB": 139,
+    "GB": 140,
     "JP": 2,
     "SA": 82,
     "DE": 2,
@@ -31385,7 +31385,7 @@
     "Bloomberg": 52,
     "Atlantic Council": 6,
     "France 24": 70,
-    "The Guardian": 48,
+    "The Guardian": 49,
     "The Rising Nepal": 1,
     "Financial Times": 39,
     "Nikkei Asia": 2,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 115,
+    "AP News": 121,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 69,
+    "Bloomberg.com": 75,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31542,7 +31542,7 @@
     ],
     "The Guardian": [
      0,
-     48,
+     49,
      0
     ],
     "The Rising Nepal": [
@@ -31682,7 +31682,7 @@
     ],
     "AP News": [
      0,
-     115,
+     121,
      0
     ],
     "TravelMole": [
@@ -31767,7 +31767,7 @@
     ],
     "Bloomberg.com": [
      0,
-     69,
+     75,
      0
     ],
     "Port Technology": [
@@ -32233,18 +32233,18 @@
    }
   },
   "2026-12-08": {
-   "total": 138,
-   "news": 134,
+   "total": 165,
+   "news": 161,
    "articles": 4,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 165,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "SA": 19,
-    "FR": 18,
+    "SA": 25,
+    "FR": 24,
     "US": 35,
-    "GB": 41,
+    "GB": 49,
     "HK": 2,
     "JP": 1
    },
@@ -32252,12 +32252,12 @@
    "sources": {
     "Saudi Gazette": 7,
     "Chron": 1,
-    "France 24": 17,
-    "Arab News": 14,
+    "France 24": 23,
+    "Arab News": 20,
     "Bloomberg.com": 6,
     "WSJ": 9,
-    "Reuters": 21,
-    "https://houseofsaud.com/": 1,
+    "Reuters": 28,
+    "https://houseofsaud.com/": 2,
     "CNN": 1,
     "South China Morning Post": 2,
     "MMA Junkie": 1,
@@ -32270,7 +32270,7 @@
     "The New York Times": 5,
     "BBC": 7,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 9,
+    "The Guardian": 10,
     "AP News": 4,
     "Al-Monitor": 7,
     "Atlantic Council": 1,
@@ -32281,13 +32281,16 @@
     "Drop Site News": 1,
     "Howl.Link": 1,
     "Gulf News": 1,
-    "The National": 2,
-    "ASHARQ AL-AWSAT English": 1,
-    "سانا": 1,
+    "The National": 3,
+    "ASHARQ AL-AWSAT English": 2,
+    "سانا": 2,
     "وكالة الأنباء السعودية": 1,
     "Middle East Online": 1,
     "The Art Journal": 1,
-    "The Independent": 1
+    "The Independent": 1,
+    "أراجيك - Arageek": 1,
+    "Fibre2Fashion": 1,
+    "Yahoo": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32302,12 +32305,12 @@
     ],
     "France 24": [
      0,
-     17,
+     23,
      0
     ],
     "Arab News": [
      0,
-     14,
+     20,
      0
     ],
     "Bloomberg.com": [
@@ -32322,12 +32325,12 @@
     ],
     "Reuters": [
      0,
-     21,
+     28,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "CNN": [
@@ -32392,7 +32395,7 @@
     ],
     "The Guardian": [
      0,
-     9,
+     10,
      0
     ],
     "AP News": [
@@ -32447,17 +32450,17 @@
     ],
     "The National": [
      0,
-     2,
+     3,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -32476,6 +32479,21 @@
      0
     ],
     "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "أراجيك - Arageek": [
+     0,
+     1,
+     0
+    ],
+    "Fibre2Fashion": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
      0,
      1,
      0
