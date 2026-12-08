@@ -30705,17 +30705,17 @@
    }
   },
   "2026-12-06": {
-   "total": 643,
-   "news": 641,
+   "total": 648,
+   "news": 646,
    "articles": 2,
    "positive": 0,
-   "neutral": 643,
+   "neutral": 648,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 82,
     "GB": 154,
-    "US": 182,
+    "US": 187,
     "HK": 3,
     "FR": 65,
     "DE": 1,
@@ -30747,7 +30747,7 @@
     "Bloomberg": 57,
     "WSJ": 7,
     "BBC": 6,
-    "AP News": 74,
+    "AP News": 79,
     "The Washington Post": 2,
     "Spiegel": 1,
     "Nikkei Asia": 2,
@@ -30953,7 +30953,7 @@
     ],
     "AP News": [
      0,
-     74,
+     79,
      0
     ],
     "The Washington Post": [
@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 781,
-   "news": 771,
+   "total": 784,
+   "news": 774,
    "articles": 10,
    "positive": 0,
-   "neutral": 781,
+   "neutral": 784,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 299,
+    "US": 302,
     "FR": 74,
     "GB": 146,
     "JP": 2,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 121,
+    "AP News": 124,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31682,7 +31682,7 @@
     ],
     "AP News": [
      0,
-     121,
+     124,
      0
     ],
     "TravelMole": [
@@ -32233,16 +32233,16 @@
    }
   },
   "2026-12-08": {
-   "total": 181,
-   "news": 177,
+   "total": 213,
+   "news": 209,
    "articles": 4,
    "positive": 0,
-   "neutral": 181,
+   "neutral": 213,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 29,
-    "FR": 24,
+    "FR": 30,
     "US": 35,
     "GB": 61,
     "HK": 2,
@@ -32252,12 +32252,12 @@
    "sources": {
     "Saudi Gazette": 7,
     "Chron": 1,
-    "France 24": 23,
-    "Arab News": 24,
+    "France 24": 29,
+    "Arab News": 26,
     "Bloomberg.com": 6,
     "WSJ": 9,
     "Reuters": 40,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 4,
     "CNN": 1,
     "South China Morning Post": 2,
     "MMA Junkie": 1,
@@ -32270,7 +32270,7 @@
     "The New York Times": 5,
     "BBC": 7,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 10,
+    "The Guardian": 11,
     "AP News": 4,
     "Al-Monitor": 7,
     "Atlantic Council": 1,
@@ -32279,7 +32279,7 @@
     "Financial Times": 3,
     "Nikkei Asia": 1,
     "Drop Site News": 1,
-    "Howl.Link": 1,
+    "Howl.Link": 2,
     "Gulf News": 1,
     "The National": 3,
     "ASHARQ AL-AWSAT English": 2,
@@ -32290,7 +32290,26 @@
     "The Independent": 1,
     "أراجيك - Arageek": 1,
     "Fibre2Fashion": 1,
-    "Yahoo": 1
+    "Yahoo": 1,
+    "Wamda": 2,
+    "Mettis Global": 1,
+    "chinadailyhk": 1,
+    "Dealroom": 1,
+    "Hiiraan Online": 1,
+    "Yemen Online": 1,
+    "Transformer Magazine": 1,
+    "Shabelle Media Network": 1,
+    "MMA Mania": 1,
+    "Forbes Middle East": 1,
+    "Fast Company Middle East": 1,
+    "Japan Wire by Kyodo News": 1,
+    "IntelliNews": 1,
+    "TradeArabia": 1,
+    "Aviation International News": 1,
+    "Kurdistan24": 1,
+    "Global Times": 1,
+    "Fix The News": 1,
+    "AzerNews": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32305,12 +32324,12 @@
     ],
     "France 24": [
      0,
-     23,
+     29,
      0
     ],
     "Arab News": [
      0,
-     24,
+     26,
      0
     ],
     "Bloomberg.com": [
@@ -32330,7 +32349,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     4,
      0
     ],
     "CNN": [
@@ -32395,7 +32414,7 @@
     ],
     "The Guardian": [
      0,
-     10,
+     11,
      0
     ],
     "AP News": [
@@ -32440,7 +32459,7 @@
     ],
     "Howl.Link": [
      0,
-     1,
+     2,
      0
     ],
     "Gulf News": [
@@ -32494,6 +32513,101 @@
      0
     ],
     "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "Wamda": [
+     0,
+     2,
+     0
+    ],
+    "Mettis Global": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Transformer Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Shabelle Media Network": [
+     0,
+     1,
+     0
+    ],
+    "MMA Mania": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Japan Wire by Kyodo News": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "Aviation International News": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "Global Times": [
+     0,
+     1,
+     0
+    ],
+    "Fix The News": [
+     0,
+     1,
+     0
+    ],
+    "AzerNews": [
      0,
      1,
      0
