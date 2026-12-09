@@ -33029,11 +33029,11 @@
    }
   },
   "2026-12-09": {
-   "total": 5,
-   "news": 5,
+   "total": 6,
+   "news": 6,
    "articles": 0,
    "positive": 0,
-   "neutral": 5,
+   "neutral": 6,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33045,7 +33045,8 @@
     "The Guardian": 1,
     "Al-Monitor": 1,
     "Responsible Statecraft": 1,
-    "WMTW": 1
+    "WMTW": 1,
+    "Jewish Insider": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33069,6 +33070,11 @@
      0
     ],
     "WMTW": [
+     0,
+     1,
+     0
+    ],
+    "Jewish Insider": [
      0,
      1,
      0
