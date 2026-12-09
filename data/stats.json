@@ -33047,18 +33047,18 @@
    }
   },
   "2026-12-09": {
-   "total": 373,
-   "news": 363,
+   "total": 413,
+   "news": 403,
    "articles": 10,
    "positive": 0,
-   "neutral": 373,
+   "neutral": 413,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 95,
-    "SA": 38,
-    "US": 128,
-    "FR": 21,
+    "GB": 107,
+    "SA": 44,
+    "US": 145,
+    "FR": 23,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33066,33 +33066,33 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 38,
-    "Al-Monitor": 19,
+    "The Guardian": 41,
+    "Al-Monitor": 22,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 27,
+    "Arab News": 30,
     "Fast Company Middle East": 1,
-    "AP News": 21,
-    "CNN": 21,
-    "The Washington Post": 21,
-    "Reuters": 20,
-    "BBC": 14,
+    "AP News": 24,
+    "CNN": 24,
+    "The Washington Post": 24,
+    "Reuters": 23,
+    "BBC": 17,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 18,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 19,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 14,
-    "Financial Times": 17,
+    "The New York Times": 17,
+    "Financial Times": 20,
     "Bloomberg": 15,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 15,
+    "France 24": 17,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
-    "Bloomberg.com": 2,
+    "Bloomberg.com": 4,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
     "Chosunbiz": 2,
@@ -33107,7 +33107,7 @@
     "New York Post": 2,
     "Прямий": 1,
     "The Times": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "Ynetnews": 3,
     "Oil & Gas Middle East": 1,
     "Yahoo Sports": 1,
@@ -33142,12 +33142,13 @@
     "SSBCrack": 1,
     "Merkley (.gov)": 1,
     "Firstpost": 1,
-    "MMA Fighting": 1,
+    "MMA Fighting": 2,
     "Outlook India": 1,
     "Crosswalk.com": 1,
     "Discover Magazine": 1,
     "Truthout": 1,
-    "Kursiv Media": 1
+    "Kursiv Media": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33157,12 +33158,12 @@
     ],
     "The Guardian": [
      0,
-     38,
+     41,
      0
     ],
     "Al-Monitor": [
      0,
-     19,
+     22,
      0
     ],
     "Responsible Statecraft": [
@@ -33182,7 +33183,7 @@
     ],
     "Arab News": [
      0,
-     27,
+     30,
      0
     ],
     "Fast Company Middle East": [
@@ -33192,27 +33193,27 @@
     ],
     "AP News": [
      0,
-     21,
+     24,
      0
     ],
     "CNN": [
      0,
-     21,
+     24,
      0
     ],
     "The Washington Post": [
      0,
-     21,
+     24,
      0
     ],
     "Reuters": [
      0,
-     20,
+     23,
      0
     ],
     "BBC": [
      0,
-     14,
+     17,
      0
     ],
     "Le Monde.fr": [
@@ -33232,7 +33233,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     19,
      0
     ],
     "Nikkei Asia": [
@@ -33247,12 +33248,12 @@
     ],
     "The New York Times": [
      0,
-     14,
+     17,
      0
     ],
     "Financial Times": [
      0,
-     17,
+     20,
      0
     ],
     "Bloomberg": [
@@ -33272,7 +33273,7 @@
     ],
     "France 24": [
      0,
-     15,
+     17,
      0
     ],
     "Yonhap News Agency": [
@@ -33287,7 +33288,7 @@
     ],
     "Bloomberg.com": [
      0,
-     2,
+     4,
      0
     ],
     "Euronews.com": [
@@ -33362,7 +33363,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Ynetnews": [
@@ -33537,7 +33538,7 @@
     ],
     "MMA Fighting": [
      0,
-     1,
+     2,
      0
     ],
     "Outlook India": [
@@ -33561,6 +33562,11 @@
      0
     ],
     "Kursiv Media": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
