@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 906,
-   "news": 896,
+   "total": 915,
+   "news": 905,
    "articles": 10,
    "positive": 0,
-   "neutral": 906,
+   "neutral": 915,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 339,
+    "US": 346,
     "FR": 77,
-    "GB": 221,
+    "GB": 223,
     "JP": 3,
     "SA": 89,
     "DE": 2,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 3,
     "BBC": 9,
     "Arab News": 67,
-    "Reuters": 122,
+    "Reuters": 124,
     "The Washington Post": 2,
     "WSJ": 14,
     "Wamda": 1,
@@ -31419,7 +31419,7 @@
     "Al-Monitor": 17,
     "Le Monde.fr": 5,
     "The New York Times": 7,
-    "CNN": 5,
+    "CNN": 12,
     "Britannica": 1,
     "Foreign Affairs": 2,
     "FF News": 2,
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     122,
+     124,
      0
     ],
     "The Washington Post": [
@@ -31713,7 +31713,7 @@
     ],
     "CNN": [
      0,
-     5,
+     12,
      0
     ],
     "Britannica": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 680,
-   "news": 668,
+   "total": 707,
+   "news": 695,
    "articles": 12,
    "positive": 0,
-   "neutral": 680,
+   "neutral": 707,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
-    "US": 136,
-    "GB": 202,
+    "US": 146,
+    "GB": 219,
     "HK": 4,
     "JP": 1
    },
@@ -32262,9 +32262,9 @@
     "Arab News": 87,
     "Bloomberg.com": 15,
     "WSJ": 16,
-    "Reuters": 136,
+    "Reuters": 137,
     "https://houseofsaud.com/": 9,
-    "CNN": 31,
+    "CNN": 40,
     "South China Morning Post": 4,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
@@ -32276,8 +32276,8 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 43,
-    "AP News": 15,
+    "The Guardian": 59,
+    "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
@@ -32419,7 +32419,7 @@
     ],
     "Reuters": [
      0,
-     136,
+     137,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32429,7 +32429,7 @@
     ],
     "CNN": [
      0,
-     31,
+     40,
      0
     ],
     "South China Morning Post": [
@@ -32489,12 +32489,12 @@
     ],
     "The Guardian": [
      0,
-     43,
+     59,
      0
     ],
     "AP News": [
      0,
-     15,
+     16,
      0
     ],
     "Al-Monitor": [
@@ -33035,17 +33035,17 @@
    }
   },
   "2026-12-09": {
-   "total": 131,
-   "news": 130,
+   "total": 135,
+   "news": 134,
    "articles": 1,
    "positive": 0,
-   "neutral": 131,
+   "neutral": 135,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 31,
+    "GB": 33,
     "SA": 9,
-    "US": 35,
+    "US": 37,
     "FR": 5,
     "JP": 4,
     "DE": 1,
@@ -33054,7 +33054,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 20,
+    "The Guardian": 22,
     "Al-Monitor": 6,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33062,7 +33062,7 @@
     "Arab News": 5,
     "Fast Company Middle East": 1,
     "AP News": 7,
-    "CNN": 5,
+    "CNN": 7,
     "The Washington Post": 6,
     "Reuters": 6,
     "BBC": 3,
@@ -33117,7 +33117,7 @@
     ],
     "The Guardian": [
      0,
-     20,
+     22,
      0
     ],
     "Al-Monitor": [
@@ -33157,7 +33157,7 @@
     ],
     "CNN": [
      0,
-     5,
+     7,
      0
     ],
     "The Washington Post": [
