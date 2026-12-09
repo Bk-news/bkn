@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 757,
-   "news": 745,
+   "total": 758,
+   "news": 746,
    "articles": 12,
    "positive": 0,
-   "neutral": 757,
+   "neutral": 758,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
     "US": 152,
-    "GB": 253,
+    "GB": 254,
     "HK": 5,
     "JP": 1
    },
@@ -32276,7 +32276,7 @@
     "The New York Times": 18,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 90,
+    "The Guardian": 91,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32491,7 +32491,7 @@
     ],
     "The Guardian": [
      0,
-     90,
+     91,
      0
     ],
     "AP News": [
@@ -33047,16 +33047,16 @@
    }
   },
   "2026-12-09": {
-   "total": 170,
-   "news": 169,
+   "total": 172,
+   "news": 171,
    "articles": 1,
    "positive": 0,
-   "neutral": 170,
+   "neutral": 172,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 43,
-    "SA": 12,
+    "SA": 13,
     "US": 40,
     "FR": 7,
     "JP": 4,
@@ -33071,7 +33071,7 @@
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 9,
+    "Arab News": 10,
     "Fast Company Middle East": 1,
     "AP News": 8,
     "CNN": 7,
@@ -33131,7 +33131,8 @@
     "Latest news from Azerbaijan": 1,
     "F4W/WON": 1,
     "La Civilta Cattolica English": 1,
-    "FOX21 News Colorado": 1
+    "FOX21 News Colorado": 1,
+    "Daily Sabah": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33166,7 +33167,7 @@
     ],
     "Arab News": [
      0,
-     9,
+     10,
      0
     ],
     "Fast Company Middle East": [
@@ -33465,6 +33466,11 @@
      0
     ],
     "FOX21 News Colorado": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
      0,
      1,
      0
