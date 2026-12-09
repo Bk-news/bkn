@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 776,
-   "news": 764,
+   "total": 784,
+   "news": 772,
    "articles": 12,
    "positive": 0,
-   "neutral": 776,
+   "neutral": 784,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
-    "US": 160,
-    "GB": 262,
+    "US": 165,
+    "GB": 265,
     "HK": 5,
     "JP": 3
    },
@@ -32260,7 +32260,7 @@
     "Chron": 1,
     "France 24": 62,
     "Arab News": 92,
-    "Bloomberg.com": 17,
+    "Bloomberg.com": 20,
     "WSJ": 17,
     "Reuters": 140,
     "https://houseofsaud.com/": 9,
@@ -32273,8 +32273,8 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 18,
-    "BBC": 16,
+    "The New York Times": 20,
+    "BBC": 19,
     "Il Sole 24 ORE": 1,
     "The Guardian": 94,
     "AP News": 17,
@@ -32412,7 +32412,7 @@
     ],
     "Bloomberg.com": [
      0,
-     17,
+     20,
      0
     ],
     "WSJ": [
@@ -32477,12 +32477,12 @@
     ],
     "The New York Times": [
      0,
-     18,
+     20,
      0
     ],
     "BBC": [
      0,
-     16,
+     19,
      0
     ],
     "Il Sole 24 ORE": [
@@ -33053,18 +33053,18 @@
    }
   },
   "2026-12-09": {
-   "total": 524,
-   "news": 514,
+   "total": 556,
+   "news": 546,
    "articles": 10,
    "positive": 0,
-   "neutral": 524,
+   "neutral": 556,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 140,
-    "SA": 62,
-    "US": 187,
-    "FR": 31,
+    "GB": 149,
+    "SA": 68,
+    "US": 198,
+    "FR": 34,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33072,30 +33072,30 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 50,
-    "Al-Monitor": 32,
+    "The Guardian": 54,
+    "Al-Monitor": 35,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 39,
+    "Arab News": 42,
     "Fast Company Middle East": 1,
-    "AP News": 33,
-    "CNN": 32,
+    "AP News": 36,
+    "CNN": 35,
     "The Washington Post": 26,
-    "Reuters": 32,
+    "Reuters": 35,
     "BBC": 23,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
-    "WSJ": 18,
-    "Saudi Gazette": 28,
+    "WSJ": 19,
+    "Saudi Gazette": 31,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 26,
-    "Financial Times": 29,
+    "The New York Times": 27,
+    "Financial Times": 32,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 25,
+    "France 24": 28,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 6,
@@ -33161,7 +33161,9 @@
     "ukranews": 1,
     "www.heart.org": 1,
     "Game Developer": 1,
-    "Crude Oil Prices Today | OilPrice.com": 1
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "ARTE.tv": 1,
+    "Legis1": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33171,12 +33173,12 @@
     ],
     "The Guardian": [
      0,
-     50,
+     54,
      0
     ],
     "Al-Monitor": [
      0,
-     32,
+     35,
      0
     ],
     "Responsible Statecraft": [
@@ -33196,7 +33198,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     42,
      0
     ],
     "Fast Company Middle East": [
@@ -33206,12 +33208,12 @@
     ],
     "AP News": [
      0,
-     33,
+     36,
      0
     ],
     "CNN": [
      0,
-     32,
+     35,
      0
     ],
     "The Washington Post": [
@@ -33221,7 +33223,7 @@
     ],
     "Reuters": [
      0,
-     32,
+     35,
      0
     ],
     "BBC": [
@@ -33241,12 +33243,12 @@
     ],
     "WSJ": [
      0,
-     18,
+     19,
      0
     ],
     "Saudi Gazette": [
      0,
-     28,
+     31,
      0
     ],
     "Nikkei Asia": [
@@ -33261,12 +33263,12 @@
     ],
     "The New York Times": [
      0,
-     26,
+     27,
      0
     ],
     "Financial Times": [
      0,
-     29,
+     32,
      0
     ],
     "Bloomberg": [
@@ -33286,7 +33288,7 @@
     ],
     "France 24": [
      0,
-     25,
+     28,
      0
     ],
     "Yonhap News Agency": [
@@ -33615,6 +33617,16 @@
      0
     ],
     "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "ARTE.tv": [
+     0,
+     1,
+     0
+    ],
+    "Legis1": [
      0,
      1,
      0
