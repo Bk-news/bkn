@@ -33047,18 +33047,18 @@
    }
   },
   "2026-12-09": {
-   "total": 333,
-   "news": 323,
+   "total": 373,
+   "news": 363,
    "articles": 10,
    "positive": 0,
-   "neutral": 333,
+   "neutral": 373,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 83,
-    "SA": 32,
-    "US": 111,
-    "FR": 19,
+    "GB": 95,
+    "SA": 38,
+    "US": 128,
+    "FR": 21,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33066,30 +33066,30 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 35,
-    "Al-Monitor": 16,
+    "The Guardian": 38,
+    "Al-Monitor": 19,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 23,
+    "Arab News": 27,
     "Fast Company Middle East": 1,
-    "AP News": 18,
-    "CNN": 18,
-    "The Washington Post": 18,
-    "Reuters": 17,
-    "BBC": 11,
+    "AP News": 21,
+    "CNN": 21,
+    "The Washington Post": 21,
+    "Reuters": 20,
+    "BBC": 14,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 18,
-    "Saudi Gazette": 13,
+    "Saudi Gazette": 16,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 11,
-    "Financial Times": 14,
-    "Bloomberg": 13,
+    "The New York Times": 14,
+    "Financial Times": 17,
+    "Bloomberg": 15,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 13,
+    "France 24": 15,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 2,
@@ -33145,7 +33145,9 @@
     "MMA Fighting": 1,
     "Outlook India": 1,
     "Crosswalk.com": 1,
-    "Discover Magazine": 1
+    "Discover Magazine": 1,
+    "Truthout": 1,
+    "Kursiv Media": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33155,12 +33157,12 @@
     ],
     "The Guardian": [
      0,
-     35,
+     38,
      0
     ],
     "Al-Monitor": [
      0,
-     16,
+     19,
      0
     ],
     "Responsible Statecraft": [
@@ -33180,7 +33182,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     27,
      0
     ],
     "Fast Company Middle East": [
@@ -33190,27 +33192,27 @@
     ],
     "AP News": [
      0,
-     18,
+     21,
      0
     ],
     "CNN": [
      0,
-     18,
+     21,
      0
     ],
     "The Washington Post": [
      0,
-     18,
+     21,
      0
     ],
     "Reuters": [
      0,
-     17,
+     20,
      0
     ],
     "BBC": [
      0,
-     11,
+     14,
      0
     ],
     "Le Monde.fr": [
@@ -33230,7 +33232,7 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     16,
      0
     ],
     "Nikkei Asia": [
@@ -33245,17 +33247,17 @@
     ],
     "The New York Times": [
      0,
-     11,
+     14,
      0
     ],
     "Financial Times": [
      0,
-     14,
+     17,
      0
     ],
     "Bloomberg": [
      0,
-     13,
+     15,
      0
     ],
     "Spiegel": [
@@ -33270,7 +33272,7 @@
     ],
     "France 24": [
      0,
-     13,
+     15,
      0
     ],
     "Yonhap News Agency": [
@@ -33549,6 +33551,16 @@
      0
     ],
     "Discover Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Truthout": [
+     0,
+     1,
+     0
+    ],
+    "Kursiv Media": [
      0,
      1,
      0
