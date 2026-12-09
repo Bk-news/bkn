@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 985,
-   "news": 973,
+   "total": 986,
+   "news": 974,
    "articles": 12,
    "positive": 0,
-   "neutral": 985,
+   "neutral": 986,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 368,
     "FR": 87,
-    "GB": 250,
+    "GB": 251,
     "JP": 3,
     "SA": 100,
     "DE": 2,
@@ -31385,7 +31385,7 @@
     "Bloomberg": 63,
     "Atlantic Council": 6,
     "France 24": 82,
-    "The Guardian": 69,
+    "The Guardian": 70,
     "The Rising Nepal": 1,
     "Financial Times": 45,
     "Nikkei Asia": 3,
@@ -31543,7 +31543,7 @@
     ],
     "The Guardian": [
      0,
-     69,
+     70,
      0
     ],
     "The Rising Nepal": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 759,
-   "news": 747,
+   "total": 760,
+   "news": 748,
    "articles": 12,
    "positive": 0,
-   "neutral": 759,
+   "neutral": 760,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
     "US": 153,
-    "GB": 254,
+    "GB": 255,
     "HK": 5,
     "JP": 1
    },
@@ -32276,7 +32276,7 @@
     "The New York Times": 18,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 91,
+    "The Guardian": 92,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32491,7 +32491,7 @@
     ],
     "The Guardian": [
      0,
-     91,
+     92,
      0
     ],
     "AP News": [
@@ -33047,11 +33047,11 @@
    }
   },
   "2026-12-09": {
-   "total": 173,
-   "news": 172,
+   "total": 174,
+   "news": 173,
    "articles": 1,
    "positive": 0,
-   "neutral": 173,
+   "neutral": 174,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33132,7 +33132,8 @@
     "F4W/WON": 1,
     "La Civilta Cattolica English": 1,
     "FOX21 News Colorado": 1,
-    "Daily Sabah": 1
+    "Daily Sabah": 1,
+    "ASHARQ AL-AWSAT English": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33471,6 +33472,11 @@
      0
     ],
     "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
      0,
      1,
      0
