@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 910,
-   "news": 897,
+   "total": 943,
+   "news": 930,
    "articles": 13,
    "positive": 0,
-   "neutral": 910,
+   "neutral": 943,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 107,
     "FR": 74,
-    "US": 231,
-    "GB": 312,
+    "US": 247,
+    "GB": 329,
     "HK": 6,
     "JP": 3
    },
@@ -32262,7 +32262,7 @@
     "Arab News": 93,
     "Bloomberg.com": 24,
     "WSJ": 18,
-    "Reuters": 153,
+    "Reuters": 154,
     "https://houseofsaud.com/": 9,
     "CNN": 53,
     "South China Morning Post": 6,
@@ -32277,12 +32277,12 @@
     "BBC": 26,
     "Il Sole 24 ORE": 1,
     "The Guardian": 113,
-    "AP News": 36,
+    "AP News": 52,
     "Al-Monitor": 34,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
-    "Financial Times": 20,
+    "Financial Times": 36,
     "Nikkei Asia": 3,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32422,7 +32422,7 @@
     ],
     "Reuters": [
      0,
-     153,
+     154,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32497,7 +32497,7 @@
     ],
     "AP News": [
      0,
-     36,
+     52,
      0
     ],
     "Al-Monitor": [
@@ -32522,7 +32522,7 @@
     ],
     "Financial Times": [
      0,
-     20,
+     36,
      0
     ],
     "Nikkei Asia": [
@@ -33053,11 +33053,11 @@
    }
   },
   "2026-12-09": {
-   "total": 699,
-   "news": 689,
+   "total": 706,
+   "news": 696,
    "articles": 10,
    "positive": 0,
-   "neutral": 699,
+   "neutral": 706,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -33123,7 +33123,7 @@
     "Investing.com": 1,
     "Sherdog": 1,
     "Fox News": 1,
-    "Al Jazeera": 3,
+    "Al Jazeera": 4,
     "Yahoo": 1,
     "NBC News": 1,
     "IntelliNews": 2,
@@ -33166,7 +33166,7 @@
     "Legis1": 1,
     "WTHR": 1,
     "The Times of India": 1,
-    "The Jerusalem Post": 1,
+    "The Jerusalem Post": 2,
     "MMA Sucka": 1,
     "MEMRI | Middle East Media Research Institute": 1,
     "Middle East Eye": 1,
@@ -33195,7 +33195,12 @@
     "TradingView": 1,
     "NucNet": 1,
     "Egypt Today": 1,
-    "WUSA9": 1
+    "WUSA9": 1,
+    "Newsweek": 1,
+    "Middle East Online": 1,
+    "Construction Briefing": 1,
+    "Hürriyet Daily News": 1,
+    "The New Arab": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33460,7 +33465,7 @@
     ],
     "Al Jazeera": [
      0,
-     3,
+     4,
      0
     ],
     "Yahoo": [
@@ -33675,7 +33680,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "MMA Sucka": [
@@ -33819,6 +33824,31 @@
      0
     ],
     "WUSA9": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Construction Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Hürriyet Daily News": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
      0,
      1,
      0
