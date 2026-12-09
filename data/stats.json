@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 981,
-   "news": 969,
+   "total": 982,
+   "news": 970,
    "articles": 12,
    "positive": 0,
-   "neutral": 981,
+   "neutral": 982,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 367,
     "FR": 86,
-    "GB": 249,
+    "GB": 250,
     "JP": 3,
     "SA": 99,
     "DE": 2,
@@ -31385,7 +31385,7 @@
     "Bloomberg": 62,
     "Atlantic Council": 6,
     "France 24": 81,
-    "The Guardian": 68,
+    "The Guardian": 69,
     "The Rising Nepal": 1,
     "Financial Times": 45,
     "Nikkei Asia": 3,
@@ -31543,7 +31543,7 @@
     ],
     "The Guardian": [
      0,
-     68,
+     69,
      0
     ],
     "The Rising Nepal": [
@@ -33047,15 +33047,15 @@
    }
   },
   "2026-12-09": {
-   "total": 167,
-   "news": 166,
+   "total": 169,
+   "news": 168,
    "articles": 1,
    "positive": 0,
-   "neutral": 167,
+   "neutral": 169,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 41,
+    "GB": 42,
     "SA": 12,
     "US": 40,
     "FR": 7,
@@ -33077,7 +33077,7 @@
     "CNN": 7,
     "The Washington Post": 6,
     "Reuters": 7,
-    "BBC": 4,
+    "BBC": 5,
     "Le Monde.fr": 3,
     "The Times of Israel": 2,
     "WSJ": 9,
@@ -33130,7 +33130,8 @@
     "ANTARA News": 1,
     "Latest news from Azerbaijan": 1,
     "F4W/WON": 1,
-    "La Civilta Cattolica English": 1
+    "La Civilta Cattolica English": 1,
+    "FOX21 News Colorado": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33195,7 +33196,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "Le Monde.fr": [
@@ -33459,6 +33460,11 @@
      0
     ],
     "La Civilta Cattolica English": [
+     0,
+     1,
+     0
+    ],
+    "FOX21 News Colorado": [
      0,
      1,
      0
