@@ -31364,15 +31364,15 @@
    }
   },
   "2026-12-07": {
-   "total": 867,
-   "news": 857,
+   "total": 871,
+   "news": 861,
    "articles": 10,
    "positive": 0,
-   "neutral": 867,
+   "neutral": 871,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 321,
+    "US": 325,
     "FR": 77,
     "GB": 202,
     "JP": 2,
@@ -31382,7 +31382,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 52,
+    "Bloomberg": 54,
     "Atlantic Council": 6,
     "France 24": 72,
     "The Guardian": 51,
@@ -31413,7 +31413,7 @@
     "The Independent": 1,
     "Facebook": 2,
     "Spiegel": 2,
-    "AP News": 129,
+    "AP News": 130,
     "TravelMole": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 90,
+    "Bloomberg.com": 91,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31528,7 +31528,7 @@
    "sourceTone": {
     "Bloomberg": [
      0,
-     52,
+     54,
      0
     ],
     "Atlantic Council": [
@@ -31683,7 +31683,7 @@
     ],
     "AP News": [
      0,
-     129,
+     130,
      0
     ],
     "TravelMole": [
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     90,
+     91,
      0
     ],
     "Port Technology": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 614,
-   "news": 602,
+   "total": 634,
+   "news": 622,
    "articles": 12,
    "positive": 0,
-   "neutral": 614,
+   "neutral": 634,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 98,
-    "FR": 62,
-    "US": 101,
-    "GB": 175,
+    "SA": 100,
+    "FR": 63,
+    "US": 112,
+    "GB": 181,
     "HK": 4,
     "JP": 1
    },
@@ -32258,13 +32258,13 @@
    "sources": {
     "Saudi Gazette": 23,
     "Chron": 1,
-    "France 24": 60,
-    "Arab News": 85,
+    "France 24": 61,
+    "Arab News": 87,
     "Bloomberg.com": 15,
-    "WSJ": 15,
-    "Reuters": 127,
+    "WSJ": 16,
+    "Reuters": 133,
     "https://houseofsaud.com/": 9,
-    "CNN": 2,
+    "CNN": 8,
     "South China Morning Post": 4,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
@@ -32277,7 +32277,7 @@
     "BBC": 13,
     "Il Sole 24 ORE": 1,
     "The Guardian": 25,
-    "AP News": 14,
+    "AP News": 15,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
@@ -32383,7 +32383,8 @@
     "Enidnews.com": 1,
     "Religion News Service": 1,
     "Internazionale": 1,
-    "The Hill": 1
+    "The Hill": 1,
+    "Bloomberg": 3
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32398,12 +32399,12 @@
     ],
     "France 24": [
      0,
-     60,
+     61,
      0
     ],
     "Arab News": [
      0,
-     85,
+     87,
      0
     ],
     "Bloomberg.com": [
@@ -32413,12 +32414,12 @@
     ],
     "WSJ": [
      0,
-     15,
+     16,
      0
     ],
     "Reuters": [
      0,
-     127,
+     133,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32428,7 +32429,7 @@
     ],
     "CNN": [
      0,
-     2,
+     8,
      0
     ],
     "South China Morning Post": [
@@ -32493,7 +32494,7 @@
     ],
     "AP News": [
      0,
-     14,
+     15,
      0
     ],
     "Al-Monitor": [
@@ -33025,21 +33026,26 @@
      0,
      1,
      0
+    ],
+    "Bloomberg": [
+     0,
+     3,
+     0
     ]
    }
   },
   "2026-12-09": {
-   "total": 76,
-   "news": 75,
+   "total": 92,
+   "news": 91,
    "articles": 1,
    "positive": 0,
-   "neutral": 76,
+   "neutral": 92,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 18,
+    "GB": 24,
     "SA": 8,
-    "US": 28,
+    "US": 31,
     "FR": 5,
     "JP": 3,
     "DE": 1,
@@ -33048,21 +33054,21 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 7,
+    "The Guardian": 13,
     "Al-Monitor": 6,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
     "Arab News": 3,
     "Fast Company Middle East": 1,
-    "AP News": 4,
+    "AP News": 6,
     "CNN": 4,
     "The Washington Post": 5,
     "Reuters": 5,
     "BBC": 2,
     "Le Monde.fr": 2,
     "The Times of Israel": 1,
-    "WSJ": 5,
+    "WSJ": 6,
     "Saudi Gazette": 5,
     "Nikkei Asia": 3,
     "The Economist": 1,
@@ -33073,11 +33079,17 @@
     "South China Morning Post": 1,
     "France 24": 3,
     "Yonhap News Agency": 1,
-    "Haaretz": 1,
+    "Haaretz": 2,
     "Bloomberg.com": 2,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
-    "Chosunbiz": 1
+    "Chosunbiz": 1,
+    "Kurdistan24": 1,
+    "Free Press Kashmir": 1,
+    "Zawya": 1,
+    "Facebook": 1,
+    "The Independent": 1,
+    "Senator Schiff (.gov)": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33087,7 +33099,7 @@
     ],
     "The Guardian": [
      0,
-     7,
+     13,
      0
     ],
     "Al-Monitor": [
@@ -33122,7 +33134,7 @@
     ],
     "AP News": [
      0,
-     4,
+     6,
      0
     ],
     "CNN": [
@@ -33157,7 +33169,7 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "Saudi Gazette": [
@@ -33212,7 +33224,7 @@
     ],
     "Haaretz": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg.com": [
@@ -33231,6 +33243,36 @@
      0
     ],
     "Chosunbiz": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Senator Schiff (.gov)": [
      0,
      1,
      0
