@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 724,
-   "news": 712,
+   "total": 725,
+   "news": 713,
    "articles": 12,
    "positive": 0,
-   "neutral": 724,
+   "neutral": 725,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
     "US": 147,
-    "GB": 233,
+    "GB": 234,
     "HK": 4,
     "JP": 1
    },
@@ -32276,7 +32276,7 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 73,
+    "The Guardian": 74,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32490,7 +32490,7 @@
     ],
     "The Guardian": [
      0,
-     73,
+     74,
      0
     ],
     "AP News": [
@@ -33041,15 +33041,15 @@
    }
   },
   "2026-12-09": {
-   "total": 146,
-   "news": 145,
+   "total": 149,
+   "news": 148,
    "articles": 1,
    "positive": 0,
-   "neutral": 146,
+   "neutral": 149,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 33,
+    "GB": 34,
     "SA": 9,
     "US": 38,
     "FR": 6,
@@ -33060,7 +33060,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 22,
+    "The Guardian": 23,
     "Al-Monitor": 6,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33119,7 +33119,9 @@
     "The London School of Economics and Political Science": 1,
     "الحرة": 1,
     "Latin Times": 1,
-    "PBS": 1
+    "PBS": 1,
+    "WorldCargo News": 1,
+    "ANTARA News": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33129,7 +33131,7 @@
     ],
     "The Guardian": [
      0,
-     22,
+     23,
      0
     ],
     "Al-Monitor": [
@@ -33423,6 +33425,16 @@
      0
     ],
     "PBS": [
+     0,
+     1,
+     0
+    ],
+    "WorldCargo News": [
+     0,
+     1,
+     0
+    ],
+    "ANTARA News": [
      0,
      1,
      0
