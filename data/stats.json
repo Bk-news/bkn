@@ -33047,49 +33047,49 @@
    }
   },
   "2026-12-09": {
-   "total": 213,
-   "news": 208,
-   "articles": 5,
+   "total": 253,
+   "news": 246,
+   "articles": 7,
    "positive": 0,
-   "neutral": 213,
+   "neutral": 253,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 52,
-    "SA": 17,
-    "US": 57,
-    "FR": 11,
+    "GB": 62,
+    "SA": 22,
+    "US": 73,
+    "FR": 15,
     "JP": 4,
     "DE": 1,
-    "HK": 3
+    "HK": 4
    },
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 29,
-    "Al-Monitor": 8,
+    "The Guardian": 31,
+    "Al-Monitor": 10,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 13,
+    "Arab News": 16,
     "Fast Company Middle East": 1,
-    "AP News": 10,
-    "CNN": 9,
-    "The Washington Post": 8,
-    "Reuters": 10,
-    "BBC": 5,
-    "Le Monde.fr": 3,
+    "AP News": 12,
+    "CNN": 12,
+    "The Washington Post": 12,
+    "Reuters": 12,
+    "BBC": 7,
+    "Le Monde.fr": 4,
     "The Times of Israel": 2,
-    "WSJ": 12,
-    "Saudi Gazette": 7,
+    "WSJ": 14,
+    "Saudi Gazette": 9,
     "Nikkei Asia": 4,
-    "The Economist": 3,
-    "The New York Times": 4,
-    "Financial Times": 7,
-    "Bloomberg": 6,
+    "The Economist": 5,
+    "The New York Times": 6,
+    "Financial Times": 9,
+    "Bloomberg": 8,
     "Spiegel": 1,
-    "South China Morning Post": 3,
-    "France 24": 6,
+    "South China Morning Post": 4,
+    "France 24": 8,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 2,
@@ -33136,9 +33136,12 @@
     "ASHARQ AL-AWSAT English": 1,
     "Fana News -": 1,
     "Foreign Policy": 1,
-    "Le Monde Evénements Abonnés": 2,
+    "Le Monde Evénements Abonnés": 3,
     "Atlantic Council": 1,
-    "The Arab Weekly": 1
+    "The Arab Weekly": 1,
+    "SSBCrack": 1,
+    "Merkley (.gov)": 1,
+    "Firstpost": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33148,12 +33151,12 @@
     ],
     "The Guardian": [
      0,
-     29,
+     31,
      0
     ],
     "Al-Monitor": [
      0,
-     8,
+     10,
      0
     ],
     "Responsible Statecraft": [
@@ -33173,7 +33176,7 @@
     ],
     "Arab News": [
      0,
-     13,
+     16,
      0
     ],
     "Fast Company Middle East": [
@@ -33183,32 +33186,32 @@
     ],
     "AP News": [
      0,
-     10,
+     12,
      0
     ],
     "CNN": [
      0,
-     9,
+     12,
      0
     ],
     "The Washington Post": [
      0,
-     8,
+     12,
      0
     ],
     "Reuters": [
      0,
-     10,
+     12,
      0
     ],
     "BBC": [
      0,
-     5,
+     7,
      0
     ],
     "Le Monde.fr": [
      0,
-     3,
+     4,
      0
     ],
     "The Times of Israel": [
@@ -33218,12 +33221,12 @@
     ],
     "WSJ": [
      0,
-     12,
+     14,
      0
     ],
     "Saudi Gazette": [
      0,
-     7,
+     9,
      0
     ],
     "Nikkei Asia": [
@@ -33233,22 +33236,22 @@
     ],
     "The Economist": [
      0,
-     3,
+     5,
      0
     ],
     "The New York Times": [
      0,
-     4,
+     6,
      0
     ],
     "Financial Times": [
      0,
-     7,
+     9,
      0
     ],
     "Bloomberg": [
      0,
-     6,
+     8,
      0
     ],
     "Spiegel": [
@@ -33258,12 +33261,12 @@
     ],
     "South China Morning Post": [
      0,
-     3,
+     4,
      0
     ],
     "France 24": [
      0,
-     6,
+     8,
      0
     ],
     "Yonhap News Agency": [
@@ -33498,7 +33501,7 @@
     ],
     "Le Monde Evénements Abonnés": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -33507,6 +33510,21 @@
      0
     ],
     "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "SSBCrack": [
+     0,
+     1,
+     0
+    ],
+    "Merkley (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
      0,
      1,
      0
