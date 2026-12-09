@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 997,
-   "news": 985,
+   "total": 999,
+   "news": 987,
    "articles": 12,
    "positive": 0,
-   "neutral": 997,
+   "neutral": 999,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 373,
+    "US": 374,
     "FR": 88,
-    "GB": 253,
+    "GB": 254,
     "JP": 3,
     "SA": 103,
     "DE": 2,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 3,
     "BBC": 11,
     "Arab News": 77,
-    "Reuters": 128,
+    "Reuters": 129,
     "The Washington Post": 3,
     "WSJ": 15,
     "Wamda": 1,
@@ -31418,7 +31418,7 @@
     "Saudi Gazette": 31,
     "Al-Monitor": 23,
     "Le Monde.fr": 5,
-    "The New York Times": 10,
+    "The New York Times": 11,
     "CNN": 21,
     "Britannica": 1,
     "Foreign Affairs": 4,
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     128,
+     129,
      0
     ],
     "The Washington Post": [
@@ -31708,7 +31708,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "CNN": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 885,
-   "news": 872,
+   "total": 910,
+   "news": 897,
    "articles": 13,
    "positive": 0,
-   "neutral": 885,
+   "neutral": 910,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 107,
     "FR": 74,
-    "US": 221,
-    "GB": 297,
+    "US": 231,
+    "GB": 312,
     "HK": 6,
     "JP": 3
    },
@@ -32273,16 +32273,16 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "BBC": 26,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 105,
-    "AP News": 28,
+    "The Guardian": 113,
+    "AP News": 36,
     "Al-Monitor": 34,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
-    "Financial Times": 13,
+    "Financial Times": 20,
     "Nikkei Asia": 3,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32384,7 +32384,7 @@
     "Religion News Service": 1,
     "Internazionale": 1,
     "The Hill": 1,
-    "Bloomberg": 11,
+    "Bloomberg": 12,
     "The Jerusalem Post": 1,
     "Cageside Seats": 1,
     "The Washington Post": 3
@@ -32477,7 +32477,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "BBC": [
@@ -32492,12 +32492,12 @@
     ],
     "The Guardian": [
      0,
-     105,
+     113,
      0
     ],
     "AP News": [
      0,
-     28,
+     36,
      0
     ],
     "Al-Monitor": [
@@ -32522,7 +32522,7 @@
     ],
     "Financial Times": [
      0,
-     13,
+     20,
      0
     ],
     "Nikkei Asia": [
@@ -33032,7 +33032,7 @@
     ],
     "Bloomberg": [
      0,
-     11,
+     12,
      0
     ],
     "The Jerusalem Post": [
@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 686,
-   "news": 676,
+   "total": 699,
+   "news": 689,
    "articles": 10,
    "positive": 0,
-   "neutral": 686,
+   "neutral": 699,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 210,
+    "GB": 213,
     "SA": 76,
-    "US": 232,
+    "US": 233,
     "FR": 34,
     "JP": 4,
     "DE": 1,
@@ -33072,7 +33072,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 72,
+    "The Guardian": 73,
     "Al-Monitor": 41,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33083,15 +33083,15 @@
     "CNN": 45,
     "The Washington Post": 26,
     "Reuters": 49,
-    "BBC": 23,
+    "BBC": 24,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 19,
     "Saudi Gazette": 31,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 28,
-    "Financial Times": 61,
+    "The New York Times": 29,
+    "Financial Times": 62,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33186,7 +33186,16 @@
     "Crypto Briefing": 1,
     "The Defense Post": 1,
     "AeroTime": 1,
-    "USA Today": 1
+    "USA Today": 1,
+    "https://houseofsaud.com/": 1,
+    "TODAY.com": 1,
+    "horn review": 1,
+    "Senator Edward Markey (.gov)": 1,
+    "Benzinga": 1,
+    "TradingView": 1,
+    "NucNet": 1,
+    "Egypt Today": 1,
+    "WUSA9": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33196,7 +33205,7 @@
     ],
     "The Guardian": [
      0,
-     72,
+     73,
      0
     ],
     "Al-Monitor": [
@@ -33251,7 +33260,7 @@
     ],
     "BBC": [
      0,
-     23,
+     24,
      0
     ],
     "Le Monde.fr": [
@@ -33286,12 +33295,12 @@
     ],
     "The New York Times": [
      0,
-     28,
+     29,
      0
     ],
     "Financial Times": [
      0,
-     61,
+     62,
      0
     ],
     "Bloomberg": [
@@ -33765,6 +33774,51 @@
      0
     ],
     "USA Today": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "TODAY.com": [
+     0,
+     1,
+     0
+    ],
+    "horn review": [
+     0,
+     1,
+     0
+    ],
+    "Senator Edward Markey (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Benzinga": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "NucNet": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Today": [
+     0,
+     1,
+     0
+    ],
+    "WUSA9": [
      0,
      1,
      0
