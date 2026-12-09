@@ -31364,11 +31364,11 @@
    }
   },
   "2026-12-07": {
-   "total": 862,
-   "news": 852,
+   "total": 863,
+   "news": 853,
    "articles": 10,
    "positive": 0,
-   "neutral": 862,
+   "neutral": 863,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -31376,7 +31376,7 @@
     "FR": 77,
     "GB": 198,
     "JP": 2,
-    "SA": 87,
+    "SA": 88,
     "DE": 2,
     "HK": 5
    },
@@ -31390,7 +31390,7 @@
     "Financial Times": 40,
     "Nikkei Asia": 2,
     "BBC": 9,
-    "Arab News": 65,
+    "Arab News": 66,
     "Reuters": 101,
     "The Washington Post": 2,
     "WSJ": 13,
@@ -31568,7 +31568,7 @@
     ],
     "Arab News": [
      0,
-     65,
+     66,
      0
     ],
     "Reuters": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 579,
-   "news": 567,
+   "total": 589,
+   "news": 577,
    "articles": 12,
    "positive": 0,
-   "neutral": 579,
+   "neutral": 589,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 87,
+    "SA": 93,
     "FR": 61,
-    "US": 96,
-    "GB": 157,
+    "US": 97,
+    "GB": 160,
     "HK": 4,
     "JP": 1
    },
@@ -32259,10 +32259,10 @@
     "Saudi Gazette": 23,
     "Chron": 1,
     "France 24": 59,
-    "Arab News": 74,
+    "Arab News": 80,
     "Bloomberg.com": 15,
     "WSJ": 15,
-    "Reuters": 121,
+    "Reuters": 124,
     "https://houseofsaud.com/": 9,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32273,7 +32273,7 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 10,
+    "The New York Times": 11,
     "BBC": 11,
     "Il Sole 24 ORE": 1,
     "The Guardian": 17,
@@ -32403,7 +32403,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     80,
      0
     ],
     "Bloomberg.com": [
@@ -32418,7 +32418,7 @@
     ],
     "Reuters": [
      0,
-     121,
+     124,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32473,7 +32473,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "BBC": [
