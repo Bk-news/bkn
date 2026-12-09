@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 859,
-   "news": 846,
+   "total": 885,
+   "news": 872,
    "articles": 13,
    "positive": 0,
-   "neutral": 859,
+   "neutral": 885,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 107,
     "FR": 74,
-    "US": 207,
-    "GB": 285,
+    "US": 221,
+    "GB": 297,
     "HK": 6,
     "JP": 3
    },
@@ -32262,7 +32262,7 @@
     "Arab News": 93,
     "Bloomberg.com": 24,
     "WSJ": 18,
-    "Reuters": 147,
+    "Reuters": 153,
     "https://houseofsaud.com/": 9,
     "CNN": 53,
     "South China Morning Post": 6,
@@ -32273,11 +32273,11 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 35,
+    "The New York Times": 42,
     "BBC": 26,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 99,
-    "AP News": 21,
+    "The Guardian": 105,
+    "AP News": 28,
     "Al-Monitor": 34,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
@@ -32422,7 +32422,7 @@
     ],
     "Reuters": [
      0,
-     147,
+     153,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32477,7 +32477,7 @@
     ],
     "The New York Times": [
      0,
-     35,
+     42,
      0
     ],
     "BBC": [
@@ -32492,12 +32492,12 @@
     ],
     "The Guardian": [
      0,
-     99,
+     105,
      0
     ],
     "AP News": [
      0,
-     21,
+     28,
      0
     ],
     "Al-Monitor": [
@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 672,
-   "news": 662,
+   "total": 686,
+   "news": 676,
    "articles": 10,
    "positive": 0,
-   "neutral": 672,
+   "neutral": 686,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 203,
+    "GB": 210,
     "SA": 76,
     "US": 232,
     "FR": 34,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 28,
-    "Financial Times": 54,
+    "Financial Times": 61,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33179,7 +33179,14 @@
     "GamingBolt": 1,
     "MMA Junkie": 1,
     "World Nuclear News": 1,
-    "Heatmap News": 1
+    "Heatmap News": 1,
+    "Time Magazine": 1,
+    "91.5 KIOS-FM Omaha Public Radio": 1,
+    "Sports Illustrated": 1,
+    "Crypto Briefing": 1,
+    "The Defense Post": 1,
+    "AeroTime": 1,
+    "USA Today": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33284,7 +33291,7 @@
     ],
     "Financial Times": [
      0,
-     54,
+     61,
      0
     ],
     "Bloomberg": [
@@ -33723,6 +33730,41 @@
      0
     ],
     "Heatmap News": [
+     0,
+     1,
+     0
+    ],
+    "Time Magazine": [
+     0,
+     1,
+     0
+    ],
+    "91.5 KIOS-FM Omaha Public Radio": [
+     0,
+     1,
+     0
+    ],
+    "Sports Illustrated": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "AeroTime": [
+     0,
+     1,
+     0
+    ],
+    "USA Today": [
      0,
      1,
      0
