@@ -32239,17 +32239,17 @@
    }
   },
   "2026-12-08": {
-   "total": 767,
-   "news": 755,
+   "total": 770,
+   "news": 758,
    "articles": 12,
    "positive": 0,
-   "neutral": 767,
+   "neutral": 770,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
-    "US": 154,
+    "US": 157,
     "GB": 259,
     "HK": 5,
     "JP": 3
@@ -32261,7 +32261,7 @@
     "France 24": 62,
     "Arab News": 92,
     "Bloomberg.com": 15,
-    "WSJ": 16,
+    "WSJ": 17,
     "Reuters": 140,
     "https://houseofsaud.com/": 9,
     "CNN": 43,
@@ -32386,7 +32386,8 @@
     "The Hill": 1,
     "Bloomberg": 4,
     "The Jerusalem Post": 1,
-    "Cageside Seats": 1
+    "Cageside Seats": 1,
+    "The Washington Post": 2
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32416,7 +32417,7 @@
     ],
     "WSJ": [
      0,
-     16,
+     17,
      0
     ],
     "Reuters": [
@@ -33043,22 +33044,27 @@
      0,
      1,
      0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
     ]
    }
   },
   "2026-12-09": {
-   "total": 453,
-   "news": 443,
+   "total": 490,
+   "news": 480,
    "articles": 10,
    "positive": 0,
-   "neutral": 453,
+   "neutral": 490,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 119,
-    "SA": 50,
-    "US": 161,
-    "FR": 26,
+    "GB": 131,
+    "SA": 56,
+    "US": 175,
+    "FR": 28,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33066,33 +33072,33 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 44,
-    "Al-Monitor": 25,
+    "The Guardian": 47,
+    "Al-Monitor": 28,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 33,
+    "Arab News": 36,
     "Fast Company Middle East": 1,
-    "AP News": 27,
-    "CNN": 27,
-    "The Washington Post": 25,
-    "Reuters": 26,
-    "BBC": 20,
+    "AP News": 30,
+    "CNN": 29,
+    "The Washington Post": 26,
+    "Reuters": 29,
+    "BBC": 23,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 18,
-    "Saudi Gazette": 22,
+    "Saudi Gazette": 25,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 20,
-    "Financial Times": 23,
+    "The New York Times": 23,
+    "Financial Times": 26,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 20,
+    "France 24": 22,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 6,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
     "Chosunbiz": 2,
@@ -33149,7 +33155,10 @@
     "Truthout": 1,
     "Kursiv Media": 1,
     "Al Arabiya English": 1,
-    "PPC Land": 1
+    "PPC Land": 1,
+    "The National": 1,
+    "Massively Overpowered": 1,
+    "ukranews": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33159,12 +33168,12 @@
     ],
     "The Guardian": [
      0,
-     44,
+     47,
      0
     ],
     "Al-Monitor": [
      0,
-     25,
+     28,
      0
     ],
     "Responsible Statecraft": [
@@ -33184,7 +33193,7 @@
     ],
     "Arab News": [
      0,
-     33,
+     36,
      0
     ],
     "Fast Company Middle East": [
@@ -33194,27 +33203,27 @@
     ],
     "AP News": [
      0,
-     27,
+     30,
      0
     ],
     "CNN": [
      0,
-     27,
+     29,
      0
     ],
     "The Washington Post": [
      0,
-     25,
+     26,
      0
     ],
     "Reuters": [
      0,
-     26,
+     29,
      0
     ],
     "BBC": [
      0,
-     20,
+     23,
      0
     ],
     "Le Monde.fr": [
@@ -33234,7 +33243,7 @@
     ],
     "Saudi Gazette": [
      0,
-     22,
+     25,
      0
     ],
     "Nikkei Asia": [
@@ -33249,12 +33258,12 @@
     ],
     "The New York Times": [
      0,
-     20,
+     23,
      0
     ],
     "Financial Times": [
      0,
-     23,
+     26,
      0
     ],
     "Bloomberg": [
@@ -33274,7 +33283,7 @@
     ],
     "France 24": [
      0,
-     20,
+     22,
      0
     ],
     "Yonhap News Agency": [
@@ -33289,7 +33298,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     6,
      0
     ],
     "Euronews.com": [
@@ -33573,6 +33582,21 @@
      0
     ],
     "PPC Land": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "Massively Overpowered": [
+     0,
+     1,
+     0
+    ],
+    "ukranews": [
      0,
      1,
      0
