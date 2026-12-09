@@ -33053,11 +33053,11 @@
    }
   },
   "2026-12-09": {
-   "total": 733,
-   "news": 723,
+   "total": 734,
+   "news": 724,
    "articles": 10,
    "positive": 0,
-   "neutral": 733,
+   "neutral": 734,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -33201,7 +33201,8 @@
     "Construction Briefing": 1,
     "Hürriyet Daily News": 1,
     "The New Arab": 1,
-    "Goal.com": 1
+    "Goal.com": 1,
+    "اسلام تايمز": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33855,6 +33856,11 @@
      0
     ],
     "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
      0,
      1,
      0
