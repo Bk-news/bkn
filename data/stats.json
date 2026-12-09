@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 896,
-   "news": 886,
+   "total": 906,
+   "news": 896,
    "articles": 10,
    "positive": 0,
-   "neutral": 896,
+   "neutral": 906,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 338,
+    "US": 339,
     "FR": 77,
-    "GB": 212,
+    "GB": 221,
     "JP": 3,
     "SA": 89,
     "DE": 2,
@@ -31382,7 +31382,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 61,
+    "Bloomberg": 62,
     "Atlantic Council": 6,
     "France 24": 72,
     "The Guardian": 51,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 3,
     "BBC": 9,
     "Arab News": 67,
-    "Reuters": 113,
+    "Reuters": 122,
     "The Washington Post": 2,
     "WSJ": 14,
     "Wamda": 1,
@@ -31528,7 +31528,7 @@
    "sourceTone": {
     "Bloomberg": [
      0,
-     61,
+     62,
      0
     ],
     "Atlantic Council": [
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     113,
+     122,
      0
     ],
     "The Washington Post": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 660,
-   "news": 648,
+   "total": 680,
+   "news": 668,
    "articles": 12,
    "positive": 0,
-   "neutral": 660,
+   "neutral": 680,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
-    "US": 126,
-    "GB": 192,
+    "US": 136,
+    "GB": 202,
     "HK": 4,
     "JP": 1
    },
@@ -32264,7 +32264,7 @@
     "WSJ": 16,
     "Reuters": 136,
     "https://houseofsaud.com/": 9,
-    "CNN": 21,
+    "CNN": 31,
     "South China Morning Post": 4,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
@@ -32276,7 +32276,7 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 33,
+    "The Guardian": 43,
     "AP News": 15,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32429,7 +32429,7 @@
     ],
     "CNN": [
      0,
-     21,
+     31,
      0
     ],
     "South China Morning Post": [
@@ -32489,7 +32489,7 @@
     ],
     "The Guardian": [
      0,
-     33,
+     43,
      0
     ],
     "AP News": [
@@ -33035,11 +33035,11 @@
    }
   },
   "2026-12-09": {
-   "total": 121,
-   "news": 120,
+   "total": 131,
+   "news": 130,
    "articles": 1,
    "positive": 0,
-   "neutral": 121,
+   "neutral": 131,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33054,7 +33054,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 19,
+    "The Guardian": 20,
     "Al-Monitor": 6,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33072,7 +33072,7 @@
     "Saudi Gazette": 5,
     "Nikkei Asia": 4,
     "The Economist": 1,
-    "The New York Times": 1,
+    "The New York Times": 2,
     "Financial Times": 3,
     "Bloomberg": 3,
     "Spiegel": 1,
@@ -33095,12 +33095,19 @@
     "New York Post": 1,
     "Прямий": 1,
     "The Times": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Ynetnews": 1,
     "Oil & Gas Middle East": 1,
     "Yahoo Sports": 1,
     "DW.com": 1,
-    "The Telegraph": 1
+    "The Telegraph": 1,
+    "Amnesty International USA": 1,
+    "Investing.com": 1,
+    "Sherdog": 1,
+    "Fox News": 1,
+    "Al Jazeera": 1,
+    "Yahoo": 1,
+    "NBC News": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33110,7 +33117,7 @@
     ],
     "The Guardian": [
      0,
-     19,
+     20,
      0
     ],
     "Al-Monitor": [
@@ -33200,7 +33207,7 @@
     ],
     "The New York Times": [
      0,
-     1,
+     2,
      0
     ],
     "Financial Times": [
@@ -33315,7 +33322,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Ynetnews": [
@@ -33339,6 +33346,41 @@
      0
     ],
     "The Telegraph": [
+     0,
+     1,
+     0
+    ],
+    "Amnesty International USA": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "NBC News": [
      0,
      1,
      0
