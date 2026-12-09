@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 575,
-   "news": 563,
+   "total": 576,
+   "news": 564,
    "articles": 12,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 576,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32382,7 +32382,8 @@
     "The Joplin Globe": 1,
     "Enidnews.com": 1,
     "Religion News Service": 1,
-    "Internazionale": 1
+    "Internazionale": 1,
+    "The Hill": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -33016,6 +33017,11 @@
      0
     ],
     "Internazionale": [
+     0,
+     1,
+     0
+    ],
+    "The Hill": [
      0,
      1,
      0
