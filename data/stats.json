@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 576,
-   "news": 564,
+   "total": 577,
+   "news": 565,
    "articles": 12,
    "positive": 0,
-   "neutral": 576,
+   "neutral": 577,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 87,
     "FR": 61,
     "US": 96,
-    "GB": 154,
+    "GB": 155,
     "HK": 4,
     "JP": 1
    },
@@ -32262,7 +32262,7 @@
     "Arab News": 74,
     "Bloomberg.com": 15,
     "WSJ": 15,
-    "Reuters": 118,
+    "Reuters": 119,
     "https://houseofsaud.com/": 9,
     "CNN": 1,
     "South China Morning Post": 4,
@@ -32418,7 +32418,7 @@
     ],
     "Reuters": [
      0,
-     118,
+     119,
      0
     ],
     "https://houseofsaud.com/": [
@@ -33029,11 +33029,11 @@
    }
   },
   "2026-12-09": {
-   "total": 4,
-   "news": 4,
+   "total": 5,
+   "news": 5,
    "articles": 0,
    "positive": 0,
-   "neutral": 4,
+   "neutral": 5,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33044,7 +33044,8 @@
     "NOTUS": 1,
     "The Guardian": 1,
     "Al-Monitor": 1,
-    "Responsible Statecraft": 1
+    "Responsible Statecraft": 1,
+    "WMTW": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33063,6 +33064,11 @@
      0
     ],
     "Responsible Statecraft": [
+     0,
+     1,
+     0
+    ],
+    "WMTW": [
      0,
      1,
      0
