@@ -31364,19 +31364,19 @@
    }
   },
   "2026-12-07": {
-   "total": 951,
-   "news": 940,
-   "articles": 11,
+   "total": 955,
+   "news": 943,
+   "articles": 12,
    "positive": 0,
-   "neutral": 951,
+   "neutral": 955,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 358,
+    "US": 361,
     "FR": 80,
     "GB": 241,
     "JP": 3,
-    "SA": 92,
+    "SA": 93,
     "DE": 2,
     "HK": 5
    },
@@ -31390,10 +31390,10 @@
     "Financial Times": 41,
     "Nikkei Asia": 3,
     "BBC": 10,
-    "Arab News": 68,
+    "Arab News": 69,
     "Reuters": 126,
     "The Washington Post": 3,
-    "WSJ": 14,
+    "WSJ": 15,
     "Wamda": 1,
     "Yahoo Sports": 2,
     "MMA Junkie": 6,
@@ -31418,10 +31418,10 @@
     "Saudi Gazette": 29,
     "Al-Monitor": 18,
     "Le Monde.fr": 5,
-    "The New York Times": 8,
+    "The New York Times": 9,
     "CNN": 19,
     "Britannica": 1,
-    "Foreign Affairs": 3,
+    "Foreign Affairs": 4,
     "FF News": 2,
     "Bota Sot": 1,
     "سانا": 2,
@@ -31568,7 +31568,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     69,
      0
     ],
     "Reuters": [
@@ -31583,7 +31583,7 @@
     ],
     "WSJ": [
      0,
-     14,
+     15,
      0
     ],
     "Wamda": [
@@ -31708,7 +31708,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "CNN": [
@@ -31723,7 +31723,7 @@
     ],
     "Foreign Affairs": [
      0,
-     3,
+     4,
      0
     ],
     "FF News": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 733,
-   "news": 721,
+   "total": 735,
+   "news": 723,
    "articles": 12,
    "positive": 0,
-   "neutral": 733,
+   "neutral": 735,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
     "US": 150,
-    "GB": 236,
+    "GB": 238,
     "HK": 5,
     "JP": 1
    },
@@ -32276,7 +32276,7 @@
     "The New York Times": 17,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 76,
+    "The Guardian": 78,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32491,7 +32491,7 @@
     ],
     "The Guardian": [
      0,
-     76,
+     78,
      0
     ],
     "AP News": [
@@ -33047,18 +33047,18 @@
    }
   },
   "2026-12-09": {
-   "total": 159,
-   "news": 158,
+   "total": 160,
+   "news": 159,
    "articles": 1,
    "positive": 0,
-   "neutral": 159,
+   "neutral": 160,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 37,
     "SA": 11,
     "US": 39,
-    "FR": 6,
+    "FR": 7,
     "JP": 4,
     "DE": 1,
     "HK": 1
@@ -33078,7 +33078,7 @@
     "The Washington Post": 6,
     "Reuters": 6,
     "BBC": 3,
-    "Le Monde.fr": 2,
+    "Le Monde.fr": 3,
     "The Times of Israel": 2,
     "WSJ": 9,
     "Saudi Gazette": 5,
@@ -33199,7 +33199,7 @@
     ],
     "Le Monde.fr": [
      0,
-     2,
+     3,
      0
     ],
     "The Times of Israel": [
