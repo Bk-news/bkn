@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 770,
-   "news": 758,
+   "total": 776,
+   "news": 764,
    "articles": 12,
    "positive": 0,
-   "neutral": 770,
+   "neutral": 776,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
-    "US": 157,
-    "GB": 259,
+    "US": 160,
+    "GB": 262,
     "HK": 5,
     "JP": 3
    },
@@ -32260,7 +32260,7 @@
     "Chron": 1,
     "France 24": 62,
     "Arab News": 92,
-    "Bloomberg.com": 15,
+    "Bloomberg.com": 17,
     "WSJ": 17,
     "Reuters": 140,
     "https://houseofsaud.com/": 9,
@@ -32274,7 +32274,7 @@
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
     "The New York Times": 18,
-    "BBC": 13,
+    "BBC": 16,
     "Il Sole 24 ORE": 1,
     "The Guardian": 94,
     "AP News": 17,
@@ -32384,7 +32384,7 @@
     "Religion News Service": 1,
     "Internazionale": 1,
     "The Hill": 1,
-    "Bloomberg": 4,
+    "Bloomberg": 5,
     "The Jerusalem Post": 1,
     "Cageside Seats": 1,
     "The Washington Post": 2
@@ -32412,7 +32412,7 @@
     ],
     "Bloomberg.com": [
      0,
-     15,
+     17,
      0
     ],
     "WSJ": [
@@ -32482,7 +32482,7 @@
     ],
     "BBC": [
      0,
-     13,
+     16,
      0
     ],
     "Il Sole 24 ORE": [
@@ -33032,7 +33032,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     5,
      0
     ],
     "The Jerusalem Post": [
@@ -33053,18 +33053,18 @@
    }
   },
   "2026-12-09": {
-   "total": 490,
-   "news": 480,
+   "total": 524,
+   "news": 514,
    "articles": 10,
    "positive": 0,
-   "neutral": 490,
+   "neutral": 524,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 131,
-    "SA": 56,
-    "US": 175,
-    "FR": 28,
+    "GB": 140,
+    "SA": 62,
+    "US": 187,
+    "FR": 31,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33072,30 +33072,30 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 47,
-    "Al-Monitor": 28,
+    "The Guardian": 50,
+    "Al-Monitor": 32,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 36,
+    "Arab News": 39,
     "Fast Company Middle East": 1,
-    "AP News": 30,
-    "CNN": 29,
+    "AP News": 33,
+    "CNN": 32,
     "The Washington Post": 26,
-    "Reuters": 29,
+    "Reuters": 32,
     "BBC": 23,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 18,
-    "Saudi Gazette": 25,
+    "Saudi Gazette": 28,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 23,
-    "Financial Times": 26,
+    "The New York Times": 26,
+    "Financial Times": 29,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 22,
+    "France 24": 25,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 6,
@@ -33158,7 +33158,10 @@
     "PPC Land": 1,
     "The National": 1,
     "Massively Overpowered": 1,
-    "ukranews": 1
+    "ukranews": 1,
+    "www.heart.org": 1,
+    "Game Developer": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33168,12 +33171,12 @@
     ],
     "The Guardian": [
      0,
-     47,
+     50,
      0
     ],
     "Al-Monitor": [
      0,
-     28,
+     32,
      0
     ],
     "Responsible Statecraft": [
@@ -33193,7 +33196,7 @@
     ],
     "Arab News": [
      0,
-     36,
+     39,
      0
     ],
     "Fast Company Middle East": [
@@ -33203,12 +33206,12 @@
     ],
     "AP News": [
      0,
-     30,
+     33,
      0
     ],
     "CNN": [
      0,
-     29,
+     32,
      0
     ],
     "The Washington Post": [
@@ -33218,7 +33221,7 @@
     ],
     "Reuters": [
      0,
-     29,
+     32,
      0
     ],
     "BBC": [
@@ -33243,7 +33246,7 @@
     ],
     "Saudi Gazette": [
      0,
-     25,
+     28,
      0
     ],
     "Nikkei Asia": [
@@ -33258,12 +33261,12 @@
     ],
     "The New York Times": [
      0,
-     23,
+     26,
      0
     ],
     "Financial Times": [
      0,
-     26,
+     29,
      0
     ],
     "Bloomberg": [
@@ -33283,7 +33286,7 @@
     ],
     "France 24": [
      0,
-     22,
+     25,
      0
     ],
     "Yonhap News Agency": [
@@ -33597,6 +33600,21 @@
      0
     ],
     "ukranews": [
+     0,
+     1,
+     0
+    ],
+    "www.heart.org": [
+     0,
+     1,
+     0
+    ],
+    "Game Developer": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
      0,
      1,
      0
