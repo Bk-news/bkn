@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 986,
-   "news": 974,
+   "total": 988,
+   "news": 976,
    "articles": 12,
    "positive": 0,
-   "neutral": 986,
+   "neutral": 988,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 368,
+    "US": 369,
     "FR": 87,
-    "GB": 251,
+    "GB": 252,
     "JP": 3,
     "SA": 100,
     "DE": 2,
@@ -31382,7 +31382,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 63,
+    "Bloomberg": 64,
     "Atlantic Council": 6,
     "France 24": 82,
     "The Guardian": 70,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 3,
     "BBC": 10,
     "Arab News": 74,
-    "Reuters": 127,
+    "Reuters": 128,
     "The Washington Post": 3,
     "WSJ": 15,
     "Wamda": 1,
@@ -31528,7 +31528,7 @@
    "sourceTone": {
     "Bloomberg": [
      0,
-     63,
+     64,
      0
     ],
     "Atlantic Council": [
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     127,
+     128,
      0
     ],
     "The Washington Post": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 763,
-   "news": 751,
+   "total": 765,
+   "news": 753,
    "articles": 12,
    "positive": 0,
-   "neutral": 763,
+   "neutral": 765,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 105,
     "FR": 64,
-    "US": 153,
-    "GB": 258,
+    "US": 154,
+    "GB": 259,
     "HK": 5,
     "JP": 1
    },
@@ -32277,12 +32277,12 @@
     "BBC": 13,
     "Il Sole 24 ORE": 1,
     "The Guardian": 94,
-    "AP News": 16,
+    "AP News": 17,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
-    "Financial Times": 12,
+    "Financial Times": 13,
     "Nikkei Asia": 1,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32496,7 +32496,7 @@
     ],
     "AP News": [
      0,
-     16,
+     17,
      0
     ],
     "Al-Monitor": [
@@ -32521,7 +32521,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     13,
      0
     ],
     "Nikkei Asia": [
