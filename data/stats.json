@@ -33047,18 +33047,18 @@
    }
   },
   "2026-12-09": {
-   "total": 413,
-   "news": 403,
+   "total": 453,
+   "news": 443,
    "articles": 10,
    "positive": 0,
-   "neutral": 413,
+   "neutral": 453,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 107,
-    "SA": 44,
-    "US": 145,
-    "FR": 23,
+    "GB": 119,
+    "SA": 50,
+    "US": 161,
+    "FR": 26,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33066,30 +33066,30 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 41,
-    "Al-Monitor": 22,
+    "The Guardian": 44,
+    "Al-Monitor": 25,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 30,
+    "Arab News": 33,
     "Fast Company Middle East": 1,
-    "AP News": 24,
-    "CNN": 24,
-    "The Washington Post": 24,
-    "Reuters": 23,
-    "BBC": 17,
+    "AP News": 27,
+    "CNN": 27,
+    "The Washington Post": 25,
+    "Reuters": 26,
+    "BBC": 20,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
     "WSJ": 18,
-    "Saudi Gazette": 19,
+    "Saudi Gazette": 22,
     "Nikkei Asia": 4,
     "The Economist": 8,
-    "The New York Times": 17,
-    "Financial Times": 20,
-    "Bloomberg": 15,
+    "The New York Times": 20,
+    "Financial Times": 23,
+    "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 17,
+    "France 24": 20,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 4,
@@ -33099,7 +33099,7 @@
     "Kurdistan24": 1,
     "Free Press Kashmir": 1,
     "Zawya": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "The Independent": 1,
     "Senator Schiff (.gov)": 1,
     "صوت الإمارات": 1,
@@ -33134,7 +33134,7 @@
     "FOX21 News Colorado": 1,
     "Daily Sabah": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "Foreign Policy": 1,
     "Le Monde Evénements Abonnés": 3,
     "Atlantic Council": 1,
@@ -33148,7 +33148,8 @@
     "Discover Magazine": 1,
     "Truthout": 1,
     "Kursiv Media": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "PPC Land": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33158,12 +33159,12 @@
     ],
     "The Guardian": [
      0,
-     41,
+     44,
      0
     ],
     "Al-Monitor": [
      0,
-     22,
+     25,
      0
     ],
     "Responsible Statecraft": [
@@ -33183,7 +33184,7 @@
     ],
     "Arab News": [
      0,
-     30,
+     33,
      0
     ],
     "Fast Company Middle East": [
@@ -33193,27 +33194,27 @@
     ],
     "AP News": [
      0,
-     24,
+     27,
      0
     ],
     "CNN": [
      0,
-     24,
+     27,
      0
     ],
     "The Washington Post": [
      0,
-     24,
+     25,
      0
     ],
     "Reuters": [
      0,
-     23,
+     26,
      0
     ],
     "BBC": [
      0,
-     17,
+     20,
      0
     ],
     "Le Monde.fr": [
@@ -33233,7 +33234,7 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     22,
      0
     ],
     "Nikkei Asia": [
@@ -33248,17 +33249,17 @@
     ],
     "The New York Times": [
      0,
-     17,
+     20,
      0
     ],
     "Financial Times": [
      0,
-     20,
+     23,
      0
     ],
     "Bloomberg": [
      0,
-     15,
+     18,
      0
     ],
     "Spiegel": [
@@ -33273,7 +33274,7 @@
     ],
     "France 24": [
      0,
-     17,
+     20,
      0
     ],
     "Yonhap News Agency": [
@@ -33323,7 +33324,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "The Independent": [
@@ -33498,7 +33499,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "Foreign Policy": [
@@ -33567,6 +33568,11 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "PPC Land": [
      0,
      1,
      0
