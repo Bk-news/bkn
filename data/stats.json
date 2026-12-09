@@ -31364,19 +31364,19 @@
    }
   },
   "2026-12-07": {
-   "total": 958,
-   "news": 946,
+   "total": 960,
+   "news": 948,
    "articles": 12,
    "positive": 0,
-   "neutral": 958,
+   "neutral": 960,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 362,
     "FR": 80,
-    "GB": 241,
+    "GB": 242,
     "JP": 3,
-    "SA": 95,
+    "SA": 96,
     "DE": 2,
     "HK": 5
    },
@@ -31385,12 +31385,12 @@
     "Bloomberg": 62,
     "Atlantic Council": 6,
     "France 24": 75,
-    "The Guardian": 65,
+    "The Guardian": 66,
     "The Rising Nepal": 1,
     "Financial Times": 41,
     "Nikkei Asia": 3,
     "BBC": 10,
-    "Arab News": 70,
+    "Arab News": 71,
     "Reuters": 126,
     "The Washington Post": 3,
     "WSJ": 15,
@@ -31543,7 +31543,7 @@
     ],
     "The Guardian": [
      0,
-     65,
+     66,
      0
     ],
     "The Rising Nepal": [
@@ -31568,7 +31568,7 @@
     ],
     "Arab News": [
      0,
-     70,
+     71,
      0
     ],
     "Reuters": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 738,
-   "news": 726,
+   "total": 743,
+   "news": 731,
    "articles": 12,
    "positive": 0,
-   "neutral": 738,
+   "neutral": 743,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 101,
+    "SA": 105,
     "FR": 64,
     "US": 150,
-    "GB": 240,
+    "GB": 241,
     "HK": 5,
     "JP": 1
    },
@@ -32259,7 +32259,7 @@
     "Saudi Gazette": 23,
     "Chron": 1,
     "France 24": 62,
-    "Arab News": 88,
+    "Arab News": 92,
     "Bloomberg.com": 15,
     "WSJ": 16,
     "Reuters": 139,
@@ -32276,7 +32276,7 @@
     "The New York Times": 17,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 78,
+    "The Guardian": 79,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32406,7 +32406,7 @@
     ],
     "Arab News": [
      0,
-     88,
+     92,
      0
     ],
     "Bloomberg.com": [
@@ -32491,7 +32491,7 @@
     ],
     "The Guardian": [
      0,
-     78,
+     79,
      0
     ],
     "AP News": [
@@ -33047,16 +33047,16 @@
    }
   },
   "2026-12-09": {
-   "total": 160,
-   "news": 159,
+   "total": 162,
+   "news": 161,
    "articles": 1,
    "positive": 0,
-   "neutral": 160,
+   "neutral": 162,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 37,
-    "SA": 11,
+    "SA": 12,
     "US": 39,
     "FR": 7,
     "JP": 4,
@@ -33071,7 +33071,7 @@
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 8,
+    "Arab News": 9,
     "Fast Company Middle East": 1,
     "AP News": 7,
     "CNN": 7,
@@ -33129,7 +33129,8 @@
     "WorldCargo News": 1,
     "ANTARA News": 1,
     "Latest news from Azerbaijan": 1,
-    "F4W/WON": 1
+    "F4W/WON": 1,
+    "La Civilta Cattolica English": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33164,7 +33165,7 @@
     ],
     "Arab News": [
      0,
-     8,
+     9,
      0
     ],
     "Fast Company Middle East": [
@@ -33453,6 +33454,11 @@
      0
     ],
     "F4W/WON": [
+     0,
+     1,
+     0
+    ],
+    "La Civilta Cattolica English": [
      0,
      1,
      0
