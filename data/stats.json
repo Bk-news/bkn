@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 915,
-   "news": 905,
+   "total": 934,
+   "news": 924,
    "articles": 10,
    "positive": 0,
-   "neutral": 915,
+   "neutral": 934,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 346,
+    "US": 352,
     "FR": 77,
-    "GB": 223,
+    "GB": 236,
     "JP": 3,
     "SA": 89,
     "DE": 2,
@@ -31385,7 +31385,7 @@
     "Bloomberg": 62,
     "Atlantic Council": 6,
     "France 24": 72,
-    "The Guardian": 51,
+    "The Guardian": 64,
     "The Rising Nepal": 1,
     "Financial Times": 40,
     "Nikkei Asia": 3,
@@ -31419,7 +31419,7 @@
     "Al-Monitor": 17,
     "Le Monde.fr": 5,
     "The New York Times": 7,
-    "CNN": 12,
+    "CNN": 18,
     "Britannica": 1,
     "Foreign Affairs": 2,
     "FF News": 2,
@@ -31543,7 +31543,7 @@
     ],
     "The Guardian": [
      0,
-     51,
+     64,
      0
     ],
     "The Rising Nepal": [
@@ -31713,7 +31713,7 @@
     ],
     "CNN": [
      0,
-     12,
+     18,
      0
     ],
     "Britannica": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 707,
-   "news": 695,
+   "total": 716,
+   "news": 704,
    "articles": 12,
    "positive": 0,
-   "neutral": 707,
+   "neutral": 716,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
     "US": 146,
-    "GB": 219,
+    "GB": 227,
     "HK": 4,
     "JP": 1
    },
@@ -32276,7 +32276,7 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 59,
+    "The Guardian": 67,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32328,7 +32328,7 @@
     "Türkiye Today": 1,
     "Manchester Evening News": 1,
     "Investing.com UK": 1,
-    "Middle East Eye": 4,
+    "Middle East Eye": 5,
     "Deadline": 1,
     "Hortidaily": 1,
     "Construction Review": 2,
@@ -32489,7 +32489,7 @@
     ],
     "The Guardian": [
      0,
-     59,
+     67,
      0
     ],
     "AP News": [
@@ -32749,7 +32749,7 @@
     ],
     "Middle East Eye": [
      0,
-     4,
+     5,
      0
     ],
     "Deadline": [
@@ -33035,11 +33035,11 @@
    }
   },
   "2026-12-09": {
-   "total": 135,
-   "news": 134,
+   "total": 144,
+   "news": 143,
    "articles": 1,
    "positive": 0,
-   "neutral": 135,
+   "neutral": 144,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33092,11 +33092,11 @@
     "Senator Schiff (.gov)": 1,
     "صوت الإمارات": 1,
     "thenationalnews.com": 1,
-    "New York Post": 1,
+    "New York Post": 2,
     "Прямий": 1,
     "The Times": 1,
     "Anadolu Ajansı": 2,
-    "Ynetnews": 1,
+    "Ynetnews": 2,
     "Oil & Gas Middle East": 1,
     "Yahoo Sports": 1,
     "DW.com": 1,
@@ -33105,9 +33105,15 @@
     "Investing.com": 1,
     "Sherdog": 1,
     "Fox News": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "Yahoo": 1,
-    "NBC News": 1
+    "NBC News": 1,
+    "IntelliNews": 1,
+    "Yahoo News UK": 1,
+    "The London School of Economics and Political Science": 1,
+    "الحرة": 1,
+    "Latin Times": 1,
+    "PBS": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33307,7 +33313,7 @@
     ],
     "New York Post": [
      0,
-     1,
+     2,
      0
     ],
     "Прямий": [
@@ -33327,7 +33333,7 @@
     ],
     "Ynetnews": [
      0,
-     1,
+     2,
      0
     ],
     "Oil & Gas Middle East": [
@@ -33372,7 +33378,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "Yahoo": [
@@ -33381,6 +33387,36 @@
      0
     ],
     "NBC News": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo News UK": [
+     0,
+     1,
+     0
+    ],
+    "The London School of Economics and Political Science": [
+     0,
+     1,
+     0
+    ],
+    "الحرة": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "PBS": [
      0,
      1,
      0
