@@ -33011,20 +33011,34 @@
    }
   },
   "2026-12-09": {
-   "total": 1,
-   "news": 1,
+   "total": 3,
+   "news": 3,
    "articles": 0,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 3,
    "critical": 0,
    "mbs": 0,
-   "countries": {},
+   "countries": {
+    "GB": 1
+   },
    "topics": {},
    "sources": {
-    "NOTUS": 1
+    "NOTUS": 1,
+    "The Guardian": 1,
+    "Al-Monitor": 1
    },
    "sourceTone": {
     "NOTUS": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
      0,
      1,
      0
