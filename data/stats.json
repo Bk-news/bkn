@@ -31364,16 +31364,16 @@
    }
   },
   "2026-12-07": {
-   "total": 995,
-   "news": 983,
+   "total": 997,
+   "news": 985,
    "articles": 12,
    "positive": 0,
-   "neutral": 995,
+   "neutral": 997,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 372,
-    "FR": 87,
+    "US": 373,
+    "FR": 88,
     "GB": 253,
     "JP": 3,
     "SA": 103,
@@ -31384,7 +31384,7 @@
    "sources": {
     "Bloomberg": 64,
     "Atlantic Council": 6,
-    "France 24": 82,
+    "France 24": 83,
     "The Guardian": 70,
     "The Rising Nepal": 1,
     "Financial Times": 45,
@@ -31419,7 +31419,7 @@
     "Al-Monitor": 23,
     "Le Monde.fr": 5,
     "The New York Times": 10,
-    "CNN": 20,
+    "CNN": 21,
     "Britannica": 1,
     "Foreign Affairs": 4,
     "FF News": 2,
@@ -31538,7 +31538,7 @@
     ],
     "France 24": [
      0,
-     82,
+     83,
      0
     ],
     "The Guardian": [
@@ -31713,7 +31713,7 @@
     ],
     "CNN": [
      0,
-     20,
+     21,
      0
     ],
     "Britannica": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 836,
-   "news": 823,
+   "total": 859,
+   "news": 846,
    "articles": 13,
    "positive": 0,
-   "neutral": 836,
+   "neutral": 859,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 107,
     "FR": 74,
-    "US": 194,
-    "GB": 275,
+    "US": 207,
+    "GB": 285,
     "HK": 6,
     "JP": 3
    },
@@ -32262,9 +32262,9 @@
     "Arab News": 93,
     "Bloomberg.com": 24,
     "WSJ": 18,
-    "Reuters": 142,
+    "Reuters": 147,
     "https://houseofsaud.com/": 9,
-    "CNN": 49,
+    "CNN": 53,
     "South China Morning Post": 6,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
@@ -32273,11 +32273,11 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 30,
+    "The New York Times": 35,
     "BBC": 26,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 94,
-    "AP News": 17,
+    "The Guardian": 99,
+    "AP News": 21,
     "Al-Monitor": 34,
     "Atlantic Council": 8,
     "Le Monde.fr": 2,
@@ -32422,7 +32422,7 @@
     ],
     "Reuters": [
      0,
-     142,
+     147,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32432,7 +32432,7 @@
     ],
     "CNN": [
      0,
-     49,
+     53,
      0
     ],
     "South China Morning Post": [
@@ -32477,7 +32477,7 @@
     ],
     "The New York Times": [
      0,
-     30,
+     35,
      0
     ],
     "BBC": [
@@ -32492,12 +32492,12 @@
     ],
     "The Guardian": [
      0,
-     94,
+     99,
      0
     ],
     "AP News": [
      0,
-     17,
+     21,
      0
     ],
     "Al-Monitor": [
@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 657,
-   "news": 647,
+   "total": 672,
+   "news": 662,
    "articles": 10,
    "positive": 0,
-   "neutral": 657,
+   "neutral": 672,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 196,
+    "GB": 203,
     "SA": 76,
-    "US": 230,
+    "US": 232,
     "FR": 34,
     "JP": 4,
     "DE": 1,
@@ -33072,15 +33072,15 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 71,
+    "The Guardian": 72,
     "Al-Monitor": 41,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
     "Arab News": 50,
     "Fast Company Middle East": 1,
-    "AP News": 52,
-    "CNN": 44,
+    "AP News": 53,
+    "CNN": 45,
     "The Washington Post": 26,
     "Reuters": 49,
     "BBC": 23,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 28,
-    "Financial Times": 48,
+    "Financial Times": 54,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33113,7 +33113,7 @@
     "New York Post": 2,
     "Прямий": 1,
     "The Times": 1,
-    "Anadolu Ajansı": 4,
+    "Anadolu Ajansı": 5,
     "Ynetnews": 3,
     "Oil & Gas Middle East": 1,
     "Yahoo Sports": 1,
@@ -33174,7 +33174,12 @@
     "Modern Ghana": 1,
     "Democracy Now!": 1,
     "Diario AS": 1,
-    "Washington Examiner": 1
+    "Washington Examiner": 1,
+    "Instant Gaming News": 1,
+    "GamingBolt": 1,
+    "MMA Junkie": 1,
+    "World Nuclear News": 1,
+    "Heatmap News": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33184,7 +33189,7 @@
     ],
     "The Guardian": [
      0,
-     71,
+     72,
      0
     ],
     "Al-Monitor": [
@@ -33219,12 +33224,12 @@
     ],
     "AP News": [
      0,
-     52,
+     53,
      0
     ],
     "CNN": [
      0,
-     44,
+     45,
      0
     ],
     "The Washington Post": [
@@ -33279,7 +33284,7 @@
     ],
     "Financial Times": [
      0,
-     48,
+     54,
      0
     ],
     "Bloomberg": [
@@ -33389,7 +33394,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "Ynetnews": [
@@ -33693,6 +33698,31 @@
      0
     ],
     "Washington Examiner": [
+     0,
+     1,
+     0
+    ],
+    "Instant Gaming News": [
+     0,
+     1,
+     0
+    ],
+    "GamingBolt": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "World Nuclear News": [
+     0,
+     1,
+     0
+    ],
+    "Heatmap News": [
      0,
      1,
      0
