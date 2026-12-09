@@ -32239,19 +32239,19 @@
    }
   },
   "2026-12-08": {
-   "total": 725,
-   "news": 713,
+   "total": 729,
+   "news": 717,
    "articles": 12,
    "positive": 0,
-   "neutral": 725,
+   "neutral": 729,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
     "US": 147,
-    "GB": 234,
-    "HK": 4,
+    "GB": 235,
+    "HK": 5,
     "JP": 1
    },
    "topics": {},
@@ -32265,7 +32265,7 @@
     "Reuters": 137,
     "https://houseofsaud.com/": 9,
     "CNN": 41,
-    "South China Morning Post": 4,
+    "South China Morning Post": 5,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
     "The Arab Weekly": 3,
@@ -32276,7 +32276,7 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 74,
+    "The Guardian": 75,
     "AP News": 16,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32325,7 +32325,7 @@
     "Investing.com": 1,
     "The Big Lead": 1,
     "MENAFN.com": 1,
-    "Türkiye Today": 1,
+    "Türkiye Today": 2,
     "Manchester Evening News": 1,
     "Investing.com UK": 1,
     "Middle East Eye": 5,
@@ -32385,7 +32385,8 @@
     "Internazionale": 1,
     "The Hill": 1,
     "Bloomberg": 3,
-    "The Jerusalem Post": 1
+    "The Jerusalem Post": 1,
+    "Cageside Seats": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32435,7 +32436,7 @@
     ],
     "South China Morning Post": [
      0,
-     4,
+     5,
      0
     ],
     "MMA Junkie": [
@@ -32490,7 +32491,7 @@
     ],
     "The Guardian": [
      0,
-     74,
+     75,
      0
     ],
     "AP News": [
@@ -32735,7 +32736,7 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "Manchester Evening News": [
@@ -33037,15 +33038,20 @@
      0,
      1,
      0
+    ],
+    "Cageside Seats": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-09": {
-   "total": 149,
-   "news": 148,
+   "total": 152,
+   "news": 151,
    "articles": 1,
    "positive": 0,
-   "neutral": 149,
+   "neutral": 152,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33080,7 +33086,7 @@
     "The Economist": 1,
     "The New York Times": 2,
     "Financial Times": 3,
-    "Bloomberg": 3,
+    "Bloomberg": 4,
     "Spiegel": 1,
     "South China Morning Post": 1,
     "France 24": 4,
@@ -33121,7 +33127,9 @@
     "Latin Times": 1,
     "PBS": 1,
     "WorldCargo News": 1,
-    "ANTARA News": 1
+    "ANTARA News": 1,
+    "Latest news from Azerbaijan": 1,
+    "F4W/WON": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33231,7 +33239,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     4,
      0
     ],
     "Spiegel": [
@@ -33435,6 +33443,16 @@
      0
     ],
     "ANTARA News": [
+     0,
+     1,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "F4W/WON": [
      0,
      1,
      0
