@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 571,
-   "news": 559,
+   "total": 572,
+   "news": 560,
    "articles": 12,
    "positive": 0,
-   "neutral": 571,
+   "neutral": 572,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32380,7 +32380,8 @@
     "WTOP News": 1,
     "Al Jazeera": 1,
     "The Joplin Globe": 1,
-    "Enidnews.com": 1
+    "Enidnews.com": 1,
+    "Religion News Service": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -33004,6 +33005,11 @@
      0
     ],
     "Enidnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Religion News Service": [
      0,
      1,
      0
