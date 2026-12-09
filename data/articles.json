@@ -4,7 +4,7 @@
   "origin": "rss",
   "source": "Foreign Policy",
   "author": "",
-  "title_ar": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
+  "title_ar": "هل تستطيع قمة الأعمال الأمريكية الإفريقية إصلاح العلاقات الاقتصادية؟",
   "title_orig": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
   "title_en": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
   "summary_ar": [],
@@ -17,14 +17,15 @@
   "country": "US",
   "pending": true,
   "desc": "Can the U.S.-Africa Business Summit Mend Economic Ties? &nbsp;&nbsp; Foreign Policy",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "fd6943a657a755bb",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "Should America steal technology from foreign firms?",
+  "title_ar": "هل يجب على أمريكا سرقة التكنولوجيا من الشركات الأجنبية؟",
   "title_orig": "Should America steal technology from foreign firms?",
   "title_en": "Should America steal technology from foreign firms?",
   "summary_ar": [],
@@ -37,14 +38,15 @@
   "country": "GB",
   "pending": true,
   "desc": "Should America steal technology from foreign firms? &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "f84e23abb2c8e0e3",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "World in Brief: America’s allegations against Megaspeed; Houthis strike Riyadh’s Kingdom Tower",
+  "title_ar": "العالم باختصار: ادعاءات أمريكا ضد شركة Megaspeed؛ الحوثيون يضربون برج المملكة بالرياض",
   "title_orig": "World in Brief: America’s allegations against Megaspeed; Houthis strike Riyadh’s Kingdom Tower",
   "title_en": "World in Brief: America’s allegations against Megaspeed; Houthis strike Riyadh’s Kingdom Tower",
   "summary_ar": [],
@@ -57,14 +59,15 @@
   "country": "GB",
   "pending": true,
   "desc": "World in Brief: America’s allegations against Megaspeed; Houthis strike Riyadh’s Kingdom Tower &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "960f1e9770fecdf8",
   "origin": "rss",
   "source": "Atlantic Council",
   "author": "",
-  "title_ar": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship",
+  "title_ar": "\"الصفقات الضئيلة\" هي الطريق إلى الأمام بالنسبة للعلاقات الاقتصادية بين الولايات المتحدة والمكسيك",
   "title_orig": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship",
   "title_en": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship",
   "summary_ar": [],
@@ -77,14 +80,15 @@
   "country": "US",
   "pending": true,
   "desc": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship &nbsp;&nbsp; Atlantic Council",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "9f045cf6d6eec08a",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
+  "title_ar": "نشرة ميدل إيست ديسباتش الإخبارية: المأزق الذي يواجه زعماء الخليج",
   "title_orig": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
   "title_en": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
   "summary_ar": [],
@@ -97,14 +101,15 @@
   "country": "GB",
   "pending": true,
   "desc": "Middle East Dispatch newsletter: The quandary facing Gulf leaders &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "d8efd6eda9c5d8c1",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "The World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
+  "title_ar": "العالم باختصار: ادعاءات أمريكا ضد شركة ميجاسبيد؛ ضمانات التشفير الأنثروبي",
   "title_orig": "The World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
   "title_en": "The World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
   "summary_ar": [],
@@ -117,14 +122,15 @@
   "country": "GB",
   "pending": true,
   "desc": "The World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "2a4e52d870786318",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
+  "title_ar": "العالم باختصار: ادعاءات أمريكا ضد شركة Megaspeed؛ ضمانات التشفير الأنثروبي",
   "title_orig": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
   "title_en": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
   "summary_ar": [],
@@ -137,14 +143,36 @@
   "country": "GB",
   "pending": true,
   "desc": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
+ },
+ {
+  "id": "a6e11b127cdaef7c",
+  "origin": "rss",
+  "source": "The Economist",
+  "author": "",
+  "title_ar": "الولايات المتحدة باختصار: شركة AOC تتخلى عن محاولة البيت الأبيض",
+  "title_orig": "The US in Brief: AOC forgoes a White House bid",
+  "title_en": "The US in Brief: AOC forgoes a White House bid",
+  "summary_ar": [],
+  "summary_en": [],
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGNpelg4ejJSYzV1b1gzSG5WOWlIallUazIzWVlVTjZ2RWxjTDdZWDhBTDNqb2dsUnlvMUVLb01wcjU1U3pNV1dHM2Y3Z3IwUThfX2ZLU3RBUjNLWElvYTNOTlRQbWhnVEdpNFh4TVRCZ01aaDhtTnY4NmtMTzFBYW93TTJIaEQweEljeGZRUkh5ZXlmaFNn?oc=5",
+  "published": "2026-12-09T00:00:00.000Z",
+  "subject": "saudi",
+  "tone": "neutral",
+  "topic": "",
+  "country": "GB",
+  "pending": true,
+  "desc": "The US in Brief: AOC forgoes a White House bid &nbsp;&nbsp; The Economist",
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "12f082c8c614f3c6",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
+  "title_ar": "العالم باختصار: بنك الاحتياطي الفيدرالي يرفع أسعار الفائدة؛ آيزنكوت يشكل أغلبية في إسرائيل",
   "title_orig": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
   "title_en": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
   "summary_ar": [],
@@ -157,14 +185,15 @@
   "country": "GB",
   "pending": true,
   "desc": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "2adff424e2d11df8",
   "origin": "rss",
   "source": "The Economist",
   "author": "",
-  "title_ar": "World in Brief: Eisenkot puts together a majority in Israel; Houthis strike Riyadh’s Kingdom Tower",
+  "title_ar": "العالم باختصار: آيزنكوت يشكل أغلبية في إسرائيل؛ الحوثيون يضربون برج المملكة بالرياض",
   "title_orig": "World in Brief: Eisenkot puts together a majority in Israel; Houthis strike Riyadh’s Kingdom Tower",
   "title_en": "World in Brief: Eisenkot puts together a majority in Israel; Houthis strike Riyadh’s Kingdom Tower",
   "summary_ar": [],
@@ -177,7 +206,8 @@
   "country": "GB",
   "pending": true,
   "desc": "World in Brief: Eisenkot puts together a majority in Israel; Houthis strike Riyadh’s Kingdom Tower &nbsp;&nbsp; The Economist",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "612947537f9c1c54",
@@ -562,7 +592,7 @@
   "origin": "rss",
   "source": "Foreign Affairs",
   "author": "",
-  "title_ar": "The Myth of the New Nuclear Age",
+  "title_ar": "أسطورة العصر النووي الجديد",
   "title_orig": "The Myth of the New Nuclear Age",
   "title_en": "The Myth of the New Nuclear Age",
   "summary_ar": [],
@@ -575,14 +605,15 @@
   "country": "US",
   "pending": true,
   "desc": "The Myth of the New Nuclear Age &nbsp;&nbsp; Foreign Affairs",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "c4c9c75fddf62517",
   "origin": "rss",
   "source": "Foreign Affairs",
   "author": "",
-  "title_ar": "The Paranoid Style in Chinese Politics | Joseph Torigian",
+  "title_ar": "النمط المذعور في السياسة الصينية | جوزيف توريجيان",
   "title_orig": "The Paranoid Style in Chinese Politics | Joseph Torigian",
   "title_en": "The Paranoid Style in Chinese Politics | Joseph Torigian",
   "summary_ar": [],
@@ -595,7 +626,8 @@
   "country": "US",
   "pending": true,
   "desc": "The Paranoid Style in Chinese Politics | Joseph Torigian &nbsp;&nbsp; Foreign Affairs",
-  "lang": "en"
+  "lang": "en",
+  "mt": true
  },
  {
   "id": "1376c8656dc351eb",
@@ -6264,27 +6296,6 @@
   "country": "US",
   "pending": true,
   "desc": "Beyond the spy scandal: What the Nvidia-Megaspeed case reveals about export controls &nbsp;&nbsp; Atlantic Council",
-  "lang": "en",
-  "mt": true
- },
- {
-  "id": "1ad41895b2e27815",
-  "origin": "rss",
-  "source": "The Economist",
-  "author": "",
-  "title_ar": "الحرب في الشرق الأوسط",
-  "title_orig": "War in the Middle East",
-  "title_en": "War in the Middle East",
-  "summary_ar": [],
-  "summary_en": [],
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0ktZFFidDlOQURmdERNRnJhdHROcXJHVmZzc1hQRDFXc1FDZXhqR1FxaVpKMFU3VUVlVzUtdEs4bng3OUJjeFUxRHVaYjNULXZFd2JsMkdFb1lKRkZpcUdWM1lTeFpKeFNlX0VYS0c0SXpZdFdYSW84bUJ0VjFEdDYxY19DVk5fNUFfRTVkdXY5UXRhcGdLN2ZnQkd5eWs?oc=5",
-  "published": "2026-11-12T20:11:15.000Z",
-  "subject": "saudi",
-  "tone": "neutral",
-  "topic": "",
-  "country": "GB",
-  "pending": true,
-  "desc": "War in the Middle East &nbsp;&nbsp; The Economist",
   "lang": "en",
   "mt": true
  }

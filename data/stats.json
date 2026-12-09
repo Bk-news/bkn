@@ -33047,18 +33047,18 @@
    }
   },
   "2026-12-09": {
-   "total": 293,
-   "news": 284,
-   "articles": 9,
+   "total": 333,
+   "news": 323,
+   "articles": 10,
    "positive": 0,
-   "neutral": 293,
+   "neutral": 333,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 72,
-    "SA": 27,
-    "US": 92,
-    "FR": 17,
+    "GB": 83,
+    "SA": 32,
+    "US": 111,
+    "FR": 19,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33066,30 +33066,30 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 33,
-    "Al-Monitor": 13,
+    "The Guardian": 35,
+    "Al-Monitor": 16,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 20,
+    "Arab News": 23,
     "Fast Company Middle East": 1,
-    "AP News": 15,
-    "CNN": 15,
-    "The Washington Post": 15,
-    "Reuters": 14,
-    "BBC": 9,
+    "AP News": 18,
+    "CNN": 18,
+    "The Washington Post": 18,
+    "Reuters": 17,
+    "BBC": 11,
     "Le Monde.fr": 4,
     "The Times of Israel": 2,
-    "WSJ": 16,
-    "Saudi Gazette": 11,
+    "WSJ": 18,
+    "Saudi Gazette": 13,
     "Nikkei Asia": 4,
-    "The Economist": 7,
-    "The New York Times": 8,
-    "Financial Times": 11,
-    "Bloomberg": 11,
+    "The Economist": 8,
+    "The New York Times": 11,
+    "Financial Times": 14,
+    "Bloomberg": 13,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 10,
+    "France 24": 13,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 2,
@@ -33143,7 +33143,9 @@
     "Merkley (.gov)": 1,
     "Firstpost": 1,
     "MMA Fighting": 1,
-    "Outlook India": 1
+    "Outlook India": 1,
+    "Crosswalk.com": 1,
+    "Discover Magazine": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33153,12 +33155,12 @@
     ],
     "The Guardian": [
      0,
-     33,
+     35,
      0
     ],
     "Al-Monitor": [
      0,
-     13,
+     16,
      0
     ],
     "Responsible Statecraft": [
@@ -33178,7 +33180,7 @@
     ],
     "Arab News": [
      0,
-     20,
+     23,
      0
     ],
     "Fast Company Middle East": [
@@ -33188,27 +33190,27 @@
     ],
     "AP News": [
      0,
-     15,
+     18,
      0
     ],
     "CNN": [
      0,
-     15,
+     18,
      0
     ],
     "The Washington Post": [
      0,
-     15,
+     18,
      0
     ],
     "Reuters": [
      0,
-     14,
+     17,
      0
     ],
     "BBC": [
      0,
-     9,
+     11,
      0
     ],
     "Le Monde.fr": [
@@ -33223,12 +33225,12 @@
     ],
     "WSJ": [
      0,
-     16,
+     18,
      0
     ],
     "Saudi Gazette": [
      0,
-     11,
+     13,
      0
     ],
     "Nikkei Asia": [
@@ -33238,22 +33240,22 @@
     ],
     "The Economist": [
      0,
-     7,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     8,
+     11,
      0
     ],
     "Financial Times": [
      0,
-     11,
+     14,
      0
     ],
     "Bloomberg": [
      0,
-     11,
+     13,
      0
     ],
     "Spiegel": [
@@ -33268,7 +33270,7 @@
     ],
     "France 24": [
      0,
-     10,
+     13,
      0
     ],
     "Yonhap News Agency": [
@@ -33537,6 +33539,16 @@
      0
     ],
     "Outlook India": [
+     0,
+     1,
+     0
+    ],
+    "Crosswalk.com": [
+     0,
+     1,
+     0
+    ],
+    "Discover Magazine": [
      0,
      1,
      0
