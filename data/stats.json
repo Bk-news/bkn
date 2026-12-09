@@ -31364,17 +31364,17 @@
    }
   },
   "2026-12-07": {
-   "total": 881,
-   "news": 871,
+   "total": 896,
+   "news": 886,
    "articles": 10,
    "positive": 0,
-   "neutral": 881,
+   "neutral": 896,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 331,
+    "US": 338,
     "FR": 77,
-    "GB": 204,
+    "GB": 212,
     "JP": 3,
     "SA": 89,
     "DE": 2,
@@ -31382,7 +31382,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg": 58,
+    "Bloomberg": 61,
     "Atlantic Council": 6,
     "France 24": 72,
     "The Guardian": 51,
@@ -31391,7 +31391,7 @@
     "Nikkei Asia": 3,
     "BBC": 9,
     "Arab News": 67,
-    "Reuters": 105,
+    "Reuters": 113,
     "The Washington Post": 2,
     "WSJ": 14,
     "Wamda": 1,
@@ -31430,7 +31430,7 @@
     "The Times of India": 1,
     "Egypt Today": 1,
     "Stock Titan": 1,
-    "Bloomberg.com": 92,
+    "Bloomberg.com": 96,
     "Port Technology": 1,
     "Partnerships Bulletin": 1,
     "Canadian Lawyer": 1,
@@ -31528,7 +31528,7 @@
    "sourceTone": {
     "Bloomberg": [
      0,
-     58,
+     61,
      0
     ],
     "Atlantic Council": [
@@ -31573,7 +31573,7 @@
     ],
     "Reuters": [
      0,
-     105,
+     113,
      0
     ],
     "The Washington Post": [
@@ -31768,7 +31768,7 @@
     ],
     "Bloomberg.com": [
      0,
-     92,
+     96,
      0
     ],
     "Port Technology": [
@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 644,
-   "news": 632,
+   "total": 660,
+   "news": 648,
    "articles": 12,
    "positive": 0,
-   "neutral": 644,
+   "neutral": 660,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 100,
     "FR": 64,
-    "US": 118,
-    "GB": 184,
+    "US": 126,
+    "GB": 192,
     "HK": 4,
     "JP": 1
    },
@@ -32264,7 +32264,7 @@
     "WSJ": 16,
     "Reuters": 136,
     "https://houseofsaud.com/": 9,
-    "CNN": 13,
+    "CNN": 21,
     "South China Morning Post": 4,
     "MMA Junkie": 4,
     "Yonhap News Agency": 1,
@@ -32276,7 +32276,7 @@
     "The New York Times": 15,
     "BBC": 13,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 25,
+    "The Guardian": 33,
     "AP News": 15,
     "Al-Monitor": 33,
     "Atlantic Council": 8,
@@ -32429,7 +32429,7 @@
     ],
     "CNN": [
      0,
-     13,
+     21,
      0
     ],
     "South China Morning Post": [
@@ -32489,7 +32489,7 @@
     ],
     "The Guardian": [
      0,
-     25,
+     33,
      0
     ],
     "AP News": [
@@ -33035,11 +33035,11 @@
    }
   },
   "2026-12-09": {
-   "total": 112,
-   "news": 111,
+   "total": 121,
+   "news": 120,
    "articles": 1,
    "positive": 0,
-   "neutral": 112,
+   "neutral": 121,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -33067,8 +33067,8 @@
     "Reuters": 6,
     "BBC": 3,
     "Le Monde.fr": 2,
-    "The Times of Israel": 1,
-    "WSJ": 6,
+    "The Times of Israel": 2,
+    "WSJ": 7,
     "Saudi Gazette": 5,
     "Nikkei Asia": 4,
     "The Economist": 1,
@@ -33083,7 +33083,7 @@
     "Bloomberg.com": 2,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
-    "Chosunbiz": 1,
+    "Chosunbiz": 2,
     "Kurdistan24": 1,
     "Free Press Kashmir": 1,
     "Zawya": 1,
@@ -33094,7 +33094,13 @@
     "thenationalnews.com": 1,
     "New York Post": 1,
     "Прямий": 1,
-    "The Times": 1
+    "The Times": 1,
+    "Anadolu Ajansı": 1,
+    "Ynetnews": 1,
+    "Oil & Gas Middle East": 1,
+    "Yahoo Sports": 1,
+    "DW.com": 1,
+    "The Telegraph": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33169,12 +33175,12 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Saudi Gazette": [
@@ -33249,7 +33255,7 @@
     ],
     "Chosunbiz": [
      0,
-     1,
+     2,
      0
     ],
     "Kurdistan24": [
@@ -33303,6 +33309,36 @@
      0
     ],
     "The Times": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "The Telegraph": [
      0,
      1,
      0
