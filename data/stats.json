@@ -32239,11 +32239,11 @@
    }
   },
   "2026-12-08": {
-   "total": 567,
-   "news": 555,
+   "total": 568,
+   "news": 556,
    "articles": 12,
    "positive": 0,
-   "neutral": 567,
+   "neutral": 568,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -32379,7 +32379,8 @@
     "The Nigerian Observer": 1,
     "WTOP News": 1,
     "Al Jazeera": 1,
-    "The Joplin Globe": 1
+    "The Joplin Globe": 1,
+    "Enidnews.com": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -32998,6 +32999,32 @@
      0
     ],
     "The Joplin Globe": [
+     0,
+     1,
+     0
+    ],
+    "Enidnews.com": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-09": {
+   "total": 1,
+   "news": 1,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 1,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {},
+   "topics": {},
+   "sources": {
+    "NOTUS": 1
+   },
+   "sourceTone": {
+    "NOTUS": [
      0,
      1,
      0
