@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 1223,
-   "news": 1202,
+   "total": 1224,
+   "news": 1203,
    "articles": 21,
    "positive": 0,
-   "neutral": 1223,
+   "neutral": 1224,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 150,
     "FR": 118,
     "US": 359,
-    "GB": 408,
+    "GB": 409,
     "HK": 8,
     "JP": 3
    },
@@ -32262,7 +32262,7 @@
     "Arab News": 119,
     "Bloomberg.com": 28,
     "WSJ": 23,
-    "Reuters": 173,
+    "Reuters": 174,
     "https://houseofsaud.com/": 9,
     "CNN": 55,
     "South China Morning Post": 8,
@@ -32422,7 +32422,7 @@
     ],
     "Reuters": [
      0,
-     173,
+     174,
      0
     ],
     "https://houseofsaud.com/": [
@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 900,
-   "news": 889,
+   "total": 901,
+   "news": 890,
    "articles": 11,
    "positive": 0,
-   "neutral": 900,
+   "neutral": 901,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 298,
+    "GB": 299,
     "SA": 97,
     "US": 283,
     "FR": 53,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 45,
-    "Financial Times": 96,
+    "Financial Times": 97,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33320,7 +33320,7 @@
     ],
     "Financial Times": [
      0,
-     96,
+     97,
      0
     ],
     "Bloomberg": [
@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 209,
-   "news": 204,
+   "total": 212,
+   "news": 207,
    "articles": 5,
    "positive": 0,
-   "neutral": 209,
+   "neutral": 212,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -34022,7 +34022,10 @@
     "digitimes": 1,
     "Eurasia Review": 1,
     "Yahoo Finance Australia": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 1,
+    "Asia Times": 1,
+    "Free Press Kashmir": 1,
+    "懂球帝": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34326,6 +34329,21 @@
      0
     ],
     "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Asia Times": [
+     0,
+     1,
+     0
+    ],
+    "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
      0,
      1,
      0
