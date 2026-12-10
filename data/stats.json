@@ -32239,15 +32239,15 @@
    }
   },
   "2026-12-08": {
-   "total": 1190,
-   "news": 1169,
+   "total": 1193,
+   "news": 1172,
    "articles": 21,
    "positive": 0,
-   "neutral": 1190,
+   "neutral": 1193,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 138,
+    "SA": 141,
     "FR": 110,
     "US": 349,
     "GB": 405,
@@ -32256,10 +32256,10 @@
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 39,
+    "Saudi Gazette": 41,
     "Chron": 1,
     "France 24": 107,
-    "Arab News": 109,
+    "Arab News": 110,
     "Bloomberg.com": 28,
     "WSJ": 23,
     "Reuters": 170,
@@ -32392,7 +32392,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     39,
+     41,
      0
     ],
     "Chron": [
@@ -32407,7 +32407,7 @@
     ],
     "Arab News": [
      0,
-     109,
+     110,
      0
     ],
     "Bloomberg.com": [
