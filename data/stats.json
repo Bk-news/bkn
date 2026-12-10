@@ -32239,26 +32239,26 @@
    }
   },
   "2026-12-08": {
-   "total": 1007,
-   "news": 993,
+   "total": 1023,
+   "news": 1009,
    "articles": 14,
    "positive": 0,
-   "neutral": 1007,
+   "neutral": 1023,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 108,
-    "FR": 78,
-    "US": 282,
-    "GB": 353,
+    "SA": 109,
+    "FR": 82,
+    "US": 286,
+    "GB": 360,
     "HK": 6,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 24,
+    "Saudi Gazette": 25,
     "Chron": 1,
-    "France 24": 76,
+    "France 24": 80,
     "Arab News": 94,
     "Bloomberg.com": 26,
     "WSJ": 21,
@@ -32273,10 +32273,10 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 63,
-    "BBC": 30,
+    "The New York Times": 67,
+    "BBC": 34,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 121,
+    "The Guardian": 124,
     "AP News": 56,
     "Al-Monitor": 35,
     "Atlantic Council": 9,
@@ -32392,7 +32392,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     24,
+     25,
      0
     ],
     "Chron": [
@@ -32402,7 +32402,7 @@
     ],
     "France 24": [
      0,
-     76,
+     80,
      0
     ],
     "Arab News": [
@@ -32477,12 +32477,12 @@
     ],
     "The New York Times": [
      0,
-     63,
+     67,
      0
     ],
     "BBC": [
      0,
-     30,
+     34,
      0
     ],
     "Il Sole 24 ORE": [
@@ -32492,7 +32492,7 @@
     ],
     "The Guardian": [
      0,
-     121,
+     124,
      0
     ],
     "AP News": [
@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 821,
-   "news": 810,
+   "total": 835,
+   "news": 824,
    "articles": 11,
    "positive": 0,
-   "neutral": 821,
+   "neutral": 835,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 254,
-    "SA": 87,
-    "US": 263,
+    "GB": 259,
+    "SA": 91,
+    "US": 268,
     "FR": 53,
     "JP": 4,
     "DE": 1,
@@ -33072,17 +33072,17 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 92,
+    "The Guardian": 93,
     "Al-Monitor": 42,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 60,
+    "Arab News": 64,
     "Fast Company Middle East": 1,
-    "AP News": 57,
+    "AP News": 62,
     "CNN": 49,
     "The Washington Post": 27,
-    "Reuters": 57,
+    "Reuters": 61,
     "BBC": 33,
     "Le Monde.fr": 5,
     "The Times of Israel": 2,
@@ -33221,7 +33221,7 @@
     ],
     "The Guardian": [
      0,
-     92,
+     93,
      0
     ],
     "Al-Monitor": [
@@ -33246,7 +33246,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     64,
      0
     ],
     "Fast Company Middle East": [
@@ -33256,7 +33256,7 @@
     ],
     "AP News": [
      0,
-     57,
+     62,
      0
     ],
     "CNN": [
@@ -33271,7 +33271,7 @@
     ],
     "Reuters": [
      0,
-     57,
+     61,
      0
     ],
     "BBC": [
@@ -33922,15 +33922,15 @@
    }
   },
   "2026-12-10": {
-   "total": 149,
-   "news": 145,
+   "total": 159,
+   "news": 155,
    "articles": 4,
    "positive": 0,
-   "neutral": 149,
+   "neutral": 159,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 56,
+    "GB": 61,
     "US": 42,
     "SA": 23,
     "HK": 1,
@@ -33947,9 +33947,9 @@
     "The Economist": 1,
     "Israel Hayom": 1,
     "The New York Times": 6,
-    "Reuters": 13,
+    "Reuters": 14,
     "Bloomberg.com": 3,
-    "Financial Times": 20,
+    "Financial Times": 25,
     "Foreign Affairs": 1,
     "Saudi Gazette": 8,
     "AP News": 19,
@@ -33974,7 +33974,10 @@
     "Construction Review": 1,
     "Hospitality Net": 1,
     "IntelliNews": 1,
-    "Japan Wire by Kyodo News": 1
+    "Japan Wire by Kyodo News": 1,
+    "Anadolu Ajansı": 2,
+    "Arab News PK": 1,
+    "marketscreener.com": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34024,7 +34027,7 @@
     ],
     "Reuters": [
      0,
-     13,
+     14,
      0
     ],
     "Bloomberg.com": [
@@ -34034,7 +34037,7 @@
     ],
     "Financial Times": [
      0,
-     20,
+     25,
      0
     ],
     "Foreign Affairs": [
@@ -34158,6 +34161,21 @@
      0
     ],
     "Japan Wire by Kyodo News": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     2,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "marketscreener.com": [
      0,
      1,
      0
