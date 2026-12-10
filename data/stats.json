@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 1229,
-   "news": 1208,
+   "total": 1231,
+   "news": 1210,
    "articles": 21,
    "positive": 0,
-   "neutral": 1229,
+   "neutral": 1231,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 153,
     "FR": 118,
     "US": 361,
-    "GB": 409,
+    "GB": 411,
     "HK": 8,
     "JP": 3
    },
@@ -32282,7 +32282,7 @@
     "Atlantic Council": 15,
     "Le Monde.fr": 3,
     "Foreign Affairs": 2,
-    "Financial Times": 61,
+    "Financial Times": 63,
     "Nikkei Asia": 3,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32522,7 +32522,7 @@
     ],
     "Financial Times": [
      0,
-     61,
+     63,
      0
     ],
     "Nikkei Asia": [
@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 903,
-   "news": 892,
+   "total": 904,
+   "news": 893,
    "articles": 11,
    "positive": 0,
-   "neutral": 903,
+   "neutral": 904,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 299,
+    "GB": 300,
     "SA": 97,
     "US": 284,
     "FR": 54,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 45,
-    "Financial Times": 97,
+    "Financial Times": 98,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33320,7 +33320,7 @@
     ],
     "Financial Times": [
      0,
-     97,
+     98,
      0
     ],
     "Bloomberg": [
@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 222,
-   "news": 217,
+   "total": 223,
+   "news": 218,
    "articles": 5,
    "positive": 0,
-   "neutral": 222,
+   "neutral": 223,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -34029,7 +34029,8 @@
     "Legit.ng": 1,
     "EssentiallySports": 2,
     "Yardbarker": 1,
-    "24/7 Wall St.": 1
+    "24/7 Wall St.": 1,
+    "The Common Sense": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34368,6 +34369,11 @@
      0
     ],
     "24/7 Wall St.": [
+     0,
+     1,
+     0
+    ],
+    "The Common Sense": [
      0,
      1,
      0
