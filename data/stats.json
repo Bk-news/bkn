@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 224,
-   "news": 219,
+   "total": 226,
+   "news": 221,
    "articles": 5,
    "positive": 0,
-   "neutral": 224,
+   "neutral": 226,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 84,
     "US": 47,
-    "SA": 26,
+    "SA": 27,
     "HK": 2,
     "FR": 2
    },
@@ -33975,7 +33975,7 @@
     "Bloomberg.com": 3,
     "Financial Times": 41,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 11,
     "AP News": 21,
     "CNN": 1,
     "Atlantic Council": 2,
@@ -34030,7 +34030,8 @@
     "EssentiallySports": 2,
     "Yardbarker": 1,
     "24/7 Wall St.": 1,
-    "The Common Sense": 1
+    "The Common Sense": 1,
+    "chinadailyhk": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34100,7 +34101,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     11,
      0
     ],
     "AP News": [
@@ -34374,6 +34375,11 @@
      0
     ],
     "The Common Sense": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
      0,
      1,
      0
