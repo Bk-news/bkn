@@ -32239,17 +32239,17 @@
    }
   },
   "2026-12-08": {
-   "total": 989,
-   "news": 976,
-   "articles": 13,
+   "total": 992,
+   "news": 978,
+   "articles": 14,
    "positive": 0,
-   "neutral": 989,
+   "neutral": 992,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 108,
     "FR": 78,
-    "US": 266,
+    "US": 269,
     "GB": 351,
     "HK": 6,
     "JP": 3
@@ -32261,7 +32261,7 @@
     "France 24": 76,
     "Arab News": 94,
     "Bloomberg.com": 24,
-    "WSJ": 18,
+    "WSJ": 20,
     "Reuters": 155,
     "https://houseofsaud.com/": 9,
     "CNN": 54,
@@ -32279,7 +32279,7 @@
     "The Guardian": 121,
     "AP News": 56,
     "Al-Monitor": 34,
-    "Atlantic Council": 8,
+    "Atlantic Council": 9,
     "Le Monde.fr": 2,
     "Foreign Affairs": 2,
     "Financial Times": 47,
@@ -32417,7 +32417,7 @@
     ],
     "WSJ": [
      0,
-     18,
+     20,
      0
     ],
     "Reuters": [
@@ -32507,7 +32507,7 @@
     ],
     "Atlantic Council": [
      0,
-     8,
+     9,
      0
     ],
     "Le Monde.fr": [
@@ -33053,18 +33053,18 @@
    }
   },
   "2026-12-09": {
-   "total": 750,
-   "news": 740,
-   "articles": 10,
+   "total": 757,
+   "news": 746,
+   "articles": 11,
    "positive": 0,
-   "neutral": 750,
+   "neutral": 757,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 233,
     "SA": 79,
-    "US": 250,
-    "FR": 36,
+    "US": 253,
+    "FR": 39,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33080,7 +33080,7 @@
     "Arab News": 53,
     "Fast Company Middle East": 1,
     "AP News": 56,
-    "CNN": 48,
+    "CNN": 49,
     "The Washington Post": 27,
     "Reuters": 51,
     "BBC": 26,
@@ -33095,10 +33095,10 @@
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 29,
+    "France 24": 31,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 7,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
     "Chosunbiz": 2,
@@ -33142,8 +33142,8 @@
     "ASHARQ AL-AWSAT English": 1,
     "Fana News -": 2,
     "Foreign Policy": 1,
-    "Le Monde Evénements Abonnés": 3,
-    "Atlantic Council": 1,
+    "Le Monde Evénements Abonnés": 4,
+    "Atlantic Council": 2,
     "The Arab Weekly": 1,
     "SSBCrack": 1,
     "Merkley (.gov)": 1,
@@ -33202,7 +33202,8 @@
     "Hürriyet Daily News": 1,
     "The New Arab": 1,
     "Goal.com": 1,
-    "اسلام تايمز": 1
+    "اسلام تايمز": 1,
+    "The Jewish Independent": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33252,7 +33253,7 @@
     ],
     "CNN": [
      0,
-     48,
+     49,
      0
     ],
     "The Washington Post": [
@@ -33327,7 +33328,7 @@
     ],
     "France 24": [
      0,
-     29,
+     31,
      0
     ],
     "Yonhap News Agency": [
@@ -33342,7 +33343,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     7,
      0
     ],
     "Euronews.com": [
@@ -33562,12 +33563,12 @@
     ],
     "Le Monde Evénements Abonnés": [
      0,
-     3,
+     4,
      0
     ],
     "Atlantic Council": [
      0,
-     1,
+     2,
      0
     ],
     "The Arab Weekly": [
@@ -33864,48 +33865,57 @@
      0,
      1,
      0
+    ],
+    "The Jewish Independent": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-10": {
-   "total": 38,
-   "news": 34,
+   "total": 68,
+   "news": 64,
    "articles": 4,
    "positive": 0,
-   "neutral": 38,
+   "neutral": 68,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "GB": 11,
-    "US": 15,
-    "SA": 5,
+    "GB": 21,
+    "US": 24,
+    "SA": 11,
     "HK": 1,
     "FR": 1
    },
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 3,
+    "BBC": 5,
     "The Washington Post": 3,
-    "Arab News": 3,
-    "The Guardian": 3,
-    "Al-Monitor": 2,
+    "Arab News": 6,
+    "The Guardian": 5,
+    "Al-Monitor": 5,
     "The Economist": 1,
     "Israel Hayom": 1,
-    "The New York Times": 2,
-    "Reuters": 2,
-    "Bloomberg.com": 2,
-    "Financial Times": 2,
+    "The New York Times": 5,
+    "Reuters": 5,
+    "Bloomberg.com": 3,
+    "Financial Times": 5,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 2,
-    "AP News": 2,
+    "Saudi Gazette": 5,
+    "AP News": 5,
     "CNN": 1,
     "Atlantic Council": 2,
     "South China Morning Post": 1,
     "France 24": 1,
     "Middle East Monitor": 1,
     "Haberler.com": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "https://houseofsaud.com/": 1,
+    "JFeed": 1,
+    "Demokratis.co.id": 1,
+    "Jefferson City News Tribune": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -33915,7 +33925,7 @@
     ],
     "BBC": [
      0,
-     3,
+     5,
      0
     ],
     "The Washington Post": [
@@ -33925,17 +33935,17 @@
     ],
     "Arab News": [
      0,
-     3,
+     6,
      0
     ],
     "The Guardian": [
      0,
-     3,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     5,
      0
     ],
     "The Economist": [
@@ -33950,22 +33960,22 @@
     ],
     "The New York Times": [
      0,
-     2,
+     5,
      0
     ],
     "Reuters": [
      0,
-     2,
+     5,
      0
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     5,
      0
     ],
     "Foreign Affairs": [
@@ -33975,12 +33985,12 @@
     ],
     "Saudi Gazette": [
      0,
-     2,
+     5,
      0
     ],
     "AP News": [
      0,
-     2,
+     5,
      0
     ],
     "CNN": [
@@ -34014,6 +34024,26 @@
      0
     ],
     "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "JFeed": [
+     0,
+     1,
+     0
+    ],
+    "Demokratis.co.id": [
+     0,
+     1,
+     0
+    ],
+    "Jefferson City News Tribune": [
      0,
      1,
      0
