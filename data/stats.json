@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 1082,
-   "news": 1068,
+   "total": 1101,
+   "news": 1087,
    "articles": 14,
    "positive": 0,
-   "neutral": 1082,
+   "neutral": 1101,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 115,
     "FR": 96,
-    "US": 306,
-    "GB": 379,
+    "US": 318,
+    "GB": 386,
     "HK": 6,
     "JP": 3
    },
@@ -32273,7 +32273,7 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 86,
+    "The New York Times": 98,
     "BBC": 36,
     "Il Sole 24 ORE": 1,
     "The Guardian": 133,
@@ -32282,7 +32282,7 @@
     "Atlantic Council": 9,
     "Le Monde.fr": 3,
     "Foreign Affairs": 2,
-    "Financial Times": 47,
+    "Financial Times": 54,
     "Nikkei Asia": 3,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32477,7 +32477,7 @@
     ],
     "The New York Times": [
      0,
-     86,
+     98,
      0
     ],
     "BBC": [
@@ -32522,7 +32522,7 @@
     ],
     "Financial Times": [
      0,
-     47,
+     54,
      0
     ],
     "Nikkei Asia": [
@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 871,
-   "news": 860,
+   "total": 881,
+   "news": 870,
    "articles": 11,
    "positive": 0,
-   "neutral": 871,
+   "neutral": 881,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 281,
+    "GB": 287,
     "SA": 92,
     "US": 280,
     "FR": 53,
@@ -33072,7 +33072,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 94,
+    "The Guardian": 95,
     "Al-Monitor": 42,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 44,
-    "Financial Times": 83,
+    "Financial Times": 88,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33131,7 +33131,7 @@
     "The London School of Economics and Political Science": 1,
     "الحرة": 1,
     "Latin Times": 1,
-    "PBS": 1,
+    "PBS": 2,
     "WorldCargo News": 1,
     "ANTARA News": 1,
     "Latest news from Azerbaijan": 1,
@@ -33212,7 +33212,10 @@
     "The New Republic": 1,
     "Mediaite": 1,
     "PressTV": 1,
-    "The American Bazaar": 1
+    "The American Bazaar": 1,
+    "Yahoo! Finance Canada": 1,
+    "The Hill": 1,
+    "Aviation International News": 1
    },
    "sourceTone": {
     "NOTUS": [
@@ -33222,7 +33225,7 @@
     ],
     "The Guardian": [
      0,
-     94,
+     95,
      0
     ],
     "Al-Monitor": [
@@ -33317,7 +33320,7 @@
     ],
     "Financial Times": [
      0,
-     83,
+     88,
      0
     ],
     "Bloomberg": [
@@ -33517,7 +33520,7 @@
     ],
     "PBS": [
      0,
-     1,
+     2,
      0
     ],
     "WorldCargo News": [
@@ -33924,20 +33927,35 @@
      0,
      1,
      0
+    ],
+    "Yahoo! Finance Canada": [
+     0,
+     1,
+     0
+    ],
+    "The Hill": [
+     0,
+     1,
+     0
+    ],
+    "Aviation International News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-10": {
-   "total": 184,
-   "news": 179,
+   "total": 189,
+   "news": 184,
    "articles": 5,
    "positive": 0,
-   "neutral": 184,
+   "neutral": 189,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 68,
-    "US": 43,
+    "US": 44,
     "SA": 24,
     "HK": 1,
     "FR": 1
@@ -33989,7 +34007,7 @@
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
-    "WSJ": 1,
+    "WSJ": 2,
     "Modern Ghana": 1,
     "Facebook": 1,
     "Yahoo Sports": 2,
@@ -33998,7 +34016,11 @@
     "The SOFX Report": 1,
     "Sherdog": 1,
     "X": 1,
-    "The Arab Weekly": 1
+    "The Arab Weekly": 1,
+    "Dust2.us": 1,
+    "ESPN": 1,
+    "digitimes": 1,
+    "Eurasia Review": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34228,7 +34250,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Modern Ghana": [
@@ -34272,6 +34294,26 @@
      0
     ],
     "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Dust2.us": [
+     0,
+     1,
+     0
+    ],
+    "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "digitimes": [
+     0,
+     1,
+     0
+    ],
+    "Eurasia Review": [
      0,
      1,
      0
