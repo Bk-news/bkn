@@ -32239,18 +32239,18 @@
    }
   },
   "2026-12-08": {
-   "total": 1065,
-   "news": 1051,
+   "total": 1082,
+   "news": 1068,
    "articles": 14,
    "positive": 0,
-   "neutral": 1065,
+   "neutral": 1082,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 115,
-    "FR": 93,
-    "US": 297,
-    "GB": 374,
+    "FR": 96,
+    "US": 306,
+    "GB": 379,
     "HK": 6,
     "JP": 3
    },
@@ -32258,7 +32258,7 @@
    "sources": {
     "Saudi Gazette": 26,
     "Chron": 1,
-    "France 24": 90,
+    "France 24": 93,
     "Arab News": 99,
     "Bloomberg.com": 26,
     "WSJ": 21,
@@ -32273,10 +32273,10 @@
     "houseofsaud.com": 2,
     "EFE - Agencia de noticias": 1,
     "Anadolu Ajansı": 4,
-    "The New York Times": 77,
+    "The New York Times": 86,
     "BBC": 36,
     "Il Sole 24 ORE": 1,
-    "The Guardian": 128,
+    "The Guardian": 133,
     "AP News": 57,
     "Al-Monitor": 35,
     "Atlantic Council": 9,
@@ -32402,7 +32402,7 @@
     ],
     "France 24": [
      0,
-     90,
+     93,
      0
     ],
     "Arab News": [
@@ -32477,7 +32477,7 @@
     ],
     "The New York Times": [
      0,
-     77,
+     86,
      0
     ],
     "BBC": [
@@ -32492,7 +32492,7 @@
     ],
     "The Guardian": [
      0,
-     128,
+     133,
      0
     ],
     "AP News": [
@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 860,
-   "news": 849,
+   "total": 871,
+   "news": 860,
    "articles": 11,
    "positive": 0,
-   "neutral": 860,
+   "neutral": 871,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 270,
+    "GB": 281,
     "SA": 92,
     "US": 280,
     "FR": 53,
@@ -33072,7 +33072,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 93,
+    "The Guardian": 94,
     "Al-Monitor": 42,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33091,7 +33091,7 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 44,
-    "Financial Times": 73,
+    "Financial Times": 83,
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33222,7 +33222,7 @@
     ],
     "The Guardian": [
      0,
-     93,
+     94,
      0
     ],
     "Al-Monitor": [
@@ -33317,7 +33317,7 @@
     ],
     "Financial Times": [
      0,
-     73,
+     83,
      0
     ],
     "Bloomberg": [
@@ -33928,17 +33928,17 @@
    }
   },
   "2026-12-10": {
-   "total": 172,
-   "news": 168,
-   "articles": 4,
+   "total": 184,
+   "news": 179,
+   "articles": 5,
    "positive": 0,
-   "neutral": 172,
+   "neutral": 184,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 67,
+    "GB": 68,
     "US": 43,
-    "SA": 23,
+    "SA": 24,
     "HK": 1,
     "FR": 1
    },
@@ -33950,14 +33950,14 @@
     "Arab News": 17,
     "The Guardian": 12,
     "Al-Monitor": 8,
-    "The Economist": 1,
+    "The Economist": 2,
     "Israel Hayom": 1,
     "The New York Times": 6,
     "Reuters": 14,
     "Bloomberg.com": 3,
     "Financial Times": 31,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 8,
+    "Saudi Gazette": 9,
     "AP News": 19,
     "CNN": 1,
     "Atlantic Council": 2,
@@ -33989,7 +33989,16 @@
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
-    "WSJ": 1
+    "WSJ": 1,
+    "Modern Ghana": 1,
+    "Facebook": 1,
+    "Yahoo Sports": 2,
+    "energynews.pro": 1,
+    "Al Jazeera": 1,
+    "The SOFX Report": 1,
+    "Sherdog": 1,
+    "X": 1,
+    "The Arab Weekly": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34024,7 +34033,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Israel Hayom": [
@@ -34059,7 +34068,7 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     9,
      0
     ],
     "AP News": [
@@ -34218,6 +34227,51 @@
      0
     ],
     "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     2,
+     0
+    ],
+    "energynews.pro": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "The SOFX Report": [
+     0,
+     1,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "X": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
      0,
      1,
      0
