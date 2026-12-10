@@ -32239,15 +32239,15 @@
    }
   },
   "2026-12-08": {
-   "total": 1227,
-   "news": 1206,
+   "total": 1228,
+   "news": 1207,
    "articles": 21,
    "positive": 0,
-   "neutral": 1227,
+   "neutral": 1228,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 151,
+    "SA": 152,
     "FR": 118,
     "US": 361,
     "GB": 409,
@@ -32259,7 +32259,7 @@
     "Saudi Gazette": 41,
     "Chron": 1,
     "France 24": 115,
-    "Arab News": 120,
+    "Arab News": 121,
     "Bloomberg.com": 28,
     "WSJ": 23,
     "Reuters": 174,
@@ -32407,7 +32407,7 @@
     ],
     "Arab News": [
      0,
-     120,
+     121,
      0
     ],
     "Bloomberg.com": [
@@ -33053,18 +33053,18 @@
    }
   },
   "2026-12-09": {
-   "total": 902,
-   "news": 891,
+   "total": 903,
+   "news": 892,
    "articles": 11,
    "positive": 0,
-   "neutral": 902,
+   "neutral": 903,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 299,
     "SA": 97,
     "US": 284,
-    "FR": 53,
+    "FR": 54,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33095,7 +33095,7 @@
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 45,
+    "France 24": 46,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 10,
@@ -33340,7 +33340,7 @@
     ],
     "France 24": [
      0,
-     45,
+     46,
      0
     ],
     "Yonhap News Agency": [
@@ -33946,15 +33946,15 @@
    }
   },
   "2026-12-10": {
-   "total": 213,
-   "news": 208,
+   "total": 220,
+   "news": 215,
    "articles": 5,
    "positive": 0,
-   "neutral": 213,
+   "neutral": 220,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 80,
+    "GB": 82,
     "US": 47,
     "SA": 26,
     "HK": 2,
@@ -33971,9 +33971,9 @@
     "The Economist": 2,
     "Israel Hayom": 1,
     "The New York Times": 6,
-    "Reuters": 17,
+    "Reuters": 18,
     "Bloomberg.com": 3,
-    "Financial Times": 39,
+    "Financial Times": 40,
     "Foreign Affairs": 1,
     "Saudi Gazette": 10,
     "AP News": 21,
@@ -34003,7 +34003,7 @@
     "Arab News PK": 1,
     "marketscreener.com": 1,
     "https://www.engine.online/": 1,
-    "Al Arabiya English": 2,
+    "Al Arabiya English": 3,
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
@@ -34025,7 +34025,10 @@
     "Le Monde.fr": 1,
     "Asia Times": 1,
     "Free Press Kashmir": 1,
-    "懂球帝": 1
+    "懂球帝": 1,
+    "Legit.ng": 1,
+    "EssentiallySports": 2,
+    "Yardbarker": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34075,7 +34078,7 @@
     ],
     "Reuters": [
      0,
-     17,
+     18,
      0
     ],
     "Bloomberg.com": [
@@ -34085,7 +34088,7 @@
     ],
     "Financial Times": [
      0,
-     39,
+     40,
      0
     ],
     "Foreign Affairs": [
@@ -34235,7 +34238,7 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     3,
      0
     ],
     "Kurdistan24": [
@@ -34344,6 +34347,21 @@
      0
     ],
     "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "Legit.ng": [
+     0,
+     1,
+     0
+    ],
+    "EssentiallySports": [
+     0,
+     2,
+     0
+    ],
+    "Yardbarker": [
      0,
      1,
      0
