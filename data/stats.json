@@ -32239,15 +32239,15 @@
    }
   },
   "2026-12-08": {
-   "total": 1228,
-   "news": 1207,
+   "total": 1229,
+   "news": 1208,
    "articles": 21,
    "positive": 0,
-   "neutral": 1228,
+   "neutral": 1229,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 152,
+    "SA": 153,
     "FR": 118,
     "US": 361,
     "GB": 409,
@@ -32259,7 +32259,7 @@
     "Saudi Gazette": 41,
     "Chron": 1,
     "France 24": 115,
-    "Arab News": 121,
+    "Arab News": 122,
     "Bloomberg.com": 28,
     "WSJ": 23,
     "Reuters": 174,
@@ -32407,7 +32407,7 @@
     ],
     "Arab News": [
      0,
-     121,
+     122,
      0
     ],
     "Bloomberg.com": [
@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 221,
-   "news": 216,
+   "total": 222,
+   "news": 217,
    "articles": 5,
    "positive": 0,
-   "neutral": 221,
+   "neutral": 222,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -34028,7 +34028,8 @@
     "懂球帝": 1,
     "Legit.ng": 1,
     "EssentiallySports": 2,
-    "Yardbarker": 1
+    "Yardbarker": 1,
+    "24/7 Wall St.": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34362,6 +34363,11 @@
      0
     ],
     "Yardbarker": [
+     0,
+     1,
+     0
+    ],
+    "24/7 Wall St.": [
      0,
      1,
      0
