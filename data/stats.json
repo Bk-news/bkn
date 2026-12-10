@@ -32239,30 +32239,30 @@
    }
   },
   "2026-12-08": {
-   "total": 1133,
-   "news": 1115,
-   "articles": 18,
+   "total": 1146,
+   "news": 1126,
+   "articles": 20,
    "positive": 0,
-   "neutral": 1133,
+   "neutral": 1146,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 122,
-    "FR": 99,
-    "US": 330,
-    "GB": 394,
+    "SA": 125,
+    "FR": 101,
+    "US": 334,
+    "GB": 398,
     "HK": 8,
     "JP": 3
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 30,
+    "Saudi Gazette": 32,
     "Chron": 1,
-    "France 24": 96,
-    "Arab News": 102,
+    "France 24": 98,
+    "Arab News": 103,
     "Bloomberg.com": 27,
     "WSJ": 22,
-    "Reuters": 164,
+    "Reuters": 167,
     "https://houseofsaud.com/": 9,
     "CNN": 54,
     "South China Morning Post": 8,
@@ -32278,11 +32278,11 @@
     "Il Sole 24 ORE": 1,
     "The Guardian": 134,
     "AP News": 57,
-    "Al-Monitor": 40,
-    "Atlantic Council": 12,
+    "Al-Monitor": 42,
+    "Atlantic Council": 14,
     "Le Monde.fr": 3,
     "Foreign Affairs": 2,
-    "Financial Times": 57,
+    "Financial Times": 58,
     "Nikkei Asia": 3,
     "Drop Site News": 1,
     "Howl.Link": 2,
@@ -32392,7 +32392,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     30,
+     32,
      0
     ],
     "Chron": [
@@ -32402,12 +32402,12 @@
     ],
     "France 24": [
      0,
-     96,
+     98,
      0
     ],
     "Arab News": [
      0,
-     102,
+     103,
      0
     ],
     "Bloomberg.com": [
@@ -32422,7 +32422,7 @@
     ],
     "Reuters": [
      0,
-     164,
+     167,
      0
     ],
     "https://houseofsaud.com/": [
@@ -32502,12 +32502,12 @@
     ],
     "Al-Monitor": [
      0,
-     40,
+     42,
      0
     ],
     "Atlantic Council": [
      0,
-     12,
+     14,
      0
     ],
     "Le Monde.fr": [
@@ -32522,7 +32522,7 @@
     ],
     "Financial Times": [
      0,
-     57,
+     58,
      0
     ],
     "Nikkei Asia": [
