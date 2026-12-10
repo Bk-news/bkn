@@ -33053,18 +33053,18 @@
    }
   },
   "2026-12-09": {
-   "total": 748,
-   "news": 738,
+   "total": 750,
+   "news": 740,
    "articles": 10,
    "positive": 0,
-   "neutral": 748,
+   "neutral": 750,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 233,
     "SA": 79,
-    "US": 249,
-    "FR": 35,
+    "US": 250,
+    "FR": 36,
     "JP": 4,
     "DE": 1,
     "HK": 4
@@ -33080,7 +33080,7 @@
     "Arab News": 53,
     "Fast Company Middle East": 1,
     "AP News": 56,
-    "CNN": 47,
+    "CNN": 48,
     "The Washington Post": 27,
     "Reuters": 51,
     "BBC": 26,
@@ -33095,7 +33095,7 @@
     "Bloomberg": 18,
     "Spiegel": 1,
     "South China Morning Post": 4,
-    "France 24": 28,
+    "France 24": 29,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
     "Bloomberg.com": 6,
@@ -33252,7 +33252,7 @@
     ],
     "CNN": [
      0,
-     47,
+     48,
      0
     ],
     "The Washington Post": [
@@ -33327,7 +33327,7 @@
     ],
     "France 24": [
      0,
-     28,
+     29,
      0
     ],
     "Yonhap News Agency": [
@@ -33861,6 +33861,159 @@
      0
     ],
     "اسلام تايمز": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-10": {
+   "total": 38,
+   "news": 34,
+   "articles": 4,
+   "positive": 0,
+   "neutral": 38,
+   "critical": 0,
+   "mbs": 1,
+   "countries": {
+    "GB": 11,
+    "US": 15,
+    "SA": 5,
+    "HK": 1,
+    "FR": 1
+   },
+   "topics": {},
+   "sources": {
+    "巴士的報": 1,
+    "BBC": 3,
+    "The Washington Post": 3,
+    "Arab News": 3,
+    "The Guardian": 3,
+    "Al-Monitor": 2,
+    "The Economist": 1,
+    "Israel Hayom": 1,
+    "The New York Times": 2,
+    "Reuters": 2,
+    "Bloomberg.com": 2,
+    "Financial Times": 2,
+    "Foreign Affairs": 1,
+    "Saudi Gazette": 2,
+    "AP News": 2,
+    "CNN": 1,
+    "Atlantic Council": 2,
+    "South China Morning Post": 1,
+    "France 24": 1,
+    "Middle East Monitor": 1,
+    "Haberler.com": 1,
+    "Yahoo Finance": 1
+   },
+   "sourceTone": {
+    "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     3,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     3,
+     0
+    ],
+    "Arab News": [
+     0,
+     3,
+     0
+    ],
+    "The Guardian": [
+     0,
+     3,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "Reuters": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
