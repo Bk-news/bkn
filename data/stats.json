@@ -33053,15 +33053,15 @@
    }
   },
   "2026-12-09": {
-   "total": 899,
-   "news": 888,
+   "total": 900,
+   "news": 889,
    "articles": 11,
    "positive": 0,
-   "neutral": 899,
+   "neutral": 900,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 297,
+    "GB": 298,
     "SA": 97,
     "US": 283,
     "FR": 53,
@@ -33072,7 +33072,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 96,
+    "The Guardian": 97,
     "Al-Monitor": 43,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33225,7 +33225,7 @@
     ],
     "The Guardian": [
      0,
-     96,
+     97,
      0
     ],
     "Al-Monitor": [
@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 208,
-   "news": 203,
+   "total": 209,
+   "news": 204,
    "articles": 5,
    "positive": 0,
-   "neutral": 208,
+   "neutral": 209,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -33958,7 +33958,7 @@
     "US": 46,
     "SA": 26,
     "HK": 2,
-    "FR": 1
+    "FR": 2
    },
    "topics": {},
    "sources": {
@@ -34021,7 +34021,8 @@
     "ESPN": 1,
     "digitimes": 1,
     "Eurasia Review": 1,
-    "Yahoo Finance Australia": 1
+    "Yahoo Finance Australia": 1,
+    "Le Monde.fr": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34320,6 +34321,11 @@
      0
     ],
     "Yahoo Finance Australia": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
      0,
      1,
      0
