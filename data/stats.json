@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 227,
-   "news": 222,
+   "total": 228,
+   "news": 223,
    "articles": 5,
    "positive": 0,
-   "neutral": 227,
+   "neutral": 228,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -34031,7 +34031,8 @@
     "Yardbarker": 1,
     "24/7 Wall St.": 1,
     "The Common Sense": 1,
-    "chinadailyhk": 1
+    "chinadailyhk": 1,
+    "ABNA English": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34380,6 +34381,11 @@
      0
     ],
     "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
      0,
      1,
      0
