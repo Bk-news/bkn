@@ -33053,21 +33053,21 @@
    }
   },
   "2026-12-09": {
-   "total": 1036,
-   "news": 1024,
+   "total": 1039,
+   "news": 1027,
    "articles": 12,
    "positive": 0,
-   "neutral": 1036,
+   "neutral": 1039,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 351,
     "SA": 105,
-    "US": 353,
+    "US": 354,
     "FR": 55,
     "JP": 7,
     "DE": 1,
-    "HK": 4
+    "HK": 6
    },
    "topics": {},
    "sources": {
@@ -33080,7 +33080,7 @@
     "Arab News": 73,
     "Fast Company Middle East": 1,
     "AP News": 119,
-    "CNN": 51,
+    "CNN": 52,
     "The Washington Post": 29,
     "Reuters": 100,
     "BBC": 40,
@@ -33094,7 +33094,7 @@
     "Financial Times": 107,
     "Bloomberg": 20,
     "Spiegel": 1,
-    "South China Morning Post": 4,
+    "South China Morning Post": 6,
     "France 24": 46,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
@@ -33265,7 +33265,7 @@
     ],
     "CNN": [
      0,
-     51,
+     52,
      0
     ],
     "The Washington Post": [
@@ -33335,7 +33335,7 @@
     ],
     "South China Morning Post": [
      0,
-     4,
+     6,
      0
     ],
     "France 24": [
@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 558,
-   "news": 542,
-   "articles": 16,
+   "total": 567,
+   "news": 550,
+   "articles": 17,
    "positive": 0,
-   "neutral": 558,
+   "neutral": 567,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 155,
-    "US": 188,
+    "GB": 158,
+    "US": 194,
     "SA": 85,
     "HK": 2,
     "FR": 6,
@@ -33965,8 +33965,8 @@
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 28,
-    "The Washington Post": 6,
+    "BBC": 29,
+    "The Washington Post": 8,
     "Arab News": 60,
     "The Guardian": 18,
     "Al-Monitor": 44,
@@ -33975,10 +33975,10 @@
     "The New York Times": 38,
     "Reuters": 60,
     "Bloomberg.com": 6,
-    "Financial Times": 46,
+    "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 72,
+    "AP News": 74,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34009,7 +34009,7 @@
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
-    "WSJ": 5,
+    "WSJ": 6,
     "Modern Ghana": 1,
     "Facebook": 1,
     "Yahoo Sports": 2,
@@ -34077,7 +34077,8 @@
     "The Diplomatic Insight": 1,
     "The Arkansas Democrat-Gazette": 1,
     "https://internationalfinance.com/": 1,
-    "DD News": 1
+    "DD News": 1,
+    "Foreign Policy": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34087,12 +34088,12 @@
     ],
     "BBC": [
      0,
-     28,
+     29,
      0
     ],
     "The Washington Post": [
      0,
-     6,
+     8,
      0
     ],
     "Arab News": [
@@ -34137,7 +34138,7 @@
     ],
     "Financial Times": [
      0,
-     46,
+     48,
      0
     ],
     "Foreign Affairs": [
@@ -34152,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     72,
+     74,
      0
     ],
     "CNN": [
@@ -34307,7 +34308,7 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "Modern Ghana": [
@@ -34649,35 +34650,40 @@
      0,
      1,
      0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-11": {
-   "total": 159,
-   "news": 147,
-   "articles": 12,
+   "total": 187,
+   "news": 174,
+   "articles": 13,
    "positive": 0,
-   "neutral": 159,
+   "neutral": 187,
    "critical": 0,
-   "mbs": 18,
+   "mbs": 20,
    "countries": {
-    "US": 55,
-    "SA": 26,
-    "GB": 35,
-    "FR": 9
+    "US": 65,
+    "SA": 30,
+    "GB": 41,
+    "FR": 12
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Bloomberg.com": 11,
-    "Saudi Gazette": 14,
+    "Bloomberg.com": 13,
+    "Saudi Gazette": 16,
     "The Seattle Times": 1,
-    "The Guardian": 9,
-    "The New York Times": 10,
+    "The Guardian": 12,
+    "The New York Times": 13,
     "CNN": 2,
-    "Arab News": 13,
-    "BBC": 8,
-    "Al-Monitor": 9,
+    "Arab News": 15,
+    "BBC": 9,
+    "Al-Monitor": 12,
     "Financial Times": 9,
     "AP News": 3,
     "WFIW": 1,
@@ -34688,7 +34694,7 @@
     "Rediff.com": 1,
     "Businesskorea": 1,
     "Arabian Business": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Mathrubhumi English": 1,
     "HKTDC Research": 1,
     "ASHARQ AL-AWSAT English": 1,
@@ -34697,12 +34703,12 @@
     "Free Press Journal": 1,
     "Kuwait Times": 1,
     "巴士的報": 1,
-    "France 24": 8,
-    "Foreign Policy": 5,
+    "France 24": 11,
+    "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 8,
-    "WSJ": 4,
+    "Reuters": 10,
+    "WSJ": 5,
     "Atlantic Council": 3,
     "The Economist": 1,
     "Le Monde.fr": 1,
@@ -34718,7 +34724,11 @@
     "Newsmax": 1,
     "Al Arabiya English": 1,
     "Sada Elbalad English": 1,
-    "Daily Sun": 1
+    "Daily Sun": 1,
+    "Yemen Online": 1,
+    "UA.NEWS": 1,
+    "Operativ Məlumat Mərkəzi": 1,
+    "Tehran Times": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34728,12 +34738,12 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     13,
      0
     ],
     "Saudi Gazette": [
      0,
-     14,
+     16,
      0
     ],
     "The Seattle Times": [
@@ -34743,12 +34753,12 @@
     ],
     "The Guardian": [
      0,
-     9,
+     12,
      0
     ],
     "The New York Times": [
      0,
-     10,
+     13,
      0
     ],
     "CNN": [
@@ -34758,17 +34768,17 @@
     ],
     "Arab News": [
      0,
-     13,
+     15,
      0
     ],
     "BBC": [
      0,
-     8,
+     9,
      0
     ],
     "Al-Monitor": [
      0,
-     9,
+     12,
      0
     ],
     "Financial Times": [
@@ -34823,7 +34833,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Mathrubhumi English": [
@@ -34868,12 +34878,12 @@
     ],
     "France 24": [
      0,
-     8,
+     11,
      0
     ],
     "Foreign Policy": [
      0,
-     5,
+     6,
      0
     ],
     "DNE Africa": [
@@ -34888,12 +34898,12 @@
     ],
     "Reuters": [
      0,
-     8,
+     10,
      0
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "Atlantic Council": [
@@ -34972,6 +34982,26 @@
      0
     ],
     "Daily Sun": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Operativ Məlumat Mərkəzi": [
+     0,
+     1,
+     0
+    ],
+    "Tehran Times": [
      0,
      1,
      0
