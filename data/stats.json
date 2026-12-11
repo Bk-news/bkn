@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 555,
-   "news": 539,
+   "total": 558,
+   "news": 542,
    "articles": 16,
    "positive": 0,
-   "neutral": 555,
+   "neutral": 558,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 155,
-    "US": 185,
+    "US": 188,
     "SA": 85,
     "HK": 2,
     "FR": 6,
@@ -33978,7 +33978,7 @@
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 69,
+    "AP News": 72,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34152,7 +34152,7 @@
     ],
     "AP News": [
      0,
-     69,
+     72,
      0
     ],
     "CNN": [
@@ -34653,32 +34653,32 @@
    }
   },
   "2026-12-11": {
-   "total": 122,
-   "news": 110,
+   "total": 159,
+   "news": 147,
    "articles": 12,
    "positive": 0,
-   "neutral": 122,
+   "neutral": 159,
    "critical": 0,
-   "mbs": 15,
+   "mbs": 18,
    "countries": {
-    "US": 45,
-    "SA": 20,
-    "GB": 23,
-    "FR": 6
+    "US": 55,
+    "SA": 26,
+    "GB": 35,
+    "FR": 9
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Bloomberg.com": 8,
-    "Saudi Gazette": 11,
+    "Bloomberg.com": 11,
+    "Saudi Gazette": 14,
     "The Seattle Times": 1,
-    "The Guardian": 6,
-    "The New York Times": 7,
+    "The Guardian": 9,
+    "The New York Times": 10,
     "CNN": 2,
-    "Arab News": 10,
-    "BBC": 5,
-    "Al-Monitor": 6,
-    "Financial Times": 6,
+    "Arab News": 13,
+    "BBC": 8,
+    "Al-Monitor": 9,
+    "Financial Times": 9,
     "AP News": 3,
     "WFIW": 1,
     "شبكة تواصل الإخبارية": 2,
@@ -34697,11 +34697,11 @@
     "Free Press Journal": 1,
     "Kuwait Times": 1,
     "巴士的報": 1,
-    "France 24": 5,
+    "France 24": 8,
     "Foreign Policy": 5,
     "DNE Africa": 1,
-    "The Washington Post": 4,
-    "Reuters": 5,
+    "The Washington Post": 5,
+    "Reuters": 8,
     "WSJ": 4,
     "Atlantic Council": 3,
     "The Economist": 1,
@@ -34712,7 +34712,13 @@
     "tovima.com": 1,
     "The Pioneer": 1,
     "beIN SPORTS": 1,
-    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
+    "Breitbart": 1,
+    "Yahoo Sports": 1,
+    "Newsmax": 1,
+    "Al Arabiya English": 1,
+    "Sada Elbalad English": 1,
+    "Daily Sun": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34722,12 +34728,12 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     11,
      0
     ],
     "Saudi Gazette": [
      0,
-     11,
+     14,
      0
     ],
     "The Seattle Times": [
@@ -34737,12 +34743,12 @@
     ],
     "The Guardian": [
      0,
-     6,
+     9,
      0
     ],
     "The New York Times": [
      0,
-     7,
+     10,
      0
     ],
     "CNN": [
@@ -34752,22 +34758,22 @@
     ],
     "Arab News": [
      0,
-     10,
+     13,
      0
     ],
     "BBC": [
      0,
-     5,
+     8,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     9,
      0
     ],
     "Financial Times": [
      0,
-     6,
+     9,
      0
     ],
     "AP News": [
@@ -34862,7 +34868,7 @@
     ],
     "France 24": [
      0,
-     5,
+     8,
      0
     ],
     "Foreign Policy": [
@@ -34877,12 +34883,12 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "Reuters": [
      0,
-     5,
+     8,
      0
     ],
     "WSJ": [
@@ -34936,6 +34942,36 @@
      0
     ],
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Breitbart": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Newsmax": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sun": [
      0,
      1,
      0
