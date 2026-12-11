@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1006,
-   "news": 994,
+   "total": 1007,
+   "news": 995,
    "articles": 12,
    "positive": 0,
-   "neutral": 1006,
+   "neutral": 1007,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 339,
     "SA": 104,
-    "US": 336,
+    "US": 337,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33079,7 +33079,7 @@
     "Jewish Insider": 1,
     "Arab News": 72,
     "Fast Company Middle East": 1,
-    "AP News": 104,
+    "AP News": 105,
     "CNN": 51,
     "The Washington Post": 29,
     "Reuters": 88,
@@ -33260,7 +33260,7 @@
     ],
     "AP News": [
      0,
-     104,
+     105,
      0
     ],
     "CNN": [
@@ -33946,15 +33946,15 @@
    }
   },
   "2026-12-10": {
-   "total": 521,
-   "news": 505,
+   "total": 523,
+   "news": 507,
    "articles": 16,
    "positive": 0,
-   "neutral": 521,
+   "neutral": 523,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 144,
+    "GB": 145,
     "US": 168,
     "SA": 81,
     "HK": 2,
@@ -33973,7 +33973,7 @@
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 36,
-    "Reuters": 50,
+    "Reuters": 51,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
@@ -34075,7 +34075,8 @@
     "Crypto Briefing": 1,
     "DW.com": 1,
     "The Diplomatic Insight": 1,
-    "The Arkansas Democrat-Gazette": 1
+    "The Arkansas Democrat-Gazette": 1,
+    "https://internationalfinance.com/": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34125,7 +34126,7 @@
     ],
     "Reuters": [
      0,
-     50,
+     51,
      0
     ],
     "Bloomberg.com": [
@@ -34634,6 +34635,11 @@
      0
     ],
     "The Arkansas Democrat-Gazette": [
+     0,
+     1,
+     0
+    ],
+    "https://internationalfinance.com/": [
      0,
      1,
      0
