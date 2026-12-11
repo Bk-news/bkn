@@ -33946,41 +33946,43 @@
    }
   },
   "2026-12-10": {
-   "total": 229,
-   "news": 224,
-   "articles": 5,
+   "total": 248,
+   "news": 239,
+   "articles": 9,
    "positive": 0,
-   "neutral": 229,
+   "neutral": 248,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 84,
-    "US": 49,
+    "GB": 91,
+    "US": 57,
     "SA": 27,
     "HK": 2,
-    "FR": 2
+    "FR": 4,
+    "JP": 1,
+    "DE": 1
    },
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 11,
-    "The Washington Post": 4,
+    "BBC": 12,
+    "The Washington Post": 6,
     "Arab News": 18,
-    "The Guardian": 13,
+    "The Guardian": 14,
     "Al-Monitor": 9,
-    "The Economist": 2,
+    "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 8,
-    "Reuters": 18,
+    "Reuters": 20,
     "Bloomberg.com": 3,
-    "Financial Times": 41,
+    "Financial Times": 42,
     "Foreign Affairs": 1,
     "Saudi Gazette": 11,
-    "AP News": 21,
-    "CNN": 1,
-    "Atlantic Council": 2,
+    "AP News": 22,
+    "CNN": 2,
+    "Atlantic Council": 4,
     "South China Morning Post": 2,
-    "France 24": 1,
+    "France 24": 3,
     "Middle East Monitor": 2,
     "Haberler.com": 1,
     "Yahoo Finance": 1,
@@ -34007,7 +34009,7 @@
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
-    "WSJ": 2,
+    "WSJ": 4,
     "Modern Ghana": 1,
     "Facebook": 1,
     "Yahoo Sports": 2,
@@ -34032,7 +34034,9 @@
     "24/7 Wall St.": 1,
     "The Common Sense": 1,
     "chinadailyhk": 1,
-    "ABNA English": 1
+    "ABNA English": 1,
+    "Nikkei Asia": 1,
+    "Spiegel": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34042,12 +34046,12 @@
     ],
     "BBC": [
      0,
-     11,
+     12,
      0
     ],
     "The Washington Post": [
      0,
-     4,
+     6,
      0
     ],
     "Arab News": [
@@ -34057,7 +34061,7 @@
     ],
     "The Guardian": [
      0,
-     13,
+     14,
      0
     ],
     "Al-Monitor": [
@@ -34067,7 +34071,7 @@
     ],
     "The Economist": [
      0,
-     2,
+     4,
      0
     ],
     "Israel Hayom": [
@@ -34082,7 +34086,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     20,
      0
     ],
     "Bloomberg.com": [
@@ -34092,7 +34096,7 @@
     ],
     "Financial Times": [
      0,
-     41,
+     42,
      0
     ],
     "Foreign Affairs": [
@@ -34107,17 +34111,17 @@
     ],
     "AP News": [
      0,
-     21,
+     22,
      0
     ],
     "CNN": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "South China Morning Post": [
@@ -34127,7 +34131,7 @@
     ],
     "France 24": [
      0,
-     1,
+     3,
      0
     ],
     "Middle East Monitor": [
@@ -34262,7 +34266,7 @@
     ],
     "WSJ": [
      0,
-     2,
+     4,
      0
     ],
     "Modern Ghana": [
@@ -34386,6 +34390,125 @@
      0
     ],
     "ABNA English": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-11": {
+   "total": 21,
+   "news": 21,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 21,
+   "critical": 0,
+   "mbs": 5,
+   "countries": {
+    "US": 9,
+    "SA": 4,
+    "GB": 3
+   },
+   "topics": {},
+   "sources": {
+    "Arab News PK": 1,
+    "Bloomberg.com": 3,
+    "Saudi Gazette": 2,
+    "The Seattle Times": 1,
+    "The Guardian": 1,
+    "The New York Times": 2,
+    "CNN": 1,
+    "Arab News": 2,
+    "BBC": 1,
+    "Al-Monitor": 2,
+    "Financial Times": 1,
+    "AP News": 1,
+    "WFIW": 1,
+    "شبكة تواصل الإخبارية": 1,
+    "Fox News": 1
+   },
+   "sourceTone": {
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     3,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     2,
+     0
+    ],
+    "The Seattle Times": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     2,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "WFIW": [
+     0,
+     1,
+     0
+    ],
+    "شبكة تواصل الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
      0,
      1,
      0
