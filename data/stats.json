@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 942,
-   "news": 930,
+   "total": 953,
+   "news": 941,
    "articles": 12,
    "positive": 0,
-   "neutral": 942,
+   "neutral": 953,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 316,
+    "GB": 323,
     "SA": 101,
-    "US": 298,
+    "US": 302,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33073,7 +33073,7 @@
    "sources": {
     "NOTUS": 1,
     "The Guardian": 98,
-    "Al-Monitor": 43,
+    "Al-Monitor": 46,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
@@ -33082,15 +33082,15 @@
     "AP News": 72,
     "CNN": 51,
     "The Washington Post": 29,
-    "Reuters": 66,
-    "BBC": 39,
+    "Reuters": 72,
+    "BBC": 40,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
     "WSJ": 25,
     "Saudi Gazette": 37,
     "Nikkei Asia": 7,
     "The Economist": 9,
-    "The New York Times": 49,
+    "The New York Times": 50,
     "Financial Times": 107,
     "Bloomberg": 20,
     "Spiegel": 1,
@@ -33230,7 +33230,7 @@
     ],
     "Al-Monitor": [
      0,
-     43,
+     46,
      0
     ],
     "Responsible Statecraft": [
@@ -33275,12 +33275,12 @@
     ],
     "Reuters": [
      0,
-     66,
+     72,
      0
     ],
     "BBC": [
      0,
-     39,
+     40,
      0
     ],
     "Le Monde.fr": [
@@ -33315,7 +33315,7 @@
     ],
     "The New York Times": [
      0,
-     49,
+     50,
      0
     ],
     "Financial Times": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 440,
-   "news": 424,
+   "total": 469,
+   "news": 453,
    "articles": 16,
    "positive": 0,
-   "neutral": 440,
+   "neutral": 469,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 142,
-    "US": 146,
-    "SA": 58,
+    "GB": 144,
+    "US": 157,
+    "SA": 66,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33967,18 +33967,18 @@
     "巴士的報": 1,
     "BBC": 27,
     "The Washington Post": 6,
-    "Arab News": 32,
+    "Arab News": 40,
     "The Guardian": 18,
-    "Al-Monitor": 39,
+    "Al-Monitor": 43,
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 35,
-    "Reuters": 48,
+    "Reuters": 50,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 39,
+    "AP News": 46,
     "CNN": 5,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -33986,7 +33986,7 @@
     "Middle East Monitor": 2,
     "Haberler.com": 1,
     "Yahoo Finance": 1,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 4,
     "JFeed": 1,
     "Demokratis.co.id": 1,
     "Jefferson City News Tribune": 1,
@@ -34027,7 +34027,7 @@
     "Le Monde.fr": 1,
     "Asia Times": 1,
     "Free Press Kashmir": 1,
-    "懂球帝": 1,
+    "懂球帝": 2,
     "Legit.ng": 1,
     "EssentiallySports": 2,
     "Yardbarker": 1,
@@ -34053,7 +34053,12 @@
     "StadiumDB.com": 1,
     "Middle East Forum": 1,
     "Middle East Eye": 1,
-    "ASHARQ AL-AWSAT English": 1
+    "ASHARQ AL-AWSAT English": 1,
+    "Investing.com": 1,
+    "Gulf News": 1,
+    "jawlah.co": 1,
+    "Irish Echo Newspaper": 1,
+    "theScore": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34073,7 +34078,7 @@
     ],
     "Arab News": [
      0,
-     32,
+     40,
      0
     ],
     "The Guardian": [
@@ -34083,7 +34088,7 @@
     ],
     "Al-Monitor": [
      0,
-     39,
+     43,
      0
     ],
     "The Economist": [
@@ -34103,7 +34108,7 @@
     ],
     "Reuters": [
      0,
-     48,
+     50,
      0
     ],
     "Bloomberg.com": [
@@ -34128,7 +34133,7 @@
     ],
     "AP News": [
      0,
-     39,
+     46,
      0
     ],
     "CNN": [
@@ -34168,7 +34173,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     4,
      0
     ],
     "JFeed": [
@@ -34373,7 +34378,7 @@
     ],
     "懂球帝": [
      0,
-     1,
+     2,
      0
     ],
     "Legit.ng": [
@@ -34502,6 +34507,31 @@
      0
     ],
     "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Irish Echo Newspaper": [
+     0,
+     1,
+     0
+    ],
+    "theScore": [
      0,
      1,
      0
