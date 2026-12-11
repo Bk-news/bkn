@@ -33946,43 +33946,43 @@
    }
   },
   "2026-12-10": {
-   "total": 248,
-   "news": 239,
-   "articles": 9,
+   "total": 280,
+   "news": 268,
+   "articles": 12,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 280,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 4,
    "countries": {
-    "GB": 91,
-    "US": 57,
-    "SA": 27,
+    "GB": 101,
+    "US": 72,
+    "SA": 30,
     "HK": 2,
-    "FR": 4,
+    "FR": 6,
     "JP": 1,
     "DE": 1
    },
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 12,
+    "BBC": 15,
     "The Washington Post": 6,
-    "Arab News": 18,
-    "The Guardian": 14,
-    "Al-Monitor": 9,
+    "Arab News": 19,
+    "The Guardian": 16,
+    "Al-Monitor": 12,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 8,
-    "Reuters": 20,
-    "Bloomberg.com": 3,
-    "Financial Times": 42,
+    "The New York Times": 11,
+    "Reuters": 23,
+    "Bloomberg.com": 4,
+    "Financial Times": 44,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 11,
-    "AP News": 22,
-    "CNN": 2,
-    "Atlantic Council": 4,
+    "Saudi Gazette": 13,
+    "AP News": 24,
+    "CNN": 4,
+    "Atlantic Council": 7,
     "South China Morning Post": 2,
-    "France 24": 3,
+    "France 24": 5,
     "Middle East Monitor": 2,
     "Haberler.com": 1,
     "Yahoo Finance": 1,
@@ -34036,7 +34036,10 @@
     "chinadailyhk": 1,
     "ABNA English": 1,
     "Nikkei Asia": 1,
-    "Spiegel": 1
+    "Spiegel": 1,
+    "The Straits Times": 1,
+    "Bloomberg": 1,
+    "www.thesamaja.com": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34046,7 +34049,7 @@
     ],
     "BBC": [
      0,
-     12,
+     15,
      0
     ],
     "The Washington Post": [
@@ -34056,17 +34059,17 @@
     ],
     "Arab News": [
      0,
-     18,
+     19,
      0
     ],
     "The Guardian": [
      0,
-     14,
+     16,
      0
     ],
     "Al-Monitor": [
      0,
-     9,
+     12,
      0
     ],
     "The Economist": [
@@ -34081,22 +34084,22 @@
     ],
     "The New York Times": [
      0,
-     8,
+     11,
      0
     ],
     "Reuters": [
      0,
-     20,
+     23,
      0
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "Financial Times": [
      0,
-     42,
+     44,
      0
     ],
     "Foreign Affairs": [
@@ -34106,22 +34109,22 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     13,
      0
     ],
     "AP News": [
      0,
-     22,
+     24,
      0
     ],
     "CNN": [
      0,
-     2,
+     4,
      0
     ],
     "Atlantic Council": [
      0,
-     4,
+     7,
      0
     ],
     "South China Morning Post": [
@@ -34131,7 +34134,7 @@
     ],
     "France 24": [
      0,
-     3,
+     5,
      0
     ],
     "Middle East Monitor": [
@@ -34403,39 +34406,59 @@
      0,
      1,
      0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "www.thesamaja.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-11": {
-   "total": 21,
-   "news": 21,
+   "total": 29,
+   "news": 29,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 29,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "US": 9,
-    "SA": 4,
+    "US": 10,
+    "SA": 7,
     "GB": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
     "Bloomberg.com": 3,
-    "Saudi Gazette": 2,
+    "Saudi Gazette": 3,
     "The Seattle Times": 1,
     "The Guardian": 1,
     "The New York Times": 2,
     "CNN": 1,
-    "Arab News": 2,
+    "Arab News": 4,
     "BBC": 1,
     "Al-Monitor": 2,
     "Financial Times": 1,
     "AP News": 1,
     "WFIW": 1,
     "شبكة تواصل الإخبارية": 1,
-    "Fox News": 1
+    "Fox News": 1,
+    "SCIRP Open Access": 1,
+    "Bloomberg": 1,
+    "Rediff.com": 1,
+    "Businesskorea": 1,
+    "Arabian Business": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34450,7 +34473,7 @@
     ],
     "Saudi Gazette": [
      0,
-     2,
+     3,
      0
     ],
     "The Seattle Times": [
@@ -34475,7 +34498,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     4,
      0
     ],
     "BBC": [
@@ -34509,6 +34532,31 @@
      0
     ],
     "Fox News": [
+     0,
+     1,
+     0
+    ],
+    "SCIRP Open Access": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "Rediff.com": [
+     0,
+     1,
+     0
+    ],
+    "Businesskorea": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
      0,
      1,
      0
