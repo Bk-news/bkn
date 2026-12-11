@@ -33053,16 +33053,16 @@
    }
   },
   "2026-12-09": {
-   "total": 1083,
-   "news": 1069,
+   "total": 1085,
+   "news": 1071,
    "articles": 14,
    "positive": 0,
-   "neutral": 1083,
+   "neutral": 1085,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 354,
-    "SA": 116,
+    "GB": 355,
+    "SA": 117,
     "US": 384,
     "FR": 55,
     "JP": 7,
@@ -33072,12 +33072,12 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 98,
+    "The Guardian": 99,
     "Al-Monitor": 50,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 80,
+    "Arab News": 81,
     "Fast Company Middle East": 1,
     "AP News": 132,
     "CNN": 53,
@@ -33225,7 +33225,7 @@
     ],
     "The Guardian": [
      0,
-     98,
+     99,
      0
     ],
     "Al-Monitor": [
@@ -33250,7 +33250,7 @@
     ],
     "Arab News": [
      0,
-     80,
+     81,
      0
     ],
     "Fast Company Middle East": [
@@ -33946,15 +33946,15 @@
    }
   },
   "2026-12-10": {
-   "total": 641,
-   "news": 622,
+   "total": 657,
+   "news": 638,
    "articles": 19,
    "positive": 0,
-   "neutral": 641,
+   "neutral": 657,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 186,
+    "GB": 202,
     "US": 235,
     "SA": 87,
     "HK": 2,
@@ -33968,7 +33968,7 @@
     "BBC": 31,
     "The Washington Post": 10,
     "Arab News": 62,
-    "The Guardian": 29,
+    "The Guardian": 45,
     "Al-Monitor": 54,
     "The Economist": 4,
     "Israel Hayom": 1,
@@ -34103,7 +34103,7 @@
     ],
     "The Guardian": [
      0,
-     29,
+     45,
      0
     ],
     "Al-Monitor": [
@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 349,
-   "news": 336,
+   "total": 371,
+   "news": 358,
    "articles": 13,
    "positive": 0,
-   "neutral": 349,
+   "neutral": 371,
    "critical": 0,
-   "mbs": 42,
+   "mbs": 44,
    "countries": {
-    "US": 101,
+    "US": 103,
     "SA": 52,
-    "GB": 85,
+    "GB": 87,
     "FR": 15
    },
    "topics": {},
@@ -34679,11 +34679,11 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 40,
-    "The New York Times": 32,
+    "The New York Times": 34,
     "CNN": 2,
     "Arab News": 35,
     "BBC": 9,
-    "Al-Monitor": 23,
+    "Al-Monitor": 24,
     "Financial Times": 10,
     "AP News": 3,
     "WFIW": 1,
@@ -34693,8 +34693,8 @@
     "Bloomberg": 1,
     "Rediff.com": 1,
     "Businesskorea": 1,
-    "Arabian Business": 1,
-    "Anadolu Ajansı": 4,
+    "Arabian Business": 2,
+    "Anadolu Ajansı": 5,
     "Mathrubhumi English": 1,
     "HKTDC Research": 1,
     "ASHARQ AL-AWSAT English": 1,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 26,
+    "Reuters": 29,
     "WSJ": 6,
     "Atlantic Council": 3,
     "The Economist": 1,
@@ -34722,7 +34722,7 @@
     "Breitbart": 1,
     "Yahoo Sports": 2,
     "Newsmax": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "Sada Elbalad English": 1,
     "Daily Sun": 1,
     "Yemen Online": 1,
@@ -34765,13 +34765,24 @@
     "Middle East Monitor": 1,
     "The Indian Express": 1,
     "IGN": 1,
-    "US Muslims": 1,
-    "TechAfrica News": 1,
+    "US Muslims": 2,
+    "TechAfrica News": 2,
     "Goal.com": 1,
     "thecradle.co": 1,
     "Gulf News": 1,
     "Semafor": 1,
-    "IQAir": 2
+    "IQAir": 2,
+    "Screen Daily": 1,
+    "Defence Industry Europe": 1,
+    "American Journal of Transportation": 1,
+    "ucanews.com": 1,
+    "ch-aviation": 1,
+    "Monthly Review": 1,
+    "TradingView": 1,
+    "Around Prague": 1,
+    "懂球帝": 1,
+    "Jordan News": 1,
+    "富途牛牛": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34801,7 +34812,7 @@
     ],
     "The New York Times": [
      0,
-     32,
+     34,
      0
     ],
     "CNN": [
@@ -34821,7 +34832,7 @@
     ],
     "Al-Monitor": [
      0,
-     23,
+     24,
      0
     ],
     "Financial Times": [
@@ -34871,12 +34882,12 @@
     ],
     "Arabian Business": [
      0,
-     1,
+     2,
      0
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "Mathrubhumi English": [
@@ -34941,7 +34952,7 @@
     ],
     "Reuters": [
      0,
-     26,
+     29,
      0
     ],
     "WSJ": [
@@ -35016,7 +35027,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "Sada Elbalad English": [
@@ -35231,12 +35242,12 @@
     ],
     "US Muslims": [
      0,
-     1,
+     2,
      0
     ],
     "TechAfrica News": [
      0,
-     1,
+     2,
      0
     ],
     "Goal.com": [
@@ -35262,6 +35273,61 @@
     "IQAir": [
      0,
      2,
+     0
+    ],
+    "Screen Daily": [
+     0,
+     1,
+     0
+    ],
+    "Defence Industry Europe": [
+     0,
+     1,
+     0
+    ],
+    "American Journal of Transportation": [
+     0,
+     1,
+     0
+    ],
+    "ucanews.com": [
+     0,
+     1,
+     0
+    ],
+    "ch-aviation": [
+     0,
+     1,
+     0
+    ],
+    "Monthly Review": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "Around Prague": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "Jordan News": [
+     0,
+     1,
+     0
+    ],
+    "富途牛牛": [
+     0,
+     1,
      0
     ]
    }
