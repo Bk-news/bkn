@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1057,
-   "news": 1043,
+   "total": 1058,
+   "news": 1044,
    "articles": 14,
    "positive": 0,
-   "neutral": 1057,
+   "neutral": 1058,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 354,
     "SA": 109,
-    "US": 365,
+    "US": 366,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33081,7 +33081,7 @@
     "Fast Company Middle East": 1,
     "AP News": 119,
     "CNN": 53,
-    "The Washington Post": 36,
+    "The Washington Post": 37,
     "Reuters": 100,
     "BBC": 41,
     "Le Monde.fr": 6,
@@ -33270,7 +33270,7 @@
     ],
     "The Washington Post": [
      0,
-     36,
+     37,
      0
     ],
     "Reuters": [
@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 587,
-   "news": 568,
+   "total": 595,
+   "news": 576,
    "articles": 19,
    "positive": 0,
-   "neutral": 587,
+   "neutral": 595,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 160,
-    "US": 209,
+    "US": 217,
     "SA": 85,
     "HK": 2,
     "FR": 9,
@@ -33969,7 +33969,7 @@
     "The Washington Post": 10,
     "Arab News": 60,
     "The Guardian": 18,
-    "Al-Monitor": 44,
+    "Al-Monitor": 48,
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 38,
@@ -33978,7 +33978,7 @@
     "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 83,
+    "AP News": 87,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34108,7 +34108,7 @@
     ],
     "Al-Monitor": [
      0,
-     44,
+     48,
      0
     ],
     "The Economist": [
@@ -34153,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     83,
+     87,
      0
     ],
     "CNN": [
@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 269,
-   "news": 256,
+   "total": 300,
+   "news": 287,
    "articles": 13,
    "positive": 0,
-   "neutral": 269,
+   "neutral": 300,
    "critical": 0,
-   "mbs": 29,
+   "mbs": 34,
    "countries": {
-    "US": 91,
-    "SA": 43,
-    "GB": 61,
+    "US": 97,
+    "SA": 48,
+    "GB": 71,
     "FR": 15
    },
    "topics": {},
@@ -34678,12 +34678,12 @@
     "Bloomberg.com": 18,
     "Saudi Gazette": 19,
     "The Seattle Times": 1,
-    "The Guardian": 22,
-    "The New York Times": 23,
+    "The Guardian": 28,
+    "The New York Times": 28,
     "CNN": 2,
-    "Arab News": 25,
+    "Arab News": 30,
     "BBC": 9,
-    "Al-Monitor": 22,
+    "Al-Monitor": 23,
     "Financial Times": 9,
     "AP News": 3,
     "WFIW": 1,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 20,
+    "Reuters": 25,
     "WSJ": 6,
     "Atlantic Council": 3,
     "The Economist": 1,
@@ -34747,7 +34747,15 @@
     "Fana News -": 1,
     "UrduPoint": 1,
     "Middle East Online": 1,
-    "TVC News": 1
+    "TVC News": 1,
+    "SSBCrack": 1,
+    "سانا": 1,
+    "ИФЗ РАН": 2,
+    "Egypt Oil & Gas": 1,
+    "News of Bahrain": 1,
+    "Hiiraan Online": 1,
+    "Vertical Farm Daily": 1,
+    "LinkedIn": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34772,12 +34780,12 @@
     ],
     "The Guardian": [
      0,
-     22,
+     28,
      0
     ],
     "The New York Times": [
      0,
-     23,
+     28,
      0
     ],
     "CNN": [
@@ -34787,7 +34795,7 @@
     ],
     "Arab News": [
      0,
-     25,
+     30,
      0
     ],
     "BBC": [
@@ -34797,7 +34805,7 @@
     ],
     "Al-Monitor": [
      0,
-     22,
+     23,
      0
     ],
     "Financial Times": [
@@ -34917,7 +34925,7 @@
     ],
     "Reuters": [
      0,
-     20,
+     25,
      0
     ],
     "WSJ": [
@@ -35116,6 +35124,46 @@
      0
     ],
     "TVC News": [
+     0,
+     1,
+     0
+    ],
+    "SSBCrack": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "ИФЗ РАН": [
+     0,
+     2,
+     0
+    ],
+    "Egypt Oil & Gas": [
+     0,
+     1,
+     0
+    ],
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "Vertical Farm Daily": [
+     0,
+     1,
+     0
+    ],
+    "LinkedIn": [
      0,
      1,
      0
