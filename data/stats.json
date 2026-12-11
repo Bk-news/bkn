@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 904,
-   "news": 893,
+   "total": 907,
+   "news": 896,
    "articles": 11,
    "positive": 0,
-   "neutral": 904,
+   "neutral": 907,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 300,
+    "GB": 301,
     "SA": 97,
-    "US": 284,
+    "US": 286,
     "FR": 54,
     "JP": 4,
     "DE": 1,
@@ -33080,7 +33080,7 @@
     "Arab News": 69,
     "Fast Company Middle East": 1,
     "AP News": 72,
-    "CNN": 49,
+    "CNN": 50,
     "The Washington Post": 27,
     "Reuters": 65,
     "BBC": 35,
@@ -33091,8 +33091,8 @@
     "Nikkei Asia": 4,
     "The Economist": 8,
     "The New York Times": 45,
-    "Financial Times": 98,
-    "Bloomberg": 18,
+    "Financial Times": 99,
+    "Bloomberg": 19,
     "Spiegel": 1,
     "South China Morning Post": 4,
     "France 24": 46,
@@ -33265,7 +33265,7 @@
     ],
     "CNN": [
      0,
-     49,
+     50,
      0
     ],
     "The Washington Post": [
@@ -33320,12 +33320,12 @@
     ],
     "Financial Times": [
      0,
-     98,
+     99,
      0
     ],
     "Bloomberg": [
      0,
-     18,
+     19,
      0
     ],
     "Spiegel": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 280,
-   "news": 268,
-   "articles": 12,
+   "total": 315,
+   "news": 300,
+   "articles": 15,
    "positive": 0,
-   "neutral": 280,
+   "neutral": 315,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "GB": 101,
-    "US": 72,
-    "SA": 30,
+    "GB": 111,
+    "US": 88,
+    "SA": 36,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33965,22 +33965,22 @@
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 15,
+    "BBC": 18,
     "The Washington Post": 6,
-    "Arab News": 19,
-    "The Guardian": 16,
-    "Al-Monitor": 12,
+    "Arab News": 22,
+    "The Guardian": 18,
+    "Al-Monitor": 15,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 11,
-    "Reuters": 23,
-    "Bloomberg.com": 4,
-    "Financial Times": 44,
+    "The New York Times": 15,
+    "Reuters": 26,
+    "Bloomberg.com": 6,
+    "Financial Times": 46,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 13,
-    "AP News": 24,
-    "CNN": 4,
-    "Atlantic Council": 7,
+    "Saudi Gazette": 16,
+    "AP News": 27,
+    "CNN": 5,
+    "Atlantic Council": 10,
     "South China Morning Post": 2,
     "France 24": 5,
     "Middle East Monitor": 2,
@@ -34039,7 +34039,10 @@
     "Spiegel": 1,
     "The Straits Times": 1,
     "Bloomberg": 1,
-    "www.thesamaja.com": 1
+    "www.thesamaja.com": 1,
+    "The New Republic": 1,
+    "Biz Today": 1,
+    "International Business Times": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34049,7 +34052,7 @@
     ],
     "BBC": [
      0,
-     15,
+     18,
      0
     ],
     "The Washington Post": [
@@ -34059,17 +34062,17 @@
     ],
     "Arab News": [
      0,
-     19,
+     22,
      0
     ],
     "The Guardian": [
      0,
-     16,
+     18,
      0
     ],
     "Al-Monitor": [
      0,
-     12,
+     15,
      0
     ],
     "The Economist": [
@@ -34084,22 +34087,22 @@
     ],
     "The New York Times": [
      0,
-     11,
+     15,
      0
     ],
     "Reuters": [
      0,
-     23,
+     26,
      0
     ],
     "Bloomberg.com": [
      0,
-     4,
+     6,
      0
     ],
     "Financial Times": [
      0,
-     44,
+     46,
      0
     ],
     "Foreign Affairs": [
@@ -34109,22 +34112,22 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     16,
      0
     ],
     "AP News": [
      0,
-     24,
+     27,
      0
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "Atlantic Council": [
      0,
-     7,
+     10,
      0
     ],
     "South China Morning Post": [
@@ -34421,17 +34424,32 @@
      0,
      1,
      0
+    ],
+    "The New Republic": [
+     0,
+     1,
+     0
+    ],
+    "Biz Today": [
+     0,
+     1,
+     0
+    ],
+    "International Business Times": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-11": {
-   "total": 29,
-   "news": 29,
+   "total": 31,
+   "news": 31,
    "articles": 0,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 31,
    "critical": 0,
-   "mbs": 6,
+   "mbs": 7,
    "countries": {
     "US": 10,
     "SA": 7,
@@ -34440,7 +34458,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Bloomberg.com": 3,
+    "Bloomberg.com": 4,
     "Saudi Gazette": 3,
     "The Seattle Times": 1,
     "The Guardian": 1,
@@ -34458,7 +34476,8 @@
     "Bloomberg": 1,
     "Rediff.com": 1,
     "Businesskorea": 1,
-    "Arabian Business": 1
+    "Arabian Business": 1,
+    "Anadolu Ajansı": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34468,7 +34487,7 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "Saudi Gazette": [
@@ -34557,6 +34576,11 @@
      0
     ],
     "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
      0,
      1,
      0
