@@ -34653,11 +34653,11 @@
    }
   },
   "2026-12-11": {
-   "total": 40,
-   "news": 40,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 40,
+   "neutral": 41,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -34693,7 +34693,8 @@
     "ASHARQ AL-AWSAT English": 1,
     "The Hindu": 1,
     "Howl.Link": 1,
-    "Free Press Journal": 1
+    "Free Press Journal": 1,
+    "Kuwait Times": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34827,6 +34828,11 @@
      0
     ],
     "Free Press Journal": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
      0,
      1,
      0
