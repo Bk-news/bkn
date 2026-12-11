@@ -33053,19 +33053,19 @@
    }
   },
   "2026-12-09": {
-   "total": 907,
-   "news": 896,
-   "articles": 11,
+   "total": 917,
+   "news": 905,
+   "articles": 12,
    "positive": 0,
-   "neutral": 907,
+   "neutral": 917,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 301,
+    "GB": 306,
     "SA": 97,
-    "US": 286,
-    "FR": 54,
-    "JP": 4,
+    "US": 289,
+    "FR": 55,
+    "JP": 5,
     "DE": 1,
     "HK": 4
    },
@@ -33080,19 +33080,19 @@
     "Arab News": 69,
     "Fast Company Middle East": 1,
     "AP News": 72,
-    "CNN": 50,
-    "The Washington Post": 27,
+    "CNN": 51,
+    "The Washington Post": 28,
     "Reuters": 65,
     "BBC": 35,
-    "Le Monde.fr": 5,
+    "Le Monde.fr": 6,
     "The Times of Israel": 2,
     "WSJ": 23,
     "Saudi Gazette": 33,
-    "Nikkei Asia": 4,
-    "The Economist": 8,
+    "Nikkei Asia": 5,
+    "The Economist": 9,
     "The New York Times": 45,
-    "Financial Times": 99,
-    "Bloomberg": 19,
+    "Financial Times": 103,
+    "Bloomberg": 20,
     "Spiegel": 1,
     "South China Morning Post": 4,
     "France 24": 46,
@@ -33265,12 +33265,12 @@
     ],
     "CNN": [
      0,
-     50,
+     51,
      0
     ],
     "The Washington Post": [
      0,
-     27,
+     28,
      0
     ],
     "Reuters": [
@@ -33285,7 +33285,7 @@
     ],
     "Le Monde.fr": [
      0,
-     5,
+     6,
      0
     ],
     "The Times of Israel": [
@@ -33305,12 +33305,12 @@
     ],
     "Nikkei Asia": [
      0,
-     4,
+     5,
      0
     ],
     "The Economist": [
      0,
-     8,
+     9,
      0
     ],
     "The New York Times": [
@@ -33320,12 +33320,12 @@
     ],
     "Financial Times": [
      0,
-     99,
+     103,
      0
     ],
     "Bloomberg": [
      0,
-     19,
+     20,
      0
     ],
     "Spiegel": [
@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 315,
-   "news": 300,
-   "articles": 15,
+   "total": 345,
+   "news": 329,
+   "articles": 16,
    "positive": 0,
-   "neutral": 315,
+   "neutral": 345,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "GB": 111,
-    "US": 88,
+    "GB": 121,
+    "US": 103,
     "SA": 36,
     "HK": 2,
     "FR": 6,
@@ -33965,22 +33965,22 @@
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 18,
+    "BBC": 23,
     "The Washington Post": 6,
-    "Arab News": 22,
+    "Arab News": 23,
     "The Guardian": 18,
-    "Al-Monitor": 15,
+    "Al-Monitor": 20,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 15,
-    "Reuters": 26,
+    "The New York Times": 20,
+    "Reuters": 31,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 16,
-    "AP News": 27,
+    "AP News": 31,
     "CNN": 5,
-    "Atlantic Council": 10,
+    "Atlantic Council": 11,
     "South China Morning Post": 2,
     "France 24": 5,
     "Middle East Monitor": 2,
@@ -34005,7 +34005,7 @@
     "Arab News PK": 1,
     "marketscreener.com": 1,
     "https://www.engine.online/": 1,
-    "Al Arabiya English": 3,
+    "Al Arabiya English": 4,
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
@@ -34042,7 +34042,10 @@
     "www.thesamaja.com": 1,
     "The New Republic": 1,
     "Biz Today": 1,
-    "International Business Times": 1
+    "International Business Times": 1,
+    "Genocide Watch": 1,
+    "All That's Interesting": 1,
+    "Fix The News": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34052,7 +34055,7 @@
     ],
     "BBC": [
      0,
-     18,
+     23,
      0
     ],
     "The Washington Post": [
@@ -34062,7 +34065,7 @@
     ],
     "Arab News": [
      0,
-     22,
+     23,
      0
     ],
     "The Guardian": [
@@ -34072,7 +34075,7 @@
     ],
     "Al-Monitor": [
      0,
-     15,
+     20,
      0
     ],
     "The Economist": [
@@ -34087,12 +34090,12 @@
     ],
     "The New York Times": [
      0,
-     15,
+     20,
      0
     ],
     "Reuters": [
      0,
-     26,
+     31,
      0
     ],
     "Bloomberg.com": [
@@ -34117,7 +34120,7 @@
     ],
     "AP News": [
      0,
-     27,
+     31,
      0
     ],
     "CNN": [
@@ -34127,7 +34130,7 @@
     ],
     "Atlantic Council": [
      0,
-     10,
+     11,
      0
     ],
     "South China Morning Post": [
@@ -34252,7 +34255,7 @@
     ],
     "Al Arabiya English": [
      0,
-     3,
+     4,
      0
     ],
     "Kurdistan24": [
@@ -34436,6 +34439,21 @@
      0
     ],
     "International Business Times": [
+     0,
+     1,
+     0
+    ],
+    "Genocide Watch": [
+     0,
+     1,
+     0
+    ],
+    "All That's Interesting": [
+     0,
+     1,
+     0
+    ],
+    "Fix The News": [
      0,
      1,
      0
