@@ -33053,19 +33053,19 @@
    }
   },
   "2026-12-09": {
-   "total": 917,
-   "news": 905,
+   "total": 926,
+   "news": 914,
    "articles": 12,
    "positive": 0,
-   "neutral": 917,
+   "neutral": 926,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 306,
+    "GB": 309,
     "SA": 97,
-    "US": 289,
+    "US": 293,
     "FR": 55,
-    "JP": 5,
+    "JP": 7,
     "DE": 1,
     "HK": 4
    },
@@ -33081,24 +33081,24 @@
     "Fast Company Middle East": 1,
     "AP News": 72,
     "CNN": 51,
-    "The Washington Post": 28,
+    "The Washington Post": 29,
     "Reuters": 65,
     "BBC": 35,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
-    "WSJ": 23,
+    "WSJ": 24,
     "Saudi Gazette": 33,
-    "Nikkei Asia": 5,
+    "Nikkei Asia": 7,
     "The Economist": 9,
     "The New York Times": 45,
-    "Financial Times": 103,
+    "Financial Times": 106,
     "Bloomberg": 20,
     "Spiegel": 1,
     "South China Morning Post": 4,
     "France 24": 46,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
-    "Bloomberg.com": 10,
+    "Bloomberg.com": 12,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
     "Chosunbiz": 2,
@@ -33270,7 +33270,7 @@
     ],
     "The Washington Post": [
      0,
-     28,
+     29,
      0
     ],
     "Reuters": [
@@ -33295,7 +33295,7 @@
     ],
     "WSJ": [
      0,
-     23,
+     24,
      0
     ],
     "Saudi Gazette": [
@@ -33305,7 +33305,7 @@
     ],
     "Nikkei Asia": [
      0,
-     5,
+     7,
      0
     ],
     "The Economist": [
@@ -33320,7 +33320,7 @@
     ],
     "Financial Times": [
      0,
-     103,
+     106,
      0
     ],
     "Bloomberg": [
@@ -33355,7 +33355,7 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     12,
      0
     ],
     "Euronews.com": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 345,
-   "news": 329,
+   "total": 376,
+   "news": 360,
    "articles": 16,
    "positive": 0,
-   "neutral": 345,
+   "neutral": 376,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 121,
-    "US": 103,
-    "SA": 36,
+    "GB": 128,
+    "US": 115,
+    "SA": 44,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33965,20 +33965,20 @@
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 23,
+    "BBC": 26,
     "The Washington Post": 6,
-    "Arab News": 23,
+    "Arab News": 27,
     "The Guardian": 18,
-    "Al-Monitor": 20,
+    "Al-Monitor": 24,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 20,
-    "Reuters": 31,
+    "The New York Times": 24,
+    "Reuters": 35,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
-    "Saudi Gazette": 16,
-    "AP News": 31,
+    "Saudi Gazette": 20,
+    "AP News": 34,
     "CNN": 5,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34009,7 +34009,7 @@
     "Kurdistan24": 1,
     "アラブニュース": 1,
     "УкрАгроКонсалт": 1,
-    "WSJ": 4,
+    "WSJ": 5,
     "Modern Ghana": 1,
     "Facebook": 1,
     "Yahoo Sports": 2,
@@ -34045,7 +34045,11 @@
     "International Business Times": 1,
     "Genocide Watch": 1,
     "All That's Interesting": 1,
-    "Fix The News": 1
+    "Fix The News": 1,
+    "The Esports Advocate": 1,
+    "조선일보": 1,
+    "Pennsylvania Business Report -": 1,
+    "Baker Botts": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34055,7 +34059,7 @@
     ],
     "BBC": [
      0,
-     23,
+     26,
      0
     ],
     "The Washington Post": [
@@ -34065,7 +34069,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     27,
      0
     ],
     "The Guardian": [
@@ -34075,7 +34079,7 @@
     ],
     "Al-Monitor": [
      0,
-     20,
+     24,
      0
     ],
     "The Economist": [
@@ -34090,12 +34094,12 @@
     ],
     "The New York Times": [
      0,
-     20,
+     24,
      0
     ],
     "Reuters": [
      0,
-     31,
+     35,
      0
     ],
     "Bloomberg.com": [
@@ -34115,12 +34119,12 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     20,
      0
     ],
     "AP News": [
      0,
-     31,
+     34,
      0
     ],
     "CNN": [
@@ -34275,7 +34279,7 @@
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "Modern Ghana": [
@@ -34454,6 +34458,26 @@
      0
     ],
     "Fix The News": [
+     0,
+     1,
+     0
+    ],
+    "The Esports Advocate": [
+     0,
+     1,
+     0
+    ],
+    "조선일보": [
+     0,
+     1,
+     0
+    ],
+    "Pennsylvania Business Report -": [
+     0,
+     1,
+     0
+    ],
+    "Baker Botts": [
      0,
      1,
      0
