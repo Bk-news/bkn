@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 421,
-   "news": 408,
+   "total": 422,
+   "news": 409,
    "articles": 13,
    "positive": 0,
-   "neutral": 421,
+   "neutral": 422,
    "critical": 0,
    "mbs": 45,
    "countries": {
@@ -34794,7 +34794,8 @@
     "Bioengineer.org": 1,
     "WION": 1,
     "TWZ": 1,
-    "Sportcal": 1
+    "Sportcal": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -35398,6 +35399,11 @@
      0
     ],
     "Sportcal": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
