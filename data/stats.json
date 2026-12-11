@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 983,
-   "news": 971,
+   "total": 1005,
+   "news": 993,
    "articles": 12,
    "positive": 0,
-   "neutral": 983,
+   "neutral": 1005,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 339,
     "SA": 104,
-    "US": 313,
+    "US": 335,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33079,7 +33079,7 @@
     "Jewish Insider": 1,
     "Arab News": 72,
     "Fast Company Middle East": 1,
-    "AP News": 82,
+    "AP News": 104,
     "CNN": 51,
     "The Washington Post": 29,
     "Reuters": 88,
@@ -33260,7 +33260,7 @@
     ],
     "AP News": [
      0,
-     82,
+     104,
      0
     ],
     "CNN": [
@@ -33946,11 +33946,11 @@
    }
   },
   "2026-12-10": {
-   "total": 515,
-   "news": 499,
+   "total": 521,
+   "news": 505,
    "articles": 16,
    "positive": 0,
-   "neutral": 515,
+   "neutral": 521,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -34069,7 +34069,13 @@
     "سانا": 1,
     "The Hill": 1,
     "Howl.Link": 1,
-    "American Journal of Transportation": 1
+    "American Journal of Transportation": 1,
+    "GameDev.net": 1,
+    "Gulf Business": 1,
+    "Crypto Briefing": 1,
+    "DW.com": 1,
+    "The Diplomatic Insight": 1,
+    "The Arkansas Democrat-Gazette": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34598,6 +34604,36 @@
      0
     ],
     "American Journal of Transportation": [
+     0,
+     1,
+     0
+    ],
+    "GameDev.net": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "The Diplomatic Insight": [
+     0,
+     1,
+     0
+    ],
+    "The Arkansas Democrat-Gazette": [
      0,
      1,
      0
