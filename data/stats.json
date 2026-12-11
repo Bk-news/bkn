@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 412,
-   "news": 399,
+   "total": 416,
+   "news": 403,
    "articles": 13,
    "positive": 0,
-   "neutral": 412,
+   "neutral": 416,
    "critical": 0,
-   "mbs": 44,
+   "mbs": 45,
    "countries": {
-    "US": 110,
+    "US": 112,
     "SA": 61,
     "GB": 92,
     "FR": 16
@@ -34683,7 +34683,7 @@
     "CNN": 3,
     "Arab News": 45,
     "BBC": 9,
-    "Al-Monitor": 24,
+    "Al-Monitor": 26,
     "Financial Times": 10,
     "AP News": 4,
     "WFIW": 1,
@@ -34708,7 +34708,7 @@
     "DNE Africa": 1,
     "The Washington Post": 5,
     "Reuters": 34,
-    "WSJ": 7,
+    "WSJ": 8,
     "Atlantic Council": 3,
     "The Economist": 1,
     "Le Monde.fr": 1,
@@ -34791,7 +34791,8 @@
     "BroadcastPro ME": 1,
     "EME Outlook Magazine": 1,
     "houseofsaud.com": 2,
-    "Bioengineer.org": 1
+    "Bioengineer.org": 1,
+    "WION": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34841,7 +34842,7 @@
     ],
     "Al-Monitor": [
      0,
-     24,
+     26,
      0
     ],
     "Financial Times": [
@@ -34966,7 +34967,7 @@
     ],
     "WSJ": [
      0,
-     7,
+     8,
      0
     ],
     "Atlantic Council": [
@@ -35380,6 +35381,11 @@
      0
     ],
     "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "WION": [
      0,
      1,
      0
