@@ -34659,18 +34659,18 @@
    }
   },
   "2026-12-11": {
-   "total": 403,
-   "news": 390,
+   "total": 406,
+   "news": 393,
    "articles": 13,
    "positive": 0,
-   "neutral": 403,
+   "neutral": 406,
    "critical": 0,
    "mbs": 44,
    "countries": {
     "US": 107,
     "SA": 59,
-    "GB": 91,
-    "FR": 15
+    "GB": 92,
+    "FR": 16
    },
    "topics": {},
    "sources": {
@@ -34703,11 +34703,11 @@
     "Free Press Journal": 1,
     "Kuwait Times": 1,
     "巴士的報": 1,
-    "France 24": 14,
+    "France 24": 15,
     "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 33,
+    "Reuters": 34,
     "WSJ": 7,
     "Atlantic Council": 3,
     "The Economist": 1,
@@ -34790,7 +34790,8 @@
     "Quincy Institute for Responsible Statecraft": 1,
     "BroadcastPro ME": 1,
     "EME Outlook Magazine": 1,
-    "houseofsaud.com": 2
+    "houseofsaud.com": 2,
+    "Bioengineer.org": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34940,7 +34941,7 @@
     ],
     "France 24": [
      0,
-     14,
+     15,
      0
     ],
     "Foreign Policy": [
@@ -34960,7 +34961,7 @@
     ],
     "Reuters": [
      0,
-     33,
+     34,
      0
     ],
     "WSJ": [
@@ -35376,6 +35377,11 @@
     "houseofsaud.com": [
      0,
      2,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
      0
     ]
    }
