@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 672,
-   "news": 653,
+   "total": 673,
+   "news": 654,
    "articles": 19,
    "positive": 0,
-   "neutral": 672,
+   "neutral": 673,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 204,
-    "US": 240,
+    "US": 241,
     "SA": 95,
     "HK": 2,
     "FR": 9,
@@ -33978,7 +33978,7 @@
     "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 96,
+    "AP News": 97,
     "CNN": 7,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34153,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     96,
+     97,
      0
     ],
     "CNN": [
@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 419,
-   "news": 406,
+   "total": 421,
+   "news": 408,
    "articles": 13,
    "positive": 0,
-   "neutral": 419,
+   "neutral": 421,
    "critical": 0,
    "mbs": 45,
    "countries": {
@@ -34744,7 +34744,7 @@
     "Oncodaily": 1,
     "NewsBytes": 1,
     "Channel 4 News | Substack": 1,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "UrduPoint": 1,
     "Middle East Online": 2,
     "TVC News": 1,
@@ -34793,7 +34793,8 @@
     "houseofsaud.com": 2,
     "Bioengineer.org": 1,
     "WION": 1,
-    "TWZ": 1
+    "TWZ": 1,
+    "Sportcal": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -35148,7 +35149,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "UrduPoint": [
@@ -35392,6 +35393,11 @@
      0
     ],
     "TWZ": [
+     0,
+     1,
+     0
+    ],
+    "Sportcal": [
      0,
      1,
      0
