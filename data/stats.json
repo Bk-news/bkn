@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 523,
-   "news": 507,
+   "total": 527,
+   "news": 511,
    "articles": 16,
    "positive": 0,
-   "neutral": 523,
+   "neutral": 527,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "GB": 145,
-    "US": 168,
-    "SA": 81,
+    "US": 170,
+    "SA": 82,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33967,12 +33967,12 @@
     "巴士的報": 1,
     "BBC": 27,
     "The Washington Post": 6,
-    "Arab News": 56,
+    "Arab News": 57,
     "The Guardian": 18,
     "Al-Monitor": 43,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 36,
+    "The New York Times": 38,
     "Reuters": 51,
     "Bloomberg.com": 6,
     "Financial Times": 46,
@@ -34076,7 +34076,8 @@
     "DW.com": 1,
     "The Diplomatic Insight": 1,
     "The Arkansas Democrat-Gazette": 1,
-    "https://internationalfinance.com/": 1
+    "https://internationalfinance.com/": 1,
+    "DD News": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34096,7 +34097,7 @@
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "The Guardian": [
@@ -34121,7 +34122,7 @@
     ],
     "The New York Times": [
      0,
-     36,
+     38,
      0
     ],
     "Reuters": [
@@ -34643,20 +34644,25 @@
      0,
      1,
      0
+    ],
+    "DD News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-11": {
-   "total": 35,
-   "news": 35,
+   "total": 36,
+   "news": 36,
    "articles": 0,
    "positive": 0,
-   "neutral": 35,
+   "neutral": 36,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 10,
-    "SA": 8,
+    "SA": 9,
     "GB": 3
    },
    "topics": {},
@@ -34668,7 +34674,7 @@
     "The Guardian": 1,
     "The New York Times": 2,
     "CNN": 1,
-    "Arab News": 4,
+    "Arab News": 5,
     "BBC": 1,
     "Al-Monitor": 2,
     "Financial Times": 1,
@@ -34724,7 +34730,7 @@
     ],
     "Arab News": [
      0,
-     4,
+     5,
      0
     ],
     "BBC": [
