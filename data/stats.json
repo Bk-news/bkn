@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1059,
-   "news": 1045,
+   "total": 1070,
+   "news": 1056,
    "articles": 14,
    "positive": 0,
-   "neutral": 1059,
+   "neutral": 1070,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 354,
-    "SA": 109,
-    "US": 367,
+    "SA": 114,
+    "US": 373,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33073,13 +33073,13 @@
    "sources": {
     "NOTUS": 1,
     "The Guardian": 98,
-    "Al-Monitor": 47,
+    "Al-Monitor": 50,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 73,
+    "Arab News": 78,
     "Fast Company Middle East": 1,
-    "AP News": 119,
+    "AP News": 121,
     "CNN": 53,
     "The Washington Post": 37,
     "Reuters": 100,
@@ -33090,7 +33090,7 @@
     "Saudi Gazette": 41,
     "Nikkei Asia": 7,
     "The Economist": 9,
-    "The New York Times": 51,
+    "The New York Times": 52,
     "Financial Times": 109,
     "Bloomberg": 21,
     "Spiegel": 1,
@@ -33230,7 +33230,7 @@
     ],
     "Al-Monitor": [
      0,
-     47,
+     50,
      0
     ],
     "Responsible Statecraft": [
@@ -33250,7 +33250,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     78,
      0
     ],
     "Fast Company Middle East": [
@@ -33260,7 +33260,7 @@
     ],
     "AP News": [
      0,
-     119,
+     121,
      0
     ],
     "CNN": [
@@ -33315,7 +33315,7 @@
     ],
     "The New York Times": [
      0,
-     51,
+     52,
      0
     ],
     "Financial Times": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 612,
-   "news": 593,
+   "total": 626,
+   "news": 607,
    "articles": 19,
    "positive": 0,
-   "neutral": 612,
+   "neutral": 626,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 164,
-    "US": 229,
-    "SA": 86,
+    "GB": 171,
+    "US": 235,
+    "SA": 87,
     "HK": 2,
     "FR": 9,
     "JP": 1,
@@ -33967,18 +33967,18 @@
     "巴士的報": 1,
     "BBC": 31,
     "The Washington Post": 10,
-    "Arab News": 61,
+    "Arab News": 62,
     "The Guardian": 18,
-    "Al-Monitor": 53,
+    "Al-Monitor": 54,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 40,
-    "Reuters": 64,
+    "The New York Times": 41,
+    "Reuters": 71,
     "Bloomberg.com": 8,
     "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 92,
+    "AP News": 96,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34098,7 +34098,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     62,
      0
     ],
     "The Guardian": [
@@ -34108,7 +34108,7 @@
     ],
     "Al-Monitor": [
      0,
-     53,
+     54,
      0
     ],
     "The Economist": [
@@ -34123,12 +34123,12 @@
     ],
     "The New York Times": [
      0,
-     40,
+     41,
      0
     ],
     "Reuters": [
      0,
-     64,
+     71,
      0
     ],
     "Bloomberg.com": [
@@ -34153,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     92,
+     96,
      0
     ],
     "CNN": [
@@ -34659,29 +34659,29 @@
    }
   },
   "2026-12-11": {
-   "total": 322,
-   "news": 309,
+   "total": 337,
+   "news": 324,
    "articles": 13,
    "positive": 0,
-   "neutral": 322,
+   "neutral": 337,
    "critical": 0,
-   "mbs": 37,
+   "mbs": 38,
    "countries": {
-    "US": 100,
+    "US": 101,
     "SA": 52,
-    "GB": 78,
+    "GB": 85,
     "FR": 15
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
     "Bloomberg.com": 18,
-    "Saudi Gazette": 20,
+    "Saudi Gazette": 21,
     "The Seattle Times": 1,
-    "The Guardian": 33,
-    "The New York Times": 31,
+    "The Guardian": 40,
+    "The New York Times": 32,
     "CNN": 2,
-    "Arab News": 34,
+    "Arab News": 35,
     "BBC": 9,
     "Al-Monitor": 23,
     "Financial Times": 10,
@@ -34694,7 +34694,7 @@
     "Rediff.com": 1,
     "Businesskorea": 1,
     "Arabian Business": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 4,
     "Mathrubhumi English": 1,
     "HKTDC Research": 1,
     "ASHARQ AL-AWSAT English": 1,
@@ -34761,7 +34761,10 @@
     "The Jerusalem Post": 1,
     "Zoom News": 1,
     "www.rivieramm.com": 1,
-    "Newser": 1
+    "Newser": 1,
+    "Middle East Monitor": 1,
+    "The Indian Express": 1,
+    "IGN": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34776,7 +34779,7 @@
     ],
     "Saudi Gazette": [
      0,
-     20,
+     21,
      0
     ],
     "The Seattle Times": [
@@ -34786,12 +34789,12 @@
     ],
     "The Guardian": [
      0,
-     33,
+     40,
      0
     ],
     "The New York Times": [
      0,
-     31,
+     32,
      0
     ],
     "CNN": [
@@ -34801,7 +34804,7 @@
     ],
     "Arab News": [
      0,
-     34,
+     35,
      0
     ],
     "BBC": [
@@ -34866,7 +34869,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     4,
      0
     ],
     "Mathrubhumi English": [
@@ -35200,6 +35203,21 @@
      0
     ],
     "Newser": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "The Indian Express": [
+     0,
+     1,
+     0
+    ],
+    "IGN": [
      0,
      1,
      0
