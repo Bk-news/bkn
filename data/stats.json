@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 671,
-   "news": 652,
+   "total": 672,
+   "news": 653,
    "articles": 19,
    "positive": 0,
-   "neutral": 671,
+   "neutral": 672,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 204,
-    "US": 239,
+    "US": 240,
     "SA": 95,
     "HK": 2,
     "FR": 9,
@@ -33972,7 +33972,7 @@
     "Al-Monitor": 56,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "Reuters": 76,
     "Bloomberg.com": 8,
     "Financial Times": 48,
@@ -34123,7 +34123,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "Reuters": [
@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 418,
-   "news": 405,
+   "total": 419,
+   "news": 406,
    "articles": 13,
    "positive": 0,
-   "neutral": 418,
+   "neutral": 419,
    "critical": 0,
    "mbs": 45,
    "countries": {
@@ -34792,7 +34792,8 @@
     "EME Outlook Magazine": 1,
     "houseofsaud.com": 2,
     "Bioengineer.org": 1,
-    "WION": 1
+    "WION": 1,
+    "TWZ": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -35386,6 +35387,11 @@
      0
     ],
     "WION": [
+     0,
+     1,
+     0
+    ],
+    "TWZ": [
      0,
      1,
      0
