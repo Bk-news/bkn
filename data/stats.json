@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 953,
-   "news": 941,
+   "total": 963,
+   "news": 951,
    "articles": 12,
    "positive": 0,
-   "neutral": 953,
+   "neutral": 963,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 323,
+    "GB": 332,
     "SA": 101,
-    "US": 302,
+    "US": 303,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33082,11 +33082,11 @@
     "AP News": 72,
     "CNN": 51,
     "The Washington Post": 29,
-    "Reuters": 72,
+    "Reuters": 81,
     "BBC": 40,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
-    "WSJ": 25,
+    "WSJ": 26,
     "Saudi Gazette": 37,
     "Nikkei Asia": 7,
     "The Economist": 9,
@@ -33275,7 +33275,7 @@
     ],
     "Reuters": [
      0,
-     72,
+     81,
      0
     ],
     "BBC": [
@@ -33295,7 +33295,7 @@
     ],
     "WSJ": [
      0,
-     25,
+     26,
      0
     ],
     "Saudi Gazette": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 469,
-   "news": 453,
+   "total": 497,
+   "news": 481,
    "articles": 16,
    "positive": 0,
-   "neutral": 469,
+   "neutral": 497,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "GB": 144,
-    "US": 157,
-    "SA": 66,
+    "US": 166,
+    "SA": 76,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33967,7 +33967,7 @@
     "巴士的報": 1,
     "BBC": 27,
     "The Washington Post": 6,
-    "Arab News": 40,
+    "Arab News": 50,
     "The Guardian": 18,
     "Al-Monitor": 43,
     "The Economist": 4,
@@ -33978,7 +33978,7 @@
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 46,
+    "AP News": 55,
     "CNN": 5,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34058,7 +34058,8 @@
     "Gulf News": 1,
     "jawlah.co": 1,
     "Irish Echo Newspaper": 1,
-    "theScore": 1
+    "theScore": 1,
+    "Britannica": 9
    },
    "sourceTone": {
     "巴士的報": [
@@ -34078,7 +34079,7 @@
     ],
     "Arab News": [
      0,
-     40,
+     50,
      0
     ],
     "The Guardian": [
@@ -34133,7 +34134,7 @@
     ],
     "AP News": [
      0,
-     46,
+     55,
      0
     ],
     "CNN": [
@@ -34535,17 +34536,22 @@
      0,
      1,
      0
+    ],
+    "Britannica": [
+     0,
+     9,
+     0
     ]
    }
   },
   "2026-12-11": {
-   "total": 31,
-   "news": 31,
+   "total": 33,
+   "news": 33,
    "articles": 0,
    "positive": 0,
-   "neutral": 31,
+   "neutral": 33,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "US": 10,
     "SA": 7,
@@ -34573,7 +34579,9 @@
     "Rediff.com": 1,
     "Businesskorea": 1,
     "Arabian Business": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "Mathrubhumi English": 1,
+    "HKTDC Research": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34677,6 +34685,16 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Mathrubhumi English": [
+     0,
+     1,
+     0
+    ],
+    "HKTDC Research": [
      0,
      1,
      0
