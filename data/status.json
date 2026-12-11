@@ -1,23 +1,22 @@
 {
- "run": "2026-12-11T04:27:00.134Z",
+ "run": "2026-12-11T04:28:00.078Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 23,
- "feedsFailed": [
-  "Al-Monitor: HTTP 429"
- ],
- "fetched": 1089,
- "fresh": 0,
- "world": 0,
- "analyzed": 0,
- "analyzeErrors": 0,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuJg8DunZuLw7UjEyUgT\"}",
+ "feedsOk": 24,
+ "feedsFailed": [],
+ "fetched": 1192,
+ "fresh": 18,
+ "world": 18,
+ "analyzed": 17,
+ "analyzeErrors": 1,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuJkaeFbwGYAJCAHPpLe\"}",
  "telegram": 20,
  "royal": 0,
+ "mt": 18,
  "keyRejected": true,
- "pending": 800,
+ "pending": 818,
  "added": {
-  "news": 0,
+  "news": 18,
   "articles": 0,
   "breaking": 0
  }

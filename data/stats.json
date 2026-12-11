@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1015,
-   "news": 1003,
+   "total": 1022,
+   "news": 1010,
    "articles": 12,
    "positive": 0,
-   "neutral": 1015,
+   "neutral": 1022,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 340,
     "SA": 104,
-    "US": 344,
+    "US": 351,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33079,7 +33079,7 @@
     "Jewish Insider": 1,
     "Arab News": 72,
     "Fast Company Middle East": 1,
-    "AP News": 111,
+    "AP News": 118,
     "CNN": 51,
     "The Washington Post": 29,
     "Reuters": 89,
@@ -33260,7 +33260,7 @@
     ],
     "AP News": [
      0,
-     111,
+     118,
      0
     ],
     "CNN": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 531,
-   "news": 515,
+   "total": 541,
+   "news": 525,
    "articles": 16,
    "positive": 0,
-   "neutral": 531,
+   "neutral": 541,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 145,
-    "US": 173,
-    "SA": 83,
+    "GB": 146,
+    "US": 181,
+    "SA": 84,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33967,18 +33967,18 @@
     "巴士的報": 1,
     "BBC": 27,
     "The Washington Post": 6,
-    "Arab News": 58,
+    "Arab News": 59,
     "The Guardian": 18,
     "Al-Monitor": 43,
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 38,
-    "Reuters": 51,
+    "Reuters": 52,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 59,
+    "AP News": 67,
     "CNN": 5,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34097,7 +34097,7 @@
     ],
     "Arab News": [
      0,
-     58,
+     59,
      0
     ],
     "The Guardian": [
@@ -34127,7 +34127,7 @@
     ],
     "Reuters": [
      0,
-     51,
+     52,
      0
     ],
     "Bloomberg.com": [
@@ -34152,7 +34152,7 @@
     ],
     "AP News": [
      0,
-     59,
+     67,
      0
     ],
     "CNN": [
@@ -34653,23 +34653,23 @@
    }
   },
   "2026-12-11": {
-   "total": 43,
-   "news": 43,
+   "total": 44,
+   "news": 44,
    "articles": 0,
    "positive": 0,
-   "neutral": 43,
+   "neutral": 44,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 11,
-    "SA": 10,
+    "SA": 11,
     "GB": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
     "Bloomberg.com": 4,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 6,
     "The Seattle Times": 1,
     "The Guardian": 1,
     "The New York Times": 3,
@@ -34710,7 +34710,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     6,
      0
     ],
     "The Seattle Times": [
