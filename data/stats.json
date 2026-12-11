@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1070,
-   "news": 1056,
+   "total": 1083,
+   "news": 1069,
    "articles": 14,
    "positive": 0,
-   "neutral": 1070,
+   "neutral": 1083,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 354,
-    "SA": 114,
-    "US": 373,
+    "SA": 116,
+    "US": 384,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33077,9 +33077,9 @@
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
-    "Arab News": 78,
+    "Arab News": 80,
     "Fast Company Middle East": 1,
-    "AP News": 121,
+    "AP News": 132,
     "CNN": 53,
     "The Washington Post": 37,
     "Reuters": 100,
@@ -33250,7 +33250,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     80,
      0
     ],
     "Fast Company Middle East": [
@@ -33260,7 +33260,7 @@
     ],
     "AP News": [
      0,
-     121,
+     132,
      0
     ],
     "CNN": [
@@ -33946,15 +33946,15 @@
    }
   },
   "2026-12-10": {
-   "total": 626,
-   "news": 607,
+   "total": 641,
+   "news": 622,
    "articles": 19,
    "positive": 0,
-   "neutral": 626,
+   "neutral": 641,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 171,
+    "GB": 186,
     "US": 235,
     "SA": 87,
     "HK": 2,
@@ -33968,12 +33968,12 @@
     "BBC": 31,
     "The Washington Post": 10,
     "Arab News": 62,
-    "The Guardian": 18,
+    "The Guardian": 29,
     "Al-Monitor": 54,
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 41,
-    "Reuters": 71,
+    "Reuters": 75,
     "Bloomberg.com": 8,
     "Financial Times": 48,
     "Foreign Affairs": 1,
@@ -34103,7 +34103,7 @@
     ],
     "The Guardian": [
      0,
-     18,
+     29,
      0
     ],
     "Al-Monitor": [
@@ -34128,7 +34128,7 @@
     ],
     "Reuters": [
      0,
-     71,
+     75,
      0
     ],
     "Bloomberg.com": [
@@ -34659,13 +34659,13 @@
    }
   },
   "2026-12-11": {
-   "total": 337,
-   "news": 324,
+   "total": 349,
+   "news": 336,
    "articles": 13,
    "positive": 0,
-   "neutral": 337,
+   "neutral": 349,
    "critical": 0,
-   "mbs": 38,
+   "mbs": 42,
    "countries": {
     "US": 101,
     "SA": 52,
@@ -34675,7 +34675,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Bloomberg.com": 18,
+    "Bloomberg.com": 19,
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 40,
@@ -34732,21 +34732,21 @@
     "Aviation Week": 1,
     "جريدة القدس": 1,
     "Middle East Forum": 1,
-    "Hindustan Times": 2,
+    "Hindustan Times": 3,
     "شفق نيوز": 1,
     "The Circuit": 1,
     "The New Arab": 1,
     "WhoWhatWhy": 1,
     "CBS News": 1,
     "Al-Bawaba": 1,
-    "The Times of India": 1,
+    "The Times of India": 2,
     "RTE.ie": 1,
     "Oncodaily": 1,
     "NewsBytes": 1,
     "Channel 4 News | Substack": 1,
     "Fana News -": 1,
     "UrduPoint": 1,
-    "Middle East Online": 1,
+    "Middle East Online": 2,
     "TVC News": 1,
     "SSBCrack": 1,
     "سانا": 1,
@@ -34764,7 +34764,14 @@
     "Newser": 1,
     "Middle East Monitor": 1,
     "The Indian Express": 1,
-    "IGN": 1
+    "IGN": 1,
+    "US Muslims": 1,
+    "TechAfrica News": 1,
+    "Goal.com": 1,
+    "thecradle.co": 1,
+    "Gulf News": 1,
+    "Semafor": 1,
+    "IQAir": 2
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34774,7 +34781,7 @@
     ],
     "Bloomberg.com": [
      0,
-     18,
+     19,
      0
     ],
     "Saudi Gazette": [
@@ -35059,7 +35066,7 @@
     ],
     "Hindustan Times": [
      0,
-     2,
+     3,
      0
     ],
     "شفق نيوز": [
@@ -35094,7 +35101,7 @@
     ],
     "The Times of India": [
      0,
-     1,
+     2,
      0
     ],
     "RTE.ie": [
@@ -35129,7 +35136,7 @@
     ],
     "Middle East Online": [
      0,
-     1,
+     2,
      0
     ],
     "TVC News": [
@@ -35220,6 +35227,41 @@
     "IGN": [
      0,
      1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "TechAfrica News": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
+     0,
+     2,
      0
     ]
    }
