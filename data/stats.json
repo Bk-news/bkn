@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 928,
-   "news": 916,
+   "total": 942,
+   "news": 930,
    "articles": 12,
    "positive": 0,
-   "neutral": 928,
+   "neutral": 942,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 310,
-    "SA": 97,
-    "US": 294,
+    "GB": 316,
+    "SA": 101,
+    "US": 298,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33082,16 +33082,16 @@
     "AP News": 72,
     "CNN": 51,
     "The Washington Post": 29,
-    "Reuters": 65,
-    "BBC": 35,
+    "Reuters": 66,
+    "BBC": 39,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
     "WSJ": 25,
-    "Saudi Gazette": 33,
+    "Saudi Gazette": 37,
     "Nikkei Asia": 7,
     "The Economist": 9,
-    "The New York Times": 45,
-    "Financial Times": 106,
+    "The New York Times": 49,
+    "Financial Times": 107,
     "Bloomberg": 20,
     "Spiegel": 1,
     "South China Morning Post": 4,
@@ -33275,12 +33275,12 @@
     ],
     "Reuters": [
      0,
-     65,
+     66,
      0
     ],
     "BBC": [
      0,
-     35,
+     39,
      0
     ],
     "Le Monde.fr": [
@@ -33300,7 +33300,7 @@
     ],
     "Saudi Gazette": [
      0,
-     33,
+     37,
      0
     ],
     "Nikkei Asia": [
@@ -33315,12 +33315,12 @@
     ],
     "The New York Times": [
      0,
-     45,
+     49,
      0
     ],
     "Financial Times": [
      0,
-     106,
+     107,
      0
     ],
     "Bloomberg": [
@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 414,
-   "news": 398,
+   "total": 440,
+   "news": 424,
    "articles": 16,
    "positive": 0,
-   "neutral": 414,
+   "neutral": 440,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 137,
-    "US": 135,
-    "SA": 53,
+    "GB": 142,
+    "US": 146,
+    "SA": 58,
     "HK": 2,
     "FR": 6,
     "JP": 1,
@@ -33965,20 +33965,20 @@
    "topics": {},
    "sources": {
     "巴士的報": 1,
-    "BBC": 26,
+    "BBC": 27,
     "The Washington Post": 6,
-    "Arab News": 27,
+    "Arab News": 32,
     "The Guardian": 18,
-    "Al-Monitor": 34,
+    "Al-Monitor": 39,
     "The Economist": 4,
     "Israel Hayom": 1,
-    "The New York Times": 34,
-    "Reuters": 44,
+    "The New York Times": 35,
+    "Reuters": 48,
     "Bloomberg.com": 6,
     "Financial Times": 46,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 34,
+    "AP News": 39,
     "CNN": 5,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34002,7 +34002,7 @@
     "IntelliNews": 1,
     "Japan Wire by Kyodo News": 1,
     "Anadolu Ajansı": 2,
-    "Arab News PK": 1,
+    "Arab News PK": 2,
     "marketscreener.com": 1,
     "https://www.engine.online/": 1,
     "Al Arabiya English": 4,
@@ -34049,7 +34049,11 @@
     "The Esports Advocate": 1,
     "조선일보": 1,
     "Pennsylvania Business Report -": 1,
-    "Baker Botts": 1
+    "Baker Botts": 1,
+    "StadiumDB.com": 1,
+    "Middle East Forum": 1,
+    "Middle East Eye": 1,
+    "ASHARQ AL-AWSAT English": 1
    },
    "sourceTone": {
     "巴士的報": [
@@ -34059,7 +34063,7 @@
     ],
     "BBC": [
      0,
-     26,
+     27,
      0
     ],
     "The Washington Post": [
@@ -34069,7 +34073,7 @@
     ],
     "Arab News": [
      0,
-     27,
+     32,
      0
     ],
     "The Guardian": [
@@ -34079,7 +34083,7 @@
     ],
     "Al-Monitor": [
      0,
-     34,
+     39,
      0
     ],
     "The Economist": [
@@ -34094,12 +34098,12 @@
     ],
     "The New York Times": [
      0,
-     34,
+     35,
      0
     ],
     "Reuters": [
      0,
-     44,
+     48,
      0
     ],
     "Bloomberg.com": [
@@ -34124,7 +34128,7 @@
     ],
     "AP News": [
      0,
-     34,
+     39,
      0
     ],
     "CNN": [
@@ -34244,7 +34248,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "marketscreener.com": [
@@ -34478,6 +34482,26 @@
      0
     ],
     "Baker Botts": [
+     0,
+     1,
+     0
+    ],
+    "StadiumDB.com": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Forum": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
      0,
      1,
      0
