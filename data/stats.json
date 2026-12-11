@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1085,
-   "news": 1071,
+   "total": 1091,
+   "news": 1077,
    "articles": 14,
    "positive": 0,
-   "neutral": 1085,
+   "neutral": 1091,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 355,
+    "GB": 360,
     "SA": 117,
-    "US": 384,
+    "US": 385,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33072,7 +33072,7 @@
    "topics": {},
    "sources": {
     "NOTUS": 1,
-    "The Guardian": 99,
+    "The Guardian": 104,
     "Al-Monitor": 50,
     "Responsible Statecraft": 1,
     "WMTW": 1,
@@ -33086,7 +33086,7 @@
     "BBC": 41,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
-    "WSJ": 26,
+    "WSJ": 27,
     "Saudi Gazette": 41,
     "Nikkei Asia": 7,
     "The Economist": 9,
@@ -33225,7 +33225,7 @@
     ],
     "The Guardian": [
      0,
-     99,
+     104,
      0
     ],
     "Al-Monitor": [
@@ -33295,7 +33295,7 @@
     ],
     "WSJ": [
      0,
-     26,
+     27,
      0
     ],
     "Saudi Gazette": [
@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 657,
-   "news": 638,
+   "total": 658,
+   "news": 639,
    "articles": 19,
    "positive": 0,
-   "neutral": 657,
+   "neutral": 658,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 202,
-    "US": 235,
+    "US": 236,
     "SA": 87,
     "HK": 2,
     "FR": 9,
@@ -33969,7 +33969,7 @@
     "The Washington Post": 10,
     "Arab News": 62,
     "The Guardian": 45,
-    "Al-Monitor": 54,
+    "Al-Monitor": 55,
     "The Economist": 4,
     "Israel Hayom": 1,
     "The New York Times": 41,
@@ -34108,7 +34108,7 @@
     ],
     "Al-Monitor": [
      0,
-     54,
+     55,
      0
     ],
     "The Economist": [
@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 371,
-   "news": 358,
+   "total": 388,
+   "news": 375,
    "articles": 13,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 388,
    "critical": 0,
    "mbs": 44,
    "countries": {
@@ -34678,10 +34678,10 @@
     "Bloomberg.com": 19,
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
-    "The Guardian": 40,
+    "The Guardian": 41,
     "The New York Times": 34,
     "CNN": 2,
-    "Arab News": 35,
+    "Arab News": 36,
     "BBC": 9,
     "Al-Monitor": 24,
     "Financial Times": 10,
@@ -34722,10 +34722,10 @@
     "Breitbart": 1,
     "Yahoo Sports": 2,
     "Newsmax": 1,
-    "Al Arabiya English": 2,
+    "Al Arabiya English": 3,
     "Sada Elbalad English": 1,
     "Daily Sun": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "UA.NEWS": 1,
     "Operativ Məlumat Mərkəzi": 1,
     "Tehran Times": 1,
@@ -34749,7 +34749,7 @@
     "Middle East Online": 2,
     "TVC News": 1,
     "SSBCrack": 1,
-    "سانا": 1,
+    "سانا": 2,
     "ИФЗ РАН": 2,
     "Egypt Oil & Gas": 1,
     "News of Bahrain": 1,
@@ -34769,7 +34769,7 @@
     "TechAfrica News": 2,
     "Goal.com": 1,
     "thecradle.co": 1,
-    "Gulf News": 1,
+    "Gulf News": 2,
     "Semafor": 1,
     "IQAir": 2,
     "Screen Daily": 1,
@@ -34782,7 +34782,15 @@
     "Around Prague": 1,
     "懂球帝": 1,
     "Jordan News": 1,
-    "富途牛牛": 1
+    "富途牛牛": 1,
+    "The Arab Weekly": 2,
+    "Hotel Management Network": 1,
+    "The Hollywood Reporter": 1,
+    "IntelliNews": 2,
+    "Quincy Institute for Responsible Statecraft": 1,
+    "BroadcastPro ME": 1,
+    "EME Outlook Magazine": 1,
+    "houseofsaud.com": 2
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34807,7 +34815,7 @@
     ],
     "The Guardian": [
      0,
-     40,
+     41,
      0
     ],
     "The New York Times": [
@@ -34822,7 +34830,7 @@
     ],
     "Arab News": [
      0,
-     35,
+     36,
      0
     ],
     "BBC": [
@@ -35027,7 +35035,7 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     3,
      0
     ],
     "Sada Elbalad English": [
@@ -35042,7 +35050,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "UA.NEWS": [
@@ -35162,7 +35170,7 @@
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "ИФЗ РАН": [
@@ -35262,7 +35270,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "Semafor": [
@@ -35328,6 +35336,46 @@
     "富途牛牛": [
      0,
      1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     2,
+     0
+    ],
+    "Hotel Management Network": [
+     0,
+     1,
+     0
+    ],
+    "The Hollywood Reporter": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     2,
+     0
+    ],
+    "Quincy Institute for Responsible Statecraft": [
+     0,
+     1,
+     0
+    ],
+    "BroadcastPro ME": [
+     0,
+     1,
+     0
+    ],
+    "EME Outlook Magazine": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     2,
      0
     ]
    }
