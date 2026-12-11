@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1023,
-   "news": 1011,
+   "total": 1025,
+   "news": 1013,
    "articles": 12,
    "positive": 0,
-   "neutral": 1023,
+   "neutral": 1025,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 341,
+    "GB": 342,
     "SA": 104,
-    "US": 351,
+    "US": 352,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33082,7 +33082,7 @@
     "AP News": 118,
     "CNN": 51,
     "The Washington Post": 29,
-    "Reuters": 90,
+    "Reuters": 91,
     "BBC": 40,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
@@ -33090,7 +33090,7 @@
     "Saudi Gazette": 37,
     "Nikkei Asia": 7,
     "The Economist": 9,
-    "The New York Times": 50,
+    "The New York Times": 51,
     "Financial Times": 107,
     "Bloomberg": 20,
     "Spiegel": 1,
@@ -33275,7 +33275,7 @@
     ],
     "Reuters": [
      0,
-     90,
+     91,
      0
     ],
     "BBC": [
@@ -33315,7 +33315,7 @@
     ],
     "The New York Times": [
      0,
-     50,
+     51,
      0
     ],
     "Financial Times": [
