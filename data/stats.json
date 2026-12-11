@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1044,
-   "news": 1032,
-   "articles": 12,
+   "total": 1051,
+   "news": 1037,
+   "articles": 14,
    "positive": 0,
-   "neutral": 1044,
+   "neutral": 1051,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 353,
-    "SA": 105,
-    "US": 357,
+    "GB": 354,
+    "SA": 107,
+    "US": 361,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33081,13 +33081,13 @@
     "Fast Company Middle East": 1,
     "AP News": 119,
     "CNN": 53,
-    "The Washington Post": 31,
+    "The Washington Post": 33,
     "Reuters": 100,
-    "BBC": 40,
+    "BBC": 41,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
     "WSJ": 26,
-    "Saudi Gazette": 37,
+    "Saudi Gazette": 39,
     "Nikkei Asia": 7,
     "The Economist": 9,
     "The New York Times": 51,
@@ -33141,7 +33141,7 @@
     "Daily Sabah": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Fana News -": 2,
-    "Foreign Policy": 1,
+    "Foreign Policy": 3,
     "Le Monde Evénements Abonnés": 4,
     "Atlantic Council": 2,
     "The Arab Weekly": 1,
@@ -33270,7 +33270,7 @@
     ],
     "The Washington Post": [
      0,
-     31,
+     33,
      0
     ],
     "Reuters": [
@@ -33280,7 +33280,7 @@
     ],
     "BBC": [
      0,
-     40,
+     41,
      0
     ],
     "Le Monde.fr": [
@@ -33300,7 +33300,7 @@
     ],
     "Saudi Gazette": [
      0,
-     37,
+     39,
      0
     ],
     "Nikkei Asia": [
@@ -33570,7 +33570,7 @@
     ],
     "Foreign Policy": [
      0,
-     1,
+     3,
      0
     ],
     "Le Monde Evénements Abonnés": [
@@ -33946,19 +33946,19 @@
    }
   },
   "2026-12-10": {
-   "total": 573,
-   "news": 554,
+   "total": 581,
+   "news": 562,
    "articles": 19,
    "positive": 0,
-   "neutral": 573,
+   "neutral": 581,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 160,
-    "US": 198,
+    "US": 203,
     "SA": 85,
     "HK": 2,
-    "FR": 6,
+    "FR": 9,
     "JP": 1,
     "DE": 1
    },
@@ -33966,7 +33966,7 @@
    "sources": {
     "巴士的報": 1,
     "BBC": 31,
-    "The Washington Post": 8,
+    "The Washington Post": 9,
     "Arab News": 60,
     "The Guardian": 18,
     "Al-Monitor": 44,
@@ -33974,15 +33974,15 @@
     "Israel Hayom": 1,
     "The New York Times": 38,
     "Reuters": 60,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 7,
     "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 76,
+    "AP News": 79,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
-    "France 24": 5,
+    "France 24": 8,
     "Middle East Monitor": 2,
     "Haberler.com": 1,
     "Yahoo Finance": 1,
@@ -34093,7 +34093,7 @@
     ],
     "The Washington Post": [
      0,
-     8,
+     9,
      0
     ],
     "Arab News": [
@@ -34133,7 +34133,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     7,
      0
     ],
     "Financial Times": [
@@ -34153,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     76,
+     79,
      0
     ],
     "CNN": [
@@ -34173,7 +34173,7 @@
     ],
     "France 24": [
      0,
-     5,
+     8,
      0
     ],
     "Middle East Monitor": [
@@ -34659,31 +34659,31 @@
    }
   },
   "2026-12-11": {
-   "total": 216,
-   "news": 203,
+   "total": 241,
+   "news": 228,
    "articles": 13,
    "positive": 0,
-   "neutral": 216,
+   "neutral": 241,
    "critical": 0,
-   "mbs": 23,
+   "mbs": 25,
    "countries": {
-    "US": 74,
-    "SA": 35,
-    "GB": 47,
+    "US": 83,
+    "SA": 39,
+    "GB": 53,
     "FR": 15
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Bloomberg.com": 16,
-    "Saudi Gazette": 18,
+    "Bloomberg.com": 18,
+    "Saudi Gazette": 19,
     "The Seattle Times": 1,
-    "The Guardian": 15,
-    "The New York Times": 16,
+    "The Guardian": 18,
+    "The New York Times": 19,
     "CNN": 2,
-    "Arab News": 18,
+    "Arab News": 21,
     "BBC": 9,
-    "Al-Monitor": 15,
+    "Al-Monitor": 18,
     "Financial Times": 9,
     "AP News": 3,
     "WFIW": 1,
@@ -34707,8 +34707,8 @@
     "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 13,
-    "WSJ": 5,
+    "Reuters": 16,
+    "WSJ": 6,
     "Atlantic Council": 3,
     "The Economist": 1,
     "Le Monde.fr": 1,
@@ -34734,7 +34734,13 @@
     "Middle East Forum": 1,
     "Hindustan Times": 1,
     "شفق نيوز": 1,
-    "The Circuit": 1
+    "The Circuit": 1,
+    "The New Arab": 1,
+    "WhoWhatWhy": 1,
+    "CBS News": 1,
+    "Al-Bawaba": 1,
+    "The Times of India": 1,
+    "RTE.ie": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34744,12 +34750,12 @@
     ],
     "Bloomberg.com": [
      0,
-     16,
+     18,
      0
     ],
     "Saudi Gazette": [
      0,
-     18,
+     19,
      0
     ],
     "The Seattle Times": [
@@ -34759,12 +34765,12 @@
     ],
     "The Guardian": [
      0,
-     15,
+     18,
      0
     ],
     "The New York Times": [
      0,
-     16,
+     19,
      0
     ],
     "CNN": [
@@ -34774,7 +34780,7 @@
     ],
     "Arab News": [
      0,
-     18,
+     21,
      0
     ],
     "BBC": [
@@ -34784,7 +34790,7 @@
     ],
     "Al-Monitor": [
      0,
-     15,
+     18,
      0
     ],
     "Financial Times": [
@@ -34904,12 +34910,12 @@
     ],
     "Reuters": [
      0,
-     13,
+     16,
      0
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "Atlantic Council": [
@@ -35038,6 +35044,36 @@
      0
     ],
     "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "WhoWhatWhy": [
+     0,
+     1,
+     0
+    ],
+    "CBS News": [
+     0,
+     1,
+     0
+    ],
+    "Al-Bawaba": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "RTE.ie": [
      0,
      1,
      0
