@@ -34653,11 +34653,11 @@
    }
   },
   "2026-12-11": {
-   "total": 41,
-   "news": 41,
+   "total": 42,
+   "news": 42,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 42,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -34694,7 +34694,8 @@
     "The Hindu": 1,
     "Howl.Link": 1,
     "Free Press Journal": 1,
-    "Kuwait Times": 1
+    "Kuwait Times": 1,
+    "巴士的報": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34833,6 +34834,11 @@
      0
     ],
     "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
      0,
      1,
      0
