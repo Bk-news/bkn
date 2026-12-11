@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1051,
-   "news": 1037,
+   "total": 1057,
+   "news": 1043,
    "articles": 14,
    "positive": 0,
-   "neutral": 1051,
+   "neutral": 1057,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 354,
-    "SA": 107,
-    "US": 361,
+    "SA": 109,
+    "US": 365,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33081,13 +33081,13 @@
     "Fast Company Middle East": 1,
     "AP News": 119,
     "CNN": 53,
-    "The Washington Post": 33,
+    "The Washington Post": 36,
     "Reuters": 100,
     "BBC": 41,
     "Le Monde.fr": 6,
     "The Times of Israel": 2,
     "WSJ": 26,
-    "Saudi Gazette": 39,
+    "Saudi Gazette": 41,
     "Nikkei Asia": 7,
     "The Economist": 9,
     "The New York Times": 51,
@@ -33098,7 +33098,7 @@
     "France 24": 46,
     "Yonhap News Agency": 1,
     "Haaretz": 2,
-    "Bloomberg.com": 13,
+    "Bloomberg.com": 14,
     "Euronews.com": 1,
     "Condé Nast Traveller Middle East": 1,
     "Chosunbiz": 2,
@@ -33270,7 +33270,7 @@
     ],
     "The Washington Post": [
      0,
-     33,
+     36,
      0
     ],
     "Reuters": [
@@ -33300,7 +33300,7 @@
     ],
     "Saudi Gazette": [
      0,
-     39,
+     41,
      0
     ],
     "Nikkei Asia": [
@@ -33355,7 +33355,7 @@
     ],
     "Bloomberg.com": [
      0,
-     13,
+     14,
      0
     ],
     "Euronews.com": [
@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 581,
-   "news": 562,
+   "total": 587,
+   "news": 568,
    "articles": 19,
    "positive": 0,
-   "neutral": 581,
+   "neutral": 587,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 160,
-    "US": 203,
+    "US": 209,
     "SA": 85,
     "HK": 2,
     "FR": 9,
@@ -33966,7 +33966,7 @@
    "sources": {
     "巴士的報": 1,
     "BBC": 31,
-    "The Washington Post": 9,
+    "The Washington Post": 10,
     "Arab News": 60,
     "The Guardian": 18,
     "Al-Monitor": 44,
@@ -33974,11 +33974,11 @@
     "Israel Hayom": 1,
     "The New York Times": 38,
     "Reuters": 60,
-    "Bloomberg.com": 7,
+    "Bloomberg.com": 8,
     "Financial Times": 48,
     "Foreign Affairs": 1,
     "Saudi Gazette": 29,
-    "AP News": 79,
+    "AP News": 83,
     "CNN": 6,
     "Atlantic Council": 11,
     "South China Morning Post": 2,
@@ -34093,7 +34093,7 @@
     ],
     "The Washington Post": [
      0,
-     9,
+     10,
      0
     ],
     "Arab News": [
@@ -34133,7 +34133,7 @@
     ],
     "Bloomberg.com": [
      0,
-     7,
+     8,
      0
     ],
     "Financial Times": [
@@ -34153,7 +34153,7 @@
     ],
     "AP News": [
      0,
-     79,
+     83,
      0
     ],
     "CNN": [
@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 241,
-   "news": 228,
+   "total": 269,
+   "news": 256,
    "articles": 13,
    "positive": 0,
-   "neutral": 241,
+   "neutral": 269,
    "critical": 0,
-   "mbs": 25,
+   "mbs": 29,
    "countries": {
-    "US": 83,
-    "SA": 39,
-    "GB": 53,
+    "US": 91,
+    "SA": 43,
+    "GB": 61,
     "FR": 15
    },
    "topics": {},
@@ -34678,12 +34678,12 @@
     "Bloomberg.com": 18,
     "Saudi Gazette": 19,
     "The Seattle Times": 1,
-    "The Guardian": 18,
-    "The New York Times": 19,
+    "The Guardian": 22,
+    "The New York Times": 23,
     "CNN": 2,
-    "Arab News": 21,
+    "Arab News": 25,
     "BBC": 9,
-    "Al-Monitor": 18,
+    "Al-Monitor": 22,
     "Financial Times": 9,
     "AP News": 3,
     "WFIW": 1,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 6,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 16,
+    "Reuters": 20,
     "WSJ": 6,
     "Atlantic Council": 3,
     "The Economist": 1,
@@ -34732,7 +34732,7 @@
     "Aviation Week": 1,
     "جريدة القدس": 1,
     "Middle East Forum": 1,
-    "Hindustan Times": 1,
+    "Hindustan Times": 2,
     "شفق نيوز": 1,
     "The Circuit": 1,
     "The New Arab": 1,
@@ -34740,7 +34740,14 @@
     "CBS News": 1,
     "Al-Bawaba": 1,
     "The Times of India": 1,
-    "RTE.ie": 1
+    "RTE.ie": 1,
+    "Oncodaily": 1,
+    "NewsBytes": 1,
+    "Channel 4 News | Substack": 1,
+    "Fana News -": 1,
+    "UrduPoint": 1,
+    "Middle East Online": 1,
+    "TVC News": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34765,12 +34772,12 @@
     ],
     "The Guardian": [
      0,
-     18,
+     22,
      0
     ],
     "The New York Times": [
      0,
-     19,
+     23,
      0
     ],
     "CNN": [
@@ -34780,7 +34787,7 @@
     ],
     "Arab News": [
      0,
-     21,
+     25,
      0
     ],
     "BBC": [
@@ -34790,7 +34797,7 @@
     ],
     "Al-Monitor": [
      0,
-     18,
+     22,
      0
     ],
     "Financial Times": [
@@ -34910,7 +34917,7 @@
     ],
     "Reuters": [
      0,
-     16,
+     20,
      0
     ],
     "WSJ": [
@@ -35035,7 +35042,7 @@
     ],
     "Hindustan Times": [
      0,
-     1,
+     2,
      0
     ],
     "شفق نيوز": [
@@ -35074,6 +35081,41 @@
      0
     ],
     "RTE.ie": [
+     0,
+     1,
+     0
+    ],
+    "Oncodaily": [
+     0,
+     1,
+     0
+    ],
+    "NewsBytes": [
+     0,
+     1,
+     0
+    ],
+    "Channel 4 News | Substack": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "UrduPoint": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "TVC News": [
      0,
      1,
      0
