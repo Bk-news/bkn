@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 533,
-   "news": 513,
+   "total": 534,
+   "news": 514,
    "articles": 20,
    "positive": 0,
-   "neutral": 533,
+   "neutral": 534,
    "critical": 0,
    "mbs": 52,
    "countries": {
@@ -34813,7 +34813,8 @@
     "Xinhua": 1,
     "Egyptian Gazette": 1,
     "Rigzone": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "megaproject.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -35515,19 +35516,24 @@
      0,
      1,
      0
+    ],
+    "megaproject.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-12": {
-   "total": 122,
-   "news": 121,
+   "total": 123,
+   "news": 122,
    "articles": 1,
    "positive": 0,
-   "neutral": 122,
+   "neutral": 123,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 18,
+    "GB": 19,
     "HK": 1,
     "SA": 13,
     "US": 28,
@@ -35538,7 +35544,7 @@
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 13,
+    "The Guardian": 14,
     "South China Morning Post": 1,
     "Arab News": 18,
     "The New York Times": 13,
@@ -35602,7 +35608,7 @@
     ],
     "The Guardian": [
      0,
-     13,
+     14,
      0
     ],
     "South China Morning Post": [
