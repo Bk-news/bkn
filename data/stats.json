@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 692,
-   "news": 672,
+   "total": 698,
+   "news": 678,
    "articles": 20,
    "positive": 0,
-   "neutral": 692,
+   "neutral": 698,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 211,
     "US": 250,
-    "SA": 96,
+    "SA": 102,
     "HK": 2,
     "FR": 11,
     "JP": 1,
@@ -33967,7 +33967,7 @@
     "巴士的報": 1,
     "BBC": 34,
     "The Washington Post": 10,
-    "Arab News": 71,
+    "Arab News": 77,
     "The Guardian": 46,
     "Al-Monitor": 57,
     "The Economist": 4,
@@ -34098,7 +34098,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     77,
      0
     ],
     "The Guardian": [
@@ -34659,16 +34659,16 @@
    }
   },
   "2026-12-11": {
-   "total": 502,
-   "news": 482,
+   "total": 526,
+   "news": 506,
    "articles": 20,
    "positive": 0,
-   "neutral": 502,
+   "neutral": 526,
    "critical": 0,
-   "mbs": 51,
+   "mbs": 52,
    "countries": {
     "US": 157,
-    "SA": 69,
+    "SA": 72,
     "GB": 112,
     "FR": 17
    },
@@ -34681,7 +34681,7 @@
     "The Guardian": 44,
     "The New York Times": 53,
     "CNN": 3,
-    "Arab News": 54,
+    "Arab News": 57,
     "BBC": 11,
     "Al-Monitor": 29,
     "Financial Times": 10,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 49,
+    "Reuters": 50,
     "WSJ": 25,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34732,7 +34732,7 @@
     "Aviation Week": 1,
     "جريدة القدس": 1,
     "Middle East Forum": 1,
-    "Hindustan Times": 3,
+    "Hindustan Times": 4,
     "شفق نيوز": 1,
     "The Circuit": 1,
     "The New Arab": 1,
@@ -34757,17 +34757,17 @@
     "Vertical Farm Daily": 1,
     "LinkedIn": 1,
     "Daily Observer": 1,
-    "NDTV": 1,
-    "The Jerusalem Post": 1,
+    "NDTV": 2,
+    "The Jerusalem Post": 2,
     "Zoom News": 1,
     "www.rivieramm.com": 1,
     "Newser": 1,
     "Middle East Monitor": 1,
     "The Indian Express": 1,
     "IGN": 1,
-    "US Muslims": 2,
+    "US Muslims": 3,
     "TechAfrica News": 2,
-    "Goal.com": 1,
+    "Goal.com": 2,
     "thecradle.co": 1,
     "Gulf News": 2,
     "Semafor": 1,
@@ -34790,8 +34790,8 @@
     "Quincy Institute for Responsible Statecraft": 1,
     "BroadcastPro ME": 1,
     "EME Outlook Magazine": 1,
-    "houseofsaud.com": 2,
-    "Bioengineer.org": 1,
+    "houseofsaud.com": 3,
+    "Bioengineer.org": 2,
     "WION": 1,
     "TWZ": 1,
     "Sportcal": 1,
@@ -34802,7 +34802,18 @@
     "Wisevoter": 1,
     "Haberler.com": 1,
     "Parallel Facts News": 1,
-    "mnews.sbs.co.kr": 1
+    "mnews.sbs.co.kr": 1,
+    "Middle East Eye": 2,
+    "The Hill": 2,
+    "The World from PRX": 1,
+    "International Business Times": 1,
+    "Israel Hayom": 1,
+    "i24NEWS": 1,
+    "The Times of Israel": 1,
+    "Xinhua": 1,
+    "Egyptian Gazette": 1,
+    "Rigzone": 1,
+    "Iran International": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34842,7 +34853,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     57,
      0
     ],
     "BBC": [
@@ -34972,7 +34983,7 @@
     ],
     "Reuters": [
      0,
-     49,
+     50,
      0
     ],
     "WSJ": [
@@ -35097,7 +35108,7 @@
     ],
     "Hindustan Times": [
      0,
-     3,
+     4,
      0
     ],
     "شفق نيوز": [
@@ -35222,12 +35233,12 @@
     ],
     "NDTV": [
      0,
-     1,
+     2,
      0
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "Zoom News": [
@@ -35262,7 +35273,7 @@
     ],
     "US Muslims": [
      0,
-     2,
+     3,
      0
     ],
     "TechAfrica News": [
@@ -35272,7 +35283,7 @@
     ],
     "Goal.com": [
      0,
-     1,
+     2,
      0
     ],
     "thecradle.co": [
@@ -35387,12 +35398,12 @@
     ],
     "houseofsaud.com": [
      0,
-     2,
+     3,
      0
     ],
     "Bioengineer.org": [
      0,
-     1,
+     2,
      0
     ],
     "WION": [
@@ -35449,21 +35460,76 @@
      0,
      1,
      0
+    ],
+    "Middle East Eye": [
+     0,
+     2,
+     0
+    ],
+    "The Hill": [
+     0,
+     2,
+     0
+    ],
+    "The World from PRX": [
+     0,
+     1,
+     0
+    ],
+    "International Business Times": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Rigzone": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-12": {
-   "total": 101,
-   "news": 100,
+   "total": 110,
+   "news": 109,
    "articles": 1,
    "positive": 0,
-   "neutral": 101,
+   "neutral": 110,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 4,
    "countries": {
     "GB": 17,
     "HK": 1,
-    "SA": 12,
+    "SA": 13,
     "US": 23,
     "FR": 5,
     "DE": 4,
@@ -35474,7 +35540,7 @@
     "News of Bahrain": 1,
     "The Guardian": 12,
     "South China Morning Post": 1,
-    "Arab News": 16,
+    "Arab News": 18,
     "The New York Times": 9,
     "AP News": 2,
     "Le Monde.fr": 1,
@@ -35487,8 +35553,8 @@
     "Nikkei Asia": 1,
     "BBC": 1,
     "CNN": 2,
-    "WSJ": 4,
-    "Bloomberg": 1,
+    "WSJ": 5,
+    "Bloomberg": 2,
     "The Economist": 1,
     "The Times of Israel": 2,
     "Türkiye Today": 1,
@@ -35515,7 +35581,12 @@
     "New Age BD": 1,
     "Anadolu Ajansı": 1,
     "The Times of India": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "Britannica": 1,
+    "Yahoo": 1,
+    "Benzinga": 1,
+    "Ynetnews": 1,
+    "Eurasia Review": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35535,7 +35606,7 @@
     ],
     "Arab News": [
      0,
-     16,
+     18,
      0
     ],
     "The New York Times": [
@@ -35600,12 +35671,12 @@
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "The Economist": [
@@ -35739,6 +35810,31 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "Benzinga": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Eurasia Review": [
      0,
      1,
      0
