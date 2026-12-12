@@ -33946,16 +33946,16 @@
    }
   },
   "2026-12-10": {
-   "total": 700,
-   "news": 680,
+   "total": 701,
+   "news": 681,
    "articles": 20,
    "positive": 0,
-   "neutral": 700,
+   "neutral": 701,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 212,
-    "US": 250,
+    "US": 251,
     "SA": 103,
     "HK": 2,
     "FR": 11,
@@ -34038,7 +34038,7 @@
     "Nikkei Asia": 1,
     "Spiegel": 1,
     "The Straits Times": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "www.thesamaja.com": 1,
     "The New Republic": 1,
     "Biz Today": 1,
@@ -34453,7 +34453,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "www.thesamaja.com": [
@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 537,
-   "news": 517,
+   "total": 539,
+   "news": 519,
    "articles": 20,
    "positive": 0,
-   "neutral": 537,
+   "neutral": 539,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 160,
+    "US": 161,
     "SA": 72,
     "GB": 117,
     "FR": 17
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 45,
-    "The New York Times": 56,
+    "The New York Times": 57,
     "CNN": 3,
     "Arab News": 57,
     "BBC": 11,
@@ -34814,7 +34814,8 @@
     "Egyptian Gazette": 1,
     "Rigzone": 1,
     "Iran International": 1,
-    "megaproject.com": 1
+    "megaproject.com": 1,
+    "WGAU Radio | Athens, GA": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -34844,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     56,
+     57,
      0
     ],
     "CNN": [
@@ -35521,22 +35522,27 @@
      0,
      1,
      0
+    ],
+    "WGAU Radio | Athens, GA": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-12": {
-   "total": 134,
-   "news": 133,
+   "total": 136,
+   "news": 135,
    "articles": 1,
    "positive": 0,
-   "neutral": 134,
+   "neutral": 136,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 21,
     "HK": 1,
-    "SA": 14,
-    "US": 29,
+    "SA": 15,
+    "US": 30,
     "FR": 5,
     "DE": 5,
     "JP": 1
@@ -35546,8 +35552,8 @@
     "News of Bahrain": 1,
     "The Guardian": 15,
     "South China Morning Post": 1,
-    "Arab News": 19,
-    "The New York Times": 13,
+    "Arab News": 20,
+    "The New York Times": 14,
     "AP News": 3,
     "Le Monde.fr": 1,
     "Middle East Monitor": 2,
@@ -35621,12 +35627,12 @@
     ],
     "Arab News": [
      0,
-     19,
+     20,
      0
     ],
     "The New York Times": [
      0,
-     13,
+     14,
      0
     ],
     "AP News": [
