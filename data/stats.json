@@ -33053,17 +33053,17 @@
    }
   },
   "2026-12-09": {
-   "total": 1092,
-   "news": 1078,
+   "total": 1093,
+   "news": 1079,
    "articles": 14,
    "positive": 0,
-   "neutral": 1092,
+   "neutral": 1093,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 360,
     "SA": 117,
-    "US": 386,
+    "US": 387,
     "FR": 55,
     "JP": 7,
     "DE": 1,
@@ -33073,7 +33073,7 @@
    "sources": {
     "NOTUS": 1,
     "The Guardian": 104,
-    "Al-Monitor": 50,
+    "Al-Monitor": 51,
     "Responsible Statecraft": 1,
     "WMTW": 1,
     "Jewish Insider": 1,
@@ -33230,7 +33230,7 @@
     ],
     "Al-Monitor": [
      0,
-     50,
+     51,
      0
     ],
     "Responsible Statecraft": [
@@ -35525,11 +35525,11 @@
    }
   },
   "2026-12-12": {
-   "total": 131,
-   "news": 130,
+   "total": 132,
+   "news": 131,
    "articles": 1,
    "positive": 0,
-   "neutral": 131,
+   "neutral": 132,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35600,7 +35600,8 @@
     "خبرگزاری صدای افغان(آوا)": 1,
     "Crosswalk.com": 1,
     "EA WorldView": 1,
-    "eKathimerini.com": 1
+    "eKathimerini.com": 1,
+    "The Independent": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35889,6 +35890,11 @@
      0
     ],
     "eKathimerini.com": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
      0,
      1,
      0
