@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 422,
-   "news": 409,
-   "articles": 13,
+   "total": 428,
+   "news": 411,
+   "articles": 17,
    "positive": 0,
-   "neutral": 422,
+   "neutral": 428,
    "critical": 0,
    "mbs": 45,
    "countries": {
-    "US": 112,
+    "US": 117,
     "SA": 62,
-    "GB": 92,
+    "GB": 93,
     "FR": 16
    },
    "topics": {},
@@ -34682,7 +34682,7 @@
     "The New York Times": 37,
     "CNN": 3,
     "Arab News": 47,
-    "BBC": 9,
+    "BBC": 10,
     "Al-Monitor": 26,
     "Financial Times": 10,
     "AP News": 4,
@@ -34690,7 +34690,7 @@
     "شبكة تواصل الإخبارية": 2,
     "Fox News": 1,
     "SCIRP Open Access": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "Rediff.com": 1,
     "Businesskorea": 1,
     "Arabian Business": 2,
@@ -34704,12 +34704,12 @@
     "Kuwait Times": 1,
     "巴士的報": 1,
     "France 24": 15,
-    "Foreign Policy": 6,
+    "Foreign Policy": 8,
     "DNE Africa": 1,
     "The Washington Post": 5,
     "Reuters": 34,
     "WSJ": 8,
-    "Atlantic Council": 3,
+    "Atlantic Council": 5,
     "The Economist": 1,
     "Le Monde.fr": 1,
     "Foreign Affairs": 3,
@@ -34840,7 +34840,7 @@
     ],
     "BBC": [
      0,
-     9,
+     10,
      0
     ],
     "Al-Monitor": [
@@ -34880,7 +34880,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "Rediff.com": [
@@ -34950,7 +34950,7 @@
     ],
     "Foreign Policy": [
      0,
-     6,
+     8,
      0
     ],
     "DNE Africa": [
@@ -34975,7 +34975,7 @@
     ],
     "Atlantic Council": [
      0,
-     3,
+     5,
      0
     ],
     "The Economist": [
@@ -35404,6 +35404,161 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-12": {
+   "total": 34,
+   "news": 33,
+   "articles": 1,
+   "positive": 0,
+   "neutral": 34,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "GB": 9,
+    "HK": 1,
+    "SA": 2,
+    "US": 11,
+    "FR": 3,
+    "DE": 2,
+    "JP": 1
+   },
+   "topics": {},
+   "sources": {
+    "News of Bahrain": 1,
+    "The Guardian": 3,
+    "South China Morning Post": 1,
+    "Arab News": 2,
+    "The New York Times": 2,
+    "AP News": 2,
+    "Le Monde.fr": 1,
+    "Middle East Monitor": 1,
+    "Reuters": 2,
+    "Spiegel": 2,
+    "France 24": 2,
+    "Al-Monitor": 2,
+    "Financial Times": 2,
+    "Nikkei Asia": 1,
+    "BBC": 1,
+    "CNN": 2,
+    "WSJ": 2,
+    "Bloomberg": 1,
+    "The Economist": 1,
+    "The Times of Israel": 1,
+    "Türkiye Today": 1,
+    "The Defense Post": 1
+   },
+   "sourceTone": {
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     3,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     2,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     2,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "WSJ": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
      0,
      1,
      0
