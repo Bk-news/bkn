@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 698,
-   "news": 678,
+   "total": 699,
+   "news": 679,
    "articles": 20,
    "positive": 0,
-   "neutral": 698,
+   "neutral": 699,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 211,
     "US": 250,
-    "SA": 102,
+    "SA": 103,
     "HK": 2,
     "FR": 11,
     "JP": 1,
@@ -33967,7 +33967,7 @@
     "巴士的報": 1,
     "BBC": 34,
     "The Washington Post": 10,
-    "Arab News": 77,
+    "Arab News": 78,
     "The Guardian": 46,
     "Al-Monitor": 57,
     "The Economist": 4,
@@ -34098,7 +34098,7 @@
     ],
     "Arab News": [
      0,
-     77,
+     78,
      0
     ],
     "The Guardian": [
@@ -35519,11 +35519,11 @@
    }
   },
   "2026-12-12": {
-   "total": 111,
-   "news": 110,
+   "total": 113,
+   "news": 112,
    "articles": 1,
    "positive": 0,
-   "neutral": 111,
+   "neutral": 113,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35587,7 +35587,9 @@
     "Benzinga": 1,
     "Ynetnews": 1,
     "Eurasia Review": 1,
-    "Nacionale": 1
+    "Nacionale": 1,
+    "IraqiNews": 1,
+    "MENAFN.com": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35841,6 +35843,16 @@
      0
     ],
     "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "MENAFN.com": [
      0,
      1,
      0
