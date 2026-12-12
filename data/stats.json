@@ -34659,11 +34659,11 @@
    }
   },
   "2026-12-11": {
-   "total": 534,
-   "news": 514,
+   "total": 535,
+   "news": 515,
    "articles": 20,
    "positive": 0,
-   "neutral": 534,
+   "neutral": 535,
    "critical": 0,
    "mbs": 52,
    "countries": {
@@ -34720,7 +34720,7 @@
     "beIN SPORTS": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
     "Breitbart": 1,
-    "Yahoo Sports": 2,
+    "Yahoo Sports": 3,
     "Newsmax": 1,
     "Al Arabiya English": 3,
     "Sada Elbalad English": 1,
@@ -35049,7 +35049,7 @@
     ],
     "Yahoo Sports": [
      0,
-     2,
+     3,
      0
     ],
     "Newsmax": [
@@ -35525,11 +35525,11 @@
    }
   },
   "2026-12-12": {
-   "total": 124,
-   "news": 123,
+   "total": 125,
+   "news": 124,
    "articles": 1,
    "positive": 0,
-   "neutral": 124,
+   "neutral": 125,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35598,7 +35598,8 @@
     "MENAFN.com": 1,
     "شبكة تواصل الإخبارية": 1,
     "خبرگزاری صدای افغان(آوا)": 1,
-    "Crosswalk.com": 1
+    "Crosswalk.com": 1,
+    "EA WorldView": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35877,6 +35878,11 @@
      0
     ],
     "Crosswalk.com": [
+     0,
+     1,
+     0
+    ],
+    "EA WorldView": [
      0,
      1,
      0
