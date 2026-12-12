@@ -33946,17 +33946,17 @@
    }
   },
   "2026-12-10": {
-   "total": 701,
-   "news": 681,
+   "total": 702,
+   "news": 682,
    "articles": 20,
    "positive": 0,
-   "neutral": 701,
+   "neutral": 702,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 212,
     "US": 251,
-    "SA": 103,
+    "SA": 104,
     "HK": 2,
     "FR": 11,
     "JP": 1,
@@ -33967,7 +33967,7 @@
     "巴士的報": 1,
     "BBC": 34,
     "The Washington Post": 10,
-    "Arab News": 78,
+    "Arab News": 79,
     "The Guardian": 46,
     "Al-Monitor": 57,
     "The Economist": 4,
@@ -34098,7 +34098,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     79,
      0
     ],
     "The Guardian": [
@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 539,
-   "news": 519,
+   "total": 540,
+   "news": 520,
    "articles": 20,
    "positive": 0,
-   "neutral": 539,
+   "neutral": 540,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 161,
+    "US": 162,
     "SA": 72,
     "GB": 117,
     "FR": 17
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 45,
-    "The New York Times": 57,
+    "The New York Times": 58,
     "CNN": 3,
     "Arab News": 57,
     "BBC": 11,
@@ -34845,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     57,
+     58,
      0
     ],
     "CNN": [
@@ -35531,17 +35531,17 @@
    }
   },
   "2026-12-12": {
-   "total": 137,
-   "news": 136,
+   "total": 138,
+   "news": 137,
    "articles": 1,
    "positive": 0,
-   "neutral": 137,
+   "neutral": 138,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 22,
     "HK": 1,
-    "SA": 15,
+    "SA": 16,
     "US": 30,
     "FR": 5,
     "DE": 5,
@@ -35607,7 +35607,8 @@
     "Crosswalk.com": 1,
     "EA WorldView": 1,
     "eKathimerini.com": 1,
-    "The Independent": 1
+    "The Independent": 1,
+    "Saudi Gazette": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35901,6 +35902,11 @@
      0
     ],
     "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
      0,
      1,
      0
