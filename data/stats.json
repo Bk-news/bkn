@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 532,
-   "news": 512,
+   "total": 533,
+   "news": 513,
    "articles": 20,
    "positive": 0,
-   "neutral": 532,
+   "neutral": 533,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 158,
+    "US": 159,
     "SA": 72,
     "GB": 116,
     "FR": 17
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 44,
-    "The New York Times": 54,
+    "The New York Times": 55,
     "CNN": 3,
     "Arab News": 57,
     "BBC": 11,
@@ -34843,7 +34843,7 @@
     ],
     "The New York Times": [
      0,
-     54,
+     55,
      0
     ],
     "CNN": [
@@ -35519,18 +35519,18 @@
    }
   },
   "2026-12-12": {
-   "total": 115,
-   "news": 114,
+   "total": 118,
+   "news": 117,
    "articles": 1,
    "positive": 0,
-   "neutral": 115,
+   "neutral": 118,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 18,
     "HK": 1,
     "SA": 13,
-    "US": 23,
+    "US": 24,
     "FR": 5,
     "DE": 4,
     "JP": 1
@@ -35552,7 +35552,7 @@
     "Financial Times": 2,
     "Nikkei Asia": 1,
     "BBC": 1,
-    "CNN": 2,
+    "CNN": 3,
     "WSJ": 5,
     "Bloomberg": 2,
     "The Economist": 1,
@@ -35590,7 +35590,9 @@
     "Nacionale": 1,
     "IraqiNews": 1,
     "MENAFN.com": 1,
-    "شبكة تواصل الإخبارية": 1
+    "شبكة تواصل الإخبارية": 1,
+    "خبرگزاری صدای افغان(آوا)": 1,
+    "Crosswalk.com": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35670,7 +35672,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
@@ -35859,6 +35861,16 @@
      0
     ],
     "شبكة تواصل الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "خبرگزاری صدای افغان(آوا)": [
+     0,
+     1,
+     0
+    ],
+    "Crosswalk.com": [
      0,
      1,
      0
