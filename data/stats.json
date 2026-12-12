@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 528,
-   "news": 508,
+   "total": 532,
+   "news": 512,
    "articles": 20,
    "positive": 0,
-   "neutral": 528,
+   "neutral": 532,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 158,
     "SA": 72,
-    "GB": 112,
+    "GB": 116,
     "FR": 17
    },
    "topics": {},
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 50,
+    "Reuters": 54,
     "WSJ": 25,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34983,7 +34983,7 @@
     ],
     "Reuters": [
      0,
-     50,
+     54,
      0
     ],
     "WSJ": [
@@ -35519,11 +35519,11 @@
    }
   },
   "2026-12-12": {
-   "total": 114,
-   "news": 113,
+   "total": 115,
+   "news": 114,
    "articles": 1,
    "positive": 0,
-   "neutral": 114,
+   "neutral": 115,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35589,7 +35589,8 @@
     "Eurasia Review": 1,
     "Nacionale": 1,
     "IraqiNews": 1,
-    "MENAFN.com": 1
+    "MENAFN.com": 1,
+    "شبكة تواصل الإخبارية": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35853,6 +35854,11 @@
      0
     ],
     "MENAFN.com": [
+     0,
+     1,
+     0
+    ],
+    "شبكة تواصل الإخبارية": [
      0,
      1,
      0
