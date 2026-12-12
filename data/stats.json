@@ -35519,11 +35519,11 @@
    }
   },
   "2026-12-12": {
-   "total": 110,
-   "news": 109,
+   "total": 111,
+   "news": 110,
    "articles": 1,
    "positive": 0,
-   "neutral": 110,
+   "neutral": 111,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35586,7 +35586,8 @@
     "Yahoo": 1,
     "Benzinga": 1,
     "Ynetnews": 1,
-    "Eurasia Review": 1
+    "Eurasia Review": 1,
+    "Nacionale": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35835,6 +35836,11 @@
      0
     ],
     "Eurasia Review": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
      0,
      1,
      0
