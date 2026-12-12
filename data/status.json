@@ -1,18 +1,15 @@
 {
- "run": "2026-12-12T10:52:09.359Z",
+ "run": "2026-12-12T10:53:09.409Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 22,
- "feedsFailed": [
-  "The New York Times: HTTP 429",
-  "Financial Times: HTTP 429"
- ],
- "fetched": 865,
+ "feedsOk": 24,
+ "feedsFailed": [],
+ "fetched": 1030,
  "fresh": 0,
  "world": 0,
  "analyzed": 0,
  "analyzeErrors": 0,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwhrY1re5j2BR4NHsHnn\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwhvyDGtTF7PjA8p1kS7\"}",
  "telegram": 20,
  "royal": 0,
  "keyRejected": true,
