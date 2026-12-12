@@ -35525,11 +35525,11 @@
    }
   },
   "2026-12-12": {
-   "total": 127,
-   "news": 126,
+   "total": 128,
+   "news": 127,
    "articles": 1,
    "positive": 0,
-   "neutral": 127,
+   "neutral": 128,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -35599,7 +35599,8 @@
     "شبكة تواصل الإخبارية": 1,
     "خبرگزاری صدای افغان(آوا)": 1,
     "Crosswalk.com": 1,
-    "EA WorldView": 1
+    "EA WorldView": 1,
+    "eKathimerini.com": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35883,6 +35884,11 @@
      0
     ],
     "EA WorldView": [
+     0,
+     1,
+     0
+    ],
+    "eKathimerini.com": [
      0,
      1,
      0
