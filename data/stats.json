@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 558,
-   "news": 538,
+   "total": 575,
+   "news": 555,
    "articles": 20,
    "positive": 0,
-   "neutral": 558,
+   "neutral": 575,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 172,
-    "SA": 75,
-    "GB": 121,
+    "SA": 78,
+    "GB": 135,
     "FR": 18
    },
    "topics": {},
@@ -34681,7 +34681,7 @@
     "The Guardian": 47,
     "The New York Times": 66,
     "CNN": 3,
-    "Arab News": 60,
+    "Arab News": 63,
     "BBC": 13,
     "Al-Monitor": 29,
     "Financial Times": 10,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 54,
+    "Reuters": 68,
     "WSJ": 27,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34855,7 +34855,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     63,
      0
     ],
     "BBC": [
@@ -34985,7 +34985,7 @@
     ],
     "Reuters": [
      0,
-     54,
+     68,
      0
     ],
     "WSJ": [
@@ -35531,15 +35531,15 @@
    }
   },
   "2026-12-12": {
-   "total": 297,
-   "news": 296,
+   "total": 320,
+   "news": 319,
    "articles": 1,
    "positive": 0,
-   "neutral": 297,
+   "neutral": 320,
    "critical": 0,
    "mbs": 20,
    "countries": {
-    "GB": 58,
+    "GB": 62,
     "HK": 1,
     "SA": 53,
     "US": 60,
@@ -35552,15 +35552,15 @@
     "News of Bahrain": 1,
     "The Guardian": 26,
     "South China Morning Post": 1,
-    "Arab News": 53,
-    "The New York Times": 27,
+    "Arab News": 54,
+    "The New York Times": 28,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 2,
-    "Reuters": 25,
+    "Reuters": 29,
     "Spiegel": 5,
     "France 24": 11,
-    "Al-Monitor": 12,
+    "Al-Monitor": 13,
     "Financial Times": 3,
     "Nikkei Asia": 1,
     "BBC": 5,
@@ -35576,7 +35576,7 @@
     "CBC": 1,
     "IFN": 1,
     "United News of Bangladesh": 1,
-    "ASHARQ AL-AWSAT English": 4,
+    "ASHARQ AL-AWSAT English": 5,
     "Middle East Online": 2,
     "헤럴드경제": 1,
     "Mehr News Agency": 1,
@@ -35588,11 +35588,11 @@
     "The National": 1,
     "Haaretz": 1,
     "شبكة يافا الإخبارية": 2,
-    "Middle East Eye": 2,
+    "Middle East Eye": 4,
     "Tech In Africa": 1,
     "New Age BD": 1,
     "Anadolu Ajansı": 3,
-    "The Times of India": 3,
+    "The Times of India": 4,
     "وكالة الأنباء السعودية": 1,
     "Britannica": 2,
     "Yahoo": 1,
@@ -35638,7 +35638,19 @@
     "Israel National News": 1,
     "The Esports Advocate": 1,
     "The Voice of Africa": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "PUKmedia": 1,
+    "Crypto Briefing": 1,
+    "The Jerusalem Post": 1,
+    "سانا": 1,
+    "Pakistan Matters": 1,
+    "The Hill": 1,
+    "Tri-City Herald": 1,
+    "شفق نيوز": 1,
+    "houseofsaud.com": 1,
+    "The New Arab": 1,
+    "Newser": 1,
+    "Arab News PK": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35658,12 +35670,12 @@
     ],
     "Arab News": [
      0,
-     53,
+     54,
      0
     ],
     "The New York Times": [
      0,
-     27,
+     28,
      0
     ],
     "AP News": [
@@ -35683,7 +35695,7 @@
     ],
     "Reuters": [
      0,
-     25,
+     29,
      0
     ],
     "Spiegel": [
@@ -35698,7 +35710,7 @@
     ],
     "Al-Monitor": [
      0,
-     12,
+     13,
      0
     ],
     "Financial Times": [
@@ -35778,7 +35790,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "Middle East Online": [
@@ -35838,7 +35850,7 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     4,
      0
     ],
     "Tech In Africa": [
@@ -35858,7 +35870,7 @@
     ],
     "The Times of India": [
      0,
-     3,
+     4,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -36087,6 +36099,66 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "PUKmedia": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Pakistan Matters": [
+     0,
+     1,
+     0
+    ],
+    "The Hill": [
+     0,
+     1,
+     0
+    ],
+    "Tri-City Herald": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Newser": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
      0,
      1,
      0
