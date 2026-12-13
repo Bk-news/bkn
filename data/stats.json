@@ -36286,15 +36286,15 @@
    }
   },
   "2026-12-13": {
-   "total": 209,
-   "news": 209,
+   "total": 212,
+   "news": 212,
    "articles": 0,
    "positive": 0,
-   "neutral": 209,
+   "neutral": 212,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 37,
+    "SA": 38,
     "US": 31,
     "FR": 17,
     "HK": 4,
@@ -36325,7 +36325,7 @@
     "The Express Tribune": 1,
     "巴士的報": 1,
     "Yonhap News Agency": 1,
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 13,
     "Axios": 1,
     "Spiegel": 2,
     "AP News": 2,
@@ -36387,7 +36387,9 @@
     "Khaama Press": 1,
     "ABNA English": 1,
     "Dhaka Tribune": 1,
-    "Informed Comment": 1
+    "Informed Comment": 1,
+    "Breakingthenews.net": 1,
+    "Modern Diplomacy": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36497,7 +36499,7 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     13,
      0
     ],
     "Axios": [
@@ -36806,6 +36808,16 @@
      0
     ],
     "Informed Comment": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
      0,
      1,
      0
