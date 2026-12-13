@@ -36286,11 +36286,11 @@
    }
   },
   "2026-12-13": {
-   "total": 237,
-   "news": 237,
+   "total": 238,
+   "news": 238,
    "articles": 0,
    "positive": 0,
-   "neutral": 237,
+   "neutral": 238,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -36393,7 +36393,8 @@
     "WTOP News": 1,
     "Diari ARA": 1,
     "مركز سوث24": 1,
-    "Magzter": 1
+    "Magzter": 1,
+    "World Israel News": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36842,6 +36843,11 @@
      0
     ],
     "Magzter": [
+     0,
+     1,
+     0
+    ],
+    "World Israel News": [
      0,
      1,
      0
