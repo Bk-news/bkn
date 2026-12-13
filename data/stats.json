@@ -36286,15 +36286,15 @@
    }
   },
   "2026-12-13": {
-   "total": 221,
-   "news": 221,
+   "total": 224,
+   "news": 224,
    "articles": 0,
    "positive": 0,
-   "neutral": 221,
+   "neutral": 224,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 45,
+    "SA": 46,
     "US": 31,
     "FR": 17,
     "HK": 4,
@@ -36304,7 +36304,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 39,
+    "Arab News": 40,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
@@ -36352,7 +36352,7 @@
     "MLQ.ai": 1,
     "www.thesamaja.com": 3,
     "Al Jazeera": 1,
-    "Yeni Safak English": 2,
+    "Yeni Safak English": 3,
     "A News": 2,
     "Islamic Development Bank": 1,
     "www.inss.org.il": 1,
@@ -36389,12 +36389,13 @@
     "Dhaka Tribune": 1,
     "Informed Comment": 1,
     "Breakingthenews.net": 1,
-    "Modern Diplomacy": 1
+    "Modern Diplomacy": 1,
+    "WTOP News": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     39,
+     40,
      0
     ],
     "WSJ": [
@@ -36634,7 +36635,7 @@
     ],
     "Yeni Safak English": [
      0,
-     2,
+     3,
      0
     ],
     "A News": [
@@ -36818,6 +36819,11 @@
      0
     ],
     "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "WTOP News": [
      0,
      1,
      0
