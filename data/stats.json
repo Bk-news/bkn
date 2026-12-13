@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 639,
-   "news": 619,
+   "total": 640,
+   "news": 620,
    "articles": 20,
    "positive": 0,
-   "neutral": 639,
+   "neutral": 640,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 175,
+    "US": 176,
     "SA": 102,
     "GB": 172,
     "FR": 18
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 47,
-    "The New York Times": 67,
+    "The New York Times": 68,
     "CNN": 4,
     "Arab News": 87,
     "BBC": 14,
@@ -34845,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     67,
+     68,
      0
     ],
     "CNN": [
@@ -35531,18 +35531,18 @@
    }
   },
   "2026-12-12": {
-   "total": 379,
-   "news": 377,
+   "total": 386,
+   "news": 384,
    "articles": 2,
    "positive": 0,
-   "neutral": 379,
+   "neutral": 386,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 72,
+    "GB": 73,
     "HK": 2,
     "SA": 71,
-    "US": 63,
+    "US": 66,
     "FR": 12,
     "DE": 5,
     "JP": 1
@@ -35553,11 +35553,11 @@
     "The Guardian": 27,
     "South China Morning Post": 2,
     "Arab News": 73,
-    "The New York Times": 30,
+    "The New York Times": 33,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 3,
-    "Reuters": 36,
+    "Reuters": 37,
     "Spiegel": 5,
     "France 24": 11,
     "Al-Monitor": 13,
@@ -35618,7 +35618,7 @@
     "巴士的報": 1,
     "The Siasat Daily": 1,
     "الحرة": 1,
-    "World Israel News": 1,
+    "World Israel News": 2,
     "Howl.Link": 1,
     "X": 1,
     "The Straits Times": 1,
@@ -35666,7 +35666,9 @@
     "https://houseofsaud.com/": 1,
     "Bioengineer.org": 1,
     "CairoScene": 1,
-    "وكالة سوا الإخبارية": 1
+    "وكالة سوا الإخبارية": 1,
+    "Denkstrom": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35691,7 +35693,7 @@
     ],
     "The New York Times": [
      0,
-     30,
+     33,
      0
     ],
     "AP News": [
@@ -35711,7 +35713,7 @@
     ],
     "Reuters": [
      0,
-     36,
+     37,
      0
     ],
     "Spiegel": [
@@ -36016,7 +36018,7 @@
     ],
     "World Israel News": [
      0,
-     1,
+     2,
      0
     ],
     "Howl.Link": [
@@ -36258,40 +36260,50 @@
      0,
      1,
      0
+    ],
+    "Denkstrom": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 107,
-   "news": 107,
+   "total": 139,
+   "news": 139,
    "articles": 0,
    "positive": 0,
-   "neutral": 107,
+   "neutral": 139,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "SA": 15,
-    "US": 29,
-    "FR": 11,
+    "SA": 27,
+    "US": 30,
+    "FR": 17,
     "HK": 4,
-    "GB": 15,
+    "GB": 20,
     "DE": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 13,
+    "Arab News": 19,
     "WSJ": 7,
     "Eurasia Review": 2,
-    "France 24": 6,
+    "France 24": 12,
     "South China Morning Post": 4,
     "Al-Monitor": 7,
     "NewsCord": 1,
-    "The New York Times": 8,
+    "The New York Times": 9,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 10,
+    "Reuters": 14,
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36301,12 +36313,12 @@
     "The Express Tribune": 1,
     "巴士的報": 1,
     "Yonhap News Agency": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 10,
     "Axios": 1,
     "Spiegel": 2,
     "AP News": 2,
     "BBC": 1,
-    "The Guardian": 3,
+    "The Guardian": 4,
     "Bloomberg": 2,
     "Le Monde.fr": 5,
     "Outlook India": 1,
@@ -36322,14 +36334,20 @@
     "سانا": 1,
     "Fox News": 1,
     "Kuwait Times": 1,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "Mena FN": 1,
-    "The National": 1
+    "The National": 1,
+    "MLQ.ai": 1,
+    "www.thesamaja.com": 1,
+    "Al Jazeera": 1,
+    "Yeni Safak English": 1,
+    "A News": 1,
+    "Islamic Development Bank": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     13,
+     19,
      0
     ],
     "WSJ": [
@@ -36344,7 +36362,7 @@
     ],
     "France 24": [
      0,
-     6,
+     12,
      0
     ],
     "South China Morning Post": [
@@ -36364,7 +36382,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "CNN": [
@@ -36384,7 +36402,7 @@
     ],
     "Reuters": [
      0,
-     10,
+     14,
      0
     ],
     "Middle East Eye": [
@@ -36434,7 +36452,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     10,
      0
     ],
     "Axios": [
@@ -36459,7 +36477,7 @@
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "Bloomberg": [
@@ -36539,7 +36557,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Mena FN": [
@@ -36548,6 +36566,36 @@
      0
     ],
     "The National": [
+     0,
+     1,
+     0
+    ],
+    "MLQ.ai": [
+     0,
+     1,
+     0
+    ],
+    "www.thesamaja.com": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "Islamic Development Bank": [
      0,
      1,
      0
