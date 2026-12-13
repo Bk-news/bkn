@@ -36286,15 +36286,15 @@
    }
   },
   "2026-12-13": {
-   "total": 213,
-   "news": 213,
+   "total": 221,
+   "news": 221,
    "articles": 0,
    "positive": 0,
-   "neutral": 213,
+   "neutral": 221,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 38,
+    "SA": 45,
     "US": 31,
     "FR": 17,
     "HK": 4,
@@ -36304,7 +36304,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 32,
+    "Arab News": 39,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
@@ -36367,7 +36367,7 @@
     "Gulf News": 1,
     "KarloBag.eu": 1,
     "Travel & Tourism News Middle East": 1,
-    "New Age BD": 2,
+    "New Age BD": 3,
     "jawlah.co": 2,
     "Мілітарний": 1,
     "The Defense Post": 1,
@@ -36394,7 +36394,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     32,
+     39,
      0
     ],
     "WSJ": [
@@ -36709,7 +36709,7 @@
     ],
     "New Age BD": [
      0,
-     2,
+     3,
      0
     ],
     "jawlah.co": [
