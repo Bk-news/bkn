@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 636,
-   "news": 616,
+   "total": 637,
+   "news": 617,
    "articles": 20,
    "positive": 0,
-   "neutral": 636,
+   "neutral": 637,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 174,
     "SA": 102,
-    "GB": 170,
+    "GB": 171,
     "FR": 18
    },
    "topics": {},
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 103,
+    "Reuters": 104,
     "WSJ": 27,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34985,7 +34985,7 @@
     ],
     "Reuters": [
      0,
-     103,
+     104,
      0
     ],
     "WSJ": [
@@ -35531,15 +35531,15 @@
    }
   },
   "2026-12-12": {
-   "total": 375,
-   "news": 373,
+   "total": 376,
+   "news": 374,
    "articles": 2,
    "positive": 0,
-   "neutral": 375,
+   "neutral": 376,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 70,
+    "GB": 71,
     "HK": 1,
     "SA": 71,
     "US": 62,
@@ -35557,7 +35557,7 @@
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 3,
-    "Reuters": 35,
+    "Reuters": 36,
     "Spiegel": 5,
     "France 24": 11,
     "Al-Monitor": 13,
@@ -35711,7 +35711,7 @@
     ],
     "Reuters": [
      0,
-     35,
+     36,
      0
     ],
     "Spiegel": [
@@ -36262,11 +36262,11 @@
    }
   },
   "2026-12-13": {
-   "total": 30,
-   "news": 30,
+   "total": 31,
+   "news": 31,
    "articles": 0,
    "positive": 0,
-   "neutral": 30,
+   "neutral": 31,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -36297,7 +36297,8 @@
     "IQAir": 1,
     "PressTV": 1,
     "The Express Tribune": 1,
-    "巴士的報": 1
+    "巴士的報": 1,
+    "Yonhap News Agency": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36396,6 +36397,11 @@
      0
     ],
     "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "Yonhap News Agency": [
      0,
      1,
      0
