@@ -35531,15 +35531,15 @@
    }
   },
   "2026-12-12": {
-   "total": 376,
-   "news": 374,
+   "total": 377,
+   "news": 375,
    "articles": 2,
    "positive": 0,
-   "neutral": 376,
+   "neutral": 377,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 71,
+    "GB": 72,
     "HK": 1,
     "SA": 71,
     "US": 62,
@@ -35563,7 +35563,7 @@
     "Al-Monitor": 13,
     "Financial Times": 3,
     "Nikkei Asia": 1,
-    "BBC": 5,
+    "BBC": 6,
     "CNN": 3,
     "WSJ": 10,
     "Bloomberg": 5,
@@ -35741,7 +35741,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "CNN": [
@@ -36262,34 +36262,36 @@
    }
   },
   "2026-12-13": {
-   "total": 32,
-   "news": 32,
+   "total": 71,
+   "news": 71,
    "articles": 0,
    "positive": 0,
-   "neutral": 32,
+   "neutral": 71,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "SA": 4,
-    "US": 8,
-    "FR": 1,
-    "HK": 1,
-    "GB": 2
+    "SA": 10,
+    "US": 21,
+    "FR": 3,
+    "HK": 3,
+    "GB": 10,
+    "DE": 2,
+    "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 5,
-    "WSJ": 4,
+    "Arab News": 8,
+    "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 1,
-    "South China Morning Post": 1,
-    "Al-Monitor": 2,
+    "South China Morning Post": 3,
+    "Al-Monitor": 4,
     "NewsCord": 1,
-    "The New York Times": 1,
+    "The New York Times": 4,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 2,
+    "Reuters": 5,
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36298,17 +36300,33 @@
     "PressTV": 1,
     "The Express Tribune": 1,
     "巴士的報": 1,
-    "Yonhap News Agency": 1
+    "Yonhap News Agency": 1,
+    "Saudi Gazette": 3,
+    "Axios": 1,
+    "Spiegel": 2,
+    "AP News": 2,
+    "BBC": 1,
+    "The Guardian": 2,
+    "Bloomberg": 1,
+    "Le Monde.fr": 2,
+    "Outlook India": 1,
+    "Financial Times": 2,
+    "The Washington Post": 1,
+    "Nikkei Asia": 1,
+    "Energy News Beat": 1,
+    "Bloomberg.com": 1,
+    "Howl.Link": 1,
+    "The Hindu": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     5,
+     8,
      0
     ],
     "WSJ": [
      0,
-     4,
+     7,
      0
     ],
     "Eurasia Review": [
@@ -36323,12 +36341,12 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     3,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     4,
      0
     ],
     "NewsCord": [
@@ -36338,7 +36356,7 @@
     ],
     "The New York Times": [
      0,
-     1,
+     4,
      0
     ],
     "CNN": [
@@ -36358,7 +36376,7 @@
     ],
     "Reuters": [
      0,
-     2,
+     5,
      0
     ],
     "Middle East Eye": [
@@ -36402,6 +36420,86 @@
      0
     ],
     "Yonhap News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "Axios": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     2,
+     0
+    ],
+    "Outlook India": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Energy News Beat": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "The Hindu": [
      0,
      1,
      0
