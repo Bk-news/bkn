@@ -34659,16 +34659,16 @@
    }
   },
   "2026-12-11": {
-   "total": 554,
-   "news": 534,
+   "total": 558,
+   "news": 538,
    "articles": 20,
    "positive": 0,
-   "neutral": 554,
+   "neutral": 558,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 171,
-    "SA": 72,
+    "US": 172,
+    "SA": 75,
     "GB": 121,
     "FR": 18
    },
@@ -34679,9 +34679,9 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 47,
-    "The New York Times": 65,
+    "The New York Times": 66,
     "CNN": 3,
-    "Arab News": 57,
+    "Arab News": 60,
     "BBC": 13,
     "Al-Monitor": 29,
     "Financial Times": 10,
@@ -34845,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     65,
+     66,
      0
     ],
     "CNN": [
@@ -34855,7 +34855,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     60,
      0
     ],
     "BBC": [
@@ -35531,17 +35531,17 @@
    }
   },
   "2026-12-12": {
-   "total": 261,
-   "news": 260,
+   "total": 297,
+   "news": 296,
    "articles": 1,
    "positive": 0,
-   "neutral": 261,
+   "neutral": 297,
    "critical": 0,
-   "mbs": 19,
+   "mbs": 20,
    "countries": {
-    "GB": 47,
+    "GB": 58,
     "HK": 1,
-    "SA": 45,
+    "SA": 53,
     "US": 60,
     "FR": 12,
     "DE": 5,
@@ -35552,12 +35552,12 @@
     "News of Bahrain": 1,
     "The Guardian": 26,
     "South China Morning Post": 1,
-    "Arab News": 41,
+    "Arab News": 53,
     "The New York Times": 27,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 2,
-    "Reuters": 14,
+    "Reuters": 25,
     "Spiegel": 5,
     "France 24": 11,
     "Al-Monitor": 12,
@@ -35577,7 +35577,7 @@
     "IFN": 1,
     "United News of Bangladesh": 1,
     "ASHARQ AL-AWSAT English": 4,
-    "Middle East Online": 1,
+    "Middle East Online": 2,
     "헤럴드경제": 1,
     "Mehr News Agency": 1,
     "The Diplomatic Insight": 1,
@@ -35594,7 +35594,7 @@
     "Anadolu Ajansı": 3,
     "The Times of India": 3,
     "وكالة الأنباء السعودية": 1,
-    "Britannica": 1,
+    "Britannica": 2,
     "Yahoo": 1,
     "Benzinga": 1,
     "Ynetnews": 2,
@@ -35627,7 +35627,18 @@
     "İletişim Başkanlığı": 1,
     "Big News Network.com": 1,
     "BASENOR": 1,
-    "Haberler.com": 1
+    "Haberler.com": 1,
+    "teleSUR English": 1,
+    "Al-Bawaba": 1,
+    "blue News": 1,
+    "lovin.co": 1,
+    "NST Online": 1,
+    "Neutron Bytes": 1,
+    "يمن مونيتور": 1,
+    "Israel National News": 1,
+    "The Esports Advocate": 1,
+    "The Voice of Africa": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35647,7 +35658,7 @@
     ],
     "Arab News": [
      0,
-     41,
+     53,
      0
     ],
     "The New York Times": [
@@ -35672,7 +35683,7 @@
     ],
     "Reuters": [
      0,
-     14,
+     25,
      0
     ],
     "Spiegel": [
@@ -35772,7 +35783,7 @@
     ],
     "Middle East Online": [
      0,
-     1,
+     2,
      0
     ],
     "헤럴드경제": [
@@ -35857,7 +35868,7 @@
     ],
     "Britannica": [
      0,
-     1,
+     2,
      0
     ],
     "Yahoo": [
@@ -36021,6 +36032,61 @@
      0
     ],
     "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "teleSUR English": [
+     0,
+     1,
+     0
+    ],
+    "Al-Bawaba": [
+     0,
+     1,
+     0
+    ],
+    "blue News": [
+     0,
+     1,
+     0
+    ],
+    "lovin.co": [
+     0,
+     1,
+     0
+    ],
+    "NST Online": [
+     0,
+     1,
+     0
+    ],
+    "Neutron Bytes": [
+     0,
+     1,
+     0
+    ],
+    "يمن مونيتور": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "The Esports Advocate": [
+     0,
+     1,
+     0
+    ],
+    "The Voice of Africa": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
