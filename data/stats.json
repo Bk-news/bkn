@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 547,
-   "news": 527,
+   "total": 554,
+   "news": 534,
    "articles": 20,
    "positive": 0,
-   "neutral": 547,
+   "neutral": 554,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 164,
+    "US": 171,
     "SA": 72,
     "GB": 121,
     "FR": 18
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 47,
-    "The New York Times": 58,
+    "The New York Times": 65,
     "CNN": 3,
     "Arab News": 57,
     "BBC": 13,
@@ -34845,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     58,
+     65,
      0
     ],
     "CNN": [
@@ -35531,18 +35531,18 @@
    }
   },
   "2026-12-12": {
-   "total": 230,
-   "news": 229,
+   "total": 261,
+   "news": 260,
    "articles": 1,
    "positive": 0,
-   "neutral": 230,
+   "neutral": 261,
    "critical": 0,
-   "mbs": 12,
+   "mbs": 19,
    "countries": {
     "GB": 47,
     "HK": 1,
-    "SA": 35,
-    "US": 57,
+    "SA": 45,
+    "US": 60,
     "FR": 12,
     "DE": 5,
     "JP": 1
@@ -35552,23 +35552,23 @@
     "News of Bahrain": 1,
     "The Guardian": 26,
     "South China Morning Post": 1,
-    "Arab News": 31,
-    "The New York Times": 25,
+    "Arab News": 41,
+    "The New York Times": 27,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 2,
-    "Reuters": 13,
+    "Reuters": 14,
     "Spiegel": 5,
-    "France 24": 10,
+    "France 24": 11,
     "Al-Monitor": 12,
     "Financial Times": 3,
     "Nikkei Asia": 1,
     "BBC": 5,
     "CNN": 3,
-    "WSJ": 9,
+    "WSJ": 10,
     "Bloomberg": 5,
     "The Economist": 1,
-    "The Times of Israel": 4,
+    "The Times of Israel": 5,
     "Türkiye Today": 1,
     "The Defense Post": 1,
     "tovima.com": 1,
@@ -35576,7 +35576,7 @@
     "CBC": 1,
     "IFN": 1,
     "United News of Bangladesh": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 4,
     "Middle East Online": 1,
     "헤럴드경제": 1,
     "Mehr News Agency": 1,
@@ -35588,16 +35588,16 @@
     "The National": 1,
     "Haaretz": 1,
     "شبكة يافا الإخبارية": 2,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Tech In Africa": 1,
     "New Age BD": 1,
     "Anadolu Ajansı": 3,
-    "The Times of India": 2,
+    "The Times of India": 3,
     "وكالة الأنباء السعودية": 1,
     "Britannica": 1,
     "Yahoo": 1,
     "Benzinga": 1,
-    "Ynetnews": 1,
+    "Ynetnews": 2,
     "Eurasia Review": 1,
     "Nacionale": 1,
     "IraqiNews": 1,
@@ -35608,7 +35608,7 @@
     "EA WorldView": 1,
     "eKathimerini.com": 1,
     "The Independent": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 12,
     "اسلام تايمز": 1,
     "WE News English": 1,
     "Times of Islamabad": 1,
@@ -35619,7 +35619,15 @@
     "The Siasat Daily": 1,
     "الحرة": 1,
     "World Israel News": 1,
-    "Howl.Link": 1
+    "Howl.Link": 1,
+    "X": 1,
+    "The Straits Times": 1,
+    "UA.NEWS": 2,
+    "Sight Magazine": 1,
+    "İletişim Başkanlığı": 1,
+    "Big News Network.com": 1,
+    "BASENOR": 1,
+    "Haberler.com": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35639,12 +35647,12 @@
     ],
     "Arab News": [
      0,
-     31,
+     41,
      0
     ],
     "The New York Times": [
      0,
-     25,
+     27,
      0
     ],
     "AP News": [
@@ -35664,7 +35672,7 @@
     ],
     "Reuters": [
      0,
-     13,
+     14,
      0
     ],
     "Spiegel": [
@@ -35674,7 +35682,7 @@
     ],
     "France 24": [
      0,
-     10,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -35704,7 +35712,7 @@
     ],
     "WSJ": [
      0,
-     9,
+     10,
      0
     ],
     "Bloomberg": [
@@ -35719,7 +35727,7 @@
     ],
     "The Times of Israel": [
      0,
-     4,
+     5,
      0
     ],
     "Türkiye Today": [
@@ -35759,7 +35767,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Middle East Online": [
@@ -35819,7 +35827,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Tech In Africa": [
@@ -35839,7 +35847,7 @@
     ],
     "The Times of India": [
      0,
-     2,
+     3,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -35864,7 +35872,7 @@
     ],
     "Ynetnews": [
      0,
-     1,
+     2,
      0
     ],
     "Eurasia Review": [
@@ -35919,7 +35927,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     12,
      0
     ],
     "اسلام تايمز": [
@@ -35976,19 +35984,59 @@
      0,
      1,
      0
+    ],
+    "X": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     2,
+     0
+    ],
+    "Sight Magazine": [
+     0,
+     1,
+     0
+    ],
+    "İletişim Başkanlığı": [
+     0,
+     1,
+     0
+    ],
+    "Big News Network.com": [
+     0,
+     1,
+     0
+    ],
+    "BASENOR": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 21,
-   "news": 21,
+   "total": 23,
+   "news": 23,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 23,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 2,
+    "SA": 3,
     "US": 7,
     "FR": 1,
     "HK": 1,
@@ -35996,7 +36044,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 2,
+    "Arab News": 3,
     "WSJ": 4,
     "Eurasia Review": 2,
     "France 24": 1,
@@ -36010,12 +36058,13 @@
     "Reuters": 1,
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
-    "Israel National News": 1
+    "Israel National News": 1,
+    "The Business Standard": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
@@ -36084,6 +36133,11 @@
      0
     ],
     "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
      0,
      1,
      0
