@@ -36286,25 +36286,25 @@
    }
   },
   "2026-12-13": {
-   "total": 224,
-   "news": 224,
+   "total": 227,
+   "news": 227,
    "articles": 0,
    "positive": 0,
-   "neutral": 224,
+   "neutral": 227,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 46,
+    "SA": 47,
     "US": 31,
     "FR": 17,
     "HK": 4,
-    "GB": 22,
+    "GB": 23,
     "DE": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 40,
+    "Arab News": 41,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
@@ -36315,7 +36315,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 17,
+    "Reuters": 18,
     "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36390,12 +36390,13 @@
     "Informed Comment": 1,
     "Breakingthenews.net": 1,
     "Modern Diplomacy": 1,
-    "WTOP News": 1
+    "WTOP News": 1,
+    "Diari ARA": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     40,
+     41,
      0
     ],
     "WSJ": [
@@ -36450,7 +36451,7 @@
     ],
     "Reuters": [
      0,
-     17,
+     18,
      0
     ],
     "Middle East Eye": [
@@ -36824,6 +36825,11 @@
      0
     ],
     "WTOP News": [
+     0,
+     1,
+     0
+    ],
+    "Diari ARA": [
      0,
      1,
      0
