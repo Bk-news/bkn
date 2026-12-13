@@ -35531,11 +35531,11 @@
    }
   },
   "2026-12-12": {
-   "total": 400,
-   "news": 398,
+   "total": 402,
+   "news": 400,
    "articles": 2,
    "positive": 0,
-   "neutral": 400,
+   "neutral": 402,
    "critical": 0,
    "mbs": 22,
    "countries": {
@@ -35663,13 +35663,14 @@
     "Time Magazine": 1,
     "La Voce di New York": 1,
     "Fast Company Middle East": 1,
-    "https://houseofsaud.com/": 1,
+    "https://houseofsaud.com/": 2,
     "Bioengineer.org": 1,
     "CairoScene": 1,
     "وكالة سوا الإخبارية": 1,
     "Denkstrom": 1,
     "DW.com": 1,
-    "JFeed": 1
+    "JFeed": 1,
+    "New Castle News": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -36244,7 +36245,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -36276,20 +36277,25 @@
      0,
      1,
      0
+    ],
+    "New Castle News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 202,
-   "news": 202,
+   "total": 207,
+   "news": 207,
    "articles": 0,
    "positive": 0,
-   "neutral": 202,
+   "neutral": 207,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "SA": 36,
-    "US": 30,
+    "US": 31,
     "FR": 17,
     "HK": 4,
     "GB": 20,
@@ -36304,8 +36310,8 @@
     "France 24": 12,
     "South China Morning Post": 4,
     "Al-Monitor": 7,
-    "NewsCord": 2,
-    "The New York Times": 9,
+    "NewsCord": 3,
+    "The New York Times": 10,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
@@ -36344,7 +36350,7 @@
     "Mena FN": 1,
     "The National": 2,
     "MLQ.ai": 1,
-    "www.thesamaja.com": 2,
+    "www.thesamaja.com": 3,
     "Al Jazeera": 1,
     "Yeni Safak English": 2,
     "A News": 2,
@@ -36361,7 +36367,7 @@
     "Gulf News": 1,
     "KarloBag.eu": 1,
     "Travel & Tourism News Middle East": 1,
-    "New Age BD": 1,
+    "New Age BD": 2,
     "jawlah.co": 2,
     "Мілітарний": 1,
     "The Defense Post": 1,
@@ -36380,7 +36386,8 @@
     "TelegraphHerald.com": 1,
     "Khaama Press": 1,
     "ABNA English": 1,
-    "Dhaka Tribune": 1
+    "Dhaka Tribune": 1,
+    "Informed Comment": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36415,12 +36422,12 @@
     ],
     "NewsCord": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
      0,
-     9,
+     10,
      0
     ],
     "CNN": [
@@ -36615,7 +36622,7 @@
     ],
     "www.thesamaja.com": [
      0,
-     2,
+     3,
      0
     ],
     "Al Jazeera": [
@@ -36700,7 +36707,7 @@
     ],
     "New Age BD": [
      0,
-     1,
+     2,
      0
     ],
     "jawlah.co": [
@@ -36794,6 +36801,11 @@
      0
     ],
     "Dhaka Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Informed Comment": [
      0,
      1,
      0
