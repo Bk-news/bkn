@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 598,
-   "news": 578,
+   "total": 617,
+   "news": 597,
    "articles": 20,
    "positive": 0,
-   "neutral": 598,
+   "neutral": 617,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 174,
-    "SA": 87,
-    "GB": 147,
+    "SA": 89,
+    "GB": 164,
     "FR": 18
    },
    "topics": {},
@@ -34681,7 +34681,7 @@
     "The Guardian": 47,
     "The New York Times": 67,
     "CNN": 4,
-    "Arab News": 72,
+    "Arab News": 74,
     "BBC": 13,
     "Al-Monitor": 29,
     "Financial Times": 10,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 80,
+    "Reuters": 97,
     "WSJ": 27,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34855,7 +34855,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     74,
      0
     ],
     "BBC": [
@@ -34985,7 +34985,7 @@
     ],
     "Reuters": [
      0,
-     80,
+     97,
      0
     ],
     "WSJ": [
@@ -35531,11 +35531,11 @@
    }
   },
   "2026-12-12": {
-   "total": 335,
-   "news": 333,
+   "total": 347,
+   "news": 345,
    "articles": 2,
    "positive": 0,
-   "neutral": 335,
+   "neutral": 347,
    "critical": 0,
    "mbs": 22,
    "countries": {
@@ -35552,7 +35552,7 @@
     "News of Bahrain": 1,
     "The Guardian": 27,
     "South China Morning Post": 1,
-    "Arab News": 57,
+    "Arab News": 58,
     "The New York Times": 28,
     "AP News": 5,
     "Le Monde.fr": 2,
@@ -35568,8 +35568,8 @@
     "WSJ": 10,
     "Bloomberg": 5,
     "The Economist": 2,
-    "The Times of Israel": 5,
-    "Türkiye Today": 1,
+    "The Times of Israel": 6,
+    "Türkiye Today": 2,
     "The Defense Post": 1,
     "tovima.com": 1,
     "Free Press Journal": 1,
@@ -35648,7 +35648,7 @@
     "Tri-City Herald": 1,
     "شفق نيوز": 1,
     "houseofsaud.com": 2,
-    "The New Arab": 2,
+    "The New Arab": 3,
     "Newser": 1,
     "Arab News PK": 1,
     "Hoodline": 1,
@@ -35656,7 +35656,14 @@
     "Egyptian Gazette": 1,
     "thecradle.co": 1,
     "TRT World": 1,
-    "Mediaite": 1
+    "Mediaite": 1,
+    "US Muslims": 1,
+    "IntelliNews": 2,
+    "NewsCord": 1,
+    "Time Magazine": 1,
+    "La Voce di New York": 1,
+    "Fast Company Middle East": 1,
+    "https://houseofsaud.com/": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35676,7 +35683,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     58,
      0
     ],
     "The New York Times": [
@@ -35756,12 +35763,12 @@
     ],
     "The Times of Israel": [
      0,
-     5,
+     6,
      0
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "The Defense Post": [
@@ -36156,7 +36163,7 @@
     ],
     "The New Arab": [
      0,
-     2,
+     3,
      0
     ],
     "Newser": [
@@ -36195,6 +36202,41 @@
      0
     ],
     "Mediaite": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     2,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Time Magazine": [
+     0,
+     1,
+     0
+    ],
+    "La Voce di New York": [
+     0,
+     1,
+     0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
      0,
      1,
      0
