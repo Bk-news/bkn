@@ -35531,11 +35531,11 @@
    }
   },
   "2026-12-12": {
-   "total": 350,
-   "news": 348,
+   "total": 351,
+   "news": 349,
    "articles": 2,
    "positive": 0,
-   "neutral": 350,
+   "neutral": 351,
    "critical": 0,
    "mbs": 22,
    "countries": {
@@ -35663,7 +35663,8 @@
     "Time Magazine": 1,
     "La Voce di New York": 1,
     "Fast Company Middle East": 1,
-    "https://houseofsaud.com/": 1
+    "https://houseofsaud.com/": 1,
+    "Bioengineer.org": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -36237,6 +36238,11 @@
      0
     ],
     "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
      0,
      1,
      0
