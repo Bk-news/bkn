@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 629,
-   "news": 609,
+   "total": 630,
+   "news": 610,
    "articles": 20,
    "positive": 0,
-   "neutral": 629,
+   "neutral": 630,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 174,
     "SA": 96,
-    "GB": 169,
+    "GB": 170,
     "FR": 18
    },
    "topics": {},
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 102,
+    "Reuters": 103,
     "WSJ": 27,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34985,7 +34985,7 @@
     ],
     "Reuters": [
      0,
-     102,
+     103,
      0
     ],
     "WSJ": [
@@ -36262,19 +36262,19 @@
    }
   },
   "2026-12-13": {
-   "total": 26,
-   "news": 26,
+   "total": 29,
+   "news": 29,
    "articles": 0,
    "positive": 0,
-   "neutral": 26,
+   "neutral": 29,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 3,
-    "US": 7,
+    "US": 8,
     "FR": 1,
     "HK": 1,
-    "GB": 1
+    "GB": 2
    },
    "topics": {},
    "sources": {
@@ -36283,20 +36283,21 @@
     "Eurasia Review": 2,
     "France 24": 1,
     "South China Morning Post": 1,
-    "Al-Monitor": 1,
+    "Al-Monitor": 2,
     "NewsCord": 1,
     "The New York Times": 1,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 1,
+    "Reuters": 2,
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
     "Israel National News": 1,
     "The Business Standard": 1,
     "IQAir": 1,
     "PressTV": 1,
-    "The Express Tribune": 1
+    "The Express Tribune": 1,
+    "巴士的報": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36326,7 +36327,7 @@
     ],
     "Al-Monitor": [
      0,
-     1,
+     2,
      0
     ],
     "NewsCord": [
@@ -36356,7 +36357,7 @@
     ],
     "Reuters": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Eye": [
@@ -36390,6 +36391,11 @@
      0
     ],
     "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
      0,
      1,
      0
