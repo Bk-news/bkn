@@ -34659,15 +34659,15 @@
    }
   },
   "2026-12-11": {
-   "total": 640,
-   "news": 620,
+   "total": 643,
+   "news": 623,
    "articles": 20,
    "positive": 0,
-   "neutral": 640,
+   "neutral": 643,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 176,
+    "US": 179,
     "SA": 102,
     "GB": 172,
     "FR": 18
@@ -34679,7 +34679,7 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 47,
-    "The New York Times": 68,
+    "The New York Times": 71,
     "CNN": 4,
     "Arab News": 87,
     "BBC": 14,
@@ -34845,7 +34845,7 @@
     ],
     "The New York Times": [
      0,
-     68,
+     71,
      0
     ],
     "CNN": [
@@ -35531,17 +35531,17 @@
    }
   },
   "2026-12-12": {
-   "total": 386,
-   "news": 384,
+   "total": 400,
+   "news": 398,
    "articles": 2,
    "positive": 0,
-   "neutral": 386,
+   "neutral": 400,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 73,
+    "GB": 83,
     "HK": 2,
-    "SA": 71,
+    "SA": 73,
     "US": 66,
     "FR": 12,
     "DE": 5,
@@ -35552,12 +35552,12 @@
     "News of Bahrain": 1,
     "The Guardian": 27,
     "South China Morning Post": 2,
-    "Arab News": 73,
+    "Arab News": 75,
     "The New York Times": 33,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 3,
-    "Reuters": 37,
+    "Reuters": 47,
     "Spiegel": 5,
     "France 24": 11,
     "Al-Monitor": 13,
@@ -35590,7 +35590,7 @@
     "شبكة يافا الإخبارية": 3,
     "Middle East Eye": 4,
     "Tech In Africa": 1,
-    "New Age BD": 1,
+    "New Age BD": 2,
     "Anadolu Ajansı": 3,
     "The Times of India": 4,
     "وكالة الأنباء السعودية": 1,
@@ -35668,7 +35668,8 @@
     "CairoScene": 1,
     "وكالة سوا الإخبارية": 1,
     "Denkstrom": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "JFeed": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35688,7 +35689,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     75,
      0
     ],
     "The New York Times": [
@@ -35713,7 +35714,7 @@
     ],
     "Reuters": [
      0,
-     37,
+     47,
      0
     ],
     "Spiegel": [
@@ -35878,7 +35879,7 @@
     ],
     "New Age BD": [
      0,
-     1,
+     2,
      0
     ],
     "Anadolu Ajansı": [
@@ -36270,19 +36271,24 @@
      0,
      1,
      0
+    ],
+    "JFeed": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 139,
-   "news": 139,
+   "total": 162,
+   "news": 162,
    "articles": 0,
    "positive": 0,
-   "neutral": 139,
+   "neutral": 162,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 27,
+    "SA": 36,
     "US": 30,
     "FR": 17,
     "HK": 4,
@@ -36292,7 +36298,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 19,
+    "Arab News": 29,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
@@ -36303,7 +36309,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 14,
+    "Reuters": 15,
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36313,7 +36319,7 @@
     "The Express Tribune": 1,
     "巴士的報": 1,
     "Yonhap News Agency": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 12,
     "Axios": 1,
     "Spiegel": 2,
     "AP News": 2,
@@ -36338,16 +36344,23 @@
     "Mena FN": 1,
     "The National": 1,
     "MLQ.ai": 1,
-    "www.thesamaja.com": 1,
+    "www.thesamaja.com": 2,
     "Al Jazeera": 1,
-    "Yeni Safak English": 1,
-    "A News": 1,
-    "Islamic Development Bank": 1
+    "Yeni Safak English": 2,
+    "A News": 2,
+    "Islamic Development Bank": 1,
+    "www.inss.org.il": 1,
+    "thesamaja.com": 1,
+    "Yahoo Finance": 1,
+    "8AM Media": 1,
+    "Arabian Business": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Arab News PK": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     19,
+     29,
      0
     ],
     "WSJ": [
@@ -36402,7 +36415,7 @@
     ],
     "Reuters": [
      0,
-     14,
+     15,
      0
     ],
     "Middle East Eye": [
@@ -36452,7 +36465,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     12,
      0
     ],
     "Axios": [
@@ -36577,7 +36590,7 @@
     ],
     "www.thesamaja.com": [
      0,
-     1,
+     2,
      0
     ],
     "Al Jazeera": [
@@ -36587,15 +36600,50 @@
     ],
     "Yeni Safak English": [
      0,
-     1,
+     2,
      0
     ],
     "A News": [
      0,
-     1,
+     2,
      0
     ],
     "Islamic Development Bank": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "thesamaja.com": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "8AM Media": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
      0,
      1,
      0
