@@ -35531,11 +35531,11 @@
    }
   },
   "2026-12-12": {
-   "total": 404,
-   "news": 402,
+   "total": 405,
+   "news": 403,
    "articles": 2,
    "positive": 0,
-   "neutral": 404,
+   "neutral": 405,
    "critical": 0,
    "mbs": 22,
    "countries": {
@@ -35670,7 +35670,8 @@
     "Denkstrom": 1,
     "DW.com": 1,
     "JFeed": 1,
-    "New Castle News": 1
+    "New Castle News": 1,
+    "The American Bazaar": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -36279,6 +36280,11 @@
      0
     ],
     "New Castle News": [
+     0,
+     1,
+     0
+    ],
+    "The American Bazaar": [
      0,
      1,
      0
