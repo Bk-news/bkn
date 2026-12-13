@@ -36286,11 +36286,11 @@
    }
   },
   "2026-12-13": {
-   "total": 232,
-   "news": 232,
+   "total": 236,
+   "news": 236,
    "articles": 0,
    "positive": 0,
-   "neutral": 232,
+   "neutral": 236,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -36298,7 +36298,7 @@
     "US": 32,
     "FR": 17,
     "HK": 4,
-    "GB": 24,
+    "GB": 25,
     "DE": 2,
     "JP": 1
    },
@@ -36330,7 +36330,7 @@
     "Spiegel": 2,
     "AP News": 2,
     "BBC": 1,
-    "The Guardian": 5,
+    "The Guardian": 6,
     "Bloomberg": 4,
     "Le Monde.fr": 5,
     "Outlook India": 1,
@@ -36368,7 +36368,7 @@
     "KarloBag.eu": 1,
     "Travel & Tourism News Middle East": 1,
     "New Age BD": 3,
-    "jawlah.co": 2,
+    "jawlah.co": 3,
     "Мілітарний": 1,
     "The Defense Post": 1,
     "Laredo Morning Times": 1,
@@ -36391,7 +36391,9 @@
     "Breakingthenews.net": 1,
     "Modern Diplomacy": 1,
     "WTOP News": 1,
-    "Diari ARA": 1
+    "Diari ARA": 1,
+    "مركز سوث24": 1,
+    "Magzter": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36526,7 +36528,7 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "Bloomberg": [
@@ -36716,7 +36718,7 @@
     ],
     "jawlah.co": [
      0,
-     2,
+     3,
      0
     ],
     "Мілітарний": [
@@ -36830,6 +36832,16 @@
      0
     ],
     "Diari ARA": [
+     0,
+     1,
+     0
+    ],
+    "مركز سوث24": [
+     0,
+     1,
+     0
+    ],
+    "Magzter": [
      0,
      1,
      0
