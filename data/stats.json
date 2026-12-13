@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 541,
-   "news": 521,
+   "total": 543,
+   "news": 523,
    "articles": 20,
    "positive": 0,
-   "neutral": 541,
+   "neutral": 543,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 162,
     "SA": 72,
-    "GB": 117,
+    "GB": 119,
     "FR": 18
    },
    "topics": {},
@@ -34682,7 +34682,7 @@
     "The New York Times": 58,
     "CNN": 3,
     "Arab News": 57,
-    "BBC": 11,
+    "BBC": 13,
     "Al-Monitor": 29,
     "Financial Times": 10,
     "AP News": 4,
@@ -34860,7 +34860,7 @@
     ],
     "BBC": [
      0,
-     11,
+     13,
      0
     ],
     "Al-Monitor": [
@@ -35531,42 +35531,42 @@
    }
   },
   "2026-12-12": {
-   "total": 163,
-   "news": 162,
+   "total": 195,
+   "news": 194,
    "articles": 1,
    "positive": 0,
-   "neutral": 163,
+   "neutral": 195,
    "critical": 0,
-   "mbs": 6,
+   "mbs": 9,
    "countries": {
-    "GB": 31,
+    "GB": 39,
     "HK": 1,
-    "SA": 19,
-    "US": 38,
-    "FR": 8,
+    "SA": 26,
+    "US": 49,
+    "FR": 11,
     "DE": 5,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 19,
+    "The Guardian": 23,
     "South China Morning Post": 1,
-    "Arab News": 21,
-    "The New York Times": 16,
+    "Arab News": 26,
+    "The New York Times": 20,
     "AP News": 5,
     "Le Monde.fr": 2,
     "Middle East Monitor": 2,
-    "Reuters": 5,
+    "Reuters": 8,
     "Spiegel": 5,
-    "France 24": 6,
-    "Al-Monitor": 7,
+    "France 24": 9,
+    "Al-Monitor": 10,
     "Financial Times": 3,
     "Nikkei Asia": 1,
-    "BBC": 4,
+    "BBC": 5,
     "CNN": 3,
-    "WSJ": 5,
-    "Bloomberg": 4,
+    "WSJ": 8,
+    "Bloomberg": 5,
     "The Economist": 1,
     "The Times of Israel": 3,
     "Türkiye Today": 1,
@@ -35608,9 +35608,11 @@
     "EA WorldView": 1,
     "eKathimerini.com": 1,
     "The Independent": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 6,
     "اسلام تايمز": 1,
-    "WE News English": 1
+    "WE News English": 1,
+    "Times of Islamabad": 1,
+    "The Peninsula Qatar": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35620,7 +35622,7 @@
     ],
     "The Guardian": [
      0,
-     19,
+     23,
      0
     ],
     "South China Morning Post": [
@@ -35630,12 +35632,12 @@
     ],
     "Arab News": [
      0,
-     21,
+     26,
      0
     ],
     "The New York Times": [
      0,
-     16,
+     20,
      0
     ],
     "AP News": [
@@ -35655,7 +35657,7 @@
     ],
     "Reuters": [
      0,
-     5,
+     8,
      0
     ],
     "Spiegel": [
@@ -35665,12 +35667,12 @@
     ],
     "France 24": [
      0,
-     6,
+     9,
      0
     ],
     "Al-Monitor": [
      0,
-     7,
+     10,
      0
     ],
     "Financial Times": [
@@ -35685,7 +35687,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -35695,12 +35697,12 @@
     ],
     "WSJ": [
      0,
-     5,
+     8,
      0
     ],
     "Bloomberg": [
      0,
-     4,
+     5,
      0
     ],
     "The Economist": [
@@ -35910,7 +35912,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     6,
      0
     ],
     "اسلام تايمز": [
@@ -35922,28 +35924,39 @@
      0,
      1,
      0
+    ],
+    "Times of Islamabad": [
+     0,
+     1,
+     0
+    ],
+    "The Peninsula Qatar": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 14,
-   "news": 14,
+   "total": 20,
+   "news": 20,
    "articles": 0,
    "positive": 0,
-   "neutral": 14,
+   "neutral": 20,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 2,
-    "US": 6,
+    "US": 7,
     "FR": 1,
-    "HK": 1
+    "HK": 1,
+    "GB": 1
    },
    "topics": {},
    "sources": {
     "Arab News": 2,
-    "WSJ": 3,
-    "Eurasia Review": 1,
+    "WSJ": 4,
+    "Eurasia Review": 2,
     "France 24": 1,
     "South China Morning Post": 1,
     "Al-Monitor": 1,
@@ -35951,7 +35964,10 @@
     "The New York Times": 1,
     "CNN": 1,
     "Football Ground Guide": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "Reuters": 1,
+    "Middle East Eye": 1,
+    "Vietnam.vn": 2
    },
    "sourceTone": {
     "Arab News": [
@@ -35961,12 +35977,12 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Eurasia Review": [
      0,
-     1,
+     2,
      0
     ],
     "France 24": [
@@ -36007,6 +36023,21 @@
     "Iran International": [
      0,
      1,
+     0
+    ],
+    "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Vietnam.vn": [
+     0,
+     2,
      0
     ]
    }
