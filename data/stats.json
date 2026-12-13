@@ -36286,25 +36286,25 @@
    }
   },
   "2026-12-13": {
-   "total": 207,
-   "news": 207,
+   "total": 209,
+   "news": 209,
    "articles": 0,
    "positive": 0,
-   "neutral": 207,
+   "neutral": 209,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 36,
+    "SA": 37,
     "US": 31,
     "FR": 17,
     "HK": 4,
-    "GB": 20,
+    "GB": 21,
     "DE": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 31,
+    "Arab News": 32,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
@@ -36315,7 +36315,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 15,
+    "Reuters": 16,
     "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36392,7 +36392,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     31,
+     32,
      0
     ],
     "WSJ": [
@@ -36447,7 +36447,7 @@
     ],
     "Reuters": [
      0,
-     15,
+     16,
      0
     ],
     "Middle East Eye": [
