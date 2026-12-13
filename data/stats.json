@@ -34659,17 +34659,17 @@
    }
   },
   "2026-12-11": {
-   "total": 575,
-   "news": 555,
+   "total": 598,
+   "news": 578,
    "articles": 20,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 598,
    "critical": 0,
    "mbs": 52,
    "countries": {
-    "US": 172,
-    "SA": 78,
-    "GB": 135,
+    "US": 174,
+    "SA": 87,
+    "GB": 147,
     "FR": 18
    },
    "topics": {},
@@ -34679,9 +34679,9 @@
     "Saudi Gazette": 21,
     "The Seattle Times": 1,
     "The Guardian": 47,
-    "The New York Times": 66,
-    "CNN": 3,
-    "Arab News": 63,
+    "The New York Times": 67,
+    "CNN": 4,
+    "Arab News": 72,
     "BBC": 13,
     "Al-Monitor": 29,
     "Financial Times": 10,
@@ -34707,7 +34707,7 @@
     "Foreign Policy": 9,
     "DNE Africa": 1,
     "The Washington Post": 5,
-    "Reuters": 68,
+    "Reuters": 80,
     "WSJ": 27,
     "Atlantic Council": 7,
     "The Economist": 1,
@@ -34845,17 +34845,17 @@
     ],
     "The New York Times": [
      0,
-     66,
+     67,
      0
     ],
     "CNN": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News": [
      0,
-     63,
+     72,
      0
     ],
     "BBC": [
@@ -34985,7 +34985,7 @@
     ],
     "Reuters": [
      0,
-     68,
+     80,
      0
     ],
     "WSJ": [
@@ -35531,17 +35531,17 @@
    }
   },
   "2026-12-12": {
-   "total": 320,
-   "news": 319,
-   "articles": 1,
+   "total": 335,
+   "news": 333,
+   "articles": 2,
    "positive": 0,
-   "neutral": 320,
+   "neutral": 335,
    "critical": 0,
-   "mbs": 20,
+   "mbs": 22,
    "countries": {
-    "GB": 62,
+    "GB": 64,
     "HK": 1,
-    "SA": 53,
+    "SA": 56,
     "US": 60,
     "FR": 12,
     "DE": 5,
@@ -35550,13 +35550,13 @@
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 26,
+    "The Guardian": 27,
     "South China Morning Post": 1,
-    "Arab News": 54,
+    "Arab News": 57,
     "The New York Times": 28,
     "AP News": 5,
     "Le Monde.fr": 2,
-    "Middle East Monitor": 2,
+    "Middle East Monitor": 3,
     "Reuters": 29,
     "Spiegel": 5,
     "France 24": 11,
@@ -35567,7 +35567,7 @@
     "CNN": 3,
     "WSJ": 10,
     "Bloomberg": 5,
-    "The Economist": 1,
+    "The Economist": 2,
     "The Times of Israel": 5,
     "Türkiye Today": 1,
     "The Defense Post": 1,
@@ -35635,7 +35635,7 @@
     "NST Online": 1,
     "Neutron Bytes": 1,
     "يمن مونيتور": 1,
-    "Israel National News": 1,
+    "Israel National News": 2,
     "The Esports Advocate": 1,
     "The Voice of Africa": 1,
     "Yahoo Sports": 1,
@@ -35647,10 +35647,16 @@
     "The Hill": 1,
     "Tri-City Herald": 1,
     "شفق نيوز": 1,
-    "houseofsaud.com": 1,
-    "The New Arab": 1,
+    "houseofsaud.com": 2,
+    "The New Arab": 2,
     "Newser": 1,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "Hoodline": 1,
+    "TeslaNorth.com": 1,
+    "Egyptian Gazette": 1,
+    "thecradle.co": 1,
+    "TRT World": 1,
+    "Mediaite": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35660,7 +35666,7 @@
     ],
     "The Guardian": [
      0,
-     26,
+     27,
      0
     ],
     "South China Morning Post": [
@@ -35670,7 +35676,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     57,
      0
     ],
     "The New York Times": [
@@ -35690,7 +35696,7 @@
     ],
     "Middle East Monitor": [
      0,
-     2,
+     3,
      0
     ],
     "Reuters": [
@@ -35745,7 +35751,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "The Times of Israel": [
@@ -36085,7 +36091,7 @@
     ],
     "Israel National News": [
      0,
-     1,
+     2,
      0
     ],
     "The Esports Advocate": [
@@ -36145,12 +36151,12 @@
     ],
     "houseofsaud.com": [
      0,
-     1,
+     2,
      0
     ],
     "The New Arab": [
      0,
-     1,
+     2,
      0
     ],
     "Newser": [
@@ -36162,15 +36168,45 @@
      0,
      1,
      0
+    ],
+    "Hoodline": [
+     0,
+     1,
+     0
+    ],
+    "TeslaNorth.com": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "Mediaite": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-13": {
-   "total": 23,
-   "news": 23,
+   "total": 25,
+   "news": 25,
    "articles": 0,
    "positive": 0,
-   "neutral": 23,
+   "neutral": 25,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -36197,7 +36233,9 @@
     "Middle East Eye": 1,
     "Vietnam.vn": 2,
     "Israel National News": 1,
-    "The Business Standard": 1
+    "The Business Standard": 1,
+    "IQAir": 1,
+    "PressTV": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36276,6 +36314,16 @@
      0
     ],
     "The Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "PressTV": [
      0,
      1,
      0
