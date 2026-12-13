@@ -36280,13 +36280,13 @@
    }
   },
   "2026-12-13": {
-   "total": 162,
-   "news": 162,
+   "total": 202,
+   "news": 202,
    "articles": 0,
    "positive": 0,
-   "neutral": 162,
+   "neutral": 202,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
     "SA": 36,
     "US": 30,
@@ -36298,22 +36298,22 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 29,
+    "Arab News": 31,
     "WSJ": 7,
     "Eurasia Review": 2,
     "France 24": 12,
     "South China Morning Post": 4,
     "Al-Monitor": 7,
-    "NewsCord": 1,
+    "NewsCord": 2,
     "The New York Times": 9,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
     "Reuters": 15,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
-    "The Business Standard": 1,
+    "The Business Standard": 3,
     "IQAir": 1,
     "PressTV": 1,
     "The Express Tribune": 1,
@@ -36325,7 +36325,7 @@
     "AP News": 2,
     "BBC": 1,
     "The Guardian": 4,
-    "Bloomberg": 2,
+    "Bloomberg": 4,
     "Le Monde.fr": 5,
     "Outlook India": 1,
     "Financial Times": 2,
@@ -36337,12 +36337,12 @@
     "The Hindu": 1,
     "Nessma TV": 1,
     "Forbes Middle East": 1,
-    "سانا": 1,
+    "سانا": 2,
     "Fox News": 1,
     "Kuwait Times": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "Mena FN": 1,
-    "The National": 1,
+    "The National": 2,
     "MLQ.ai": 1,
     "www.thesamaja.com": 2,
     "Al Jazeera": 1,
@@ -36354,13 +36354,38 @@
     "Yahoo Finance": 1,
     "8AM Media": 1,
     "Arabian Business": 1,
-    "ASHARQ AL-AWSAT English": 1,
-    "Arab News PK": 1
+    "ASHARQ AL-AWSAT English": 3,
+    "Arab News PK": 1,
+    "Investing.com": 1,
+    "Investing.com India": 1,
+    "Gulf News": 1,
+    "KarloBag.eu": 1,
+    "Travel & Tourism News Middle East": 1,
+    "New Age BD": 1,
+    "jawlah.co": 2,
+    "Мілітарний": 1,
+    "The Defense Post": 1,
+    "Laredo Morning Times": 1,
+    "The Arab Weekly": 1,
+    "IndexBox": 1,
+    "IDNFinancials": 1,
+    "www.indiagazette.com": 1,
+    "horn review": 1,
+    "Middle East Online": 1,
+    "The Observer": 2,
+    "Fox 59": 1,
+    "Zawya": 1,
+    "Mehr News Agency": 1,
+    "شفق نيوز": 1,
+    "TelegraphHerald.com": 1,
+    "Khaama Press": 1,
+    "ABNA English": 1,
+    "Dhaka Tribune": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     29,
+     31,
      0
     ],
     "WSJ": [
@@ -36390,7 +36415,7 @@
     ],
     "NewsCord": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
@@ -36420,7 +36445,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Vietnam.vn": [
@@ -36435,7 +36460,7 @@
     ],
     "The Business Standard": [
      0,
-     1,
+     3,
      0
     ],
     "IQAir": [
@@ -36495,7 +36520,7 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     4,
      0
     ],
     "Le Monde.fr": [
@@ -36555,7 +36580,7 @@
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "Fox News": [
@@ -36570,7 +36595,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Mena FN": [
@@ -36580,7 +36605,7 @@
     ],
     "The National": [
      0,
-     1,
+     2,
      0
     ],
     "MLQ.ai": [
@@ -36640,10 +36665,135 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     3,
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com India": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "KarloBag.eu": [
+     0,
+     1,
+     0
+    ],
+    "Travel & Tourism News Middle East": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
+     0,
+     2,
+     0
+    ],
+    "Мілітарний": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Laredo Morning Times": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "IndexBox": [
+     0,
+     1,
+     0
+    ],
+    "IDNFinancials": [
+     0,
+     1,
+     0
+    ],
+    "www.indiagazette.com": [
+     0,
+     1,
+     0
+    ],
+    "horn review": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "The Observer": [
+     0,
+     2,
+     0
+    ],
+    "Fox 59": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "TelegraphHerald.com": [
+     0,
+     1,
+     0
+    ],
+    "Khaama Press": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     1,
+     0
+    ],
+    "Dhaka Tribune": [
      0,
      1,
      0
