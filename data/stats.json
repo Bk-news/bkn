@@ -36286,11 +36286,11 @@
    }
   },
   "2026-12-13": {
-   "total": 238,
-   "news": 238,
+   "total": 239,
+   "news": 239,
    "articles": 0,
    "positive": 0,
-   "neutral": 238,
+   "neutral": 239,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -36394,7 +36394,8 @@
     "Diari ARA": 1,
     "مركز سوث24": 1,
     "Magzter": 1,
-    "World Israel News": 1
+    "World Israel News": 1,
+    "Sentinel Colorado": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36848,6 +36849,11 @@
      0
     ],
     "World Israel News": [
+     0,
+     1,
+     0
+    ],
+    "Sentinel Colorado": [
      0,
      1,
      0
