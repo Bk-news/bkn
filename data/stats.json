@@ -34659,18 +34659,18 @@
    }
   },
   "2026-12-11": {
-   "total": 540,
-   "news": 520,
+   "total": 541,
+   "news": 521,
    "articles": 20,
    "positive": 0,
-   "neutral": 540,
+   "neutral": 541,
    "critical": 0,
    "mbs": 52,
    "countries": {
     "US": 162,
     "SA": 72,
     "GB": 117,
-    "FR": 17
+    "FR": 18
    },
    "topics": {},
    "sources": {
@@ -34711,7 +34711,7 @@
     "WSJ": 25,
     "Atlantic Council": 7,
     "The Economist": 1,
-    "Le Monde.fr": 1,
+    "Le Monde.fr": 2,
     "Foreign Affairs": 3,
     "Yahoo": 1,
     "وكالة سوا الإخبارية": 2,
@@ -35005,7 +35005,7 @@
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "Foreign Affairs": [
@@ -35531,42 +35531,42 @@
    }
   },
   "2026-12-12": {
-   "total": 138,
-   "news": 137,
+   "total": 163,
+   "news": 162,
    "articles": 1,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 163,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 6,
    "countries": {
-    "GB": 22,
+    "GB": 31,
     "HK": 1,
-    "SA": 16,
-    "US": 30,
-    "FR": 5,
+    "SA": 19,
+    "US": 38,
+    "FR": 8,
     "DE": 5,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 16,
+    "The Guardian": 19,
     "South China Morning Post": 1,
-    "Arab News": 20,
-    "The New York Times": 14,
-    "AP News": 3,
-    "Le Monde.fr": 1,
+    "Arab News": 21,
+    "The New York Times": 16,
+    "AP News": 5,
+    "Le Monde.fr": 2,
     "Middle East Monitor": 2,
-    "Reuters": 3,
+    "Reuters": 5,
     "Spiegel": 5,
-    "France 24": 4,
-    "Al-Monitor": 5,
-    "Financial Times": 2,
+    "France 24": 6,
+    "Al-Monitor": 7,
+    "Financial Times": 3,
     "Nikkei Asia": 1,
-    "BBC": 1,
+    "BBC": 4,
     "CNN": 3,
     "WSJ": 5,
-    "Bloomberg": 2,
+    "Bloomberg": 4,
     "The Economist": 1,
     "The Times of Israel": 3,
     "Türkiye Today": 1,
@@ -35608,7 +35608,9 @@
     "EA WorldView": 1,
     "eKathimerini.com": 1,
     "The Independent": 1,
-    "Saudi Gazette": 1
+    "Saudi Gazette": 3,
+    "اسلام تايمز": 1,
+    "WE News English": 1
    },
    "sourceTone": {
     "News of Bahrain": [
@@ -35618,7 +35620,7 @@
     ],
     "The Guardian": [
      0,
-     16,
+     19,
      0
     ],
     "South China Morning Post": [
@@ -35628,22 +35630,22 @@
     ],
     "Arab News": [
      0,
-     20,
+     21,
      0
     ],
     "The New York Times": [
      0,
-     14,
+     16,
      0
     ],
     "AP News": [
      0,
-     3,
+     5,
      0
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Monitor": [
@@ -35653,7 +35655,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     5,
      0
     ],
     "Spiegel": [
@@ -35663,17 +35665,17 @@
     ],
     "France 24": [
      0,
-     4,
+     6,
      0
     ],
     "Al-Monitor": [
      0,
-     5,
+     7,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "Nikkei Asia": [
@@ -35683,7 +35685,7 @@
     ],
     "BBC": [
      0,
-     1,
+     4,
      0
     ],
     "CNN": [
@@ -35698,7 +35700,7 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     4,
      0
     ],
     "The Economist": [
@@ -35907,6 +35909,102 @@
      0
     ],
     "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "WE News English": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-13": {
+   "total": 14,
+   "news": 14,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 14,
+   "critical": 0,
+   "mbs": 1,
+   "countries": {
+    "SA": 2,
+    "US": 6,
+    "FR": 1,
+    "HK": 1
+   },
+   "topics": {},
+   "sources": {
+    "Arab News": 2,
+    "WSJ": 3,
+    "Eurasia Review": 1,
+    "France 24": 1,
+    "South China Morning Post": 1,
+    "Al-Monitor": 1,
+    "NewsCord": 1,
+    "The New York Times": 1,
+    "CNN": 1,
+    "Football Ground Guide": 1,
+    "Iran International": 1
+   },
+   "sourceTone": {
+    "Arab News": [
+     0,
+     2,
+     0
+    ],
+    "WSJ": [
+     0,
+     3,
+     0
+    ],
+    "Eurasia Review": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Football Ground Guide": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
      0,
      1,
      0
