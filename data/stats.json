@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 336,
-   "news": 336,
+   "total": 337,
+   "news": 337,
    "articles": 0,
    "positive": 0,
-   "neutral": 336,
+   "neutral": 337,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 72,
-    "US": 56,
+    "US": 57,
     "FR": 20,
     "HK": 6,
     "GB": 44,
@@ -36344,7 +36344,7 @@
     "The Washington Post": 1,
     "Nikkei Asia": 1,
     "Energy News Beat": 1,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 5,
     "Howl.Link": 1,
     "The Hindu": 1,
     "Nessma TV": 1,
@@ -36590,7 +36590,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "Howl.Link": [
@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 149,
-   "news": 149,
+   "total": 151,
+   "news": 151,
    "articles": 0,
    "positive": 0,
-   "neutral": 149,
+   "neutral": 151,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 35,
-    "US": 26,
+    "US": 27,
     "SA": 4,
     "DE": 1,
     "FR": 15,
@@ -36970,7 +36970,7 @@
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
     "Reuters": 16,
-    "Bloomberg.com": 16,
+    "Bloomberg.com": 17,
     "The Guardian": 13,
     "Arab News": 5,
     "Idaho State Journal": 1,
@@ -37031,7 +37031,8 @@
     "The Economic Times": 1,
     "PRESS Insider": 1,
     "The Express Tribune": 1,
-    "cwibc.co.id": 1
+    "cwibc.co.id": 1,
+    "Hiiraan Online": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37046,7 +37047,7 @@
     ],
     "Bloomberg.com": [
      0,
-     16,
+     17,
      0
     ],
     "The Guardian": [
@@ -37350,6 +37351,11 @@
      0
     ],
     "cwibc.co.id": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
      0,
      1,
      0
