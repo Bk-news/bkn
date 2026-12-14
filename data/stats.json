@@ -36945,19 +36945,19 @@
    }
   },
   "2026-12-14": {
-   "total": 119,
-   "news": 119,
+   "total": 122,
+   "news": 122,
    "articles": 0,
    "positive": 0,
-   "neutral": 119,
+   "neutral": 122,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 26,
+    "GB": 27,
     "US": 21,
     "SA": 4,
     "DE": 1,
-    "FR": 12,
+    "FR": 13,
     "JP": 1
    },
    "topics": {},
@@ -36972,10 +36972,10 @@
     "Spiegel": 1,
     "Financial Times": 4,
     "AP News": 1,
-    "France 24": 12,
+    "France 24": 13,
     "WSJ": 3,
     "Al-Monitor": 1,
-    "BBC": 2,
+    "BBC": 3,
     "Nikkei Asia": 1,
     "UA.NEWS": 1,
     "The Seattle Times": 1,
@@ -37016,7 +37016,8 @@
     "Iran International": 1,
     "CairoScene": 1,
     "Al Arabiya English": 1,
-    "Moneycontrol.com": 1
+    "Moneycontrol.com": 1,
+    "سانا": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37071,7 +37072,7 @@
     ],
     "France 24": [
      0,
-     12,
+     13,
      0
     ],
     "WSJ": [
@@ -37086,7 +37087,7 @@
     ],
     "BBC": [
      0,
-     2,
+     3,
      0
     ],
     "Nikkei Asia": [
@@ -37290,6 +37291,11 @@
      0
     ],
     "Moneycontrol.com": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
      0,
      1,
      0
