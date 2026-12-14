@@ -36945,11 +36945,11 @@
    }
   },
   "2026-12-14": {
-   "total": 145,
-   "news": 145,
+   "total": 146,
+   "news": 146,
    "articles": 0,
    "positive": 0,
-   "neutral": 145,
+   "neutral": 146,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -37022,7 +37022,8 @@
     "1News.az": 1,
     "Mena FN": 1,
     "Arab Times Kuwait News": 1,
-    "The Economic Times": 1
+    "The Economic Times": 1,
+    "PRESS Insider": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37326,6 +37327,11 @@
      0
     ],
     "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "PRESS Insider": [
      0,
      1,
      0
