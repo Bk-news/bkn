@@ -36945,11 +36945,11 @@
    }
   },
   "2026-12-14": {
-   "total": 141,
-   "news": 141,
+   "total": 144,
+   "news": 144,
    "articles": 0,
    "positive": 0,
-   "neutral": 141,
+   "neutral": 144,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -37019,7 +37019,10 @@
     "Moneycontrol.com": 1,
     "سانا": 1,
     "Bylines Network": 1,
-    "1News.az": 1
+    "1News.az": 1,
+    "Mena FN": 1,
+    "Arab Times Kuwait News": 1,
+    "The Economic Times": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37308,6 +37311,21 @@
      0
     ],
     "1News.az": [
+     0,
+     1,
+     0
+    ],
+    "Mena FN": [
+     0,
+     1,
+     0
+    ],
+    "Arab Times Kuwait News": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
      0,
      1,
      0
