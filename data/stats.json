@@ -36292,11 +36292,11 @@
    }
   },
   "2026-12-13": {
-   "total": 337,
-   "news": 337,
+   "total": 338,
+   "news": 338,
    "articles": 0,
    "positive": 0,
-   "neutral": 337,
+   "neutral": 338,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -36304,7 +36304,7 @@
     "US": 57,
     "FR": 20,
     "HK": 6,
-    "GB": 44,
+    "GB": 45,
     "DE": 2,
     "JP": 1
    },
@@ -36336,7 +36336,7 @@
     "Spiegel": 2,
     "AP News": 11,
     "BBC": 2,
-    "The Guardian": 14,
+    "The Guardian": 15,
     "Bloomberg": 4,
     "Le Monde.fr": 6,
     "Outlook India": 1,
@@ -36550,7 +36550,7 @@
     ],
     "The Guardian": [
      0,
-     14,
+     15,
      0
     ],
     "Bloomberg": [
@@ -36951,11 +36951,11 @@
    }
   },
   "2026-12-14": {
-   "total": 151,
-   "news": 151,
+   "total": 152,
+   "news": 152,
    "articles": 0,
    "positive": 0,
-   "neutral": 151,
+   "neutral": 152,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -37032,7 +37032,8 @@
     "PRESS Insider": 1,
     "The Express Tribune": 1,
     "cwibc.co.id": 1,
-    "Hiiraan Online": 1
+    "Hiiraan Online": 1,
+    "شفق نيوز": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37356,6 +37357,11 @@
      0
     ],
     "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
      0,
      1,
      0
