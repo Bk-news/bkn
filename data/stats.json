@@ -36945,26 +36945,26 @@
    }
   },
   "2026-12-14": {
-   "total": 131,
-   "news": 131,
+   "total": 135,
+   "news": 135,
    "articles": 0,
    "positive": 0,
-   "neutral": 131,
+   "neutral": 135,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 32,
-    "US": 24,
+    "US": 25,
     "SA": 4,
     "DE": 1,
-    "FR": 13,
+    "FR": 14,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
     "Reuters": 13,
-    "Bloomberg.com": 14,
+    "Bloomberg.com": 15,
     "The Guardian": 13,
     "Arab News": 5,
     "Idaho State Journal": 1,
@@ -36972,7 +36972,7 @@
     "Spiegel": 1,
     "Financial Times": 4,
     "AP News": 1,
-    "France 24": 13,
+    "France 24": 14,
     "WSJ": 3,
     "Al-Monitor": 1,
     "BBC": 3,
@@ -37017,7 +37017,9 @@
     "CairoScene": 1,
     "Al Arabiya English": 1,
     "Moneycontrol.com": 1,
-    "سانا": 1
+    "سانا": 1,
+    "Bylines Network": 1,
+    "1News.az": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37032,7 +37034,7 @@
     ],
     "Bloomberg.com": [
      0,
-     14,
+     15,
      0
     ],
     "The Guardian": [
@@ -37072,7 +37074,7 @@
     ],
     "France 24": [
      0,
-     13,
+     14,
      0
     ],
     "WSJ": [
@@ -37296,6 +37298,16 @@
      0
     ],
     "سانا": [
+     0,
+     1,
+     0
+    ],
+    "Bylines Network": [
+     0,
+     1,
+     0
+    ],
+    "1News.az": [
      0,
      1,
      0
