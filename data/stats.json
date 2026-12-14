@@ -35531,18 +35531,18 @@
    }
   },
   "2026-12-12": {
-   "total": 408,
-   "news": 406,
+   "total": 416,
+   "news": 414,
    "articles": 2,
    "positive": 0,
-   "neutral": 408,
+   "neutral": 416,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 83,
+    "GB": 87,
     "HK": 2,
     "SA": 74,
-    "US": 69,
+    "US": 73,
     "FR": 13,
     "DE": 5,
     "JP": 1
@@ -35550,11 +35550,11 @@
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 27,
+    "The Guardian": 31,
     "South China Morning Post": 2,
     "Arab News": 76,
     "The New York Times": 35,
-    "AP News": 5,
+    "AP News": 9,
     "Le Monde.fr": 3,
     "Middle East Monitor": 3,
     "Reuters": 47,
@@ -35681,7 +35681,7 @@
     ],
     "The Guardian": [
      0,
-     27,
+     31,
      0
     ],
     "South China Morning Post": [
@@ -35701,7 +35701,7 @@
     ],
     "AP News": [
      0,
-     5,
+     9,
      0
     ],
     "Le Monde.fr": [
@@ -36292,28 +36292,28 @@
    }
   },
   "2026-12-13": {
-   "total": 286,
-   "news": 286,
+   "total": 308,
+   "news": 308,
    "articles": 0,
    "positive": 0,
-   "neutral": 286,
+   "neutral": 308,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 60,
-    "US": 53,
-    "FR": 19,
+    "SA": 69,
+    "US": 54,
+    "FR": 20,
     "HK": 5,
-    "GB": 33,
+    "GB": 44,
     "DE": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 50,
+    "Arab News": 59,
     "WSJ": 11,
     "Eurasia Review": 2,
-    "France 24": 13,
+    "France 24": 14,
     "South China Morning Post": 5,
     "Al-Monitor": 10,
     "NewsCord": 3,
@@ -36321,7 +36321,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 22,
+    "Reuters": 28,
     "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36334,9 +36334,9 @@
     "Saudi Gazette": 17,
     "Axios": 1,
     "Spiegel": 2,
-    "AP News": 10,
+    "AP News": 11,
     "BBC": 2,
-    "The Guardian": 9,
+    "The Guardian": 14,
     "Bloomberg": 4,
     "Le Monde.fr": 6,
     "Outlook India": 1,
@@ -36408,7 +36408,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     50,
+     59,
      0
     ],
     "WSJ": [
@@ -36423,7 +36423,7 @@
     ],
     "France 24": [
      0,
-     13,
+     14,
      0
     ],
     "South China Morning Post": [
@@ -36463,7 +36463,7 @@
     ],
     "Reuters": [
      0,
-     22,
+     28,
      0
     ],
     "Middle East Eye": [
@@ -36528,7 +36528,7 @@
     ],
     "AP News": [
      0,
-     10,
+     11,
      0
     ],
     "BBC": [
@@ -36538,7 +36538,7 @@
     ],
     "The Guardian": [
      0,
-     9,
+     14,
      0
     ],
     "Bloomberg": [
@@ -36879,16 +36879,16 @@
    }
   },
   "2026-12-14": {
-   "total": 71,
-   "news": 71,
+   "total": 81,
+   "news": 81,
    "articles": 0,
    "positive": 0,
-   "neutral": 71,
+   "neutral": 81,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 23,
-    "US": 19,
+    "US": 20,
     "SA": 3,
     "DE": 1,
     "FR": 10,
@@ -36898,8 +36898,8 @@
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
     "Reuters": 8,
-    "Bloomberg.com": 10,
-    "The Guardian": 10,
+    "Bloomberg.com": 11,
+    "The Guardian": 11,
     "Arab News": 4,
     "Idaho State Journal": 1,
     "The New York Times": 4,
@@ -36917,9 +36917,14 @@
     "Construction Week Online": 1,
     "Zawya": 1,
     "NewsCord": 2,
-    "ABNA English": 1,
+    "ABNA English": 4,
     "seMissourian": 1,
-    "Intelligence Online": 1
+    "Intelligence Online": 1,
+    "WV News": 1,
+    "Goa Chronicle": 1,
+    "Chosunbiz": 1,
+    "KSAT": 1,
+    "i24NEWS": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -36934,12 +36939,12 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     11,
      0
     ],
     "The Guardian": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
@@ -37029,7 +37034,7 @@
     ],
     "ABNA English": [
      0,
-     1,
+     4,
      0
     ],
     "seMissourian": [
@@ -37038,6 +37043,31 @@
      0
     ],
     "Intelligence Online": [
+     0,
+     1,
+     0
+    ],
+    "WV News": [
+     0,
+     1,
+     0
+    ],
+    "Goa Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Chosunbiz": [
+     0,
+     1,
+     0
+    ],
+    "KSAT": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
      0,
      1,
      0
