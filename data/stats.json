@@ -36292,29 +36292,29 @@
    }
   },
   "2026-12-13": {
-   "total": 317,
-   "news": 317,
+   "total": 329,
+   "news": 329,
    "articles": 0,
    "positive": 0,
-   "neutral": 317,
+   "neutral": 329,
    "critical": 0,
-   "mbs": 8,
+   "mbs": 9,
    "countries": {
     "SA": 71,
     "US": 54,
     "FR": 20,
-    "HK": 5,
+    "HK": 6,
     "GB": 44,
     "DE": 2,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "Arab News": 61,
+    "Arab News": 62,
     "WSJ": 11,
     "Eurasia Review": 2,
     "France 24": 14,
-    "South China Morning Post": 5,
+    "South China Morning Post": 6,
     "Al-Monitor": 10,
     "NewsCord": 3,
     "The New York Times": 15,
@@ -36352,7 +36352,7 @@
     "سانا": 2,
     "Fox News": 1,
     "Kuwait Times": 1,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "Mena FN": 1,
     "The National": 2,
     "MLQ.ai": 1,
@@ -36366,7 +36366,7 @@
     "Yahoo Finance": 1,
     "8AM Media": 1,
     "Arabian Business": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 4,
     "Arab News PK": 1,
     "Investing.com": 1,
     "Investing.com India": 1,
@@ -36408,13 +36408,18 @@
     "Facebook": 1,
     "Ticker News": 1,
     "EnterpriseAM": 1,
-    "IntelliNews": 1,
-    "Al Arabiya English": 1
+    "IntelliNews": 2,
+    "Al Arabiya English": 1,
+    "UA.NEWS": 1,
+    "Anadolu Ajansı": 1,
+    "The Media Line": 1,
+    "Christian Post": 1,
+    "houseofsaud.com": 3
    },
    "sourceTone": {
     "Arab News": [
      0,
-     61,
+     62,
      0
     ],
     "WSJ": [
@@ -36434,7 +36439,7 @@
     ],
     "South China Morning Post": [
      0,
-     5,
+     6,
      0
     ],
     "Al-Monitor": [
@@ -36624,7 +36629,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "Mena FN": [
@@ -36694,7 +36699,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News PK": [
@@ -36904,12 +36909,37 @@
     ],
     "IntelliNews": [
      0,
-     1,
+     2,
      0
     ],
     "Al Arabiya English": [
      0,
      1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "Christian Post": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     3,
      0
     ]
    }
