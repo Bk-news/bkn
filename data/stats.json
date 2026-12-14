@@ -36945,19 +36945,19 @@
    }
   },
   "2026-12-14": {
-   "total": 116,
-   "news": 116,
+   "total": 119,
+   "news": 119,
    "articles": 0,
    "positive": 0,
-   "neutral": 116,
+   "neutral": 119,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 26,
     "US": 21,
-    "SA": 3,
+    "SA": 4,
     "DE": 1,
-    "FR": 10,
+    "FR": 12,
     "JP": 1
    },
    "topics": {},
@@ -36966,13 +36966,13 @@
     "Reuters": 9,
     "Bloomberg.com": 12,
     "The Guardian": 12,
-    "Arab News": 4,
+    "Arab News": 5,
     "Idaho State Journal": 1,
     "The New York Times": 4,
     "Spiegel": 1,
     "Financial Times": 4,
     "AP News": 1,
-    "France 24": 10,
+    "France 24": 12,
     "WSJ": 3,
     "Al-Monitor": 1,
     "BBC": 2,
@@ -37041,7 +37041,7 @@
     ],
     "Arab News": [
      0,
-     4,
+     5,
      0
     ],
     "Idaho State Journal": [
@@ -37071,7 +37071,7 @@
     ],
     "France 24": [
      0,
-     10,
+     12,
      0
     ],
     "WSJ": [
