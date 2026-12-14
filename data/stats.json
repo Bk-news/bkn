@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 330,
-   "news": 330,
+   "total": 333,
+   "news": 333,
    "articles": 0,
    "positive": 0,
-   "neutral": 330,
+   "neutral": 333,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 71,
-    "US": 54,
+    "US": 55,
     "FR": 20,
     "HK": 6,
     "GB": 44,
@@ -36317,7 +36317,7 @@
     "South China Morning Post": 6,
     "Al-Monitor": 10,
     "NewsCord": 3,
-    "The New York Times": 15,
+    "The New York Times": 16,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
@@ -36405,9 +36405,9 @@
     "NewsBytes": 1,
     "Times Now": 1,
     "Українські Національні Новини (УНН)": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "Ticker News": 1,
-    "EnterpriseAM": 2,
+    "EnterpriseAM": 3,
     "IntelliNews": 2,
     "Al Arabiya English": 1,
     "UA.NEWS": 1,
@@ -36454,7 +36454,7 @@
     ],
     "The New York Times": [
      0,
-     15,
+     16,
      0
     ],
     "CNN": [
@@ -36894,7 +36894,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "Ticker News": [
@@ -36904,7 +36904,7 @@
     ],
     "EnterpriseAM": [
      0,
-     2,
+     3,
      0
     ],
     "IntelliNews": [
@@ -36945,16 +36945,16 @@
    }
   },
   "2026-12-14": {
-   "total": 114,
-   "news": 114,
+   "total": 116,
+   "news": 116,
    "articles": 0,
    "positive": 0,
-   "neutral": 114,
+   "neutral": 116,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 26,
-    "US": 20,
+    "US": 21,
     "SA": 3,
     "DE": 1,
     "FR": 10,
@@ -36964,7 +36964,7 @@
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
     "Reuters": 9,
-    "Bloomberg.com": 11,
+    "Bloomberg.com": 12,
     "The Guardian": 12,
     "Arab News": 4,
     "Idaho State Journal": 1,
@@ -37015,7 +37015,8 @@
     "Digg": 1,
     "Iran International": 1,
     "CairoScene": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "Moneycontrol.com": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37030,7 +37031,7 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     12,
      0
     ],
     "The Guardian": [
@@ -37284,6 +37285,11 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Moneycontrol.com": [
      0,
      1,
      0
