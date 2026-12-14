@@ -36945,15 +36945,15 @@
    }
   },
   "2026-12-14": {
-   "total": 109,
-   "news": 109,
+   "total": 111,
+   "news": 111,
    "articles": 0,
    "positive": 0,
-   "neutral": 109,
+   "neutral": 111,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 23,
+    "GB": 24,
     "US": 20,
     "SA": 3,
     "DE": 1,
@@ -36963,7 +36963,7 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
-    "Reuters": 8,
+    "Reuters": 9,
     "Bloomberg.com": 11,
     "The Guardian": 11,
     "Arab News": 4,
@@ -37013,7 +37013,8 @@
     "Breakingthenews.net": 1,
     "X": 2,
     "Digg": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "CairoScene": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37023,7 +37024,7 @@
     ],
     "Reuters": [
      0,
-     8,
+     9,
      0
     ],
     "Bloomberg.com": [
@@ -37272,6 +37273,11 @@
      0
     ],
     "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "CairoScene": [
      0,
      1,
      0
