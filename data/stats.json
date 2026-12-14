@@ -36292,11 +36292,11 @@
    }
   },
   "2026-12-13": {
-   "total": 335,
-   "news": 335,
+   "total": 336,
+   "news": 336,
    "articles": 0,
    "positive": 0,
-   "neutral": 335,
+   "neutral": 336,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -36414,7 +36414,8 @@
     "Anadolu Ajansı": 1,
     "The Media Line": 1,
     "Christian Post": 1,
-    "houseofsaud.com": 3
+    "houseofsaud.com": 3,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "Arab News": [
@@ -36941,15 +36942,20 @@
      0,
      3,
      0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-14": {
-   "total": 146,
-   "news": 146,
+   "total": 149,
+   "news": 149,
    "articles": 0,
    "positive": 0,
-   "neutral": 146,
+   "neutral": 149,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -37011,7 +37017,7 @@
     "ANI News": 1,
     "Haaretz": 1,
     "Breakingthenews.net": 1,
-    "X": 2,
+    "X": 3,
     "Digg": 1,
     "Iran International": 1,
     "CairoScene": 1,
@@ -37023,7 +37029,9 @@
     "Mena FN": 1,
     "Arab Times Kuwait News": 1,
     "The Economic Times": 1,
-    "PRESS Insider": 1
+    "PRESS Insider": 1,
+    "The Express Tribune": 1,
+    "cwibc.co.id": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37273,7 +37281,7 @@
     ],
     "X": [
      0,
-     2,
+     3,
      0
     ],
     "Digg": [
@@ -37332,6 +37340,16 @@
      0
     ],
     "PRESS Insider": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "cwibc.co.id": [
      0,
      1,
      0
