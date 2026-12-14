@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 248,
-   "news": 248,
+   "total": 264,
+   "news": 264,
    "articles": 0,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 264,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
-    "SA": 50,
-    "US": 34,
+    "SA": 55,
+    "US": 43,
     "FR": 18,
     "HK": 5,
     "GB": 27,
@@ -36310,14 +36310,14 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 42,
-    "WSJ": 8,
+    "Arab News": 45,
+    "WSJ": 10,
     "Eurasia Review": 2,
     "France 24": 12,
     "South China Morning Post": 5,
-    "Al-Monitor": 8,
+    "Al-Monitor": 10,
     "NewsCord": 3,
-    "The New York Times": 10,
+    "The New York Times": 12,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
@@ -36331,10 +36331,10 @@
     "The Express Tribune": 1,
     "巴士的報": 1,
     "Yonhap News Agency": 1,
-    "Saudi Gazette": 15,
+    "Saudi Gazette": 17,
     "Axios": 1,
     "Spiegel": 2,
-    "AP News": 3,
+    "AP News": 6,
     "BBC": 2,
     "The Guardian": 7,
     "Bloomberg": 4,
@@ -36378,7 +36378,7 @@
     "Мілітарний": 1,
     "The Defense Post": 1,
     "Laredo Morning Times": 1,
-    "The Arab Weekly": 1,
+    "The Arab Weekly": 2,
     "IndexBox": 1,
     "IDNFinancials": 1,
     "www.indiagazette.com": 1,
@@ -36402,17 +36402,18 @@
     "Magzter": 1,
     "World Israel News": 1,
     "Sentinel Colorado": 1,
-    "NewsBytes": 1
+    "NewsBytes": 1,
+    "Times Now": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     42,
+     45,
      0
     ],
     "WSJ": [
      0,
-     8,
+     10,
      0
     ],
     "Eurasia Review": [
@@ -36432,7 +36433,7 @@
     ],
     "Al-Monitor": [
      0,
-     8,
+     10,
      0
     ],
     "NewsCord": [
@@ -36442,7 +36443,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     12,
      0
     ],
     "CNN": [
@@ -36512,7 +36513,7 @@
     ],
     "Saudi Gazette": [
      0,
-     15,
+     17,
      0
     ],
     "Axios": [
@@ -36527,7 +36528,7 @@
     ],
     "AP News": [
      0,
-     3,
+     6,
      0
     ],
     "BBC": [
@@ -36747,7 +36748,7 @@
     ],
     "The Arab Weekly": [
      0,
-     1,
+     2,
      0
     ],
     "IndexBox": [
@@ -36869,65 +36870,73 @@
      0,
      1,
      0
+    ],
+    "Times Now": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-14": {
-   "total": 31,
-   "news": 31,
+   "total": 55,
+   "news": 55,
    "articles": 0,
    "positive": 0,
-   "neutral": 31,
+   "neutral": 55,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 9,
-    "US": 10,
+    "GB": 19,
+    "US": 16,
     "SA": 3,
     "DE": 1,
-    "FR": 2,
+    "FR": 6,
     "JP": 1
    },
    "topics": {},
    "sources": {
-    "ASHARQ AL-AWSAT English": 1,
-    "Reuters": 3,
-    "Bloomberg.com": 3,
-    "The Guardian": 3,
+    "ASHARQ AL-AWSAT English": 2,
+    "Reuters": 7,
+    "Bloomberg.com": 7,
+    "The Guardian": 7,
     "Arab News": 3,
     "Idaho State Journal": 1,
-    "The New York Times": 3,
+    "The New York Times": 4,
     "Spiegel": 1,
-    "Financial Times": 2,
+    "Financial Times": 4,
     "AP News": 1,
-    "France 24": 2,
-    "WSJ": 2,
+    "France 24": 6,
+    "WSJ": 3,
     "Al-Monitor": 1,
     "BBC": 1,
     "Nikkei Asia": 1,
     "UA.NEWS": 1,
     "The Seattle Times": 1,
-    "Crypto Briefing": 1
+    "Crypto Briefing": 1,
+    "Construction Week Online": 1,
+    "Zawya": 1,
+    "NewsCord": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "Reuters": [
      0,
-     3,
+     7,
      0
     ],
     "Bloomberg.com": [
      0,
-     3,
+     7,
      0
     ],
     "The Guardian": [
      0,
-     3,
+     7,
      0
     ],
     "Arab News": [
@@ -36942,7 +36951,7 @@
     ],
     "The New York Times": [
      0,
-     3,
+     4,
      0
     ],
     "Spiegel": [
@@ -36952,7 +36961,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     4,
      0
     ],
     "AP News": [
@@ -36962,12 +36971,12 @@
     ],
     "France 24": [
      0,
-     2,
+     6,
      0
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "Al-Monitor": [
@@ -36996,6 +37005,21 @@
      0
     ],
     "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Construction Week Online": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
      0,
      1,
      0
