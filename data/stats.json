@@ -35531,17 +35531,17 @@
    }
   },
   "2026-12-12": {
-   "total": 416,
-   "news": 414,
+   "total": 419,
+   "news": 417,
    "articles": 2,
    "positive": 0,
-   "neutral": 416,
+   "neutral": 419,
    "critical": 0,
    "mbs": 22,
    "countries": {
-    "GB": 87,
+    "GB": 89,
     "HK": 2,
-    "SA": 74,
+    "SA": 75,
     "US": 73,
     "FR": 13,
     "DE": 5,
@@ -35550,9 +35550,9 @@
    "topics": {},
    "sources": {
     "News of Bahrain": 1,
-    "The Guardian": 31,
+    "The Guardian": 33,
     "South China Morning Post": 2,
-    "Arab News": 76,
+    "Arab News": 77,
     "The New York Times": 35,
     "AP News": 9,
     "Le Monde.fr": 3,
@@ -35681,7 +35681,7 @@
     ],
     "The Guardian": [
      0,
-     31,
+     33,
      0
     ],
     "South China Morning Post": [
@@ -35691,7 +35691,7 @@
     ],
     "Arab News": [
      0,
-     76,
+     77,
      0
     ],
     "The New York Times": [
@@ -36292,15 +36292,15 @@
    }
   },
   "2026-12-13": {
-   "total": 308,
-   "news": 308,
+   "total": 317,
+   "news": 317,
    "articles": 0,
    "positive": 0,
-   "neutral": 308,
+   "neutral": 317,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 69,
+    "SA": 71,
     "US": 54,
     "FR": 20,
     "HK": 5,
@@ -36310,7 +36310,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 59,
+    "Arab News": 61,
     "WSJ": 11,
     "Eurasia Review": 2,
     "France 24": 14,
@@ -36373,7 +36373,7 @@
     "Gulf News": 1,
     "KarloBag.eu": 1,
     "Travel & Tourism News Middle East": 1,
-    "New Age BD": 3,
+    "New Age BD": 4,
     "jawlah.co": 3,
     "Мілітарний": 1,
     "The Defense Post": 1,
@@ -36403,12 +36403,18 @@
     "World Israel News": 1,
     "Sentinel Colorado": 1,
     "NewsBytes": 1,
-    "Times Now": 1
+    "Times Now": 1,
+    "Українські Національні Новини (УНН)": 1,
+    "Facebook": 1,
+    "Ticker News": 1,
+    "EnterpriseAM": 1,
+    "IntelliNews": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "Arab News": [
      0,
-     59,
+     61,
      0
     ],
     "WSJ": [
@@ -36723,7 +36729,7 @@
     ],
     "New Age BD": [
      0,
-     3,
+     4,
      0
     ],
     "jawlah.co": [
@@ -36875,17 +36881,47 @@
      0,
      1,
      0
+    ],
+    "Українські Національні Новини (УНН)": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Ticker News": [
+     0,
+     1,
+     0
+    ],
+    "EnterpriseAM": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-14": {
-   "total": 81,
-   "news": 81,
+   "total": 109,
+   "news": 109,
    "articles": 0,
    "positive": 0,
-   "neutral": 81,
+   "neutral": 109,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 5,
    "countries": {
     "GB": 23,
     "US": 20,
@@ -36924,7 +36960,30 @@
     "Goa Chronicle": 1,
     "Chosunbiz": 1,
     "KSAT": 1,
-    "i24NEWS": 1
+    "i24NEWS": 1,
+    "The SOFX Report": 1,
+    "صحيفة سبق الإلكترونية": 1,
+    "جريدة القدس": 1,
+    "The Times of India": 2,
+    "Modern Ghana": 1,
+    "Al Jazeera": 1,
+    "Khaama Press": 1,
+    "Local 3 News": 2,
+    "The AFC": 1,
+    "8AM Media": 1,
+    "Gulf News": 1,
+    "The Times of Israel": 2,
+    "شبكة تواصل الإخبارية": 1,
+    "Fox News": 2,
+    "Ticker News": 1,
+    "BigGo Finance": 1,
+    "The Japan Times": 1,
+    "ANI News": 1,
+    "Haaretz": 1,
+    "Breakingthenews.net": 1,
+    "X": 2,
+    "Digg": 1,
+    "Iran International": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37068,6 +37127,121 @@
      0
     ],
     "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "The SOFX Report": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة سبق الإلكترونية": [
+     0,
+     1,
+     0
+    ],
+    "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     2,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Khaama Press": [
+     0,
+     1,
+     0
+    ],
+    "Local 3 News": [
+     0,
+     2,
+     0
+    ],
+    "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "8AM Media": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     2,
+     0
+    ],
+    "شبكة تواصل الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
+     0,
+     2,
+     0
+    ],
+    "Ticker News": [
+     0,
+     1,
+     0
+    ],
+    "BigGo Finance": [
+     0,
+     1,
+     0
+    ],
+    "The Japan Times": [
+     0,
+     1,
+     0
+    ],
+    "ANI News": [
+     0,
+     1,
+     0
+    ],
+    "Haaretz": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "X": [
+     0,
+     2,
+     0
+    ],
+    "Digg": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
      0,
      1,
      0
