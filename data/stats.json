@@ -36292,11 +36292,11 @@
    }
   },
   "2026-12-13": {
-   "total": 329,
-   "news": 329,
+   "total": 330,
+   "news": 330,
    "articles": 0,
    "positive": 0,
-   "neutral": 329,
+   "neutral": 330,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -36407,7 +36407,7 @@
     "Українські Національні Новини (УНН)": 1,
     "Facebook": 1,
     "Ticker News": 1,
-    "EnterpriseAM": 1,
+    "EnterpriseAM": 2,
     "IntelliNews": 2,
     "Al Arabiya English": 1,
     "UA.NEWS": 1,
@@ -36904,7 +36904,7 @@
     ],
     "EnterpriseAM": [
      0,
-     1,
+     2,
      0
     ],
     "IntelliNews": [
@@ -36945,15 +36945,15 @@
    }
   },
   "2026-12-14": {
-   "total": 112,
-   "news": 112,
+   "total": 114,
+   "news": 114,
    "articles": 0,
    "positive": 0,
-   "neutral": 112,
+   "neutral": 114,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 25,
+    "GB": 26,
     "US": 20,
     "SA": 3,
     "DE": 1,
@@ -36975,7 +36975,7 @@
     "France 24": 10,
     "WSJ": 3,
     "Al-Monitor": 1,
-    "BBC": 1,
+    "BBC": 2,
     "Nikkei Asia": 1,
     "UA.NEWS": 1,
     "The Seattle Times": 1,
@@ -37014,7 +37014,8 @@
     "X": 2,
     "Digg": 1,
     "Iran International": 1,
-    "CairoScene": 1
+    "CairoScene": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37084,7 +37085,7 @@
     ],
     "BBC": [
      0,
-     1,
+     2,
      0
     ],
     "Nikkei Asia": [
@@ -37278,6 +37279,11 @@
      0
     ],
     "CairoScene": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
