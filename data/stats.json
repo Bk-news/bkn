@@ -37820,19 +37820,19 @@
    }
   },
   "2026-12-15": {
-   "total": 455,
-   "news": 442,
-   "articles": 13,
+   "total": 466,
+   "news": 452,
+   "articles": 14,
    "positive": 0,
-   "neutral": 455,
+   "neutral": 466,
    "critical": 0,
    "mbs": 27,
    "countries": {
     "GB": 93,
     "FR": 52,
-    "US": 87,
+    "US": 88,
     "HK": 9,
-    "SA": 79,
+    "SA": 84,
     "DE": 1
    },
    "topics": {},
@@ -37850,7 +37850,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 54,
+    "Arab News": 59,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 9,
@@ -37866,7 +37866,7 @@
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
-    "Foreign Policy": 1,
+    "Foreign Policy": 2,
     "The New York Times": 12,
     "The Economist": 1,
     "Financial Times": 7,
@@ -37956,7 +37956,12 @@
     "FISU": 1,
     "CNBC": 1,
     "Defense Express": 1,
-    "Free Press Kashmir": 1
+    "Free Press Kashmir": 1,
+    "Latest news from Azerbaijan": 1,
+    "Wrestling Inc.": 1,
+    "Cageside Seats": 1,
+    "Türkiye Today": 1,
+    "GiveMeSport": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -38026,7 +38031,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     59,
      0
     ],
     "Arabian Business": [
@@ -38106,7 +38111,7 @@
     ],
     "Foreign Policy": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
@@ -38555,6 +38560,31 @@
      0
     ],
     "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "Wrestling Inc.": [
+     0,
+     1,
+     0
+    ],
+    "Cageside Seats": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "GiveMeSport": [
      0,
      1,
      0
