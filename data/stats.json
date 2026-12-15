@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 638,
-   "news": 628,
+   "total": 639,
+   "news": 629,
    "articles": 10,
    "positive": 0,
-   "neutral": 638,
+   "neutral": 639,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 132,
-    "US": 171,
+    "US": 172,
     "SA": 86,
     "DE": 2,
     "FR": 73,
@@ -36978,7 +36978,7 @@
     "The New York Times": 27,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 41,
+    "AP News": 42,
     "France 24": 73,
     "WSJ": 10,
     "Al-Monitor": 32,
@@ -37159,7 +37159,7 @@
     ],
     "AP News": [
      0,
-     41,
+     42,
      0
     ],
     "France 24": [
@@ -37820,61 +37820,76 @@
    }
   },
   "2026-12-15": {
-   "total": 58,
-   "news": 58,
-   "articles": 0,
+   "total": 97,
+   "news": 91,
+   "articles": 6,
    "positive": 0,
-   "neutral": 58,
+   "neutral": 97,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "GB": 16,
-    "FR": 14,
-    "US": 9,
-    "HK": 1,
-    "SA": 1
+    "GB": 25,
+    "FR": 16,
+    "US": 25,
+    "HK": 3,
+    "SA": 6,
+    "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 11,
-    "France 24": 14,
-    "WSJ": 2,
+    "Reuters": 13,
+    "France 24": 16,
+    "WSJ": 4,
     "Yemen Online": 1,
-    "The Washington Post": 4,
+    "The Washington Post": 6,
     "Bloomberg": 1,
-    "BBC": 1,
-    "Al-Monitor": 2,
+    "BBC": 3,
+    "Al-Monitor": 4,
     "Social News XYZ": 1,
-    "The Guardian": 4,
+    "The Guardian": 6,
     "TradingView": 1,
     "The Jerusalem Post": 1,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 2,
+    "Arab News": 4,
     "Arabian Business": 1,
     "The Arab Weekly": 2,
-    "South China Morning Post": 1,
+    "South China Morning Post": 3,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
     "Bleacher Report": 1,
     "Anadolu Ajansı": 1,
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
-    "USA Today": 1
+    "USA Today": 1,
+    "Saudi Gazette": 3,
+    "DNE Africa": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Atlantic Council": 2,
+    "Foreign Affairs": 2,
+    "Foreign Policy": 1,
+    "The New York Times": 2,
+    "The Economist": 1,
+    "Financial Times": 2,
+    "AP News": 1,
+    "Spiegel": 1,
+    "CNN": 2,
+    "Paulick Report": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     11,
+     13,
      0
     ],
     "France 24": [
      0,
-     14,
+     16,
      0
     ],
     "WSJ": [
      0,
-     2,
+     4,
      0
     ],
     "Yemen Online": [
@@ -37884,7 +37899,7 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     6,
      0
     ],
     "Bloomberg": [
@@ -37894,12 +37909,12 @@
     ],
     "BBC": [
      0,
-     1,
+     3,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     4,
      0
     ],
     "Social News XYZ": [
@@ -37909,7 +37924,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     6,
      0
     ],
     "TradingView": [
@@ -37929,7 +37944,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     4,
      0
     ],
     "Arabian Business": [
@@ -37944,7 +37959,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     3,
      0
     ],
     "F4W/WON": [
@@ -37978,6 +37993,76 @@
      0
     ],
     "USA Today": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     2,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "Paulick Report": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
