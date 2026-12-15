@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 691,
-   "news": 680,
+   "total": 692,
+   "news": 681,
    "articles": 11,
    "positive": 0,
-   "neutral": 691,
+   "neutral": 692,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 151,
-    "US": 195,
+    "US": 196,
     "SA": 93,
     "DE": 2,
     "FR": 75,
@@ -37039,7 +37039,7 @@
     "Foreign Policy": 1,
     "Saudi Gazette": 28,
     "South China Morning Post": 6,
-    "CNN": 4,
+    "CNN": 5,
     "Bloomberg": 27,
     "Geo News": 1,
     "The Washington Post": 2,
@@ -37464,7 +37464,7 @@
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "Bloomberg": [
@@ -37820,11 +37820,11 @@
    }
   },
   "2026-12-15": {
-   "total": 404,
-   "news": 391,
+   "total": 419,
+   "news": 406,
    "articles": 13,
    "positive": 0,
-   "neutral": 404,
+   "neutral": 419,
    "critical": 0,
    "mbs": 27,
    "countries": {
@@ -37874,7 +37874,7 @@
     "Spiegel": 1,
     "CNN": 2,
     "Paulick Report": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "Bloomberg.com": 11,
     "www.marketscreener.com": 1,
     "UNHCR - The UN Refugee Agency": 1,
@@ -37889,7 +37889,7 @@
     "Digg": 1,
     "Modern Ghana": 1,
     "Organiser": 1,
-    "ABNA English": 2,
+    "ABNA English": 3,
     "سانا": 1,
     "https://www.newsage.in/": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
@@ -37914,7 +37914,7 @@
     "Minute Mirror": 1,
     "懂球帝": 1,
     "The Diplomatic Insight": 1,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 3,
     "ASHARQ AL-AWSAT English": 4,
     "Electric Vehicles": 1,
     "Times of Islamabad": 1,
@@ -37942,7 +37942,19 @@
     "MS NOW": 1,
     "Мілітарний": 1,
     "Yahoo Sports": 1,
-    "The Batesville Daily Guard": 1
+    "The Batesville Daily Guard": 1,
+    "Alvarez & Marsal": 1,
+    "Euronext Markets: Real-time Stock Market Data | live": 1,
+    "المرصد السوري لحقوق الإنسان": 1,
+    "MiGFlug": 1,
+    "Defence24.com": 1,
+    "pv magazine Global": 1,
+    "Middle East Online": 1,
+    "Kurdistan24": 1,
+    "All about feed": 1,
+    "TradeArabia": 1,
+    "FISU": 1,
+    "CNBC": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -38132,7 +38144,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg.com": [
@@ -38207,7 +38219,7 @@
     ],
     "ABNA English": [
      0,
-     2,
+     3,
      0
     ],
     "سانا": [
@@ -38332,7 +38344,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     3,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -38471,6 +38483,66 @@
      0
     ],
     "The Batesville Daily Guard": [
+     0,
+     1,
+     0
+    ],
+    "Alvarez & Marsal": [
+     0,
+     1,
+     0
+    ],
+    "Euronext Markets: Real-time Stock Market Data | live": [
+     0,
+     1,
+     0
+    ],
+    "المرصد السوري لحقوق الإنسان": [
+     0,
+     1,
+     0
+    ],
+    "MiGFlug": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "pv magazine Global": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "All about feed": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "FISU": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
      0,
      1,
      0
