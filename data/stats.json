@@ -36951,19 +36951,19 @@
    }
   },
   "2026-12-14": {
-   "total": 669,
-   "news": 658,
+   "total": 678,
+   "news": 667,
    "articles": 11,
    "positive": 0,
-   "neutral": 669,
+   "neutral": 678,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 138,
     "US": 195,
-    "SA": 86,
+    "SA": 93,
     "DE": 2,
-    "FR": 73,
+    "FR": 75,
     "JP": 2,
     "HK": 6
    },
@@ -36973,13 +36973,13 @@
     "Reuters": 88,
     "Bloomberg.com": 29,
     "The Guardian": 26,
-    "Arab News": 62,
+    "Arab News": 69,
     "Idaho State Journal": 1,
     "The New York Times": 41,
     "Spiegel": 2,
     "Financial Times": 19,
     "AP News": 43,
-    "France 24": 73,
+    "France 24": 75,
     "WSJ": 10,
     "Al-Monitor": 33,
     "BBC": 6,
@@ -37134,7 +37134,7 @@
     ],
     "Arab News": [
      0,
-     62,
+     69,
      0
     ],
     "Idaho State Journal": [
@@ -37164,7 +37164,7 @@
     ],
     "France 24": [
      0,
-     73,
+     75,
      0
     ],
     "WSJ": [
@@ -37820,25 +37820,25 @@
    }
   },
   "2026-12-15": {
-   "total": 347,
-   "news": 334,
+   "total": 378,
+   "news": 365,
    "articles": 13,
    "positive": 0,
-   "neutral": 347,
+   "neutral": 378,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 68,
-    "FR": 47,
+    "GB": 79,
+    "FR": 51,
     "US": 82,
     "HK": 7,
-    "SA": 66,
+    "SA": 70,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 46,
-    "France 24": 47,
+    "Reuters": 57,
+    "France 24": 51,
     "WSJ": 8,
     "Yemen Online": 1,
     "The Washington Post": 8,
@@ -37850,7 +37850,7 @@
     "TradingView": 1,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 39,
+    "Arab News": 43,
     "Arabian Business": 1,
     "The Arab Weekly": 3,
     "South China Morning Post": 7,
@@ -37915,19 +37915,29 @@
     "懂球帝": 1,
     "The Diplomatic Insight": 1,
     "https://houseofsaud.com/": 2,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 4,
     "Electric Vehicles": 1,
-    "Times of Islamabad": 1
+    "Times of Islamabad": 1,
+    "All Israel News": 1,
+    "Goal.com": 1,
+    "We Build Value": 1,
+    "IntelliNews": 1,
+    "United Nations Sustainable Development Group": 1,
+    "houseofsaud.com": 1,
+    "www.unian.info": 1,
+    "Hindustan Times": 1,
+    "Cleanroom Technology": 1,
+    "seMissourian": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     46,
+     57,
      0
     ],
     "France 24": [
      0,
-     47,
+     51,
      0
     ],
     "WSJ": [
@@ -37987,7 +37997,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     43,
      0
     ],
     "Arabian Business": [
@@ -38312,7 +38322,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     4,
      0
     ],
     "Electric Vehicles": [
@@ -38321,6 +38331,56 @@
      0
     ],
     "Times of Islamabad": [
+     0,
+     1,
+     0
+    ],
+    "All Israel News": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "We Build Value": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "United Nations Sustainable Development Group": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "www.unian.info": [
+     0,
+     1,
+     0
+    ],
+    "Hindustan Times": [
+     0,
+     1,
+     0
+    ],
+    "Cleanroom Technology": [
+     0,
+     1,
+     0
+    ],
+    "seMissourian": [
      0,
      1,
      0
