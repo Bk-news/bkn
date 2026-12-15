@@ -36951,11 +36951,11 @@
    }
   },
   "2026-12-14": {
-   "total": 634,
-   "news": 624,
+   "total": 635,
+   "news": 625,
    "articles": 10,
    "positive": 0,
-   "neutral": 634,
+   "neutral": 635,
    "critical": 0,
    "mbs": 40,
    "countries": {
@@ -37107,7 +37107,8 @@
     "Tehran Times": 1,
     "Boxing News 24": 1,
     "Türkiye Today": 2,
-    "Free Press Journal": 1
+    "Free Press Journal": 1,
+    "Yahoo": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37801,6 +37802,11 @@
      0
     ],
     "Free Press Journal": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
      0,
      1,
      0
