@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 623,
-   "news": 613,
+   "total": 626,
+   "news": 616,
    "articles": 10,
    "positive": 0,
-   "neutral": 623,
+   "neutral": 626,
    "critical": 0,
-   "mbs": 39,
+   "mbs": 40,
    "countries": {
     "GB": 129,
-    "US": 165,
+    "US": 167,
     "SA": 83,
     "DE": 2,
     "FR": 73,
@@ -37040,7 +37040,7 @@
     "Saudi Gazette": 28,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 20,
+    "Bloomberg": 22,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37106,7 +37106,8 @@
     "Yahoo Finance": 1,
     "Tehran Times": 1,
     "Boxing News 24": 1,
-    "Türkiye Today": 2
+    "Türkiye Today": 2,
+    "Free Press Journal": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37466,7 +37467,7 @@
     ],
     "Bloomberg": [
      0,
-     20,
+     22,
      0
     ],
     "Geo News": [
@@ -37798,15 +37799,20 @@
      0,
      2,
      0
+    ],
+    "Free Press Journal": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 43,
-   "news": 43,
+   "total": 44,
+   "news": 44,
    "articles": 0,
    "positive": 0,
-   "neutral": 43,
+   "neutral": 44,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -37835,7 +37841,8 @@
     "The Arab Weekly": 2,
     "South China Morning Post": 1,
     "F4W/WON": 1,
-    "The Siasat Daily": 1
+    "The Siasat Daily": 1,
+    "Bleacher Report": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37929,6 +37936,11 @@
      0
     ],
     "The Siasat Daily": [
+     0,
+     1,
+     0
+    ],
+    "Bleacher Report": [
      0,
      1,
      0
