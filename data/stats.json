@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 364,
-   "news": 364,
+   "total": 368,
+   "news": 368,
    "articles": 0,
    "positive": 0,
-   "neutral": 364,
+   "neutral": 368,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 79,
-    "US": 74,
+    "US": 78,
     "FR": 20,
     "HK": 6,
     "GB": 47,
@@ -36334,7 +36334,7 @@
     "Saudi Gazette": 18,
     "Axios": 1,
     "Spiegel": 2,
-    "AP News": 22,
+    "AP News": 26,
     "BBC": 2,
     "The Guardian": 16,
     "Bloomberg": 7,
@@ -36540,7 +36540,7 @@
     ],
     "AP News": [
      0,
-     22,
+     26,
      0
     ],
     "BBC": [
@@ -36951,26 +36951,26 @@
    }
   },
   "2026-12-14": {
-   "total": 568,
-   "news": 558,
+   "total": 604,
+   "news": 594,
    "articles": 10,
    "positive": 0,
-   "neutral": 568,
+   "neutral": 604,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 109,
+    "GB": 122,
     "US": 163,
     "SA": 79,
     "DE": 2,
-    "FR": 60,
+    "FR": 72,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 65,
+    "Reuters": 78,
     "Bloomberg.com": 26,
     "The Guardian": 26,
     "Arab News": 55,
@@ -36979,7 +36979,7 @@
     "Spiegel": 2,
     "Financial Times": 13,
     "AP News": 41,
-    "France 24": 60,
+    "France 24": 72,
     "WSJ": 10,
     "Al-Monitor": 32,
     "BBC": 6,
@@ -37040,7 +37040,7 @@
     "Saudi Gazette": 28,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 17,
+    "Bloomberg": 19,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37096,7 +37096,14 @@
     "CryptoSlate": 1,
     "MS NOW": 1,
     "Diario AS": 1,
-    "Semafor": 1
+    "Semafor": 2,
+    "Quartz": 2,
+    "Sportico.com": 1,
+    "The National Herald": 1,
+    "Latin Times": 1,
+    "Israel National News": 1,
+    "Pipeline Technology Journal": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37106,7 +37113,7 @@
     ],
     "Reuters": [
      0,
-     65,
+     78,
      0
     ],
     "Bloomberg.com": [
@@ -37151,7 +37158,7 @@
     ],
     "France 24": [
      0,
-     60,
+     72,
      0
     ],
     "WSJ": [
@@ -37456,7 +37463,7 @@
     ],
     "Bloomberg": [
      0,
-     17,
+     19,
      0
     ],
     "Geo News": [
@@ -37735,6 +37742,41 @@
      0
     ],
     "Semafor": [
+     0,
+     2,
+     0
+    ],
+    "Quartz": [
+     0,
+     2,
+     0
+    ],
+    "Sportico.com": [
+     0,
+     1,
+     0
+    ],
+    "The National Herald": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "Pipeline Technology Journal": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
