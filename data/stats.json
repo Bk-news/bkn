@@ -36951,40 +36951,40 @@
    }
   },
   "2026-12-14": {
-   "total": 238,
-   "news": 230,
-   "articles": 8,
+   "total": 277,
+   "news": 267,
+   "articles": 10,
    "positive": 0,
-   "neutral": 238,
+   "neutral": 277,
    "critical": 0,
-   "mbs": 11,
+   "mbs": 14,
    "countries": {
-    "GB": 50,
-    "US": 70,
-    "SA": 18,
+    "GB": 59,
+    "US": 86,
+    "SA": 24,
     "DE": 2,
-    "FR": 15,
+    "FR": 17,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
-    "Reuters": 18,
+    "Reuters": 21,
     "Bloomberg.com": 18,
-    "The Guardian": 17,
-    "Arab News": 12,
+    "The Guardian": 20,
+    "Arab News": 15,
     "Idaho State Journal": 1,
-    "The New York Times": 12,
+    "The New York Times": 15,
     "Spiegel": 2,
-    "Financial Times": 10,
-    "AP News": 8,
-    "France 24": 15,
-    "WSJ": 8,
-    "Al-Monitor": 6,
+    "Financial Times": 13,
+    "AP News": 11,
+    "France 24": 17,
+    "WSJ": 10,
+    "Al-Monitor": 9,
     "BBC": 6,
     "Nikkei Asia": 2,
-    "UA.NEWS": 1,
+    "UA.NEWS": 2,
     "The Seattle Times": 1,
     "Crypto Briefing": 1,
     "Construction Week Online": 1,
@@ -37035,19 +37035,23 @@
     "cwibc.co.id": 1,
     "Hiiraan Online": 1,
     "شفق نيوز": 1,
-    "Atlantic Council": 7,
+    "Atlantic Council": 9,
     "Foreign Policy": 1,
-    "Saudi Gazette": 7,
+    "Saudi Gazette": 10,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 4,
+    "Bloomberg": 7,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
-    "アラブニュース": 1,
+    "アラブニュース": 2,
     "Howl.Link": 1,
     "U.S. News & World Report": 1,
-    "Forbes Middle East": 1
+    "Forbes Middle East": 1,
+    "The Arab Weekly": 1,
+    "Egyptian Gazette": 1,
+    "اسلام تايمز": 1,
+    "LBCI Lebanon": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37057,7 +37061,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     21,
      0
     ],
     "Bloomberg.com": [
@@ -37067,12 +37071,12 @@
     ],
     "The Guardian": [
      0,
-     17,
+     20,
      0
     ],
     "Arab News": [
      0,
-     12,
+     15,
      0
     ],
     "Idaho State Journal": [
@@ -37082,7 +37086,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     15,
      0
     ],
     "Spiegel": [
@@ -37092,27 +37096,27 @@
     ],
     "Financial Times": [
      0,
-     10,
+     13,
      0
     ],
     "AP News": [
      0,
-     8,
+     11,
      0
     ],
     "France 24": [
      0,
-     15,
+     17,
      0
     ],
     "WSJ": [
      0,
-     8,
+     10,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     9,
      0
     ],
     "BBC": [
@@ -37127,7 +37131,7 @@
     ],
     "UA.NEWS": [
      0,
-     1,
+     2,
      0
     ],
     "The Seattle Times": [
@@ -37382,7 +37386,7 @@
     ],
     "Atlantic Council": [
      0,
-     7,
+     9,
      0
     ],
     "Foreign Policy": [
@@ -37392,7 +37396,7 @@
     ],
     "Saudi Gazette": [
      0,
-     7,
+     10,
      0
     ],
     "South China Morning Post": [
@@ -37407,7 +37411,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     7,
      0
     ],
     "Geo News": [
@@ -37427,7 +37431,7 @@
     ],
     "アラブニュース": [
      0,
-     1,
+     2,
      0
     ],
     "Howl.Link": [
@@ -37444,26 +37448,46 @@
      0,
      1,
      0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "LBCI Lebanon": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 34,
-   "news": 34,
+   "total": 35,
+   "news": 35,
    "articles": 0,
    "positive": 0,
-   "neutral": 34,
+   "neutral": 35,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 11,
-    "FR": 8,
+    "FR": 9,
     "US": 7
    },
    "topics": {},
    "sources": {
     "Reuters": 7,
-    "France 24": 8,
+    "France 24": 9,
     "WSJ": 1,
     "Yemen Online": 1,
     "The Washington Post": 3,
@@ -37487,7 +37511,7 @@
     ],
     "France 24": [
      0,
-     8,
+     9,
      0
     ],
     "WSJ": [
