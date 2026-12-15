@@ -37820,24 +37820,24 @@
    }
   },
   "2026-12-15": {
-   "total": 419,
-   "news": 406,
+   "total": 425,
+   "news": 412,
    "articles": 13,
    "positive": 0,
-   "neutral": 419,
+   "neutral": 425,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 80,
+    "GB": 81,
     "FR": 51,
     "US": 83,
-    "HK": 7,
+    "HK": 8,
     "SA": 72,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 59,
+    "Reuters": 60,
     "France 24": 51,
     "WSJ": 8,
     "Yemen Online": 2,
@@ -37851,9 +37851,9 @@
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
     "Arab News": 47,
-    "Arabian Business": 1,
+    "Arabian Business": 2,
     "The Arab Weekly": 3,
-    "South China Morning Post": 7,
+    "South China Morning Post": 8,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
     "Bleacher Report": 1,
@@ -37914,7 +37914,7 @@
     "Minute Mirror": 1,
     "懂球帝": 1,
     "The Diplomatic Insight": 1,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 4,
     "ASHARQ AL-AWSAT English": 4,
     "Electric Vehicles": 1,
     "Times of Islamabad": 1,
@@ -37954,12 +37954,14 @@
     "All about feed": 1,
     "TradeArabia": 1,
     "FISU": 1,
-    "CNBC": 1
+    "CNBC": 1,
+    "Defense Express": 1,
+    "Free Press Kashmir": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     59,
+     60,
      0
     ],
     "France 24": [
@@ -38029,7 +38031,7 @@
     ],
     "Arabian Business": [
      0,
-     1,
+     2,
      0
     ],
     "The Arab Weekly": [
@@ -38039,7 +38041,7 @@
     ],
     "South China Morning Post": [
      0,
-     7,
+     8,
      0
     ],
     "F4W/WON": [
@@ -38344,7 +38346,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     4,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -38543,6 +38545,16 @@
      0
     ],
     "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "Defense Express": [
+     0,
+     1,
+     0
+    ],
+    "Free Press Kashmir": [
      0,
      1,
      0
