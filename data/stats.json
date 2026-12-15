@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 655,
-   "news": 644,
+   "total": 662,
+   "news": 651,
    "articles": 11,
    "positive": 0,
-   "neutral": 655,
+   "neutral": 662,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 138,
-    "US": 181,
+    "US": 188,
     "SA": 86,
     "DE": 2,
     "FR": 73,
@@ -36975,7 +36975,7 @@
     "The Guardian": 26,
     "Arab News": 62,
     "Idaho State Journal": 1,
-    "The New York Times": 32,
+    "The New York Times": 36,
     "Spiegel": 2,
     "Financial Times": 19,
     "AP News": 42,
@@ -37040,7 +37040,7 @@
     "Saudi Gazette": 28,
     "South China Morning Post": 6,
     "CNN": 4,
-    "Bloomberg": 24,
+    "Bloomberg": 27,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37144,7 +37144,7 @@
     ],
     "The New York Times": [
      0,
-     32,
+     36,
      0
     ],
     "Spiegel": [
@@ -37469,7 +37469,7 @@
     ],
     "Bloomberg": [
      0,
-     24,
+     27,
      0
     ],
     "Geo News": [
@@ -37820,39 +37820,39 @@
    }
   },
   "2026-12-15": {
-   "total": 241,
-   "news": 228,
+   "total": 274,
+   "news": 261,
    "articles": 13,
    "positive": 0,
-   "neutral": 241,
+   "neutral": 274,
    "critical": 0,
-   "mbs": 15,
+   "mbs": 17,
    "countries": {
-    "GB": 51,
-    "FR": 31,
-    "US": 69,
+    "GB": 56,
+    "FR": 36,
+    "US": 74,
     "HK": 7,
-    "SA": 37,
+    "SA": 46,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 29,
-    "France 24": 31,
+    "Reuters": 34,
+    "France 24": 36,
     "WSJ": 7,
     "Yemen Online": 1,
     "The Washington Post": 8,
     "Bloomberg": 3,
     "BBC": 7,
-    "Al-Monitor": 13,
+    "Al-Monitor": 18,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 1,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 23,
+    "Arab News": 28,
     "Arabian Business": 1,
-    "The Arab Weekly": 2,
+    "The Arab Weekly": 3,
     "South China Morning Post": 7,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
@@ -37861,7 +37861,7 @@
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
     "USA Today": 1,
-    "Saudi Gazette": 18,
+    "Saudi Gazette": 22,
     "DNE Africa": 1,
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
@@ -37891,17 +37891,25 @@
     "Organiser": 1,
     "ABNA English": 2,
     "سانا": 1,
-    "https://www.newsage.in/": 1
+    "https://www.newsage.in/": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "NewsBreak: Local News & Alerts": 1,
+    "Israel Hayom": 1,
+    "Xinhua": 1,
+    "UrduPoint": 1,
+    "Investing.com": 1,
+    "Iran International": 1,
+    "AzerNews": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     29,
+     34,
      0
     ],
     "France 24": [
      0,
-     31,
+     36,
      0
     ],
     "WSJ": [
@@ -37931,7 +37939,7 @@
     ],
     "Al-Monitor": [
      0,
-     13,
+     18,
      0
     ],
     "Social News XYZ": [
@@ -37961,7 +37969,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     28,
      0
     ],
     "Arabian Business": [
@@ -37971,7 +37979,7 @@
     ],
     "The Arab Weekly": [
      0,
-     2,
+     3,
      0
     ],
     "South China Morning Post": [
@@ -38016,7 +38024,7 @@
     ],
     "Saudi Gazette": [
      0,
-     18,
+     22,
      0
     ],
     "DNE Africa": [
@@ -38165,6 +38173,46 @@
      0
     ],
     "https://www.newsage.in/": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "UrduPoint": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "AzerNews": [
      0,
      1,
      0
