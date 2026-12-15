@@ -36951,17 +36951,17 @@
    }
   },
   "2026-12-14": {
-   "total": 631,
-   "news": 621,
+   "total": 633,
+   "news": 623,
    "articles": 10,
    "positive": 0,
-   "neutral": 631,
+   "neutral": 633,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 131,
     "US": 169,
-    "SA": 84,
+    "SA": 86,
     "DE": 2,
     "FR": 73,
     "JP": 2,
@@ -36973,7 +36973,7 @@
     "Reuters": 87,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 60,
+    "Arab News": 62,
     "Idaho State Journal": 1,
     "The New York Times": 26,
     "Spiegel": 2,
@@ -37132,7 +37132,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     62,
      0
     ],
     "Idaho State Journal": [
@@ -37808,11 +37808,11 @@
    }
   },
   "2026-12-15": {
-   "total": 55,
-   "news": 55,
+   "total": 56,
+   "news": 56,
    "articles": 0,
    "positive": 0,
-   "neutral": 55,
+   "neutral": 56,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -37846,7 +37846,8 @@
     "Bleacher Report": 1,
     "Anadolu Ajansı": 1,
     "Modern Diplomacy": 1,
-    "Marco Eagle": 1
+    "Marco Eagle": 1,
+    "USA Today": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37960,6 +37961,11 @@
      0
     ],
     "Marco Eagle": [
+     0,
+     1,
+     0
+    ],
+    "USA Today": [
      0,
      1,
      0
