@@ -36951,37 +36951,37 @@
    }
   },
   "2026-12-14": {
-   "total": 204,
-   "news": 199,
-   "articles": 5,
+   "total": 238,
+   "news": 230,
+   "articles": 8,
    "positive": 0,
-   "neutral": 204,
+   "neutral": 238,
    "critical": 0,
-   "mbs": 9,
+   "mbs": 11,
    "countries": {
-    "GB": 43,
-    "US": 54,
-    "SA": 12,
+    "GB": 50,
+    "US": 70,
+    "SA": 18,
     "DE": 2,
     "FR": 15,
     "JP": 2,
-    "HK": 4
+    "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
-    "Reuters": 16,
+    "Reuters": 18,
     "Bloomberg.com": 18,
-    "The Guardian": 14,
-    "Arab News": 9,
+    "The Guardian": 17,
+    "Arab News": 12,
     "Idaho State Journal": 1,
-    "The New York Times": 9,
+    "The New York Times": 12,
     "Spiegel": 2,
-    "Financial Times": 8,
-    "AP News": 5,
+    "Financial Times": 10,
+    "AP News": 8,
     "France 24": 15,
-    "WSJ": 6,
-    "Al-Monitor": 3,
+    "WSJ": 8,
+    "Al-Monitor": 6,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 1,
@@ -37035,15 +37035,19 @@
     "cwibc.co.id": 1,
     "Hiiraan Online": 1,
     "شفق نيوز": 1,
-    "Atlantic Council": 4,
+    "Atlantic Council": 7,
     "Foreign Policy": 1,
-    "Saudi Gazette": 4,
-    "South China Morning Post": 4,
+    "Saudi Gazette": 7,
+    "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 2,
+    "Bloomberg": 4,
     "Geo News": 1,
     "The Washington Post": 2,
-    "Newsmax": 1
+    "Newsmax": 1,
+    "アラブニュース": 1,
+    "Howl.Link": 1,
+    "U.S. News & World Report": 1,
+    "Forbes Middle East": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37053,7 +37057,7 @@
     ],
     "Reuters": [
      0,
-     16,
+     18,
      0
     ],
     "Bloomberg.com": [
@@ -37063,12 +37067,12 @@
     ],
     "The Guardian": [
      0,
-     14,
+     17,
      0
     ],
     "Arab News": [
      0,
-     9,
+     12,
      0
     ],
     "Idaho State Journal": [
@@ -37078,7 +37082,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     12,
      0
     ],
     "Spiegel": [
@@ -37088,12 +37092,12 @@
     ],
     "Financial Times": [
      0,
-     8,
+     10,
      0
     ],
     "AP News": [
      0,
-     5,
+     8,
      0
     ],
     "France 24": [
@@ -37103,12 +37107,12 @@
     ],
     "WSJ": [
      0,
-     6,
+     8,
      0
     ],
     "Al-Monitor": [
      0,
-     3,
+     6,
      0
     ],
     "BBC": [
@@ -37378,7 +37382,7 @@
     ],
     "Atlantic Council": [
      0,
-     4,
+     7,
      0
     ],
     "Foreign Policy": [
@@ -37388,12 +37392,12 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     7,
      0
     ],
     "South China Morning Post": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -37403,7 +37407,7 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     4,
      0
     ],
     "Geo News": [
@@ -37420,26 +37424,46 @@
      0,
      1,
      0
+    ],
+    "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "U.S. News & World Report": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 28,
-   "news": 28,
+   "total": 34,
+   "news": 34,
    "articles": 0,
    "positive": 0,
-   "neutral": 28,
+   "neutral": 34,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 10,
-    "FR": 5,
+    "GB": 11,
+    "FR": 8,
     "US": 7
    },
    "topics": {},
    "sources": {
-    "Reuters": 6,
-    "France 24": 5,
+    "Reuters": 7,
+    "France 24": 8,
     "WSJ": 1,
     "Yemen Online": 1,
     "The Washington Post": 3,
@@ -37451,17 +37475,19 @@
     "TradingView": 1,
     "The Jerusalem Post": 1,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 1
+    "Arab News": 1,
+    "Arabian Business": 1,
+    "The Arab Weekly": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     6,
+     7,
      0
     ],
     "France 24": [
      0,
-     5,
+     8,
      0
     ],
     "WSJ": [
@@ -37520,6 +37546,16 @@
      0
     ],
     "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
      0,
      1,
      0
