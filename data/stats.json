@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 347,
-   "news": 347,
+   "total": 350,
+   "news": 350,
    "articles": 0,
    "positive": 0,
-   "neutral": 347,
+   "neutral": 350,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 73,
-    "US": 63,
+    "US": 66,
     "FR": 20,
     "HK": 6,
     "GB": 47,
@@ -36334,7 +36334,7 @@
     "Saudi Gazette": 18,
     "Axios": 1,
     "Spiegel": 2,
-    "AP News": 11,
+    "AP News": 14,
     "BBC": 2,
     "The Guardian": 16,
     "Bloomberg": 7,
@@ -36540,7 +36540,7 @@
     ],
     "AP News": [
      0,
-     11,
+     14,
      0
     ],
     "BBC": [
@@ -36951,35 +36951,35 @@
    }
   },
   "2026-12-14": {
-   "total": 506,
-   "news": 496,
+   "total": 542,
+   "news": 532,
    "articles": 10,
    "positive": 0,
-   "neutral": 506,
+   "neutral": 542,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 94,
-    "US": 157,
-    "SA": 69,
+    "GB": 101,
+    "US": 163,
+    "SA": 77,
     "DE": 2,
-    "FR": 45,
+    "FR": 52,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 50,
+    "Reuters": 57,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 44,
+    "Arab News": 52,
     "Idaho State Journal": 1,
     "The New York Times": 24,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 37,
-    "France 24": 45,
+    "AP News": 41,
+    "France 24": 52,
     "WSJ": 10,
     "Al-Monitor": 32,
     "BBC": 6,
@@ -37040,7 +37040,7 @@
     "Saudi Gazette": 28,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 15,
+    "Bloomberg": 17,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37084,7 +37084,15 @@
     "Mathrubhumi English": 1,
     "Ynetnews": 1,
     "Los Angeles Times": 1,
-    "Seeking Alpha": 1
+    "Seeking Alpha": 1,
+    "Yemen Online": 1,
+    "Modern Diplomacy": 1,
+    "American Journal of Transportation": 1,
+    "Egypt Oil & Gas": 1,
+    "www.unian.info": 1,
+    "TradingView": 1,
+    "Middle East Online": 1,
+    "Newsweek": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37094,7 +37102,7 @@
     ],
     "Reuters": [
      0,
-     50,
+     57,
      0
     ],
     "Bloomberg.com": [
@@ -37109,7 +37117,7 @@
     ],
     "Arab News": [
      0,
-     44,
+     52,
      0
     ],
     "Idaho State Journal": [
@@ -37134,12 +37142,12 @@
     ],
     "AP News": [
      0,
-     37,
+     41,
      0
     ],
     "France 24": [
      0,
-     45,
+     52,
      0
     ],
     "WSJ": [
@@ -37444,7 +37452,7 @@
     ],
     "Bloomberg": [
      0,
-     15,
+     17,
      0
     ],
     "Geo News": [
@@ -37666,25 +37674,65 @@
      0,
      1,
      0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "American Journal of Transportation": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Oil & Gas": [
+     0,
+     1,
+     0
+    ],
+    "www.unian.info": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 37,
-   "news": 37,
+   "total": 38,
+   "news": 38,
    "articles": 0,
    "positive": 0,
-   "neutral": 37,
+   "neutral": 38,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 11,
+    "GB": 12,
     "FR": 9,
     "US": 9
    },
    "topics": {},
    "sources": {
-    "Reuters": 7,
+    "Reuters": 8,
     "France 24": 9,
     "WSJ": 2,
     "Yemen Online": 1,
@@ -37704,7 +37752,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     7,
+     8,
      0
     ],
     "France 24": [
