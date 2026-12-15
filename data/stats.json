@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 616,
-   "news": 606,
+   "total": 621,
+   "news": 611,
    "articles": 10,
    "positive": 0,
-   "neutral": 616,
+   "neutral": 621,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 128,
-    "US": 164,
+    "GB": 129,
+    "US": 165,
     "SA": 82,
     "DE": 2,
     "FR": 73,
@@ -36970,12 +36970,12 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 84,
+    "Reuters": 85,
     "Bloomberg.com": 26,
     "The Guardian": 26,
     "Arab News": 58,
     "Idaho State Journal": 1,
-    "The New York Times": 24,
+    "The New York Times": 25,
     "Spiegel": 2,
     "Financial Times": 13,
     "AP News": 41,
@@ -37104,7 +37104,9 @@
     "Israel National News": 1,
     "Pipeline Technology Journal": 1,
     "Yahoo Finance": 1,
-    "Tehran Times": 1
+    "Tehran Times": 1,
+    "Boxing News 24": 1,
+    "Türkiye Today": 2
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37114,7 +37116,7 @@
     ],
     "Reuters": [
      0,
-     84,
+     85,
      0
     ],
     "Bloomberg.com": [
@@ -37139,7 +37141,7 @@
     ],
     "The New York Times": [
      0,
-     24,
+     25,
      0
     ],
     "Spiegel": [
@@ -37786,15 +37788,25 @@
      0,
      1,
      0
+    ],
+    "Boxing News 24": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     2,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 40,
-   "news": 40,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 40,
+   "neutral": 41,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -37821,7 +37833,8 @@
     "Arab News": 1,
     "Arabian Business": 1,
     "The Arab Weekly": 2,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "F4W/WON": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37905,6 +37918,11 @@
      0
     ],
     "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "F4W/WON": [
      0,
      1,
      0
