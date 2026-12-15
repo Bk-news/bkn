@@ -37820,24 +37820,24 @@
    }
   },
   "2026-12-15": {
-   "total": 437,
-   "news": 424,
+   "total": 445,
+   "news": 432,
    "articles": 13,
    "positive": 0,
-   "neutral": 437,
+   "neutral": 445,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 88,
+    "GB": 90,
     "FR": 51,
     "US": 85,
     "HK": 9,
-    "SA": 72,
+    "SA": 78,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 66,
+    "Reuters": 68,
     "France 24": 51,
     "WSJ": 8,
     "Yemen Online": 2,
@@ -37850,7 +37850,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 47,
+    "Arab News": 53,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 9,
@@ -37961,7 +37961,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     66,
+     68,
      0
     ],
     "France 24": [
@@ -38026,7 +38026,7 @@
     ],
     "Arab News": [
      0,
-     47,
+     53,
      0
     ],
     "Arabian Business": [
