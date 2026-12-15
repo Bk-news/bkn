@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 645,
-   "news": 634,
+   "total": 655,
+   "news": 644,
    "articles": 11,
    "positive": 0,
-   "neutral": 645,
+   "neutral": 655,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 136,
-    "US": 173,
+    "GB": 138,
+    "US": 181,
     "SA": 86,
     "DE": 2,
     "FR": 73,
@@ -36971,13 +36971,13 @@
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
     "Reuters": 88,
-    "Bloomberg.com": 26,
+    "Bloomberg.com": 29,
     "The Guardian": 26,
     "Arab News": 62,
     "Idaho State Journal": 1,
-    "The New York Times": 27,
+    "The New York Times": 32,
     "Spiegel": 2,
-    "Financial Times": 17,
+    "Financial Times": 19,
     "AP News": 42,
     "France 24": 73,
     "WSJ": 10,
@@ -37124,7 +37124,7 @@
     ],
     "Bloomberg.com": [
      0,
-     26,
+     29,
      0
     ],
     "The Guardian": [
@@ -37144,7 +37144,7 @@
     ],
     "The New York Times": [
      0,
-     27,
+     32,
      0
     ],
     "Spiegel": [
@@ -37154,7 +37154,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     19,
      0
     ],
     "AP News": [
@@ -37820,25 +37820,25 @@
    }
   },
   "2026-12-15": {
-   "total": 211,
-   "news": 198,
+   "total": 241,
+   "news": 228,
    "articles": 13,
    "positive": 0,
-   "neutral": 211,
+   "neutral": 241,
    "critical": 0,
-   "mbs": 12,
+   "mbs": 15,
    "countries": {
-    "GB": 46,
-    "FR": 26,
-    "US": 65,
+    "GB": 51,
+    "FR": 31,
+    "US": 69,
     "HK": 7,
-    "SA": 26,
+    "SA": 37,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 24,
-    "France 24": 26,
+    "Reuters": 29,
+    "France 24": 31,
     "WSJ": 7,
     "Yemen Online": 1,
     "The Washington Post": 8,
@@ -37848,9 +37848,9 @@
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 1,
-    "The Jerusalem Post": 1,
+    "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 17,
+    "Arab News": 23,
     "Arabian Business": 1,
     "The Arab Weekly": 2,
     "South China Morning Post": 7,
@@ -37861,7 +37861,7 @@
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
     "USA Today": 1,
-    "Saudi Gazette": 13,
+    "Saudi Gazette": 18,
     "DNE Africa": 1,
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
@@ -37870,12 +37870,12 @@
     "The New York Times": 11,
     "The Economist": 1,
     "Financial Times": 6,
-    "AP News": 1,
+    "AP News": 2,
     "Spiegel": 1,
     "CNN": 2,
     "Paulick Report": 1,
     "Al Arabiya English": 1,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 11,
     "www.marketscreener.com": 1,
     "UNHCR - The UN Refugee Agency": 1,
     "News of Bahrain": 1,
@@ -37888,17 +37888,20 @@
     "WWE": 1,
     "Digg": 1,
     "Modern Ghana": 1,
-    "Organiser": 1
+    "Organiser": 1,
+    "ABNA English": 2,
+    "سانا": 1,
+    "https://www.newsage.in/": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     24,
+     29,
      0
     ],
     "France 24": [
      0,
-     26,
+     31,
      0
     ],
     "WSJ": [
@@ -37948,7 +37951,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "Українські Національні Новини (УНН)": [
@@ -37958,7 +37961,7 @@
     ],
     "Arab News": [
      0,
-     17,
+     23,
      0
     ],
     "Arabian Business": [
@@ -38013,7 +38016,7 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     18,
      0
     ],
     "DNE Africa": [
@@ -38058,7 +38061,7 @@
     ],
     "AP News": [
      0,
-     1,
+     2,
      0
     ],
     "Spiegel": [
@@ -38083,7 +38086,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     11,
      0
     ],
     "www.marketscreener.com": [
@@ -38147,6 +38150,21 @@
      0
     ],
     "Organiser": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     2,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "https://www.newsage.in/": [
      0,
      1,
      0
