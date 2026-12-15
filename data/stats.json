@@ -36951,17 +36951,17 @@
    }
   },
   "2026-12-14": {
-   "total": 621,
-   "news": 611,
+   "total": 623,
+   "news": 613,
    "articles": 10,
    "positive": 0,
-   "neutral": 621,
+   "neutral": 623,
    "critical": 0,
    "mbs": 39,
    "countries": {
     "GB": 129,
     "US": 165,
-    "SA": 82,
+    "SA": 83,
     "DE": 2,
     "FR": 73,
     "JP": 2,
@@ -36973,7 +36973,7 @@
     "Reuters": 85,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 58,
+    "Arab News": 59,
     "Idaho State Journal": 1,
     "The New York Times": 25,
     "Spiegel": 2,
@@ -37048,7 +37048,7 @@
     "Howl.Link": 1,
     "U.S. News & World Report": 1,
     "Forbes Middle East": 1,
-    "The Arab Weekly": 1,
+    "The Arab Weekly": 2,
     "Egyptian Gazette": 1,
     "اسلام تايمز": 1,
     "LBCI Lebanon": 1,
@@ -37131,7 +37131,7 @@
     ],
     "Arab News": [
      0,
-     58,
+     59,
      0
     ],
     "Idaho State Journal": [
@@ -37506,7 +37506,7 @@
     ],
     "The Arab Weekly": [
      0,
-     1,
+     2,
      0
     ],
     "Egyptian Gazette": [
@@ -37802,15 +37802,15 @@
    }
   },
   "2026-12-15": {
-   "total": 41,
-   "news": 41,
+   "total": 43,
+   "news": 43,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 43,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 12,
+    "GB": 13,
     "FR": 9,
     "US": 9,
     "HK": 1
@@ -37826,7 +37826,7 @@
     "BBC": 1,
     "Al-Monitor": 2,
     "Social News XYZ": 1,
-    "The Guardian": 3,
+    "The Guardian": 4,
     "TradingView": 1,
     "The Jerusalem Post": 1,
     "Українські Національні Новини (УНН)": 1,
@@ -37834,7 +37834,8 @@
     "Arabian Business": 1,
     "The Arab Weekly": 2,
     "South China Morning Post": 1,
-    "F4W/WON": 1
+    "F4W/WON": 1,
+    "The Siasat Daily": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37884,7 +37885,7 @@
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "TradingView": [
@@ -37923,6 +37924,11 @@
      0
     ],
     "F4W/WON": [
+     0,
+     1,
+     0
+    ],
+    "The Siasat Daily": [
      0,
      1,
      0
