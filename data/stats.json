@@ -36951,37 +36951,37 @@
    }
   },
   "2026-12-14": {
-   "total": 314,
-   "news": 304,
+   "total": 354,
+   "news": 344,
    "articles": 10,
    "positive": 0,
-   "neutral": 314,
+   "neutral": 354,
    "critical": 0,
-   "mbs": 17,
+   "mbs": 21,
    "countries": {
-    "GB": 66,
-    "US": 98,
-    "SA": 31,
+    "GB": 73,
+    "US": 112,
+    "SA": 38,
     "DE": 2,
-    "FR": 21,
+    "FR": 25,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 25,
-    "Bloomberg.com": 19,
-    "The Guardian": 23,
-    "Arab News": 20,
+    "Reuters": 29,
+    "Bloomberg.com": 21,
+    "The Guardian": 26,
+    "Arab News": 24,
     "Idaho State Journal": 1,
-    "The New York Times": 18,
+    "The New York Times": 21,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 14,
-    "France 24": 21,
+    "AP News": 18,
+    "France 24": 25,
     "WSJ": 10,
-    "Al-Monitor": 12,
+    "Al-Monitor": 16,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 2,
@@ -37037,10 +37037,10 @@
     "شفق نيوز": 1,
     "Atlantic Council": 9,
     "Foreign Policy": 1,
-    "Saudi Gazette": 13,
+    "Saudi Gazette": 17,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 9,
+    "Bloomberg": 10,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37055,7 +37055,14 @@
     "The News Pakistan": 1,
     "The National Interest": 1,
     "Daily Beirut": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "Briefs Finance": 1,
+    "Firstpost": 1,
+    "Investing.com": 1,
+    "Daily Observer": 1,
+    "The Media Line": 1,
+    "Middle East Eye": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37065,22 +37072,22 @@
     ],
     "Reuters": [
      0,
-     25,
+     29,
      0
     ],
     "Bloomberg.com": [
      0,
-     19,
+     21,
      0
     ],
     "The Guardian": [
      0,
-     23,
+     26,
      0
     ],
     "Arab News": [
      0,
-     20,
+     24,
      0
     ],
     "Idaho State Journal": [
@@ -37090,7 +37097,7 @@
     ],
     "The New York Times": [
      0,
-     18,
+     21,
      0
     ],
     "Spiegel": [
@@ -37105,12 +37112,12 @@
     ],
     "AP News": [
      0,
-     14,
+     18,
      0
     ],
     "France 24": [
      0,
-     21,
+     25,
      0
     ],
     "WSJ": [
@@ -37120,7 +37127,7 @@
     ],
     "Al-Monitor": [
      0,
-     12,
+     16,
      0
     ],
     "BBC": [
@@ -37400,7 +37407,7 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     17,
      0
     ],
     "South China Morning Post": [
@@ -37415,7 +37422,7 @@
     ],
     "Bloomberg": [
      0,
-     9,
+     10,
      0
     ],
     "Geo News": [
@@ -37489,6 +37496,41 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Briefs Finance": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Daily Observer": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
