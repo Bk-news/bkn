@@ -1,22 +1,17 @@
 {
- "run": "2026-12-15T22:30:56.634Z",
+ "run": "2026-12-15T22:31:56.417Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 18,
+ "feedsOk": 23,
  "feedsFailed": [
-  "The Guardian: fetch failed",
-  "BBC: HTTP 429",
-  "Le Monde: HTTP 429",
-  "Foreign Affairs: HTTP 429",
-  "Al-Monitor: HTTP 429",
-  "Atlantic Council: HTTP 429"
+  "The Wall Street Journal: HTTP 429"
  ],
- "fetched": 891,
+ "fetched": 1033,
  "fresh": 2,
  "world": 2,
  "analyzed": 1,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4JZxtSYuGgukVkrqL4Y\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4JeQYQZfgUmwB9CDeJk\"}",
  "telegram": 20,
  "royal": 0,
  "mtErrors": 1,
@@ -26,6 +21,6 @@
  "added": {
   "news": 2,
   "articles": 0,
-  "breaking": 1
+  "breaking": 0
  }
 }
