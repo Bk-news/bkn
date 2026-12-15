@@ -37820,31 +37820,31 @@
    }
   },
   "2026-12-15": {
-   "total": 427,
-   "news": 414,
+   "total": 430,
+   "news": 417,
    "articles": 13,
    "positive": 0,
-   "neutral": 427,
+   "neutral": 430,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 82,
+    "GB": 84,
     "FR": 51,
-    "US": 84,
+    "US": 85,
     "HK": 8,
     "SA": 72,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 61,
+    "Reuters": 63,
     "France 24": 51,
     "WSJ": 8,
     "Yemen Online": 2,
     "The Washington Post": 8,
     "Bloomberg": 3,
     "BBC": 7,
-    "Al-Monitor": 28,
+    "Al-Monitor": 29,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 3,
@@ -37961,7 +37961,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     61,
+     63,
      0
     ],
     "France 24": [
@@ -37996,7 +37996,7 @@
     ],
     "Al-Monitor": [
      0,
-     28,
+     29,
      0
     ],
     "Social News XYZ": [
