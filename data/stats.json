@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 635,
-   "news": 625,
+   "total": 638,
+   "news": 628,
    "articles": 10,
    "positive": 0,
-   "neutral": 635,
+   "neutral": 638,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 131,
-    "US": 170,
+    "GB": 132,
+    "US": 171,
     "SA": 86,
     "DE": 2,
     "FR": 73,
@@ -36970,12 +36970,12 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 87,
+    "Reuters": 88,
     "Bloomberg.com": 26,
     "The Guardian": 26,
     "Arab News": 62,
     "Idaho State Journal": 1,
-    "The New York Times": 26,
+    "The New York Times": 27,
     "Spiegel": 2,
     "Financial Times": 13,
     "AP News": 41,
@@ -37108,7 +37108,8 @@
     "Boxing News 24": 1,
     "Türkiye Today": 2,
     "Free Press Journal": 1,
-    "Yahoo": 1
+    "Yahoo": 1,
+    "The National": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37118,7 +37119,7 @@
     ],
     "Reuters": [
      0,
-     87,
+     88,
      0
     ],
     "Bloomberg.com": [
@@ -37143,7 +37144,7 @@
     ],
     "The New York Times": [
      0,
-     26,
+     27,
      0
     ],
     "Spiegel": [
@@ -37810,19 +37811,24 @@
      0,
      1,
      0
+    ],
+    "The National": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 57,
-   "news": 57,
+   "total": 58,
+   "news": 58,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 58,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 15,
+    "GB": 16,
     "FR": 14,
     "US": 9,
     "HK": 1,
@@ -37830,7 +37836,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 10,
+    "Reuters": 11,
     "France 24": 14,
     "WSJ": 2,
     "Yemen Online": 1,
@@ -37858,7 +37864,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     10,
+     11,
      0
     ],
     "France 24": [
