@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 345,
-   "news": 345,
+   "total": 347,
+   "news": 347,
    "articles": 0,
    "positive": 0,
-   "neutral": 345,
+   "neutral": 347,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 73,
-    "US": 61,
+    "US": 63,
     "FR": 20,
     "HK": 6,
     "GB": 47,
@@ -36315,7 +36315,7 @@
     "Eurasia Review": 2,
     "France 24": 14,
     "South China Morning Post": 6,
-    "Al-Monitor": 10,
+    "Al-Monitor": 11,
     "NewsCord": 3,
     "The New York Times": 18,
     "CNN": 1,
@@ -36337,7 +36337,7 @@
     "AP News": 11,
     "BBC": 2,
     "The Guardian": 16,
-    "Bloomberg": 6,
+    "Bloomberg": 7,
     "Le Monde.fr": 6,
     "Outlook India": 1,
     "Financial Times": 3,
@@ -36445,7 +36445,7 @@
     ],
     "Al-Monitor": [
      0,
-     10,
+     11,
      0
     ],
     "NewsCord": [
@@ -36555,7 +36555,7 @@
     ],
     "Bloomberg": [
      0,
-     6,
+     7,
      0
     ],
     "Le Monde.fr": [
@@ -36951,37 +36951,37 @@
    }
   },
   "2026-12-14": {
-   "total": 468,
-   "news": 458,
+   "total": 506,
+   "news": 496,
    "articles": 10,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 506,
    "critical": 0,
-   "mbs": 37,
+   "mbs": 39,
    "countries": {
-    "GB": 87,
-    "US": 148,
-    "SA": 62,
+    "GB": 94,
+    "US": 157,
+    "SA": 69,
     "DE": 2,
-    "FR": 38,
+    "FR": 45,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 43,
+    "Reuters": 50,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 37,
+    "Arab News": 44,
     "Idaho State Journal": 1,
     "The New York Times": 24,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 30,
-    "France 24": 38,
+    "AP News": 37,
+    "France 24": 45,
     "WSJ": 10,
-    "Al-Monitor": 29,
+    "Al-Monitor": 32,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 2,
@@ -36997,7 +36997,7 @@
     "Goa Chronicle": 1,
     "Chosunbiz": 1,
     "KSAT": 1,
-    "i24NEWS": 1,
+    "i24NEWS": 2,
     "The SOFX Report": 1,
     "صحيفة سبق الإلكترونية": 1,
     "جريدة القدس": 1,
@@ -37016,7 +37016,7 @@
     "BigGo Finance": 1,
     "The Japan Times": 2,
     "ANI News": 1,
-    "Haaretz": 1,
+    "Haaretz": 2,
     "Breakingthenews.net": 1,
     "X": 3,
     "Digg": 1,
@@ -37058,7 +37058,7 @@
     "Anadolu Ajansı": 1,
     "Briefs Finance": 1,
     "Firstpost": 1,
-    "Investing.com": 2,
+    "Investing.com": 3,
     "Daily Observer": 1,
     "The Media Line": 1,
     "Middle East Eye": 2,
@@ -37080,7 +37080,11 @@
     "Green Queen Media": 1,
     "ИФЗ РАН": 1,
     "The Economist": 1,
-    "A News": 1
+    "A News": 1,
+    "Mathrubhumi English": 1,
+    "Ynetnews": 1,
+    "Los Angeles Times": 1,
+    "Seeking Alpha": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37090,7 +37094,7 @@
     ],
     "Reuters": [
      0,
-     43,
+     50,
      0
     ],
     "Bloomberg.com": [
@@ -37105,7 +37109,7 @@
     ],
     "Arab News": [
      0,
-     37,
+     44,
      0
     ],
     "Idaho State Journal": [
@@ -37130,12 +37134,12 @@
     ],
     "AP News": [
      0,
-     30,
+     37,
      0
     ],
     "France 24": [
      0,
-     38,
+     45,
      0
     ],
     "WSJ": [
@@ -37145,7 +37149,7 @@
     ],
     "Al-Monitor": [
      0,
-     29,
+     32,
      0
     ],
     "BBC": [
@@ -37225,7 +37229,7 @@
     ],
     "i24NEWS": [
      0,
-     1,
+     2,
      0
     ],
     "The SOFX Report": [
@@ -37320,7 +37324,7 @@
     ],
     "Haaretz": [
      0,
-     1,
+     2,
      0
     ],
     "Breakingthenews.net": [
@@ -37530,7 +37534,7 @@
     ],
     "Investing.com": [
      0,
-     2,
+     3,
      0
     ],
     "Daily Observer": [
@@ -37639,6 +37643,26 @@
      0
     ],
     "A News": [
+     0,
+     1,
+     0
+    ],
+    "Mathrubhumi English": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Los Angeles Times": [
+     0,
+     1,
+     0
+    ],
+    "Seeking Alpha": [
      0,
      1,
      0
