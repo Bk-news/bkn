@@ -36292,11 +36292,11 @@
    }
   },
   "2026-12-13": {
-   "total": 383,
-   "news": 383,
+   "total": 384,
+   "news": 384,
    "articles": 0,
    "positive": 0,
-   "neutral": 383,
+   "neutral": 384,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -36304,7 +36304,7 @@
     "US": 79,
     "FR": 24,
     "HK": 6,
-    "GB": 56,
+    "GB": 57,
     "DE": 2,
     "JP": 1
    },
@@ -36321,7 +36321,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 36,
+    "Reuters": 37,
     "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36475,7 +36475,7 @@
     ],
     "Reuters": [
      0,
-     36,
+     37,
      0
     ],
     "Middle East Eye": [
@@ -36951,15 +36951,15 @@
    }
   },
   "2026-12-14": {
-   "total": 678,
-   "news": 667,
+   "total": 691,
+   "news": 680,
    "articles": 11,
    "positive": 0,
-   "neutral": 678,
+   "neutral": 691,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 138,
+    "GB": 151,
     "US": 195,
     "SA": 93,
     "DE": 2,
@@ -36970,9 +36970,9 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 88,
+    "Reuters": 100,
     "Bloomberg.com": 29,
-    "The Guardian": 26,
+    "The Guardian": 27,
     "Arab News": 69,
     "Idaho State Journal": 1,
     "The New York Times": 41,
@@ -37119,7 +37119,7 @@
     ],
     "Reuters": [
      0,
-     88,
+     100,
      0
     ],
     "Bloomberg.com": [
@@ -37129,7 +37129,7 @@
     ],
     "The Guardian": [
      0,
-     26,
+     27,
      0
     ],
     "Arab News": [
@@ -37820,37 +37820,37 @@
    }
   },
   "2026-12-15": {
-   "total": 378,
-   "news": 365,
+   "total": 404,
+   "news": 391,
    "articles": 13,
    "positive": 0,
-   "neutral": 378,
+   "neutral": 404,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 79,
+    "GB": 80,
     "FR": 51,
-    "US": 82,
+    "US": 83,
     "HK": 7,
-    "SA": 70,
+    "SA": 72,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 57,
+    "Reuters": 59,
     "France 24": 51,
     "WSJ": 8,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "The Washington Post": 8,
     "Bloomberg": 3,
     "BBC": 7,
-    "Al-Monitor": 26,
+    "Al-Monitor": 28,
     "Social News XYZ": 1,
     "The Guardian": 9,
-    "TradingView": 1,
+    "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 43,
+    "Arab News": 47,
     "Arabian Business": 1,
     "The Arab Weekly": 3,
     "South China Morning Post": 7,
@@ -37927,12 +37927,27 @@
     "www.unian.info": 1,
     "Hindustan Times": 1,
     "Cleanroom Technology": 1,
-    "seMissourian": 1
+    "seMissourian": 1,
+    "Meta-Defense": 1,
+    "International Fire & Safety Journal": 1,
+    "Latin Times": 1,
+    "The Defense Post": 1,
+    "Defence Industry Europe": 1,
+    "WV News": 1,
+    "Semafor": 1,
+    "Tango Six": 1,
+    "International Rental News": 1,
+    "Finimize": 1,
+    "شفق نيوز": 1,
+    "MS NOW": 1,
+    "Мілітарний": 1,
+    "Yahoo Sports": 1,
+    "The Batesville Daily Guard": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     57,
+     59,
      0
     ],
     "France 24": [
@@ -37947,7 +37962,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "The Washington Post": [
@@ -37967,7 +37982,7 @@
     ],
     "Al-Monitor": [
      0,
-     26,
+     28,
      0
     ],
     "Social News XYZ": [
@@ -37982,7 +37997,7 @@
     ],
     "TradingView": [
      0,
-     1,
+     3,
      0
     ],
     "The Jerusalem Post": [
@@ -37997,7 +38012,7 @@
     ],
     "Arab News": [
      0,
-     43,
+     47,
      0
     ],
     "Arabian Business": [
@@ -38381,6 +38396,81 @@
      0
     ],
     "seMissourian": [
+     0,
+     1,
+     0
+    ],
+    "Meta-Defense": [
+     0,
+     1,
+     0
+    ],
+    "International Fire & Safety Journal": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Defence Industry Europe": [
+     0,
+     1,
+     0
+    ],
+    "WV News": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
+     0,
+     1,
+     0
+    ],
+    "Tango Six": [
+     0,
+     1,
+     0
+    ],
+    "International Rental News": [
+     0,
+     1,
+     0
+    ],
+    "Finimize": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "MS NOW": [
+     0,
+     1,
+     0
+    ],
+    "Мілітарний": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "The Batesville Daily Guard": [
      0,
      1,
      0
