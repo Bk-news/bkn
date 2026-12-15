@@ -36951,15 +36951,15 @@
    }
   },
   "2026-12-14": {
-   "total": 626,
-   "news": 616,
+   "total": 628,
+   "news": 618,
    "articles": 10,
    "positive": 0,
-   "neutral": 626,
+   "neutral": 628,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 129,
+    "GB": 131,
     "US": 167,
     "SA": 83,
     "DE": 2,
@@ -36970,7 +36970,7 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 85,
+    "Reuters": 87,
     "Bloomberg.com": 26,
     "The Guardian": 26,
     "Arab News": 59,
@@ -37117,7 +37117,7 @@
     ],
     "Reuters": [
      0,
-     85,
+     87,
      0
     ],
     "Bloomberg.com": [
@@ -37808,11 +37808,11 @@
    }
   },
   "2026-12-15": {
-   "total": 44,
-   "news": 44,
+   "total": 46,
+   "news": 46,
    "articles": 0,
    "positive": 0,
-   "neutral": 44,
+   "neutral": 46,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -37842,7 +37842,9 @@
     "South China Morning Post": 1,
     "F4W/WON": 1,
     "The Siasat Daily": 1,
-    "Bleacher Report": 1
+    "Bleacher Report": 1,
+    "Anadolu Ajansı": 1,
+    "Modern Diplomacy": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37941,6 +37943,16 @@
      0
     ],
     "Bleacher Report": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
      0,
      1,
      0
