@@ -36951,17 +36951,17 @@
    }
   },
   "2026-12-14": {
-   "total": 614,
-   "news": 604,
+   "total": 616,
+   "news": 606,
    "articles": 10,
    "positive": 0,
-   "neutral": 614,
+   "neutral": 616,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 127,
+    "GB": 128,
     "US": 164,
-    "SA": 81,
+    "SA": 82,
     "DE": 2,
     "FR": 73,
     "JP": 2,
@@ -36970,10 +36970,10 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 83,
+    "Reuters": 84,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 57,
+    "Arab News": 58,
     "Idaho State Journal": 1,
     "The New York Times": 24,
     "Spiegel": 2,
@@ -37114,7 +37114,7 @@
     ],
     "Reuters": [
      0,
-     83,
+     84,
      0
     ],
     "Bloomberg.com": [
@@ -37129,7 +37129,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     58,
      0
     ],
     "Idaho State Journal": [
@@ -37790,17 +37790,18 @@
    }
   },
   "2026-12-15": {
-   "total": 38,
-   "news": 38,
+   "total": 40,
+   "news": 40,
    "articles": 0,
    "positive": 0,
-   "neutral": 38,
+   "neutral": 40,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 12,
     "FR": 9,
-    "US": 9
+    "US": 9,
+    "HK": 1
    },
    "topics": {},
    "sources": {
@@ -37819,7 +37820,8 @@
     "Українські Національні Новини (УНН)": 1,
     "Arab News": 1,
     "Arabian Business": 1,
-    "The Arab Weekly": 1
+    "The Arab Weekly": 2,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37898,6 +37900,11 @@
      0
     ],
     "The Arab Weekly": [
+     0,
+     2,
+     0
+    ],
+    "South China Morning Post": [
      0,
      1,
      0
