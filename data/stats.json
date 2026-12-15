@@ -36292,16 +36292,16 @@
    }
   },
   "2026-12-13": {
-   "total": 350,
-   "news": 350,
+   "total": 364,
+   "news": 364,
    "articles": 0,
    "positive": 0,
-   "neutral": 350,
+   "neutral": 364,
    "critical": 0,
    "mbs": 9,
    "countries": {
-    "SA": 73,
-    "US": 66,
+    "SA": 79,
+    "US": 74,
     "FR": 20,
     "HK": 6,
     "GB": 47,
@@ -36310,7 +36310,7 @@
    },
    "topics": {},
    "sources": {
-    "Arab News": 63,
+    "Arab News": 69,
     "WSJ": 11,
     "Eurasia Review": 2,
     "France 24": 14,
@@ -36334,7 +36334,7 @@
     "Saudi Gazette": 18,
     "Axios": 1,
     "Spiegel": 2,
-    "AP News": 14,
+    "AP News": 22,
     "BBC": 2,
     "The Guardian": 16,
     "Bloomberg": 7,
@@ -36420,7 +36420,7 @@
    "sourceTone": {
     "Arab News": [
      0,
-     63,
+     69,
      0
     ],
     "WSJ": [
@@ -36540,7 +36540,7 @@
     ],
     "AP News": [
      0,
-     14,
+     22,
      0
     ],
     "BBC": [
@@ -36951,35 +36951,35 @@
    }
   },
   "2026-12-14": {
-   "total": 542,
-   "news": 532,
+   "total": 568,
+   "news": 558,
    "articles": 10,
    "positive": 0,
-   "neutral": 542,
+   "neutral": 568,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 101,
+    "GB": 109,
     "US": 163,
-    "SA": 77,
+    "SA": 79,
     "DE": 2,
-    "FR": 52,
+    "FR": 60,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 57,
+    "Reuters": 65,
     "Bloomberg.com": 26,
     "The Guardian": 26,
-    "Arab News": 52,
+    "Arab News": 55,
     "Idaho State Journal": 1,
     "The New York Times": 24,
     "Spiegel": 2,
     "Financial Times": 13,
     "AP News": 41,
-    "France 24": 52,
+    "France 24": 60,
     "WSJ": 10,
     "Al-Monitor": 32,
     "BBC": 6,
@@ -37009,7 +37009,7 @@
     "The AFC": 1,
     "8AM Media": 1,
     "Gulf News": 1,
-    "The Times of Israel": 3,
+    "The Times of Israel": 4,
     "شبكة تواصل الإخبارية": 1,
     "Fox News": 2,
     "Ticker News": 2,
@@ -37055,12 +37055,12 @@
     "The News Pakistan": 1,
     "The National Interest": 1,
     "Daily Beirut": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Briefs Finance": 1,
     "Firstpost": 1,
     "Investing.com": 3,
     "Daily Observer": 1,
-    "The Media Line": 1,
+    "The Media Line": 2,
     "Middle East Eye": 2,
     "شبكة يافا الإخبارية": 1,
     "Samaa TV": 1,
@@ -37092,7 +37092,11 @@
     "www.unian.info": 1,
     "TradingView": 1,
     "Middle East Online": 1,
-    "Newsweek": 1
+    "Newsweek": 1,
+    "CryptoSlate": 1,
+    "MS NOW": 1,
+    "Diario AS": 1,
+    "Semafor": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37102,7 +37106,7 @@
     ],
     "Reuters": [
      0,
-     57,
+     65,
      0
     ],
     "Bloomberg.com": [
@@ -37117,7 +37121,7 @@
     ],
     "Arab News": [
      0,
-     52,
+     55,
      0
     ],
     "Idaho State Journal": [
@@ -37147,7 +37151,7 @@
     ],
     "France 24": [
      0,
-     52,
+     60,
      0
     ],
     "WSJ": [
@@ -37297,7 +37301,7 @@
     ],
     "The Times of Israel": [
      0,
-     3,
+     4,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -37527,7 +37531,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Briefs Finance": [
@@ -37552,7 +37556,7 @@
     ],
     "The Media Line": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Eye": [
@@ -37711,6 +37715,26 @@
      0
     ],
     "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "CryptoSlate": [
+     0,
+     1,
+     0
+    ],
+    "MS NOW": [
+     0,
+     1,
+     0
+    ],
+    "Diario AS": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
      0,
      1,
      0
