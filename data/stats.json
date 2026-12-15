@@ -36951,38 +36951,38 @@
    }
   },
   "2026-12-14": {
-   "total": 175,
-   "news": 172,
-   "articles": 3,
+   "total": 204,
+   "news": 199,
+   "articles": 5,
    "positive": 0,
-   "neutral": 175,
+   "neutral": 204,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 9,
    "countries": {
-    "GB": 38,
-    "US": 38,
-    "SA": 8,
+    "GB": 43,
+    "US": 54,
+    "SA": 12,
     "DE": 2,
     "FR": 15,
     "JP": 2,
-    "HK": 2
+    "HK": 4
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 2,
     "Reuters": 16,
-    "Bloomberg.com": 17,
-    "The Guardian": 13,
-    "Arab News": 7,
+    "Bloomberg.com": 18,
+    "The Guardian": 14,
+    "Arab News": 9,
     "Idaho State Journal": 1,
-    "The New York Times": 7,
+    "The New York Times": 9,
     "Spiegel": 2,
-    "Financial Times": 6,
-    "AP News": 3,
+    "Financial Times": 8,
+    "AP News": 5,
     "France 24": 15,
-    "WSJ": 4,
-    "Al-Monitor": 1,
-    "BBC": 4,
+    "WSJ": 6,
+    "Al-Monitor": 3,
+    "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 1,
     "The Seattle Times": 1,
@@ -37014,7 +37014,7 @@
     "Fox News": 2,
     "Ticker News": 1,
     "BigGo Finance": 1,
-    "The Japan Times": 1,
+    "The Japan Times": 2,
     "ANI News": 1,
     "Haaretz": 1,
     "Breakingthenews.net": 1,
@@ -37035,13 +37035,15 @@
     "cwibc.co.id": 1,
     "Hiiraan Online": 1,
     "شفق نيوز": 1,
-    "Atlantic Council": 2,
+    "Atlantic Council": 4,
     "Foreign Policy": 1,
-    "Saudi Gazette": 2,
-    "South China Morning Post": 2,
-    "CNN": 2,
-    "Bloomberg": 1,
-    "Geo News": 1
+    "Saudi Gazette": 4,
+    "South China Morning Post": 4,
+    "CNN": 4,
+    "Bloomberg": 2,
+    "Geo News": 1,
+    "The Washington Post": 2,
+    "Newsmax": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37056,17 +37058,17 @@
     ],
     "Bloomberg.com": [
      0,
-     17,
+     18,
      0
     ],
     "The Guardian": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
      0,
-     7,
+     9,
      0
     ],
     "Idaho State Journal": [
@@ -37076,7 +37078,7 @@
     ],
     "The New York Times": [
      0,
-     7,
+     9,
      0
     ],
     "Spiegel": [
@@ -37086,12 +37088,12 @@
     ],
     "Financial Times": [
      0,
-     6,
+     8,
      0
     ],
     "AP News": [
      0,
-     3,
+     5,
      0
     ],
     "France 24": [
@@ -37101,17 +37103,17 @@
     ],
     "WSJ": [
      0,
-     4,
+     6,
      0
     ],
     "Al-Monitor": [
      0,
-     1,
+     3,
      0
     ],
     "BBC": [
      0,
-     4,
+     6,
      0
     ],
     "Nikkei Asia": [
@@ -37271,7 +37273,7 @@
     ],
     "The Japan Times": [
      0,
-     1,
+     2,
      0
     ],
     "ANI News": [
@@ -37376,7 +37378,7 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "Foreign Policy": [
@@ -37386,25 +37388,35 @@
     ],
     "Saudi Gazette": [
      0,
-     2,
+     4,
      0
     ],
     "South China Morning Post": [
      0,
-     2,
+     4,
      0
     ],
     "CNN": [
      0,
-     2,
+     4,
      0
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "Newsmax": [
      0,
      1,
      0
@@ -37412,41 +37424,44 @@
    }
   },
   "2026-12-15": {
-   "total": 17,
-   "news": 17,
+   "total": 28,
+   "news": 28,
    "articles": 0,
    "positive": 0,
-   "neutral": 17,
+   "neutral": 28,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 6,
-    "FR": 2,
-    "US": 6
+    "GB": 10,
+    "FR": 5,
+    "US": 7
    },
    "topics": {},
    "sources": {
-    "Reuters": 3,
-    "France 24": 2,
+    "Reuters": 6,
+    "France 24": 5,
     "WSJ": 1,
     "Yemen Online": 1,
-    "The Washington Post": 2,
+    "The Washington Post": 3,
     "Bloomberg": 1,
     "BBC": 1,
     "Al-Monitor": 2,
     "Social News XYZ": 1,
-    "The Guardian": 2,
-    "TradingView": 1
+    "The Guardian": 3,
+    "TradingView": 1,
+    "The Jerusalem Post": 1,
+    "Українські Національні Новини (УНН)": 1,
+    "Arab News": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     3,
+     6,
      0
     ],
     "France 24": [
      0,
-     2,
+     5,
      0
     ],
     "WSJ": [
@@ -37461,7 +37476,7 @@
     ],
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "Bloomberg": [
@@ -37486,10 +37501,25 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Українські Національні Новини (УНН)": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
      0,
      1,
      0
