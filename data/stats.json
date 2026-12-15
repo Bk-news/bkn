@@ -36292,11 +36292,11 @@
    }
   },
   "2026-12-13": {
-   "total": 338,
-   "news": 338,
+   "total": 339,
+   "news": 339,
    "articles": 0,
    "positive": 0,
-   "neutral": 338,
+   "neutral": 339,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -36304,7 +36304,7 @@
     "US": 57,
     "FR": 20,
     "HK": 6,
-    "GB": 45,
+    "GB": 46,
     "DE": 2,
     "JP": 1
    },
@@ -36340,7 +36340,7 @@
     "Bloomberg": 4,
     "Le Monde.fr": 6,
     "Outlook India": 1,
-    "Financial Times": 2,
+    "Financial Times": 3,
     "The Washington Post": 1,
     "Nikkei Asia": 1,
     "Energy News Beat": 1,
@@ -36570,7 +36570,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "The Washington Post": [
@@ -36951,37 +36951,37 @@
    }
   },
   "2026-12-14": {
-   "total": 277,
-   "news": 267,
+   "total": 314,
+   "news": 304,
    "articles": 10,
    "positive": 0,
-   "neutral": 277,
+   "neutral": 314,
    "critical": 0,
-   "mbs": 14,
+   "mbs": 17,
    "countries": {
-    "GB": 59,
-    "US": 86,
-    "SA": 24,
+    "GB": 66,
+    "US": 98,
+    "SA": 31,
     "DE": 2,
-    "FR": 17,
+    "FR": 21,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "ASHARQ AL-AWSAT English": 2,
-    "Reuters": 21,
-    "Bloomberg.com": 18,
-    "The Guardian": 20,
-    "Arab News": 15,
+    "ASHARQ AL-AWSAT English": 4,
+    "Reuters": 25,
+    "Bloomberg.com": 19,
+    "The Guardian": 23,
+    "Arab News": 20,
     "Idaho State Journal": 1,
-    "The New York Times": 15,
+    "The New York Times": 18,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 11,
-    "France 24": 17,
+    "AP News": 14,
+    "France 24": 21,
     "WSJ": 10,
-    "Al-Monitor": 9,
+    "Al-Monitor": 12,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 2,
@@ -37037,10 +37037,10 @@
     "شفق نيوز": 1,
     "Atlantic Council": 9,
     "Foreign Policy": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 13,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 7,
+    "Bloomberg": 9,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37051,32 +37051,36 @@
     "The Arab Weekly": 1,
     "Egyptian Gazette": 1,
     "اسلام تايمز": 1,
-    "LBCI Lebanon": 1
+    "LBCI Lebanon": 1,
+    "The News Pakistan": 1,
+    "The National Interest": 1,
+    "Daily Beirut": 1,
+    "Anadolu Ajansı": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     4,
      0
     ],
     "Reuters": [
      0,
-     21,
+     25,
      0
     ],
     "Bloomberg.com": [
      0,
-     18,
+     19,
      0
     ],
     "The Guardian": [
      0,
-     20,
+     23,
      0
     ],
     "Arab News": [
      0,
-     15,
+     20,
      0
     ],
     "Idaho State Journal": [
@@ -37086,7 +37090,7 @@
     ],
     "The New York Times": [
      0,
-     15,
+     18,
      0
     ],
     "Spiegel": [
@@ -37101,12 +37105,12 @@
     ],
     "AP News": [
      0,
-     11,
+     14,
      0
     ],
     "France 24": [
      0,
-     17,
+     21,
      0
     ],
     "WSJ": [
@@ -37116,7 +37120,7 @@
     ],
     "Al-Monitor": [
      0,
-     9,
+     12,
      0
     ],
     "BBC": [
@@ -37396,7 +37400,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     13,
      0
     ],
     "South China Morning Post": [
@@ -37411,7 +37415,7 @@
     ],
     "Bloomberg": [
      0,
-     7,
+     9,
      0
     ],
     "Geo News": [
@@ -37468,29 +37472,49 @@
      0,
      1,
      0
+    ],
+    "The News Pakistan": [
+     0,
+     1,
+     0
+    ],
+    "The National Interest": [
+     0,
+     1,
+     0
+    ],
+    "Daily Beirut": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 35,
-   "news": 35,
+   "total": 37,
+   "news": 37,
    "articles": 0,
    "positive": 0,
-   "neutral": 35,
+   "neutral": 37,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 11,
     "FR": 9,
-    "US": 7
+    "US": 9
    },
    "topics": {},
    "sources": {
     "Reuters": 7,
     "France 24": 9,
-    "WSJ": 1,
+    "WSJ": 2,
     "Yemen Online": 1,
-    "The Washington Post": 3,
+    "The Washington Post": 4,
     "Bloomberg": 1,
     "BBC": 1,
     "Al-Monitor": 2,
@@ -37516,7 +37540,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Yemen Online": [
@@ -37526,7 +37550,7 @@
     ],
     "The Washington Post": [
      0,
-     3,
+     4,
      0
     ],
     "Bloomberg": [
