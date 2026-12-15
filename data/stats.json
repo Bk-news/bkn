@@ -37820,40 +37820,40 @@
    }
   },
   "2026-12-15": {
-   "total": 97,
-   "news": 91,
-   "articles": 6,
+   "total": 137,
+   "news": 127,
+   "articles": 10,
    "positive": 0,
-   "neutral": 97,
+   "neutral": 137,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 5,
    "countries": {
-    "GB": 25,
-    "FR": 16,
-    "US": 25,
-    "HK": 3,
-    "SA": 6,
+    "GB": 34,
+    "FR": 19,
+    "US": 40,
+    "HK": 5,
+    "SA": 12,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 13,
-    "France 24": 16,
-    "WSJ": 4,
+    "Reuters": 16,
+    "France 24": 19,
+    "WSJ": 6,
     "Yemen Online": 1,
-    "The Washington Post": 6,
+    "The Washington Post": 8,
     "Bloomberg": 1,
-    "BBC": 3,
-    "Al-Monitor": 4,
+    "BBC": 5,
+    "Al-Monitor": 6,
     "Social News XYZ": 1,
-    "The Guardian": 6,
+    "The Guardian": 8,
     "TradingView": 1,
     "The Jerusalem Post": 1,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 4,
+    "Arab News": 8,
     "Arabian Business": 1,
     "The Arab Weekly": 2,
-    "South China Morning Post": 3,
+    "South China Morning Post": 5,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
     "Bleacher Report": 1,
@@ -37861,35 +37861,40 @@
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
     "USA Today": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 6,
     "DNE Africa": 1,
     "وكالة الأنباء السعودية": 1,
-    "Atlantic Council": 2,
-    "Foreign Affairs": 2,
+    "Atlantic Council": 4,
+    "Foreign Affairs": 4,
     "Foreign Policy": 1,
-    "The New York Times": 2,
+    "The New York Times": 4,
     "The Economist": 1,
-    "Financial Times": 2,
+    "Financial Times": 4,
     "AP News": 1,
     "Spiegel": 1,
     "CNN": 2,
     "Paulick Report": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "Bloomberg.com": 3,
+    "www.marketscreener.com": 1,
+    "UNHCR - The UN Refugee Agency": 1,
+    "News of Bahrain": 1,
+    "Aviation Week": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     13,
+     16,
      0
     ],
     "France 24": [
      0,
-     16,
+     19,
      0
     ],
     "WSJ": [
      0,
-     4,
+     6,
      0
     ],
     "Yemen Online": [
@@ -37899,7 +37904,7 @@
     ],
     "The Washington Post": [
      0,
-     6,
+     8,
      0
     ],
     "Bloomberg": [
@@ -37909,12 +37914,12 @@
     ],
     "BBC": [
      0,
-     3,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     6,
      0
     ],
     "Social News XYZ": [
@@ -37924,7 +37929,7 @@
     ],
     "The Guardian": [
      0,
-     6,
+     8,
      0
     ],
     "TradingView": [
@@ -37944,7 +37949,7 @@
     ],
     "Arab News": [
      0,
-     4,
+     8,
      0
     ],
     "Arabian Business": [
@@ -37959,7 +37964,7 @@
     ],
     "South China Morning Post": [
      0,
-     3,
+     5,
      0
     ],
     "F4W/WON": [
@@ -37999,7 +38004,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     6,
      0
     ],
     "DNE Africa": [
@@ -38014,12 +38019,12 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "Foreign Affairs": [
      0,
-     2,
+     4,
      0
     ],
     "Foreign Policy": [
@@ -38029,7 +38034,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     4,
      0
     ],
     "The Economist": [
@@ -38039,7 +38044,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     4,
      0
     ],
     "AP News": [
@@ -38063,6 +38068,31 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     3,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "UNHCR - The UN Refugee Agency": [
+     0,
+     1,
+     0
+    ],
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Aviation Week": [
      0,
      1,
      0
