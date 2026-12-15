@@ -36292,19 +36292,19 @@
    }
   },
   "2026-12-13": {
-   "total": 368,
-   "news": 368,
+   "total": 381,
+   "news": 381,
    "articles": 0,
    "positive": 0,
-   "neutral": 368,
+   "neutral": 381,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 79,
     "US": 78,
-    "FR": 20,
+    "FR": 24,
     "HK": 6,
-    "GB": 47,
+    "GB": 56,
     "DE": 2,
     "JP": 1
    },
@@ -36313,7 +36313,7 @@
     "Arab News": 69,
     "WSJ": 11,
     "Eurasia Review": 2,
-    "France 24": 14,
+    "France 24": 18,
     "South China Morning Post": 6,
     "Al-Monitor": 11,
     "NewsCord": 3,
@@ -36321,7 +36321,7 @@
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
-    "Reuters": 28,
+    "Reuters": 36,
     "Middle East Eye": 2,
     "Vietnam.vn": 2,
     "Israel National News": 1,
@@ -36336,7 +36336,7 @@
     "Spiegel": 2,
     "AP News": 26,
     "BBC": 2,
-    "The Guardian": 16,
+    "The Guardian": 17,
     "Bloomberg": 7,
     "Le Monde.fr": 6,
     "Outlook India": 1,
@@ -36435,7 +36435,7 @@
     ],
     "France 24": [
      0,
-     14,
+     18,
      0
     ],
     "South China Morning Post": [
@@ -36475,7 +36475,7 @@
     ],
     "Reuters": [
      0,
-     28,
+     36,
      0
     ],
     "Middle East Eye": [
@@ -36550,7 +36550,7 @@
     ],
     "The Guardian": [
      0,
-     16,
+     17,
      0
     ],
     "Bloomberg": [
@@ -36951,26 +36951,26 @@
    }
   },
   "2026-12-14": {
-   "total": 604,
-   "news": 594,
+   "total": 610,
+   "news": 600,
    "articles": 10,
    "positive": 0,
-   "neutral": 604,
+   "neutral": 610,
    "critical": 0,
    "mbs": 39,
    "countries": {
-    "GB": 122,
+    "GB": 127,
     "US": 163,
     "SA": 79,
     "DE": 2,
-    "FR": 72,
+    "FR": 73,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 78,
+    "Reuters": 83,
     "Bloomberg.com": 26,
     "The Guardian": 26,
     "Arab News": 55,
@@ -36979,7 +36979,7 @@
     "Spiegel": 2,
     "Financial Times": 13,
     "AP News": 41,
-    "France 24": 72,
+    "France 24": 73,
     "WSJ": 10,
     "Al-Monitor": 32,
     "BBC": 6,
@@ -37113,7 +37113,7 @@
     ],
     "Reuters": [
      0,
-     78,
+     83,
      0
     ],
     "Bloomberg.com": [
@@ -37158,7 +37158,7 @@
     ],
     "France 24": [
      0,
-     72,
+     73,
      0
     ],
     "WSJ": [
