@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 667,
-   "news": 656,
+   "total": 669,
+   "news": 658,
    "articles": 11,
    "positive": 0,
-   "neutral": 667,
+   "neutral": 669,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 138,
-    "US": 193,
+    "US": 195,
     "SA": 86,
     "DE": 2,
     "FR": 73,
@@ -36978,10 +36978,10 @@
     "The New York Times": 41,
     "Spiegel": 2,
     "Financial Times": 19,
-    "AP News": 42,
+    "AP News": 43,
     "France 24": 73,
     "WSJ": 10,
-    "Al-Monitor": 32,
+    "Al-Monitor": 33,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 2,
@@ -37159,7 +37159,7 @@
     ],
     "AP News": [
      0,
-     42,
+     43,
      0
     ],
     "France 24": [
@@ -37174,7 +37174,7 @@
     ],
     "Al-Monitor": [
      0,
-     32,
+     33,
      0
     ],
     "BBC": [
@@ -37820,37 +37820,37 @@
    }
   },
   "2026-12-15": {
-   "total": 309,
-   "news": 296,
+   "total": 347,
+   "news": 334,
    "articles": 13,
    "positive": 0,
-   "neutral": 309,
+   "neutral": 347,
    "critical": 0,
-   "mbs": 23,
+   "mbs": 27,
    "countries": {
-    "GB": 61,
-    "FR": 41,
-    "US": 79,
+    "GB": 68,
+    "FR": 47,
+    "US": 82,
     "HK": 7,
-    "SA": 56,
+    "SA": 66,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 39,
-    "France 24": 41,
-    "WSJ": 7,
+    "Reuters": 46,
+    "France 24": 47,
+    "WSJ": 8,
     "Yemen Online": 1,
     "The Washington Post": 8,
     "Bloomberg": 3,
     "BBC": 7,
-    "Al-Monitor": 24,
+    "Al-Monitor": 26,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 1,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 33,
+    "Arab News": 39,
     "Arabian Business": 1,
     "The Arab Weekly": 3,
     "South China Morning Post": 7,
@@ -37861,7 +37861,7 @@
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
     "USA Today": 1,
-    "Saudi Gazette": 27,
+    "Saudi Gazette": 31,
     "DNE Africa": 1,
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
@@ -37907,22 +37907,32 @@
     "www.thenationalnews.com": 1,
     "The Business Standard": 1,
     "24/7 Wall St.": 1,
-    "جريدة القدس": 1
+    "جريدة القدس": 1,
+    "Atalayar": 1,
+    "Football365": 1,
+    "Fightful": 1,
+    "Minute Mirror": 1,
+    "懂球帝": 1,
+    "The Diplomatic Insight": 1,
+    "https://houseofsaud.com/": 2,
+    "ASHARQ AL-AWSAT English": 2,
+    "Electric Vehicles": 1,
+    "Times of Islamabad": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     39,
+     46,
      0
     ],
     "France 24": [
      0,
-     41,
+     47,
      0
     ],
     "WSJ": [
      0,
-     7,
+     8,
      0
     ],
     "Yemen Online": [
@@ -37947,7 +37957,7 @@
     ],
     "Al-Monitor": [
      0,
-     24,
+     26,
      0
     ],
     "Social News XYZ": [
@@ -37977,7 +37987,7 @@
     ],
     "Arab News": [
      0,
-     33,
+     39,
      0
     ],
     "Arabian Business": [
@@ -38032,7 +38042,7 @@
     ],
     "Saudi Gazette": [
      0,
-     27,
+     31,
      0
     ],
     "DNE Africa": [
@@ -38261,6 +38271,56 @@
      0
     ],
     "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "Atalayar": [
+     0,
+     1,
+     0
+    ],
+    "Football365": [
+     0,
+     1,
+     0
+    ],
+    "Fightful": [
+     0,
+     1,
+     0
+    ],
+    "Minute Mirror": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "The Diplomatic Insight": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     2,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     2,
+     0
+    ],
+    "Electric Vehicles": [
+     0,
+     1,
+     0
+    ],
+    "Times of Islamabad": [
      0,
      1,
      0
