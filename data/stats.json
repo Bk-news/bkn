@@ -36951,20 +36951,21 @@
    }
   },
   "2026-12-14": {
-   "total": 152,
-   "news": 152,
-   "articles": 0,
+   "total": 175,
+   "news": 172,
+   "articles": 3,
    "positive": 0,
-   "neutral": 152,
+   "neutral": 175,
    "critical": 0,
-   "mbs": 6,
+   "mbs": 7,
    "countries": {
-    "GB": 35,
-    "US": 27,
-    "SA": 4,
-    "DE": 1,
+    "GB": 38,
+    "US": 38,
+    "SA": 8,
+    "DE": 2,
     "FR": 15,
-    "JP": 1
+    "JP": 2,
+    "HK": 2
    },
    "topics": {},
    "sources": {
@@ -36972,17 +36973,17 @@
     "Reuters": 16,
     "Bloomberg.com": 17,
     "The Guardian": 13,
-    "Arab News": 5,
+    "Arab News": 7,
     "Idaho State Journal": 1,
-    "The New York Times": 5,
-    "Spiegel": 1,
-    "Financial Times": 4,
-    "AP News": 1,
+    "The New York Times": 7,
+    "Spiegel": 2,
+    "Financial Times": 6,
+    "AP News": 3,
     "France 24": 15,
-    "WSJ": 3,
+    "WSJ": 4,
     "Al-Monitor": 1,
-    "BBC": 3,
-    "Nikkei Asia": 1,
+    "BBC": 4,
+    "Nikkei Asia": 2,
     "UA.NEWS": 1,
     "The Seattle Times": 1,
     "Crypto Briefing": 1,
@@ -37033,7 +37034,14 @@
     "The Express Tribune": 1,
     "cwibc.co.id": 1,
     "Hiiraan Online": 1,
-    "شفق نيوز": 1
+    "شفق نيوز": 1,
+    "Atlantic Council": 2,
+    "Foreign Policy": 1,
+    "Saudi Gazette": 2,
+    "South China Morning Post": 2,
+    "CNN": 2,
+    "Bloomberg": 1,
+    "Geo News": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37058,7 +37066,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     7,
      0
     ],
     "Idaho State Journal": [
@@ -37068,22 +37076,22 @@
     ],
     "The New York Times": [
      0,
-     5,
+     7,
      0
     ],
     "Spiegel": [
      0,
-     1,
+     2,
      0
     ],
     "Financial Times": [
      0,
-     4,
+     6,
      0
     ],
     "AP News": [
      0,
-     1,
+     3,
      0
     ],
     "France 24": [
@@ -37093,7 +37101,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Al-Monitor": [
@@ -37103,12 +37111,12 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "UA.NEWS": [
@@ -37362,6 +37370,126 @@
      0
     ],
     "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     2,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     2,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-15": {
+   "total": 17,
+   "news": 17,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 17,
+   "critical": 0,
+   "mbs": 1,
+   "countries": {
+    "GB": 6,
+    "FR": 2,
+    "US": 6
+   },
+   "topics": {},
+   "sources": {
+    "Reuters": 3,
+    "France 24": 2,
+    "WSJ": 1,
+    "Yemen Online": 1,
+    "The Washington Post": 2,
+    "Bloomberg": 1,
+    "BBC": 1,
+    "Al-Monitor": 2,
+    "Social News XYZ": 1,
+    "The Guardian": 2,
+    "TradingView": 1
+   },
+   "sourceTone": {
+    "Reuters": [
+     0,
+     3,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Social News XYZ": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "TradingView": [
      0,
      1,
      0
