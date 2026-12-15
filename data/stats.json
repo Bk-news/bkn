@@ -36292,19 +36292,19 @@
    }
   },
   "2026-12-13": {
-   "total": 339,
-   "news": 339,
+   "total": 341,
+   "news": 341,
    "articles": 0,
    "positive": 0,
-   "neutral": 339,
+   "neutral": 341,
    "critical": 0,
    "mbs": 9,
    "countries": {
     "SA": 72,
-    "US": 57,
+    "US": 58,
     "FR": 20,
     "HK": 6,
-    "GB": 46,
+    "GB": 47,
     "DE": 2,
     "JP": 1
    },
@@ -36317,7 +36317,7 @@
     "South China Morning Post": 6,
     "Al-Monitor": 10,
     "NewsCord": 3,
-    "The New York Times": 16,
+    "The New York Times": 17,
     "CNN": 1,
     "Football Ground Guide": 1,
     "Iran International": 1,
@@ -36336,7 +36336,7 @@
     "Spiegel": 2,
     "AP News": 11,
     "BBC": 2,
-    "The Guardian": 15,
+    "The Guardian": 16,
     "Bloomberg": 4,
     "Le Monde.fr": 6,
     "Outlook India": 1,
@@ -36455,7 +36455,7 @@
     ],
     "The New York Times": [
      0,
-     16,
+     17,
      0
     ],
     "CNN": [
@@ -36550,7 +36550,7 @@
     ],
     "The Guardian": [
      0,
-     15,
+     16,
      0
     ],
     "Bloomberg": [
@@ -36951,37 +36951,37 @@
    }
   },
   "2026-12-14": {
-   "total": 354,
-   "news": 344,
+   "total": 392,
+   "news": 382,
    "articles": 10,
    "positive": 0,
-   "neutral": 354,
+   "neutral": 392,
    "critical": 0,
-   "mbs": 21,
+   "mbs": 25,
    "countries": {
-    "GB": 73,
-    "US": 112,
-    "SA": 38,
+    "GB": 77,
+    "US": 126,
+    "SA": 46,
     "DE": 2,
-    "FR": 25,
+    "FR": 29,
     "JP": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 29,
-    "Bloomberg.com": 21,
+    "Reuters": 33,
+    "Bloomberg.com": 22,
     "The Guardian": 26,
-    "Arab News": 24,
+    "Arab News": 28,
     "Idaho State Journal": 1,
-    "The New York Times": 21,
+    "The New York Times": 24,
     "Spiegel": 2,
     "Financial Times": 13,
-    "AP News": 18,
-    "France 24": 25,
+    "AP News": 22,
+    "France 24": 29,
     "WSJ": 10,
-    "Al-Monitor": 16,
+    "Al-Monitor": 20,
     "BBC": 6,
     "Nikkei Asia": 2,
     "UA.NEWS": 2,
@@ -37003,13 +37003,13 @@
     "جريدة القدس": 1,
     "The Times of India": 2,
     "Modern Ghana": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "Khaama Press": 1,
     "Local 3 News": 3,
     "The AFC": 1,
     "8AM Media": 1,
     "Gulf News": 1,
-    "The Times of Israel": 2,
+    "The Times of Israel": 3,
     "شبكة تواصل الإخبارية": 1,
     "Fox News": 2,
     "Ticker News": 1,
@@ -37037,10 +37037,10 @@
     "شفق نيوز": 1,
     "Atlantic Council": 9,
     "Foreign Policy": 1,
-    "Saudi Gazette": 17,
+    "Saudi Gazette": 21,
     "South China Morning Post": 5,
     "CNN": 4,
-    "Bloomberg": 10,
+    "Bloomberg": 13,
     "Geo News": 1,
     "The Washington Post": 2,
     "Newsmax": 1,
@@ -37062,7 +37062,12 @@
     "Daily Observer": 1,
     "The Media Line": 1,
     "Middle East Eye": 1,
-    "شبكة يافا الإخبارية": 1
+    "شبكة يافا الإخبارية": 1,
+    "Samaa TV": 1,
+    "The Jerusalem Post": 1,
+    "Inshorts": 1,
+    "Daily Coffee News by Roast Magazine": 1,
+    "وكالة الانباء العراقية (واع)": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37072,12 +37077,12 @@
     ],
     "Reuters": [
      0,
-     29,
+     33,
      0
     ],
     "Bloomberg.com": [
      0,
-     21,
+     22,
      0
     ],
     "The Guardian": [
@@ -37087,7 +37092,7 @@
     ],
     "Arab News": [
      0,
-     24,
+     28,
      0
     ],
     "Idaho State Journal": [
@@ -37097,7 +37102,7 @@
     ],
     "The New York Times": [
      0,
-     21,
+     24,
      0
     ],
     "Spiegel": [
@@ -37112,12 +37117,12 @@
     ],
     "AP News": [
      0,
-     18,
+     22,
      0
     ],
     "France 24": [
      0,
-     25,
+     29,
      0
     ],
     "WSJ": [
@@ -37127,7 +37132,7 @@
     ],
     "Al-Monitor": [
      0,
-     16,
+     20,
      0
     ],
     "BBC": [
@@ -37237,7 +37242,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "Khaama Press": [
@@ -37267,7 +37272,7 @@
     ],
     "The Times of Israel": [
      0,
-     2,
+     3,
      0
     ],
     "شبكة تواصل الإخبارية": [
@@ -37407,7 +37412,7 @@
     ],
     "Saudi Gazette": [
      0,
-     17,
+     21,
      0
     ],
     "South China Morning Post": [
@@ -37422,7 +37427,7 @@
     ],
     "Bloomberg": [
      0,
-     10,
+     13,
      0
     ],
     "Geo News": [
@@ -37531,6 +37536,31 @@
      0
     ],
     "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Samaa TV": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Inshorts": [
+     0,
+     1,
+     0
+    ],
+    "Daily Coffee News by Roast Magazine": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء العراقية (واع)": [
      0,
      1,
      0
