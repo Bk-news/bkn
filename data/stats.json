@@ -36951,15 +36951,15 @@
    }
   },
   "2026-12-14": {
-   "total": 724,
-   "news": 713,
+   "total": 725,
+   "news": 714,
    "articles": 11,
    "positive": 0,
-   "neutral": 724,
+   "neutral": 725,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 168,
+    "GB": 169,
     "US": 204,
     "SA": 96,
     "DE": 2,
@@ -36970,7 +36970,7 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 114,
+    "Reuters": 115,
     "Bloomberg.com": 30,
     "The Guardian": 27,
     "Arab News": 72,
@@ -37120,7 +37120,7 @@
     ],
     "Reuters": [
      0,
-     114,
+     115,
      0
     ],
     "Bloomberg.com": [
@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 578,
-   "news": 562,
+   "total": 595,
+   "news": 579,
    "articles": 16,
    "positive": 0,
-   "neutral": 578,
+   "neutral": 595,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 121,
+    "GB": 138,
     "FR": 79,
     "US": 113,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 91,
+    "Reuters": 108,
     "France 24": 77,
     "WSJ": 9,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     91,
+     108,
      0
     ],
     "France 24": [
@@ -38718,28 +38718,28 @@
    }
   },
   "2026-12-16": {
-   "total": 326,
-   "news": 325,
+   "total": 348,
+   "news": 347,
    "articles": 1,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 348,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 64,
     "US": 70,
     "HK": 5,
-    "GB": 69,
+    "GB": 71,
     "FR": 8
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 45,
-    "Bloomberg.com": 15,
+    "Arab News": 46,
+    "Bloomberg.com": 16,
     "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 49,
+    "Reuters": 51,
     "The Guardian": 8,
     "BBC": 5,
     "https://www.newsage.in/": 1,
@@ -38751,11 +38751,11 @@
     "WSJ": 7,
     "Egyptian Gazette": 1,
     "Daily Times": 1,
-    "The National": 2,
+    "The National": 3,
     "Bloomberg": 5,
     "FWDstart": 2,
-    "ASHARQ AL-AWSAT English": 4,
-    "Al-Monitor": 24,
+    "ASHARQ AL-AWSAT English": 5,
+    "Al-Monitor": 25,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38784,10 +38784,10 @@
     "https://houseofsaud.com/": 10,
     "ABNA English": 2,
     "Kurdistan24": 1,
-    "houseofsaud.com": 3,
+    "houseofsaud.com": 5,
     "Magzter": 1,
     "اسلام تايمز": 1,
-    "DNE Africa": 1,
+    "DNE Africa": 2,
     "Arabian Business": 1,
     "Facebook": 2,
     "Yemen Online": 2,
@@ -38817,7 +38817,7 @@
     "Raw Story": 1,
     "DW.com": 1,
     "Cartoon Brew": 1,
-    "NewsCord": 2,
+    "NewsCord": 3,
     "Latin Times": 1,
     "A News": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
@@ -38828,7 +38828,18 @@
     "The Times of Israel": 1,
     "GamingOnLinux": 1,
     "PC Gamer": 1,
-    "Pure Xbox": 1
+    "Pure Xbox": 1,
+    "CGMagazine": 1,
+    "Console Creatures": 1,
+    "TradeArabia": 1,
+    "شبكة يافا الإخبارية": 1,
+    "Kotaku": 1,
+    "thecradle.co": 1,
+    "TheWrap": 1,
+    "FF News": 1,
+    "Deadline": 1,
+    "Nintendo Life": 1,
+    "Grainews": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38838,12 +38849,12 @@
     ],
     "Arab News": [
      0,
-     45,
+     46,
      0
     ],
     "Bloomberg.com": [
      0,
-     15,
+     16,
      0
     ],
     "South China Morning Post": [
@@ -38858,7 +38869,7 @@
     ],
     "Reuters": [
      0,
-     49,
+     51,
      0
     ],
     "The Guardian": [
@@ -38918,7 +38929,7 @@
     ],
     "The National": [
      0,
-     2,
+     3,
      0
     ],
     "Bloomberg": [
@@ -38933,12 +38944,12 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     24,
+     25,
      0
     ],
     "سانا": [
@@ -39083,7 +39094,7 @@
     ],
     "houseofsaud.com": [
      0,
-     3,
+     5,
      0
     ],
     "Magzter": [
@@ -39098,7 +39109,7 @@
     ],
     "DNE Africa": [
      0,
-     1,
+     2,
      0
     ],
     "Arabian Business": [
@@ -39248,7 +39259,7 @@
     ],
     "NewsCord": [
      0,
-     2,
+     3,
      0
     ],
     "Latin Times": [
@@ -39302,6 +39313,61 @@
      0
     ],
     "Pure Xbox": [
+     0,
+     1,
+     0
+    ],
+    "CGMagazine": [
+     0,
+     1,
+     0
+    ],
+    "Console Creatures": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Kotaku": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "TheWrap": [
+     0,
+     1,
+     0
+    ],
+    "FF News": [
+     0,
+     1,
+     0
+    ],
+    "Deadline": [
+     0,
+     1,
+     0
+    ],
+    "Nintendo Life": [
+     0,
+     1,
+     0
+    ],
+    "Grainews": [
      0,
      1,
      0
