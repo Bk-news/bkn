@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 607,
-   "news": 591,
+   "total": 609,
+   "news": 593,
    "articles": 16,
    "positive": 0,
-   "neutral": 607,
+   "neutral": 609,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 143,
+    "GB": 145,
     "FR": 79,
     "US": 115,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 113,
+    "Reuters": 115,
     "France 24": 77,
     "WSJ": 10,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     113,
+     115,
      0
     ],
     "France 24": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 418,
-   "news": 417,
+   "total": 422,
+   "news": 421,
    "articles": 1,
    "positive": 0,
-   "neutral": 418,
+   "neutral": 422,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 90,
     "US": 74,
     "HK": 5,
-    "GB": 78,
+    "GB": 79,
     "FR": 8,
     "JP": 1
    },
@@ -38746,7 +38746,7 @@
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 23,
     "AP News": 6,
-    "Financial Times": 10,
+    "Financial Times": 11,
     "The New York Times": 9,
     "The Washington Post": 3,
     "WSJ": 7,
@@ -38769,7 +38769,7 @@
     "95.5 WSB": 1,
     "Forbes Middle East": 1,
     "Al Arabiya English": 4,
-    "Anadolu Ajansı": 4,
+    "Anadolu Ajansı": 5,
     "Addis Standard": 1,
     "Mena FN": 2,
     "The Economic Times": 1,
@@ -38785,7 +38785,7 @@
     "https://houseofsaud.com/": 11,
     "ABNA English": 2,
     "Kurdistan24": 1,
-    "houseofsaud.com": 5,
+    "houseofsaud.com": 7,
     "Magzter": 1,
     "اسلام تايمز": 1,
     "DNE Africa": 2,
@@ -38923,7 +38923,7 @@
     ],
     "Financial Times": [
      0,
-     10,
+     11,
      0
     ],
     "The New York Times": [
@@ -39038,7 +39038,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "Addis Standard": [
@@ -39118,7 +39118,7 @@
     ],
     "houseofsaud.com": [
      0,
-     5,
+     7,
      0
     ],
     "Magzter": [
