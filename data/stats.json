@@ -37826,18 +37826,18 @@
    }
   },
   "2026-12-15": {
-   "total": 549,
-   "news": 533,
+   "total": 550,
+   "news": 534,
    "articles": 16,
    "positive": 0,
-   "neutral": 549,
+   "neutral": 550,
    "critical": 0,
    "mbs": 29,
    "countries": {
     "GB": 120,
     "FR": 65,
     "US": 103,
-    "HK": 10,
+    "HK": 11,
     "SA": 92,
     "DE": 2
    },
@@ -37859,7 +37859,7 @@
     "Arab News": 66,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
-    "South China Morning Post": 10,
+    "South China Morning Post": 11,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
     "Bleacher Report": 1,
@@ -38069,7 +38069,7 @@
     ],
     "South China Morning Post": [
      0,
-     10,
+     11,
      0
     ],
     "F4W/WON": [
@@ -38700,43 +38700,44 @@
    }
   },
   "2026-12-16": {
-   "total": 156,
-   "news": 156,
-   "articles": 0,
+   "total": 195,
+   "news": 194,
+   "articles": 1,
    "positive": 0,
-   "neutral": 156,
+   "neutral": 195,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "SA": 25,
-    "US": 18,
-    "HK": 4,
-    "GB": 34
+    "SA": 30,
+    "US": 33,
+    "HK": 5,
+    "GB": 42,
+    "FR": 4
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 22,
-    "Bloomberg.com": 6,
-    "South China Morning Post": 4,
+    "Arab News": 25,
+    "Bloomberg.com": 9,
+    "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 26,
-    "The Guardian": 3,
-    "BBC": 3,
+    "Reuters": 28,
+    "The Guardian": 5,
+    "BBC": 5,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 5,
-    "AP News": 2,
-    "Financial Times": 3,
-    "The New York Times": 3,
-    "The Washington Post": 1,
-    "WSJ": 1,
+    "Saudi Gazette": 7,
+    "AP News": 4,
+    "Financial Times": 5,
+    "The New York Times": 5,
+    "The Washington Post": 3,
+    "WSJ": 3,
     "Egyptian Gazette": 1,
     "Daily Times": 1,
     "The National": 2,
     "Bloomberg": 4,
     "FWDstart": 1,
     "ASHARQ AL-AWSAT English": 3,
-    "Al-Monitor": 1,
+    "Al-Monitor": 4,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38770,7 +38771,7 @@
     "اسلام تايمز": 1,
     "DNE Africa": 1,
     "Arabian Business": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "Yemen Online": 2,
     "IntelliNews": 1,
     "The Express Tribune": 1,
@@ -38778,7 +38779,15 @@
     "Türkiye Today": 1,
     "Zawya": 1,
     "Envanter Medya": 1,
-    "Dealroom": 1
+    "Dealroom": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Atlantic Council": 1,
+    "Le Monde.fr": 2,
+    "France 24": 2,
+    "JFeed": 1,
+    "Enab Baladi": 1,
+    "YouTube": 1,
+    "energynews.pro": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38788,17 +38797,17 @@
     ],
     "Arab News": [
      0,
-     22,
+     25,
      0
     ],
     "Bloomberg.com": [
      0,
-     6,
+     9,
      0
     ],
     "South China Morning Post": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -38808,17 +38817,17 @@
     ],
     "Reuters": [
      0,
-     26,
+     28,
      0
     ],
     "The Guardian": [
      0,
-     3,
+     5,
      0
     ],
     "BBC": [
      0,
-     3,
+     5,
      0
     ],
     "https://www.newsage.in/": [
@@ -38828,32 +38837,32 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     7,
      0
     ],
     "AP News": [
      0,
-     2,
+     4,
      0
     ],
     "Financial Times": [
      0,
-     3,
+     5,
      0
     ],
     "The New York Times": [
      0,
-     3,
+     5,
      0
     ],
     "The Washington Post": [
      0,
-     1,
+     3,
      0
     ],
     "WSJ": [
      0,
-     1,
+     3,
      0
     ],
     "Egyptian Gazette": [
@@ -38888,7 +38897,7 @@
     ],
     "Al-Monitor": [
      0,
-     1,
+     4,
      0
     ],
     "سانا": [
@@ -39058,7 +39067,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "Yemen Online": [
@@ -39097,6 +39106,46 @@
      0
     ],
     "Dealroom": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     2,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "JFeed": [
+     0,
+     1,
+     0
+    ],
+    "Enab Baladi": [
+     0,
+     1,
+     0
+    ],
+    "YouTube": [
+     0,
+     1,
+     0
+    ],
+    "energynews.pro": [
      0,
      1,
      0
