@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 697,
-   "news": 686,
+   "total": 701,
+   "news": 690,
    "articles": 11,
    "positive": 0,
-   "neutral": 697,
+   "neutral": 701,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 152,
-    "US": 199,
+    "GB": 153,
+    "US": 202,
     "SA": 93,
     "DE": 2,
     "FR": 76,
@@ -36977,10 +36977,10 @@
     "Idaho State Journal": 1,
     "The New York Times": 43,
     "Spiegel": 2,
-    "Financial Times": 20,
-    "AP News": 43,
+    "Financial Times": 21,
+    "AP News": 44,
     "France 24": 75,
-    "WSJ": 10,
+    "WSJ": 11,
     "Al-Monitor": 33,
     "BBC": 6,
     "Nikkei Asia": 2,
@@ -37039,7 +37039,7 @@
     "Foreign Policy": 1,
     "Saudi Gazette": 28,
     "South China Morning Post": 6,
-    "CNN": 5,
+    "CNN": 6,
     "Bloomberg": 27,
     "Geo News": 1,
     "The Washington Post": 2,
@@ -37155,12 +37155,12 @@
     ],
     "Financial Times": [
      0,
-     20,
+     21,
      0
     ],
     "AP News": [
      0,
-     43,
+     44,
      0
     ],
     "France 24": [
@@ -37170,7 +37170,7 @@
     ],
     "WSJ": [
      0,
-     10,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -37465,7 +37465,7 @@
     ],
     "CNN": [
      0,
-     5,
+     6,
      0
     ],
     "Bloomberg": [
@@ -37826,31 +37826,31 @@
    }
   },
   "2026-12-15": {
-   "total": 474,
-   "news": 459,
+   "total": 492,
+   "news": 477,
    "articles": 15,
    "positive": 0,
-   "neutral": 474,
+   "neutral": 492,
    "critical": 0,
-   "mbs": 27,
+   "mbs": 28,
    "countries": {
-    "GB": 94,
-    "FR": 55,
-    "US": 91,
-    "HK": 9,
-    "SA": 84,
+    "GB": 96,
+    "FR": 60,
+    "US": 99,
+    "HK": 10,
+    "SA": 85,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Reuters": 71,
-    "France 24": 54,
+    "France 24": 59,
     "WSJ": 9,
     "Yemen Online": 2,
     "The Washington Post": 8,
-    "Bloomberg": 3,
+    "Bloomberg": 4,
     "BBC": 7,
-    "Al-Monitor": 31,
+    "Al-Monitor": 33,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 3,
@@ -37859,7 +37859,7 @@
     "Arab News": 59,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
-    "South China Morning Post": 9,
+    "South China Morning Post": 10,
     "F4W/WON": 1,
     "The Siasat Daily": 2,
     "Bleacher Report": 1,
@@ -37867,16 +37867,16 @@
     "Modern Diplomacy": 1,
     "Marco Eagle": 1,
     "USA Today": 1,
-    "Saudi Gazette": 31,
+    "Saudi Gazette": 32,
     "DNE Africa": 1,
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
     "Foreign Policy": 3,
-    "The New York Times": 12,
+    "The New York Times": 16,
     "The Economist": 1,
-    "Financial Times": 8,
-    "AP News": 2,
+    "Financial Times": 10,
+    "AP News": 3,
     "Spiegel": 1,
     "CNN": 3,
     "Paulick Report": 1,
@@ -37969,7 +37969,8 @@
     "Türkiye Today": 1,
     "GiveMeSport": 1,
     "Le Monde Evénements Abonnés": 1,
-    "SPIEGEL Shop": 1
+    "SPIEGEL Shop": 1,
+    "Daily Excelsior": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37979,7 +37980,7 @@
     ],
     "France 24": [
      0,
-     54,
+     59,
      0
     ],
     "WSJ": [
@@ -37999,7 +38000,7 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     4,
      0
     ],
     "BBC": [
@@ -38009,7 +38010,7 @@
     ],
     "Al-Monitor": [
      0,
-     31,
+     33,
      0
     ],
     "Social News XYZ": [
@@ -38054,7 +38055,7 @@
     ],
     "South China Morning Post": [
      0,
-     9,
+     10,
      0
     ],
     "F4W/WON": [
@@ -38094,7 +38095,7 @@
     ],
     "Saudi Gazette": [
      0,
-     31,
+     32,
      0
     ],
     "DNE Africa": [
@@ -38124,7 +38125,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     16,
      0
     ],
     "The Economist": [
@@ -38134,12 +38135,12 @@
     ],
     "Financial Times": [
      0,
-     8,
+     10,
      0
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "Spiegel": [
@@ -38606,33 +38607,38 @@
      0,
      1,
      0
+    ],
+    "Daily Excelsior": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-16": {
-   "total": 31,
-   "news": 31,
+   "total": 49,
+   "news": 49,
    "articles": 0,
    "positive": 0,
-   "neutral": 31,
+   "neutral": 49,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
-    "SA": 5,
-    "US": 11,
+    "SA": 10,
+    "US": 14,
     "HK": 3,
-    "GB": 7
+    "GB": 8
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 3,
-    "Bloomberg.com": 2,
+    "Arab News": 8,
+    "Bloomberg.com": 3,
     "South China Morning Post": 3,
     "CNN": 2,
     "Reuters": 2,
     "The Guardian": 2,
-    "BBC": 2,
+    "BBC": 3,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 2,
     "AP News": 2,
@@ -38643,7 +38649,16 @@
     "Egyptian Gazette": 1,
     "Daily Times": 1,
     "The National": 1,
-    "Bloomberg": 1
+    "Bloomberg": 2,
+    "FWDstart": 1,
+    "ASHARQ AL-AWSAT English": 2,
+    "Al-Monitor": 1,
+    "سانا": 1,
+    "The Business Standard": 1,
+    "Breakingthenews.net": 1,
+    "Howl.Link": 1,
+    "HUM News English": 1,
+    "Israel Hayom": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38653,12 +38668,12 @@
     ],
     "Arab News": [
      0,
-     3,
+     8,
      0
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "South China Morning Post": [
@@ -38683,7 +38698,7 @@
     ],
     "BBC": [
      0,
-     2,
+     3,
      0
     ],
     "https://www.newsage.in/": [
@@ -38737,6 +38752,51 @@
      0
     ],
     "Bloomberg": [
+     0,
+     2,
+     0
+    ],
+    "FWDstart": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     2,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "HUM News English": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
      0,
      1,
      0
