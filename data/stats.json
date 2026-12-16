@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 554,
-   "news": 538,
+   "total": 561,
+   "news": 545,
    "articles": 16,
    "positive": 0,
-   "neutral": 554,
+   "neutral": 561,
    "critical": 0,
    "mbs": 29,
    "countries": {
     "GB": 121,
-    "FR": 66,
-    "US": 105,
+    "FR": 69,
+    "US": 109,
     "HK": 11,
     "SA": 92,
     "DE": 2
@@ -37844,10 +37844,10 @@
    "topics": {},
    "sources": {
     "Reuters": 91,
-    "France 24": 64,
+    "France 24": 67,
     "WSJ": 9,
     "Yemen Online": 2,
-    "The Washington Post": 10,
+    "The Washington Post": 11,
     "Bloomberg": 4,
     "BBC": 8,
     "Al-Monitor": 34,
@@ -37873,7 +37873,7 @@
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
     "Foreign Policy": 3,
-    "The New York Times": 16,
+    "The New York Times": 19,
     "The Economist": 2,
     "Financial Times": 13,
     "AP News": 6,
@@ -37995,7 +37995,7 @@
     ],
     "France 24": [
      0,
-     64,
+     67,
      0
     ],
     "WSJ": [
@@ -38010,7 +38010,7 @@
     ],
     "The Washington Post": [
      0,
-     10,
+     11,
      0
     ],
     "Bloomberg": [
@@ -38140,7 +38140,7 @@
     ],
     "The New York Times": [
      0,
-     16,
+     19,
      0
     ],
     "The Economist": [
@@ -38706,44 +38706,44 @@
    }
   },
   "2026-12-16": {
-   "total": 231,
-   "news": 230,
+   "total": 264,
+   "news": 263,
    "articles": 1,
    "positive": 0,
-   "neutral": 231,
+   "neutral": 264,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 36,
-    "US": 47,
+    "SA": 44,
+    "US": 57,
     "HK": 5,
-    "GB": 50,
-    "FR": 7
+    "GB": 55,
+    "FR": 8
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 28,
-    "Bloomberg.com": 11,
+    "Arab News": 32,
+    "Bloomberg.com": 15,
     "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 31,
+    "Reuters": 35,
     "The Guardian": 7,
     "BBC": 5,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 14,
     "AP News": 6,
-    "Financial Times": 8,
-    "The New York Times": 8,
+    "Financial Times": 9,
+    "The New York Times": 9,
     "The Washington Post": 3,
-    "WSJ": 6,
+    "WSJ": 7,
     "Egyptian Gazette": 1,
     "Daily Times": 1,
     "The National": 2,
     "Bloomberg": 4,
-    "FWDstart": 1,
-    "ASHARQ AL-AWSAT English": 3,
-    "Al-Monitor": 7,
+    "FWDstart": 2,
+    "ASHARQ AL-AWSAT English": 4,
+    "Al-Monitor": 11,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38789,7 +38789,7 @@
     "وكالة الأنباء السعودية": 1,
     "Atlantic Council": 1,
     "Le Monde.fr": 3,
-    "France 24": 4,
+    "France 24": 5,
     "JFeed": 1,
     "Enab Baladi": 1,
     "YouTube": 1,
@@ -38798,7 +38798,14 @@
     "وردنا": 1,
     "ИФЗ РАН": 1,
     "Eurasia Review": 1,
-    "Bloomberg Media": 1
+    "Bloomberg Media": 1,
+    "WSB-TV": 1,
+    "Haberler.com": 1,
+    "Cosmic Book News": 1,
+    "Raw Story": 1,
+    "DW.com": 1,
+    "Cartoon Brew": 1,
+    "NewsCord": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38808,12 +38815,12 @@
     ],
     "Arab News": [
      0,
-     28,
+     32,
      0
     ],
     "Bloomberg.com": [
      0,
-     11,
+     15,
      0
     ],
     "South China Morning Post": [
@@ -38828,7 +38835,7 @@
     ],
     "Reuters": [
      0,
-     31,
+     35,
      0
     ],
     "The Guardian": [
@@ -38848,7 +38855,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     14,
      0
     ],
     "AP News": [
@@ -38858,12 +38865,12 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "The Washington Post": [
@@ -38873,7 +38880,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Egyptian Gazette": [
@@ -38898,17 +38905,17 @@
     ],
     "FWDstart": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Al-Monitor": [
      0,
-     7,
+     11,
      0
     ],
     "سانا": [
@@ -39138,7 +39145,7 @@
     ],
     "France 24": [
      0,
-     4,
+     5,
      0
     ],
     "JFeed": [
@@ -39182,6 +39189,41 @@
      0
     ],
     "Bloomberg Media": [
+     0,
+     1,
+     0
+    ],
+    "WSB-TV": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "Cosmic Book News": [
+     0,
+     1,
+     0
+    ],
+    "Raw Story": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "Cartoon Brew": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
      0,
      1,
      0
