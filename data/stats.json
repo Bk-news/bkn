@@ -36951,11 +36951,11 @@
    }
   },
   "2026-12-14": {
-   "total": 696,
-   "news": 685,
+   "total": 697,
+   "news": 686,
    "articles": 11,
    "positive": 0,
-   "neutral": 696,
+   "neutral": 697,
    "critical": 0,
    "mbs": 40,
    "countries": {
@@ -36963,7 +36963,7 @@
     "US": 199,
     "SA": 93,
     "DE": 2,
-    "FR": 75,
+    "FR": 76,
     "JP": 2,
     "HK": 6
    },
@@ -37109,7 +37109,8 @@
     "Türkiye Today": 2,
     "Free Press Journal": 1,
     "Yahoo": 1,
-    "The National": 1
+    "The National": 1,
+    "Le Monde.fr": 1
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37816,35 +37817,40 @@
      0,
      1,
      0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-15": {
-   "total": 466,
-   "news": 452,
-   "articles": 14,
+   "total": 474,
+   "news": 459,
+   "articles": 15,
    "positive": 0,
-   "neutral": 466,
+   "neutral": 474,
    "critical": 0,
    "mbs": 27,
    "countries": {
-    "GB": 93,
-    "FR": 52,
-    "US": 88,
+    "GB": 94,
+    "FR": 55,
+    "US": 91,
     "HK": 9,
     "SA": 84,
-    "DE": 1
+    "DE": 2
    },
    "topics": {},
    "sources": {
     "Reuters": 71,
-    "France 24": 52,
+    "France 24": 54,
     "WSJ": 9,
     "Yemen Online": 2,
     "The Washington Post": 8,
     "Bloomberg": 3,
     "BBC": 7,
-    "Al-Monitor": 29,
+    "Al-Monitor": 31,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 3,
@@ -37866,10 +37872,10 @@
     "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
-    "Foreign Policy": 2,
+    "Foreign Policy": 3,
     "The New York Times": 12,
     "The Economist": 1,
-    "Financial Times": 7,
+    "Financial Times": 8,
     "AP News": 2,
     "Spiegel": 1,
     "CNN": 3,
@@ -37961,7 +37967,9 @@
     "Wrestling Inc.": 1,
     "Cageside Seats": 1,
     "Türkiye Today": 1,
-    "GiveMeSport": 1
+    "GiveMeSport": 1,
+    "Le Monde Evénements Abonnés": 1,
+    "SPIEGEL Shop": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37971,7 +37979,7 @@
     ],
     "France 24": [
      0,
-     52,
+     54,
      0
     ],
     "WSJ": [
@@ -38001,7 +38009,7 @@
     ],
     "Al-Monitor": [
      0,
-     29,
+     31,
      0
     ],
     "Social News XYZ": [
@@ -38111,7 +38119,7 @@
     ],
     "Foreign Policy": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
@@ -38126,7 +38134,7 @@
     ],
     "Financial Times": [
      0,
-     7,
+     8,
      0
     ],
     "AP News": [
@@ -38585,6 +38593,150 @@
      0
     ],
     "GiveMeSport": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde Evénements Abonnés": [
+     0,
+     1,
+     0
+    ],
+    "SPIEGEL Shop": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-16": {
+   "total": 31,
+   "news": 31,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 31,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "SA": 5,
+    "US": 11,
+    "HK": 3,
+    "GB": 7
+   },
+   "topics": {},
+   "sources": {
+    "EIN News": 1,
+    "Arab News": 3,
+    "Bloomberg.com": 2,
+    "South China Morning Post": 3,
+    "CNN": 2,
+    "Reuters": 2,
+    "The Guardian": 2,
+    "BBC": 2,
+    "https://www.newsage.in/": 1,
+    "Saudi Gazette": 2,
+    "AP News": 2,
+    "Financial Times": 1,
+    "The New York Times": 2,
+    "The Washington Post": 1,
+    "WSJ": 1,
+    "Egyptian Gazette": 1,
+    "Daily Times": 1,
+    "The National": 1,
+    "Bloomberg": 1
+   },
+   "sourceTone": {
+    "EIN News": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     3,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     2,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     3,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "Reuters": [
+     0,
+     2,
+     0
+    ],
+    "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "BBC": [
+     0,
+     2,
+     0
+    ],
+    "https://www.newsage.in/": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Daily Times": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
      0,
      1,
      0
