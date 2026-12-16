@@ -36951,11 +36951,11 @@
    }
   },
   "2026-12-14": {
-   "total": 719,
-   "news": 708,
+   "total": 720,
+   "news": 709,
    "articles": 11,
    "positive": 0,
-   "neutral": 719,
+   "neutral": 720,
    "critical": 0,
    "mbs": 40,
    "countries": {
@@ -36963,7 +36963,7 @@
     "US": 203,
     "SA": 96,
     "DE": 2,
-    "FR": 77,
+    "FR": 78,
     "JP": 2,
     "HK": 6
    },
@@ -37110,7 +37110,7 @@
     "Free Press Journal": 1,
     "Yahoo": 1,
     "The National": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 2
    },
    "sourceTone": {
     "ASHARQ AL-AWSAT English": [
@@ -37820,7 +37820,7 @@
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ]
    }
@@ -38700,17 +38700,17 @@
    }
   },
   "2026-12-16": {
-   "total": 132,
-   "news": 132,
+   "total": 133,
+   "news": 133,
    "articles": 0,
    "positive": 0,
-   "neutral": 132,
+   "neutral": 133,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 21,
     "US": 17,
-    "HK": 3,
+    "HK": 4,
     "GB": 27
    },
    "topics": {},
@@ -38718,7 +38718,7 @@
     "EIN News": 1,
     "Arab News": 20,
     "Bloomberg.com": 6,
-    "South China Morning Post": 3,
+    "South China Morning Post": 4,
     "CNN": 2,
     "Reuters": 21,
     "The Guardian": 2,
@@ -38791,7 +38791,7 @@
     ],
     "South China Morning Post": [
      0,
-     3,
+     4,
      0
     ],
     "CNN": [
