@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 598,
-   "news": 582,
+   "total": 599,
+   "news": 583,
    "articles": 16,
    "positive": 0,
-   "neutral": 598,
+   "neutral": 599,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 140,
+    "GB": 141,
     "FR": 79,
     "US": 114,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 110,
+    "Reuters": 111,
     "France 24": 77,
     "WSJ": 9,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     110,
+     111,
      0
     ],
     "France 24": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 406,
-   "news": 405,
+   "total": 411,
+   "news": 410,
    "articles": 1,
    "positive": 0,
-   "neutral": 406,
+   "neutral": 411,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 85,
     "US": 74,
     "HK": 5,
-    "GB": 75,
+    "GB": 78,
     "FR": 8
    },
    "topics": {},
@@ -38739,13 +38739,13 @@
     "Bloomberg.com": 17,
     "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 55,
+    "Reuters": 57,
     "The Guardian": 8,
     "BBC": 5,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 23,
     "AP News": 6,
-    "Financial Times": 9,
+    "Financial Times": 10,
     "The New York Times": 9,
     "The Washington Post": 3,
     "WSJ": 7,
@@ -38859,7 +38859,9 @@
     "Game Informer": 1,
     "Push Square": 1,
     "Semafor": 1,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "Bloody Elbow": 1,
+    "thenationalnews.com": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38889,7 +38891,7 @@
     ],
     "Reuters": [
      0,
-     55,
+     57,
      0
     ],
     "The Guardian": [
@@ -38919,7 +38921,7 @@
     ],
     "Financial Times": [
      0,
-     9,
+     10,
      0
     ],
     "The New York Times": [
@@ -39488,6 +39490,16 @@
      0
     ],
     "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Bloody Elbow": [
+     0,
+     1,
+     0
+    ],
+    "thenationalnews.com": [
      0,
      1,
      0
