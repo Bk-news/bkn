@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 561,
-   "news": 545,
+   "total": 572,
+   "news": 556,
    "articles": 16,
    "positive": 0,
-   "neutral": 561,
+   "neutral": 572,
    "critical": 0,
-   "mbs": 29,
+   "mbs": 30,
    "countries": {
     "GB": 121,
-    "FR": 69,
-    "US": 109,
+    "FR": 74,
+    "US": 112,
     "HK": 11,
     "SA": 92,
     "DE": 2
@@ -37844,7 +37844,7 @@
    "topics": {},
    "sources": {
     "Reuters": 91,
-    "France 24": 67,
+    "France 24": 72,
     "WSJ": 9,
     "Yemen Online": 2,
     "The Washington Post": 11,
@@ -37869,11 +37869,11 @@
     "USA Today": 1,
     "Saudi Gazette": 32,
     "DNE Africa": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
     "Foreign Policy": 3,
-    "The New York Times": 19,
+    "The New York Times": 20,
     "The Economist": 2,
     "Financial Times": 13,
     "AP News": 6,
@@ -37881,7 +37881,7 @@
     "CNN": 3,
     "Paulick Report": 1,
     "Al Arabiya English": 2,
-    "Bloomberg.com": 11,
+    "Bloomberg.com": 13,
     "www.marketscreener.com": 1,
     "UNHCR - The UN Refugee Agency": 1,
     "News of Bahrain": 2,
@@ -37985,7 +37985,9 @@
     "The New Arab": 1,
     "Oil & Gas 360": 1,
     "US Muslims": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 1,
+    "Business Insider": 1,
+    "WE News English": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37995,7 +37997,7 @@
     ],
     "France 24": [
      0,
-     67,
+     72,
      0
     ],
     "WSJ": [
@@ -38120,7 +38122,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -38140,7 +38142,7 @@
     ],
     "The New York Times": [
      0,
-     19,
+     20,
      0
     ],
     "The Economist": [
@@ -38180,7 +38182,7 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     13,
      0
     ],
     "www.marketscreener.com": [
@@ -38702,36 +38704,46 @@
      0,
      1,
      0
+    ],
+    "Business Insider": [
+     0,
+     1,
+     0
+    ],
+    "WE News English": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-16": {
-   "total": 264,
-   "news": 263,
+   "total": 293,
+   "news": 292,
    "articles": 1,
    "positive": 0,
-   "neutral": 264,
+   "neutral": 293,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 44,
-    "US": 57,
+    "SA": 54,
+    "US": 64,
     "HK": 5,
-    "GB": 55,
+    "GB": 60,
     "FR": 8
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 32,
+    "Arab News": 37,
     "Bloomberg.com": 15,
     "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 35,
+    "Reuters": 40,
     "The Guardian": 7,
     "BBC": 5,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 14,
+    "Saudi Gazette": 19,
     "AP News": 6,
     "Financial Times": 9,
     "The New York Times": 9,
@@ -38740,10 +38752,10 @@
     "Egyptian Gazette": 1,
     "Daily Times": 1,
     "The National": 2,
-    "Bloomberg": 4,
+    "Bloomberg": 5,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 4,
-    "Al-Monitor": 11,
+    "Al-Monitor": 18,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38769,7 +38781,7 @@
     "CNBC": 1,
     "Middle East Online": 1,
     "Yeni Safak English": 1,
-    "https://houseofsaud.com/": 9,
+    "https://houseofsaud.com/": 10,
     "ABNA English": 2,
     "Kurdistan24": 1,
     "houseofsaud.com": 3,
@@ -38805,7 +38817,11 @@
     "Raw Story": 1,
     "DW.com": 1,
     "Cartoon Brew": 1,
-    "NewsCord": 1
+    "NewsCord": 2,
+    "Latin Times": 1,
+    "A News": 1,
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
+    "Quantum Commodity Intelligence": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38815,7 +38831,7 @@
     ],
     "Arab News": [
      0,
-     32,
+     37,
      0
     ],
     "Bloomberg.com": [
@@ -38835,7 +38851,7 @@
     ],
     "Reuters": [
      0,
-     35,
+     40,
      0
     ],
     "The Guardian": [
@@ -38855,7 +38871,7 @@
     ],
     "Saudi Gazette": [
      0,
-     14,
+     19,
      0
     ],
     "AP News": [
@@ -38900,7 +38916,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     5,
      0
     ],
     "FWDstart": [
@@ -38915,7 +38931,7 @@
     ],
     "Al-Monitor": [
      0,
-     11,
+     18,
      0
     ],
     "سانا": [
@@ -39045,7 +39061,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     9,
+     10,
      0
     ],
     "ABNA English": [
@@ -39224,6 +39240,26 @@
      0
     ],
     "NewsCord": [
+     0,
+     2,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Quantum Commodity Intelligence": [
      0,
      1,
      0
