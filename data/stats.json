@@ -37826,24 +37826,24 @@
    }
   },
   "2026-12-15": {
-   "total": 510,
-   "news": 495,
-   "articles": 15,
+   "total": 519,
+   "news": 503,
+   "articles": 16,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 519,
    "critical": 0,
    "mbs": 29,
    "countries": {
-    "GB": 96,
+    "GB": 103,
     "FR": 65,
     "US": 99,
     "HK": 10,
-    "SA": 89,
+    "SA": 90,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "Reuters": 71,
+    "Reuters": 76,
     "France 24": 64,
     "WSJ": 9,
     "Yemen Online": 2,
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 63,
+    "Arab News": 64,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 10,
@@ -37874,8 +37874,8 @@
     "Foreign Affairs": 7,
     "Foreign Policy": 3,
     "The New York Times": 16,
-    "The Economist": 1,
-    "Financial Times": 10,
+    "The Economist": 2,
+    "Financial Times": 11,
     "AP News": 3,
     "Spiegel": 1,
     "CNN": 3,
@@ -37979,12 +37979,13 @@
     "Meduza": 1,
     "Yakın Doğu Haber": 1,
     "وكالة سوا الإخبارية": 1,
-    "NewsBytes": 1
+    "NewsBytes": 1,
+    "International Business Times UK": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     71,
+     76,
      0
     ],
     "France 24": [
@@ -38049,7 +38050,7 @@
     ],
     "Arab News": [
      0,
-     63,
+     64,
      0
     ],
     "Arabian Business": [
@@ -38139,12 +38140,12 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Financial Times": [
      0,
-     10,
+     11,
      0
     ],
     "AP News": [
@@ -38666,44 +38667,49 @@
      0,
      1,
      0
+    ],
+    "International Business Times UK": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-16": {
-   "total": 67,
-   "news": 67,
+   "total": 98,
+   "news": 98,
    "articles": 0,
    "positive": 0,
-   "neutral": 67,
+   "neutral": 98,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 16,
-    "US": 14,
+    "SA": 19,
+    "US": 16,
     "HK": 3,
-    "GB": 8
+    "GB": 19
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 15,
-    "Bloomberg.com": 3,
+    "Arab News": 19,
+    "Bloomberg.com": 5,
     "South China Morning Post": 3,
     "CNN": 2,
-    "Reuters": 3,
+    "Reuters": 13,
     "The Guardian": 2,
     "BBC": 3,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 2,
     "AP News": 2,
-    "Financial Times": 1,
+    "Financial Times": 2,
     "The New York Times": 2,
     "The Washington Post": 1,
     "WSJ": 1,
     "Egyptian Gazette": 1,
     "Daily Times": 1,
     "The National": 1,
-    "Bloomberg": 2,
+    "Bloomberg": 3,
     "FWDstart": 1,
     "ASHARQ AL-AWSAT English": 2,
     "Al-Monitor": 1,
@@ -38720,7 +38726,18 @@
     "Forbes Middle East": 1,
     "Al Arabiya English": 1,
     "Anadolu Ajansı": 1,
-    "Addis Standard": 1
+    "Addis Standard": 1,
+    "Mena FN": 2,
+    "The Economic Times": 1,
+    "METissue": 1,
+    "صحيفة مال": 1,
+    "Philenews": 1,
+    "Qazinform": 1,
+    "The Arab Weekly": 2,
+    "Bioengineer.org": 1,
+    "CNBC": 1,
+    "Middle East Online": 1,
+    "Yeni Safak English": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38730,12 +38747,12 @@
     ],
     "Arab News": [
      0,
-     15,
+     19,
      0
     ],
     "Bloomberg.com": [
      0,
-     3,
+     5,
      0
     ],
     "South China Morning Post": [
@@ -38750,7 +38767,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     13,
      0
     ],
     "The Guardian": [
@@ -38780,7 +38797,7 @@
     ],
     "Financial Times": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
@@ -38815,7 +38832,7 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     3,
      0
     ],
     "FWDstart": [
@@ -38899,6 +38916,61 @@
      0
     ],
     "Addis Standard": [
+     0,
+     1,
+     0
+    ],
+    "Mena FN": [
+     0,
+     2,
+     0
+    ],
+    "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "METissue": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "Philenews": [
+     0,
+     1,
+     0
+    ],
+    "Qazinform": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     2,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
      0,
      1,
      0
