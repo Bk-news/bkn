@@ -36951,16 +36951,16 @@
    }
   },
   "2026-12-14": {
-   "total": 725,
-   "news": 714,
+   "total": 727,
+   "news": 716,
    "articles": 11,
    "positive": 0,
-   "neutral": 725,
+   "neutral": 727,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 169,
-    "US": 204,
+    "GB": 170,
+    "US": 205,
     "SA": 96,
     "DE": 2,
     "FR": 79,
@@ -36970,12 +36970,12 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 115,
+    "Reuters": 116,
     "Bloomberg.com": 30,
     "The Guardian": 27,
     "Arab News": 72,
     "Idaho State Journal": 1,
-    "The New York Times": 45,
+    "The New York Times": 46,
     "Spiegel": 2,
     "Financial Times": 22,
     "AP News": 44,
@@ -37120,7 +37120,7 @@
     ],
     "Reuters": [
      0,
-     115,
+     116,
      0
     ],
     "Bloomberg.com": [
@@ -37145,7 +37145,7 @@
     ],
     "The New York Times": [
      0,
-     45,
+     46,
      0
     ],
     "Spiegel": [
@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 595,
-   "news": 579,
+   "total": 596,
+   "news": 580,
    "articles": 16,
    "positive": 0,
-   "neutral": 595,
+   "neutral": 596,
    "critical": 0,
    "mbs": 30,
    "countries": {
     "GB": 138,
     "FR": 79,
-    "US": 113,
+    "US": 114,
     "HK": 11,
     "SA": 92,
     "DE": 2
@@ -37876,7 +37876,7 @@
     "The New York Times": 20,
     "The Economist": 2,
     "Financial Times": 13,
-    "AP News": 6,
+    "AP News": 7,
     "Spiegel": 1,
     "CNN": 3,
     "Paulick Report": 1,
@@ -38157,7 +38157,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "Spiegel": [
@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 382,
-   "news": 381,
+   "total": 395,
+   "news": 394,
    "articles": 1,
    "positive": 0,
-   "neutral": 382,
+   "neutral": 395,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 74,
-    "US": 70,
+    "SA": 83,
+    "US": 71,
     "HK": 5,
     "GB": 71,
     "FR": 8
@@ -38735,7 +38735,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 57,
+    "Arab News": 65,
     "Bloomberg.com": 17,
     "South China Morning Post": 5,
     "CNN": 2,
@@ -38743,7 +38743,7 @@
     "The Guardian": 8,
     "BBC": 5,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 21,
+    "Saudi Gazette": 22,
     "AP News": 6,
     "Financial Times": 9,
     "The New York Times": 9,
@@ -38755,7 +38755,7 @@
     "Bloomberg": 5,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 5,
-    "Al-Monitor": 25,
+    "Al-Monitor": 26,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38790,7 +38790,7 @@
     "DNE Africa": 2,
     "Arabian Business": 1,
     "Facebook": 2,
-    "Yemen Online": 2,
+    "Yemen Online": 3,
     "IntelliNews": 1,
     "The Express Tribune": 1,
     "Arab News PK": 1,
@@ -38855,7 +38855,9 @@
     "Yahoo Sports": 1,
     "TRT World": 1,
     "Naharnet": 1,
-    "Middle East Monitor": 2
+    "Middle East Monitor": 2,
+    "Game Informer": 1,
+    "Push Square": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38865,7 +38867,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     65,
      0
     ],
     "Bloomberg.com": [
@@ -38905,7 +38907,7 @@
     ],
     "Saudi Gazette": [
      0,
-     21,
+     22,
      0
     ],
     "AP News": [
@@ -38965,7 +38967,7 @@
     ],
     "Al-Monitor": [
      0,
-     25,
+     26,
      0
     ],
     "سانا": [
@@ -39140,7 +39142,7 @@
     ],
     "Yemen Online": [
      0,
-     2,
+     3,
      0
     ],
     "IntelliNews": [
@@ -39466,6 +39468,16 @@
     "Middle East Monitor": [
      0,
      2,
+     0
+    ],
+    "Game Informer": [
+     0,
+     1,
+     0
+    ],
+    "Push Square": [
+     0,
+     1,
      0
     ]
    }
