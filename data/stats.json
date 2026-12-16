@@ -38700,18 +38700,18 @@
    }
   },
   "2026-12-16": {
-   "total": 140,
-   "news": 140,
+   "total": 143,
+   "news": 143,
    "articles": 0,
    "positive": 0,
-   "neutral": 140,
+   "neutral": 143,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 22,
     "US": 18,
     "HK": 4,
-    "GB": 27
+    "GB": 28
    },
    "topics": {},
    "sources": {
@@ -38726,7 +38726,7 @@
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 3,
     "AP News": 2,
-    "Financial Times": 2,
+    "Financial Times": 3,
     "The New York Times": 3,
     "The Washington Post": 1,
     "WSJ": 1,
@@ -38775,7 +38775,9 @@
     "IntelliNews": 1,
     "The Express Tribune": 1,
     "Arab News PK": 1,
-    "Türkiye Today": 1
+    "Türkiye Today": 1,
+    "Zawya": 1,
+    "Envanter Medya": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38835,7 +38837,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
@@ -39079,6 +39081,16 @@
      0
     ],
     "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Envanter Medya": [
      0,
      1,
      0
