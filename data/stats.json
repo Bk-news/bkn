@@ -38700,11 +38700,11 @@
    }
   },
   "2026-12-16": {
-   "total": 138,
-   "news": 138,
+   "total": 140,
+   "news": 140,
    "articles": 0,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 140,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -38773,7 +38773,9 @@
     "Facebook": 1,
     "Yemen Online": 2,
     "IntelliNews": 1,
-    "The Express Tribune": 1
+    "The Express Tribune": 1,
+    "Arab News PK": 1,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39067,6 +39069,16 @@
      0
     ],
     "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
      0,
      1,
      0
