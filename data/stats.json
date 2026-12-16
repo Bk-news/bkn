@@ -36951,11 +36951,11 @@
    }
   },
   "2026-12-14": {
-   "total": 723,
-   "news": 712,
+   "total": 724,
+   "news": 713,
    "articles": 11,
    "positive": 0,
-   "neutral": 723,
+   "neutral": 724,
    "critical": 0,
    "mbs": 40,
    "countries": {
@@ -36963,7 +36963,7 @@
     "US": 204,
     "SA": 96,
     "DE": 2,
-    "FR": 78,
+    "FR": 79,
     "JP": 2,
     "HK": 6
    },
@@ -36979,7 +36979,7 @@
     "Spiegel": 2,
     "Financial Times": 22,
     "AP News": 44,
-    "France 24": 76,
+    "France 24": 77,
     "WSJ": 11,
     "Al-Monitor": 33,
     "BBC": 6,
@@ -37165,7 +37165,7 @@
     ],
     "France 24": [
      0,
-     76,
+     77,
      0
     ],
     "WSJ": [
@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 572,
-   "news": 556,
+   "total": 578,
+   "news": 562,
    "articles": 16,
    "positive": 0,
-   "neutral": 572,
+   "neutral": 578,
    "critical": 0,
    "mbs": 30,
    "countries": {
     "GB": 121,
-    "FR": 74,
-    "US": 112,
+    "FR": 79,
+    "US": 113,
     "HK": 11,
     "SA": 92,
     "DE": 2
@@ -37844,13 +37844,13 @@
    "topics": {},
    "sources": {
     "Reuters": 91,
-    "France 24": 72,
+    "France 24": 77,
     "WSJ": 9,
     "Yemen Online": 2,
     "The Washington Post": 11,
     "Bloomberg": 4,
     "BBC": 8,
-    "Al-Monitor": 34,
+    "Al-Monitor": 35,
     "Social News XYZ": 1,
     "The Guardian": 9,
     "TradingView": 3,
@@ -37997,7 +37997,7 @@
     ],
     "France 24": [
      0,
-     72,
+     77,
      0
     ],
     "WSJ": [
@@ -38027,7 +38027,7 @@
     ],
     "Al-Monitor": [
      0,
-     34,
+     35,
      0
     ],
     "Social News XYZ": [
@@ -38718,32 +38718,32 @@
    }
   },
   "2026-12-16": {
-   "total": 293,
-   "news": 292,
+   "total": 326,
+   "news": 325,
    "articles": 1,
    "positive": 0,
-   "neutral": 293,
+   "neutral": 326,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 54,
-    "US": 64,
+    "SA": 64,
+    "US": 70,
     "HK": 5,
-    "GB": 60,
+    "GB": 69,
     "FR": 8
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 37,
+    "Arab News": 45,
     "Bloomberg.com": 15,
     "South China Morning Post": 5,
     "CNN": 2,
-    "Reuters": 40,
-    "The Guardian": 7,
+    "Reuters": 49,
+    "The Guardian": 8,
     "BBC": 5,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 19,
+    "Saudi Gazette": 21,
     "AP News": 6,
     "Financial Times": 9,
     "The New York Times": 9,
@@ -38755,7 +38755,7 @@
     "Bloomberg": 5,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 4,
-    "Al-Monitor": 18,
+    "Al-Monitor": 24,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38821,7 +38821,14 @@
     "Latin Times": 1,
     "A News": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
-    "Quantum Commodity Intelligence": 1
+    "Quantum Commodity Intelligence": 1,
+    "Mashable": 1,
+    "Wolf's Gaming Blog": 1,
+    "The National Interest": 1,
+    "The Times of Israel": 1,
+    "GamingOnLinux": 1,
+    "PC Gamer": 1,
+    "Pure Xbox": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38831,7 +38838,7 @@
     ],
     "Arab News": [
      0,
-     37,
+     45,
      0
     ],
     "Bloomberg.com": [
@@ -38851,12 +38858,12 @@
     ],
     "Reuters": [
      0,
-     40,
+     49,
      0
     ],
     "The Guardian": [
      0,
-     7,
+     8,
      0
     ],
     "BBC": [
@@ -38871,7 +38878,7 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     21,
      0
     ],
     "AP News": [
@@ -38931,7 +38938,7 @@
     ],
     "Al-Monitor": [
      0,
-     18,
+     24,
      0
     ],
     "سانا": [
@@ -39260,6 +39267,41 @@
      0
     ],
     "Quantum Commodity Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "Mashable": [
+     0,
+     1,
+     0
+    ],
+    "Wolf's Gaming Blog": [
+     0,
+     1,
+     0
+    ],
+    "The National Interest": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "GamingOnLinux": [
+     0,
+     1,
+     0
+    ],
+    "PC Gamer": [
+     0,
+     1,
+     0
+    ],
+    "Pure Xbox": [
      0,
      1,
      0
