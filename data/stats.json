@@ -38700,11 +38700,11 @@
    }
   },
   "2026-12-16": {
-   "total": 143,
-   "news": 143,
+   "total": 144,
+   "news": 144,
    "articles": 0,
    "positive": 0,
-   "neutral": 143,
+   "neutral": 144,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -38777,7 +38777,8 @@
     "Arab News PK": 1,
     "Türkiye Today": 1,
     "Zawya": 1,
-    "Envanter Medya": 1
+    "Envanter Medya": 1,
+    "Dealroom": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39091,6 +39092,11 @@
      0
     ],
     "Envanter Medya": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
      0,
      1,
      0
