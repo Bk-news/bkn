@@ -38700,16 +38700,16 @@
    }
   },
   "2026-12-16": {
-   "total": 134,
-   "news": 134,
+   "total": 138,
+   "news": 138,
    "articles": 0,
    "positive": 0,
-   "neutral": 134,
+   "neutral": 138,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 22,
-    "US": 17,
+    "US": 18,
     "HK": 4,
     "GB": 27
    },
@@ -38727,7 +38727,7 @@
     "Saudi Gazette": 3,
     "AP News": 2,
     "Financial Times": 2,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "The Washington Post": 1,
     "WSJ": 1,
     "Egyptian Gazette": 1,
@@ -38771,7 +38771,9 @@
     "DNE Africa": 1,
     "Arabian Business": 1,
     "Facebook": 1,
-    "Yemen Online": 1
+    "Yemen Online": 2,
+    "IntelliNews": 1,
+    "The Express Tribune": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38836,7 +38838,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "The Washington Post": [
@@ -39055,6 +39057,16 @@
      0
     ],
     "Yemen Online": [
+     0,
+     2,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
      0,
      1,
      0
