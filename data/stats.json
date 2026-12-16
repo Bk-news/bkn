@@ -36951,17 +36951,17 @@
    }
   },
   "2026-12-14": {
-   "total": 718,
-   "news": 707,
+   "total": 719,
+   "news": 708,
    "articles": 11,
    "positive": 0,
-   "neutral": 718,
+   "neutral": 719,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 166,
     "US": 203,
-    "SA": 95,
+    "SA": 96,
     "DE": 2,
     "FR": 77,
     "JP": 2,
@@ -36973,7 +36973,7 @@
     "Reuters": 113,
     "Bloomberg.com": 30,
     "The Guardian": 27,
-    "Arab News": 71,
+    "Arab News": 72,
     "Idaho State Journal": 1,
     "The New York Times": 44,
     "Spiegel": 2,
@@ -37135,7 +37135,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "Idaho State Journal": [
@@ -38700,16 +38700,16 @@
    }
   },
   "2026-12-16": {
-   "total": 116,
-   "news": 116,
+   "total": 121,
+   "news": 121,
    "articles": 0,
    "positive": 0,
-   "neutral": 116,
+   "neutral": 121,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 19,
-    "US": 16,
+    "SA": 20,
+    "US": 17,
     "HK": 3,
     "GB": 19
    },
@@ -38717,14 +38717,14 @@
    "sources": {
     "EIN News": 1,
     "Arab News": 19,
-    "Bloomberg.com": 5,
+    "Bloomberg.com": 6,
     "South China Morning Post": 3,
     "CNN": 2,
     "Reuters": 13,
     "The Guardian": 2,
     "BBC": 3,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 2,
+    "Saudi Gazette": 3,
     "AP News": 2,
     "Financial Times": 2,
     "The New York Times": 2,
@@ -38762,13 +38762,14 @@
     "CNBC": 1,
     "Middle East Online": 1,
     "Yeni Safak English": 1,
-    "https://houseofsaud.com/": 7,
+    "https://houseofsaud.com/": 9,
     "ABNA English": 1,
     "Kurdistan24": 1,
     "houseofsaud.com": 3,
     "Magzter": 1,
     "اسلام تايمز": 1,
-    "DNE Africa": 1
+    "DNE Africa": 1,
+    "Arabian Business": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38783,7 +38784,7 @@
     ],
     "Bloomberg.com": [
      0,
-     5,
+     6,
      0
     ],
     "South China Morning Post": [
@@ -38818,7 +38819,7 @@
     ],
     "Saudi Gazette": [
      0,
-     2,
+     3,
      0
     ],
     "AP News": [
@@ -39008,7 +39009,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     7,
+     9,
      0
     ],
     "ABNA English": [
@@ -39037,6 +39038,11 @@
      0
     ],
     "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
      0,
      1,
      0
