@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 429,
-   "news": 427,
+   "total": 432,
+   "news": 430,
    "articles": 2,
    "positive": 0,
-   "neutral": 429,
+   "neutral": 432,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 92,
-    "US": 77,
+    "US": 79,
     "HK": 6,
     "GB": 79,
     "FR": 8,
@@ -38756,7 +38756,7 @@
     "Bloomberg": 5,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 5,
-    "Al-Monitor": 29,
+    "Al-Monitor": 31,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38864,7 +38864,8 @@
     "Bloody Elbow": 1,
     "thenationalnews.com": 1,
     "Nikkei Asia": 1,
-    "WE News English": 1
+    "WE News English": 1,
+    "Aviation Pros": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38974,7 +38975,7 @@
     ],
     "Al-Monitor": [
      0,
-     29,
+     31,
      0
     ],
     "سانا": [
@@ -39513,6 +39514,11 @@
      0
     ],
     "WE News English": [
+     0,
+     1,
+     0
+    ],
+    "Aviation Pros": [
      0,
      1,
      0
