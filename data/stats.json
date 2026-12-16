@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 399,
-   "news": 398,
+   "total": 404,
+   "news": 403,
    "articles": 1,
    "positive": 0,
-   "neutral": 399,
+   "neutral": 404,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 85,
-    "US": 71,
+    "US": 74,
     "HK": 5,
     "GB": 73,
     "FR": 8
@@ -38755,7 +38755,7 @@
     "Bloomberg": 5,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 5,
-    "Al-Monitor": 26,
+    "Al-Monitor": 29,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38857,7 +38857,9 @@
     "Naharnet": 1,
     "Middle East Monitor": 2,
     "Game Informer": 1,
-    "Push Square": 1
+    "Push Square": 1,
+    "Semafor": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38967,7 +38969,7 @@
     ],
     "Al-Monitor": [
      0,
-     26,
+     29,
      0
     ],
     "سانا": [
@@ -39476,6 +39478,16 @@
      0
     ],
     "Push Square": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
