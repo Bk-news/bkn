@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 609,
-   "news": 593,
+   "total": 611,
+   "news": 595,
    "articles": 16,
    "positive": 0,
-   "neutral": 609,
+   "neutral": 611,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 145,
+    "GB": 147,
     "FR": 79,
     "US": 115,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 115,
+    "Reuters": 117,
     "France 24": 77,
     "WSJ": 10,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     115,
+     117,
      0
     ],
     "France 24": [
@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 422,
-   "news": 421,
-   "articles": 1,
+   "total": 424,
+   "news": 422,
+   "articles": 2,
    "positive": 0,
-   "neutral": 422,
+   "neutral": 424,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 90,
-    "US": 74,
+    "US": 76,
     "HK": 5,
     "GB": 79,
     "FR": 8,
@@ -38745,7 +38745,7 @@
     "BBC": 5,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 23,
-    "AP News": 6,
+    "AP News": 7,
     "Financial Times": 11,
     "The New York Times": 9,
     "The Washington Post": 3,
@@ -38800,7 +38800,7 @@
     "Envanter Medya": 1,
     "Dealroom": 1,
     "وكالة الأنباء السعودية": 1,
-    "Atlantic Council": 1,
+    "Atlantic Council": 2,
     "Le Monde.fr": 3,
     "France 24": 5,
     "JFeed": 1,
@@ -38918,7 +38918,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "Financial Times": [
@@ -39193,7 +39193,7 @@
     ],
     "Atlantic Council": [
      0,
-     1,
+     2,
      0
     ],
     "Le Monde.fr": [
