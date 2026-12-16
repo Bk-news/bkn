@@ -38718,15 +38718,15 @@
    }
   },
   "2026-12-16": {
-   "total": 425,
-   "news": 423,
+   "total": 427,
+   "news": 425,
    "articles": 2,
    "positive": 0,
-   "neutral": 425,
+   "neutral": 427,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 90,
+    "SA": 91,
     "US": 76,
     "HK": 6,
     "GB": 79,
@@ -38736,7 +38736,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 71,
+    "Arab News": 72,
     "Bloomberg.com": 17,
     "South China Morning Post": 6,
     "CNN": 2,
@@ -38863,7 +38863,8 @@
     "Middle East Eye": 1,
     "Bloody Elbow": 1,
     "thenationalnews.com": 1,
-    "Nikkei Asia": 1
+    "Nikkei Asia": 1,
+    "WE News English": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38873,7 +38874,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "Bloomberg.com": [
@@ -39507,6 +39508,11 @@
      0
     ],
     "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "WE News English": [
      0,
      1,
      0
