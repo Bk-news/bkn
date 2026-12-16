@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 548,
-   "news": 532,
+   "total": 549,
+   "news": 533,
    "articles": 16,
    "positive": 0,
-   "neutral": 548,
+   "neutral": 549,
    "critical": 0,
    "mbs": 29,
    "countries": {
     "GB": 120,
     "FR": 65,
-    "US": 102,
+    "US": 103,
     "HK": 10,
     "SA": 92,
     "DE": 2
@@ -37876,7 +37876,7 @@
     "The New York Times": 16,
     "The Economist": 2,
     "Financial Times": 13,
-    "AP News": 5,
+    "AP News": 6,
     "Spiegel": 1,
     "CNN": 3,
     "Paulick Report": 1,
@@ -38154,7 +38154,7 @@
     ],
     "AP News": [
      0,
-     5,
+     6,
      0
     ],
     "Spiegel": [
@@ -38700,18 +38700,18 @@
    }
   },
   "2026-12-16": {
-   "total": 144,
-   "news": 144,
+   "total": 146,
+   "news": 146,
    "articles": 0,
    "positive": 0,
-   "neutral": 144,
+   "neutral": 146,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 22,
+    "SA": 23,
     "US": 18,
     "HK": 4,
-    "GB": 28
+    "GB": 29
    },
    "topics": {},
    "sources": {
@@ -38721,10 +38721,10 @@
     "South China Morning Post": 4,
     "CNN": 2,
     "Reuters": 21,
-    "The Guardian": 2,
+    "The Guardian": 3,
     "BBC": 3,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 4,
     "AP News": 2,
     "Financial Times": 3,
     "The New York Times": 3,
@@ -38813,7 +38813,7 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
@@ -38828,7 +38828,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     4,
      0
     ],
     "AP News": [
