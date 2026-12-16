@@ -36951,15 +36951,15 @@
    }
   },
   "2026-12-14": {
-   "total": 711,
-   "news": 700,
+   "total": 718,
+   "news": 707,
    "articles": 11,
    "positive": 0,
-   "neutral": 711,
+   "neutral": 718,
    "critical": 0,
    "mbs": 40,
    "countries": {
-    "GB": 159,
+    "GB": 166,
     "US": 203,
     "SA": 95,
     "DE": 2,
@@ -36970,7 +36970,7 @@
    "topics": {},
    "sources": {
     "ASHARQ AL-AWSAT English": 4,
-    "Reuters": 106,
+    "Reuters": 113,
     "Bloomberg.com": 30,
     "The Guardian": 27,
     "Arab News": 71,
@@ -37120,7 +37120,7 @@
     ],
     "Reuters": [
      0,
-     106,
+     113,
      0
     ],
     "Bloomberg.com": [
@@ -37826,11 +37826,11 @@
    }
   },
   "2026-12-15": {
-   "total": 535,
-   "news": 519,
+   "total": 540,
+   "news": 524,
    "articles": 16,
    "positive": 0,
-   "neutral": 535,
+   "neutral": 540,
    "critical": 0,
    "mbs": 29,
    "countries": {
@@ -37920,7 +37920,7 @@
     "Minute Mirror": 1,
     "懂球帝": 1,
     "The Diplomatic Insight": 1,
-    "https://houseofsaud.com/": 4,
+    "https://houseofsaud.com/": 6,
     "ASHARQ AL-AWSAT English": 4,
     "Electric Vehicles": 1,
     "Times of Islamabad": 1,
@@ -37981,7 +37981,10 @@
     "وكالة سوا الإخبارية": 1,
     "NewsBytes": 1,
     "International Business Times UK": 1,
-    "Egyptian Gazette": 1
+    "Egyptian Gazette": 1,
+    "The New Arab": 1,
+    "Oil & Gas 360": 1,
+    "US Muslims": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -38371,7 +38374,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     6,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -38675,6 +38678,21 @@
      0
     ],
     "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas 360": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
      0,
      1,
      0
