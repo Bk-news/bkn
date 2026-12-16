@@ -36951,19 +36951,19 @@
    }
   },
   "2026-12-14": {
-   "total": 701,
-   "news": 690,
+   "total": 705,
+   "news": 694,
    "articles": 11,
    "positive": 0,
-   "neutral": 701,
+   "neutral": 705,
    "critical": 0,
    "mbs": 40,
    "countries": {
     "GB": 153,
-    "US": 202,
-    "SA": 93,
+    "US": 203,
+    "SA": 95,
     "DE": 2,
-    "FR": 76,
+    "FR": 77,
     "JP": 2,
     "HK": 6
    },
@@ -36973,13 +36973,13 @@
     "Reuters": 100,
     "Bloomberg.com": 30,
     "The Guardian": 27,
-    "Arab News": 69,
+    "Arab News": 71,
     "Idaho State Journal": 1,
-    "The New York Times": 43,
+    "The New York Times": 44,
     "Spiegel": 2,
     "Financial Times": 21,
     "AP News": 44,
-    "France 24": 75,
+    "France 24": 76,
     "WSJ": 11,
     "Al-Monitor": 33,
     "BBC": 6,
@@ -37135,7 +37135,7 @@
     ],
     "Arab News": [
      0,
-     69,
+     71,
      0
     ],
     "Idaho State Journal": [
@@ -37145,7 +37145,7 @@
     ],
     "The New York Times": [
      0,
-     43,
+     44,
      0
     ],
     "Spiegel": [
@@ -37165,7 +37165,7 @@
     ],
     "France 24": [
      0,
-     75,
+     76,
      0
     ],
     "WSJ": [
@@ -37826,25 +37826,25 @@
    }
   },
   "2026-12-15": {
-   "total": 492,
-   "news": 477,
+   "total": 510,
+   "news": 495,
    "articles": 15,
    "positive": 0,
-   "neutral": 492,
+   "neutral": 510,
    "critical": 0,
-   "mbs": 28,
+   "mbs": 29,
    "countries": {
     "GB": 96,
-    "FR": 60,
+    "FR": 65,
     "US": 99,
     "HK": 10,
-    "SA": 85,
+    "SA": 89,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Reuters": 71,
-    "France 24": 59,
+    "France 24": 64,
     "WSJ": 9,
     "Yemen Online": 2,
     "The Washington Post": 8,
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 59,
+    "Arab News": 63,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 10,
@@ -37970,7 +37970,16 @@
     "GiveMeSport": 1,
     "Le Monde Evénements Abonnés": 1,
     "SPIEGEL Shop": 1,
-    "Daily Excelsior": 1
+    "Daily Excelsior": 1,
+    "The Current": 1,
+    "https://www.irishsun.com/": 1,
+    "Gulf News": 1,
+    "Bol News": 1,
+    "NPR": 1,
+    "Meduza": 1,
+    "Yakın Doğu Haber": 1,
+    "وكالة سوا الإخبارية": 1,
+    "NewsBytes": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -37980,7 +37989,7 @@
     ],
     "France 24": [
      0,
-     59,
+     64,
      0
     ],
     "WSJ": [
@@ -38040,7 +38049,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     63,
      0
     ],
     "Arabian Business": [
@@ -38612,19 +38621,64 @@
      0,
      1,
      0
+    ],
+    "The Current": [
+     0,
+     1,
+     0
+    ],
+    "https://www.irishsun.com/": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "Bol News": [
+     0,
+     1,
+     0
+    ],
+    "NPR": [
+     0,
+     1,
+     0
+    ],
+    "Meduza": [
+     0,
+     1,
+     0
+    ],
+    "Yakın Doğu Haber": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "NewsBytes": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-16": {
-   "total": 49,
-   "news": 49,
+   "total": 67,
+   "news": 67,
    "articles": 0,
    "positive": 0,
-   "neutral": 49,
+   "neutral": 67,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 10,
+    "SA": 16,
     "US": 14,
     "HK": 3,
     "GB": 8
@@ -38632,11 +38686,11 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 8,
+    "Arab News": 15,
     "Bloomberg.com": 3,
     "South China Morning Post": 3,
     "CNN": 2,
-    "Reuters": 2,
+    "Reuters": 3,
     "The Guardian": 2,
     "BBC": 3,
     "https://www.newsage.in/": 1,
@@ -38654,11 +38708,19 @@
     "ASHARQ AL-AWSAT English": 2,
     "Al-Monitor": 1,
     "سانا": 1,
-    "The Business Standard": 1,
+    "The Business Standard": 2,
     "Breakingthenews.net": 1,
-    "Howl.Link": 1,
+    "Howl.Link": 2,
     "HUM News English": 1,
-    "Israel Hayom": 1
+    "Israel Hayom": 1,
+    "Morningstar": 1,
+    "The Jerusalem Post": 1,
+    "Legal 500": 1,
+    "95.5 WSB": 1,
+    "Forbes Middle East": 1,
+    "Al Arabiya English": 1,
+    "Anadolu Ajansı": 1,
+    "Addis Standard": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38668,7 +38730,7 @@
     ],
     "Arab News": [
      0,
-     8,
+     15,
      0
     ],
     "Bloomberg.com": [
@@ -38688,7 +38750,7 @@
     ],
     "Reuters": [
      0,
-     2,
+     3,
      0
     ],
     "The Guardian": [
@@ -38778,7 +38840,7 @@
     ],
     "The Business Standard": [
      0,
-     1,
+     2,
      0
     ],
     "Breakingthenews.net": [
@@ -38788,7 +38850,7 @@
     ],
     "Howl.Link": [
      0,
-     1,
+     2,
      0
     ],
     "HUM News English": [
@@ -38797,6 +38859,46 @@
      0
     ],
     "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "Morningstar": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Legal 500": [
+     0,
+     1,
+     0
+    ],
+    "95.5 WSB": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Addis Standard": [
      0,
      1,
      0
