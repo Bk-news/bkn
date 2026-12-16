@@ -38718,15 +38718,15 @@
    }
   },
   "2026-12-16": {
-   "total": 348,
-   "news": 347,
+   "total": 382,
+   "news": 381,
    "articles": 1,
    "positive": 0,
-   "neutral": 348,
+   "neutral": 382,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 64,
+    "SA": 74,
     "US": 70,
     "HK": 5,
     "GB": 71,
@@ -38735,8 +38735,8 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 46,
-    "Bloomberg.com": 16,
+    "Arab News": 57,
+    "Bloomberg.com": 17,
     "South China Morning Post": 5,
     "CNN": 2,
     "Reuters": 51,
@@ -38767,8 +38767,8 @@
     "Legal 500": 1,
     "95.5 WSB": 1,
     "Forbes Middle East": 1,
-    "Al Arabiya English": 2,
-    "Anadolu Ajansı": 2,
+    "Al Arabiya English": 4,
+    "Anadolu Ajansı": 3,
     "Addis Standard": 1,
     "Mena FN": 2,
     "The Economic Times": 1,
@@ -38781,7 +38781,7 @@
     "CNBC": 1,
     "Middle East Online": 1,
     "Yeni Safak English": 1,
-    "https://houseofsaud.com/": 10,
+    "https://houseofsaud.com/": 11,
     "ABNA English": 2,
     "Kurdistan24": 1,
     "houseofsaud.com": 5,
@@ -38817,7 +38817,7 @@
     "Raw Story": 1,
     "DW.com": 1,
     "Cartoon Brew": 1,
-    "NewsCord": 3,
+    "NewsCord": 4,
     "Latin Times": 1,
     "A News": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
@@ -38839,7 +38839,23 @@
     "FF News": 1,
     "Deadline": 1,
     "Nintendo Life": 1,
-    "Grainews": 1
+    "Grainews": 1,
+    "The Hollywood Reporter": 1,
+    "TradingView": 1,
+    "Palestine Chronicle": 1,
+    "www.inss.org.il": 1,
+    "i24NEWS": 1,
+    "IraqiNews": 1,
+    "Tomorrow's Affairs": 1,
+    "FreshPlaza": 1,
+    "Variety": 1,
+    "Investing.com": 1,
+    "Ynetnews": 1,
+    "Fastmarkets": 1,
+    "Yahoo Sports": 1,
+    "TRT World": 1,
+    "Naharnet": 1,
+    "Middle East Monitor": 2
    },
    "sourceTone": {
     "EIN News": [
@@ -38849,12 +38865,12 @@
     ],
     "Arab News": [
      0,
-     46,
+     57,
      0
     ],
     "Bloomberg.com": [
      0,
-     16,
+     17,
      0
     ],
     "South China Morning Post": [
@@ -39009,12 +39025,12 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     4,
      0
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Addis Standard": [
@@ -39079,7 +39095,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     10,
+     11,
      0
     ],
     "ABNA English": [
@@ -39259,7 +39275,7 @@
     ],
     "NewsCord": [
      0,
-     3,
+     4,
      0
     ],
     "Latin Times": [
@@ -39370,6 +39386,86 @@
     "Grainews": [
      0,
      1,
+     0
+    ],
+    "The Hollywood Reporter": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "Palestine Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "Tomorrow's Affairs": [
+     0,
+     1,
+     0
+    ],
+    "FreshPlaza": [
+     0,
+     1,
+     0
+    ],
+    "Variety": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Fastmarkets": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
+     0,
+     2,
      0
     ]
    }
