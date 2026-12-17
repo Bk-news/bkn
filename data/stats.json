@@ -39670,16 +39670,16 @@
    }
   },
   "2026-12-17": {
-   "total": 242,
-   "news": 240,
+   "total": 245,
+   "news": 243,
    "articles": 2,
    "positive": 0,
-   "neutral": 242,
+   "neutral": 245,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "US": 56,
-    "SA": 39,
+    "US": 57,
+    "SA": 40,
     "GB": 48,
     "FR": 1,
     "DE": 2
@@ -39687,7 +39687,7 @@
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 14,
+    "Al-Monitor": 15,
     "Arab News": 27,
     "PressTV": 1,
     "The Guardian": 3,
@@ -39700,7 +39700,7 @@
     "The New York Times": 19,
     "WSJ": 8,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 19,
+    "Saudi Gazette": 20,
     "BBC": 2,
     "Bloomberg": 1,
     "Dark Reading": 1,
@@ -39772,7 +39772,8 @@
     "Yeni Safak English": 1,
     "Türkiye Today": 1,
     "Press Start Australia": 1,
-    "سبق": 1
+    "سبق": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39782,7 +39783,7 @@
     ],
     "Al-Monitor": [
      0,
-     14,
+     15,
      0
     ],
     "Arab News": [
@@ -39847,7 +39848,7 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     20,
      0
     ],
     "BBC": [
@@ -40206,6 +40207,11 @@
      0
     ],
     "سبق": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
