@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 538,
-   "news": 533,
+   "total": 539,
+   "news": 534,
    "articles": 5,
    "positive": 0,
-   "neutral": 538,
+   "neutral": 539,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 119,
-    "US": 102,
+    "US": 103,
     "HK": 7,
     "GB": 97,
     "FR": 8,
@@ -38747,7 +38747,7 @@
     "Saudi Gazette": 28,
     "AP News": 10,
     "Financial Times": 13,
-    "The New York Times": 15,
+    "The New York Times": 16,
     "The Washington Post": 3,
     "WSJ": 11,
     "Egyptian Gazette": 1,
@@ -38951,7 +38951,7 @@
     ],
     "The New York Times": [
      0,
-     15,
+     16,
      0
     ],
     "The Washington Post": [
@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 57,
-   "news": 57,
+   "total": 58,
+   "news": 58,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 58,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39698,7 +39698,8 @@
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 2,
-    "AP News": 1
+    "AP News": 1,
+    "Newsday": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39857,6 +39858,11 @@
      0
     ],
     "AP News": [
+     0,
+     1,
+     0
+    ],
+    "Newsday": [
      0,
      1,
      0
