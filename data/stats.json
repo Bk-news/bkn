@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 632,
-   "news": 616,
+   "total": 634,
+   "news": 618,
    "articles": 16,
    "positive": 0,
-   "neutral": 632,
+   "neutral": 634,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 161,
+    "GB": 163,
     "FR": 79,
     "US": 120,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 129,
+    "Reuters": 131,
     "France 24": 77,
     "WSJ": 10,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     129,
+     131,
      0
     ],
     "France 24": [
@@ -38718,29 +38718,29 @@
    }
   },
   "2026-12-16": {
-   "total": 506,
-   "news": 501,
+   "total": 510,
+   "news": 505,
    "articles": 5,
    "positive": 0,
-   "neutral": 506,
+   "neutral": 510,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 110,
+    "SA": 113,
     "US": 96,
     "HK": 7,
-    "GB": 92,
+    "GB": 93,
     "FR": 8,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 86,
+    "Arab News": 89,
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 67,
+    "Reuters": 68,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38889,7 +38889,7 @@
     ],
     "Arab News": [
      0,
-     86,
+     89,
      0
     ],
     "Bloomberg.com": [
@@ -38909,7 +38909,7 @@
     ],
     "Reuters": [
      0,
-     67,
+     68,
      0
     ],
     "The Guardian": [
@@ -39610,23 +39610,25 @@
    }
   },
   "2026-12-17": {
-   "total": 5,
-   "news": 5,
+   "total": 6,
+   "news": 6,
    "articles": 0,
    "positive": 0,
-   "neutral": 5,
+   "neutral": 6,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 2,
-    "SA": 1
+    "SA": 1,
+    "GB": 1
    },
    "topics": {},
    "sources": {
     "Container News": 1,
     "Al-Monitor": 2,
     "Arab News": 1,
-    "PressTV": 1
+    "PressTV": 1,
+    "The Guardian": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39645,6 +39647,11 @@
      0
     ],
     "PressTV": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
      0,
      1,
      0
