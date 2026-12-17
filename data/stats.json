@@ -37826,11 +37826,11 @@
    }
   },
   "2026-12-15": {
-   "total": 653,
-   "news": 634,
+   "total": 654,
+   "news": 635,
    "articles": 19,
    "positive": 0,
-   "neutral": 653,
+   "neutral": 654,
    "critical": 0,
    "mbs": 30,
    "countries": {
@@ -37838,7 +37838,7 @@
     "FR": 80,
     "US": 127,
     "HK": 11,
-    "SA": 105,
+    "SA": 106,
     "DE": 2
    },
    "topics": {},
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 79,
+    "Arab News": 80,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 11,
@@ -38057,7 +38057,7 @@
     ],
     "Arab News": [
      0,
-     79,
+     80,
      0
     ],
     "Arabian Business": [
@@ -38718,15 +38718,15 @@
    }
   },
   "2026-12-16": {
-   "total": 550,
-   "news": 543,
+   "total": 553,
+   "news": 546,
    "articles": 7,
    "positive": 0,
-   "neutral": 550,
+   "neutral": 553,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 119,
+    "SA": 120,
     "US": 104,
     "HK": 7,
     "GB": 104,
@@ -38736,7 +38736,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 95,
+    "Arab News": 96,
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
@@ -38799,7 +38799,7 @@
     "Zawya": 1,
     "Envanter Medya": 1,
     "Dealroom": 1,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "Atlantic Council": 3,
     "Le Monde.fr": 4,
     "France 24": 5,
@@ -38888,7 +38888,8 @@
     "Cureus": 1,
     "Yahoo Finance": 1,
     "X": 1,
-    "TV7 Israel News": 1
+    "TV7 Israel News": 1,
+    "NewsBreak: Local News & Alerts": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38898,7 +38899,7 @@
     ],
     "Arab News": [
      0,
-     95,
+     96,
      0
     ],
     "Bloomberg.com": [
@@ -39213,7 +39214,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "Atlantic Council": [
@@ -39660,41 +39661,46 @@
      0,
      1,
      0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-17": {
-   "total": 148,
-   "news": 146,
+   "total": 184,
+   "news": 182,
    "articles": 2,
    "positive": 0,
-   "neutral": 148,
+   "neutral": 184,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "US": 42,
-    "SA": 27,
-    "GB": 28,
+    "US": 52,
+    "SA": 34,
+    "GB": 36,
     "FR": 1,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 11,
-    "Arab News": 14,
+    "Al-Monitor": 13,
+    "Arab News": 20,
     "PressTV": 1,
     "The Guardian": 3,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 16,
+    "Reuters": 24,
     "The Jerusalem Post": 1,
     "MEED": 1,
     "Financial Times": 6,
-    "The New York Times": 9,
+    "The New York Times": 17,
     "WSJ": 8,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 17,
+    "Saudi Gazette": 18,
     "BBC": 2,
     "Bloomberg": 1,
     "Dark Reading": 1,
@@ -39710,10 +39716,10 @@
     "Bioengineer.org": 1,
     "US Muslims": 2,
     "Sherdog": 1,
-    "houseofsaud.com": 2,
+    "houseofsaud.com": 3,
     "AP News": 4,
     "Newsday": 1,
-    "New Age BD": 1,
+    "New Age BD": 2,
     "PCMag Middle East": 1,
     "Belt and Road Portal": 1,
     "Yahoo Finance": 1,
@@ -39736,7 +39742,16 @@
     "JFeed": 1,
     "Electric Vehicles": 1,
     "A News": 1,
-    "ASHARQ AL-AWSAT English": 1
+    "ASHARQ AL-AWSAT English": 1,
+    "WTOP News": 1,
+    "Zamin.uz": 1,
+    "Washington Examiner": 1,
+    "Investing.com": 1,
+    "NewsCord": 1,
+    "The Media Line": 1,
+    "The Reporter Ethiopia": 1,
+    "GamerBraves": 1,
+    "hrme.economictimes.indiatimes.com": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39746,12 +39761,12 @@
     ],
     "Al-Monitor": [
      0,
-     11,
+     13,
      0
     ],
     "Arab News": [
      0,
-     14,
+     20,
      0
     ],
     "PressTV": [
@@ -39776,7 +39791,7 @@
     ],
     "Reuters": [
      0,
-     16,
+     24,
      0
     ],
     "The Jerusalem Post": [
@@ -39796,7 +39811,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     17,
      0
     ],
     "WSJ": [
@@ -39811,7 +39826,7 @@
     ],
     "Saudi Gazette": [
      0,
-     17,
+     18,
      0
     ],
     "BBC": [
@@ -39891,7 +39906,7 @@
     ],
     "houseofsaud.com": [
      0,
-     2,
+     3,
      0
     ],
     "AP News": [
@@ -39906,7 +39921,7 @@
     ],
     "New Age BD": [
      0,
-     1,
+     2,
      0
     ],
     "PCMag Middle East": [
@@ -40020,6 +40035,51 @@
      0
     ],
     "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "WTOP News": [
+     0,
+     1,
+     0
+    ],
+    "Zamin.uz": [
+     0,
+     1,
+     0
+    ],
+    "Washington Examiner": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "The Reporter Ethiopia": [
+     0,
+     1,
+     0
+    ],
+    "GamerBraves": [
+     0,
+     1,
+     0
+    ],
+    "hrme.economictimes.indiatimes.com": [
      0,
      1,
      0
