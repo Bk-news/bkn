@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 589,
-   "news": 581,
+   "total": 591,
+   "news": 583,
    "articles": 8,
    "positive": 0,
-   "neutral": 589,
+   "neutral": 591,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 122,
-    "US": 108,
+    "US": 110,
     "HK": 7,
     "GB": 131,
     "FR": 11,
@@ -38737,7 +38737,7 @@
    "sources": {
     "EIN News": 1,
     "Arab News": 98,
-    "Bloomberg.com": 18,
+    "Bloomberg.com": 20,
     "South China Morning Post": 7,
     "CNN": 2,
     "Reuters": 99,
@@ -38905,7 +38905,7 @@
     ],
     "Bloomberg.com": [
      0,
-     18,
+     20,
      0
     ],
     "South China Morning Post": [
@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 473,
-   "news": 451,
+   "total": 476,
+   "news": 454,
    "articles": 22,
    "positive": 0,
-   "neutral": 473,
+   "neutral": 476,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39718,7 +39718,7 @@
     "i24NEWS": 2,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 17,
+    "https://houseofsaud.com/": 19,
     "Bioengineer.org": 2,
     "US Muslims": 2,
     "Sherdog": 1,
@@ -39820,7 +39820,8 @@
     "Rubryka": 1,
     "WSLS": 1,
     "WFMZ.com": 1,
-    "www.marketscreener.com": 1
+    "www.marketscreener.com": 1,
+    "AOL.co.uk": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39955,7 +39956,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     17,
+     19,
      0
     ],
     "Bioengineer.org": [
@@ -40464,6 +40465,11 @@
      0
     ],
     "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "AOL.co.uk": [
      0,
      1,
      0
