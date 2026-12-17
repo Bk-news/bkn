@@ -37826,26 +37826,26 @@
    }
   },
   "2026-12-15": {
-   "total": 639,
-   "news": 623,
+   "total": 642,
+   "news": 626,
    "articles": 16,
    "positive": 0,
-   "neutral": 639,
+   "neutral": 642,
    "critical": 0,
    "mbs": 30,
    "countries": {
     "GB": 164,
     "FR": 79,
-    "US": 122,
+    "US": 123,
     "HK": 11,
-    "SA": 101,
+    "SA": 103,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Reuters": 132,
     "France 24": 77,
-    "WSJ": 10,
+    "WSJ": 11,
     "Yemen Online": 2,
     "The Washington Post": 11,
     "Bloomberg": 7,
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 75,
+    "Arab News": 77,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 11,
@@ -38002,7 +38002,7 @@
     ],
     "WSJ": [
      0,
-     10,
+     11,
      0
     ],
     "Yemen Online": [
@@ -38057,7 +38057,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     77,
      0
     ],
     "Arabian Business": [
@@ -38718,13 +38718,13 @@
    }
   },
   "2026-12-16": {
-   "total": 532,
-   "news": 527,
+   "total": 538,
+   "news": 533,
    "articles": 5,
    "positive": 0,
-   "neutral": 532,
+   "neutral": 538,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 4,
    "countries": {
     "SA": 119,
     "US": 102,
@@ -38782,7 +38782,7 @@
     "CNBC": 1,
     "Middle East Online": 1,
     "Yeni Safak English": 1,
-    "https://houseofsaud.com/": 16,
+    "https://houseofsaud.com/": 17,
     "ABNA English": 2,
     "Kurdistan24": 1,
     "houseofsaud.com": 11,
@@ -38799,7 +38799,7 @@
     "Zawya": 1,
     "Envanter Medya": 1,
     "Dealroom": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "Atlantic Council": 3,
     "Le Monde.fr": 3,
     "France 24": 5,
@@ -38882,7 +38882,11 @@
     "Med-Or": 1,
     "Hays Post": 1,
     "Brief IA": 1,
-    "Atlanta Black Star": 1
+    "Atlanta Black Star": 1,
+    "TRT Afrika": 1,
+    "کردپرس": 1,
+    "Cureus": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39122,7 +39126,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     16,
+     17,
      0
     ],
     "ABNA English": [
@@ -39207,7 +39211,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -39624,20 +39628,40 @@
      0,
      1,
      0
+    ],
+    "TRT Afrika": [
+     0,
+     1,
+     0
+    ],
+    "کردپرس": [
+     0,
+     1,
+     0
+    ],
+    "Cureus": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-17": {
-   "total": 34,
-   "news": 34,
+   "total": 53,
+   "news": 53,
    "articles": 0,
    "positive": 0,
-   "neutral": 34,
+   "neutral": 53,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 9,
-    "SA": 6,
+    "SA": 10,
     "GB": 9,
     "FR": 1
    },
@@ -39657,12 +39681,23 @@
     "The New York Times": 1,
     "WSJ": 2,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 4,
+    "Saudi Gazette": 8,
     "BBC": 1,
     "Bloomberg": 1,
     "Dark Reading": 1,
     "Arab News PK": 1,
-    "Yardbarker": 1
+    "Yardbarker": 1,
+    "MMA Mania": 1,
+    "Global Times": 1,
+    "MMA Sucka": 1,
+    "i24NEWS": 1,
+    "Simulation Daily": 1,
+    "eu.36kr.com": 1,
+    "https://houseofsaud.com/": 3,
+    "Bioengineer.org": 1,
+    "US Muslims": 2,
+    "Sherdog": 1,
+    "houseofsaud.com": 2
    },
    "sourceTone": {
     "Container News": [
@@ -39737,7 +39772,7 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     8,
      0
     ],
     "BBC": [
@@ -39763,6 +39798,61 @@
     "Yardbarker": [
      0,
      1,
+     0
+    ],
+    "MMA Mania": [
+     0,
+     1,
+     0
+    ],
+    "Global Times": [
+     0,
+     1,
+     0
+    ],
+    "MMA Sucka": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Simulation Daily": [
+     0,
+     1,
+     0
+    ],
+    "eu.36kr.com": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     3,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     2,
+     0
+    ],
+    "Sherdog": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     2,
      0
     ]
    }
