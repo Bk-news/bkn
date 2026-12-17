@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 58,
-   "news": 58,
+   "total": 60,
+   "news": 60,
    "articles": 0,
    "positive": 0,
-   "neutral": 58,
+   "neutral": 60,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39699,7 +39699,9 @@
     "Sherdog": 1,
     "houseofsaud.com": 2,
     "AP News": 1,
-    "Newsday": 1
+    "Newsday": 1,
+    "New Age BD": 1,
+    "PCMag Middle East": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39863,6 +39865,16 @@
      0
     ],
     "Newsday": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "PCMag Middle East": [
      0,
      1,
      0
