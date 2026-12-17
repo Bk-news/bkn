@@ -38718,13 +38718,13 @@
    }
   },
   "2026-12-16": {
-   "total": 542,
-   "news": 537,
+   "total": 543,
+   "news": 538,
    "articles": 5,
    "positive": 0,
-   "neutral": 542,
+   "neutral": 543,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
     "SA": 119,
     "US": 104,
@@ -38886,7 +38886,8 @@
     "TRT Afrika": 1,
     "کردپرس": 1,
     "Cureus": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "X": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39648,20 +39649,25 @@
      0,
      1,
      0
+    ],
+    "X": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-17": {
-   "total": 64,
-   "news": 64,
+   "total": 66,
+   "news": 66,
    "articles": 0,
    "positive": 0,
-   "neutral": 64,
+   "neutral": 66,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 11,
-    "SA": 10,
+    "SA": 11,
     "GB": 11,
     "FR": 1
    },
@@ -39669,7 +39675,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 4,
-    "Arab News": 3,
+    "Arab News": 4,
     "PressTV": 1,
     "The Guardian": 1,
     "FXStreet": 1,
@@ -39705,7 +39711,8 @@
     "Belt and Road Portal": 1,
     "Yahoo Finance": 1,
     "Deccan Chronicle": 1,
-    "United News of Bangladesh": 1
+    "United News of Bangladesh": 1,
+    "Army Recognition": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39720,7 +39727,7 @@
     ],
     "Arab News": [
      0,
-     3,
+     4,
      0
     ],
     "PressTV": [
@@ -39899,6 +39906,11 @@
      0
     ],
     "United News of Bangladesh": [
+     0,
+     1,
+     0
+    ],
+    "Army Recognition": [
      0,
      1,
      0
