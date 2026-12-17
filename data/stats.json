@@ -39670,16 +39670,16 @@
    }
   },
   "2026-12-17": {
-   "total": 268,
-   "news": 266,
+   "total": 270,
+   "news": 268,
    "articles": 2,
    "positive": 0,
-   "neutral": 268,
+   "neutral": 270,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 62,
-    "SA": 42,
+    "SA": 43,
     "GB": 54,
     "FR": 1,
     "DE": 2
@@ -39688,7 +39688,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 17,
-    "Arab News": 30,
+    "Arab News": 31,
     "PressTV": 1,
     "The Guardian": 3,
     "FXStreet": 1,
@@ -39776,7 +39776,8 @@
     "وكالة الأنباء السعودية": 2,
     "Legit.ng": 1,
     "جريدة القدس": 1,
-    "Condé Nast Traveller Middle East": 1
+    "Condé Nast Traveller Middle East": 1,
+    "Cureus": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39791,7 +39792,7 @@
     ],
     "Arab News": [
      0,
-     30,
+     31,
      0
     ],
     "PressTV": [
@@ -40230,6 +40231,11 @@
      0
     ],
     "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Cureus": [
      0,
      1,
      0
