@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 388,
-   "news": 375,
+   "total": 390,
+   "news": 377,
    "articles": 13,
    "positive": 0,
-   "neutral": 388,
+   "neutral": 390,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39793,7 +39793,7 @@
     "Legis1": 2,
     "Formula 1": 3,
     "Periódico Digital Centroamericano y del Caribe": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Crain Currency": 1,
     "Latin Times": 1,
     "Yahoo Finance UK": 1,
@@ -39806,7 +39806,8 @@
     "Naharnet": 1,
     "The Daily Star": 1,
     "Pinsent Masons": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "Qazinform": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40316,7 +40317,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Crain Currency": [
@@ -40380,6 +40381,11 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Qazinform": [
      0,
      1,
      0
