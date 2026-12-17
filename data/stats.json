@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 658,
-   "news": 639,
+   "total": 659,
+   "news": 640,
    "articles": 19,
    "positive": 0,
-   "neutral": 658,
+   "neutral": 659,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 170,
+    "GB": 171,
     "FR": 80,
     "US": 127,
     "HK": 11,
@@ -37875,7 +37875,7 @@
     "Foreign Policy": 5,
     "The New York Times": 23,
     "The Economist": 3,
-    "Financial Times": 14,
+    "Financial Times": 15,
     "AP News": 7,
     "Spiegel": 1,
     "CNN": 4,
@@ -38152,7 +38152,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     15,
      0
     ],
     "AP News": [
@@ -38718,19 +38718,19 @@
    }
   },
   "2026-12-16": {
-   "total": 566,
-   "news": 559,
-   "articles": 7,
+   "total": 570,
+   "news": 562,
+   "articles": 8,
    "positive": 0,
-   "neutral": 566,
+   "neutral": 570,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 121,
     "US": 106,
     "HK": 7,
-    "GB": 114,
-    "FR": 9,
+    "GB": 115,
+    "FR": 11,
     "JP": 1
    },
    "topics": {},
@@ -38801,7 +38801,7 @@
     "Dealroom": 1,
     "وكالة الأنباء السعودية": 4,
     "Atlantic Council": 3,
-    "Le Monde.fr": 4,
+    "Le Monde.fr": 6,
     "France 24": 5,
     "JFeed": 1,
     "Enab Baladi": 1,
@@ -38868,7 +38868,7 @@
     "Aviation Pros": 1,
     "Foreign Policy": 1,
     "Sada Elbalad English": 1,
-    "The Economist": 3,
+    "The Economist": 4,
     "Yahoo News Canada": 1,
     "TechPowerUp": 1,
     "ThinkChina": 1,
@@ -38889,7 +38889,8 @@
     "Yahoo Finance": 1,
     "X": 1,
     "TV7 Israel News": 1,
-    "NewsBreak: Local News & Alerts": 1
+    "NewsBreak: Local News & Alerts": 1,
+    "Transfermarkt": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39224,7 +39225,7 @@
     ],
     "Le Monde.fr": [
      0,
-     4,
+     6,
      0
     ],
     "France 24": [
@@ -39559,7 +39560,7 @@
     ],
     "The Economist": [
      0,
-     3,
+     4,
      0
     ],
     "Yahoo News Canada": [
@@ -39666,41 +39667,46 @@
      0,
      1,
      0
+    ],
+    "Transfermarkt": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-17": {
-   "total": 283,
-   "news": 275,
-   "articles": 8,
+   "total": 318,
+   "news": 306,
+   "articles": 12,
    "positive": 0,
-   "neutral": 283,
+   "neutral": 318,
    "critical": 0,
-   "mbs": 8,
+   "mbs": 10,
    "countries": {
-    "US": 66,
-    "SA": 43,
-    "GB": 60,
-    "FR": 1,
+    "US": 76,
+    "SA": 50,
+    "GB": 71,
+    "FR": 3,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 17,
-    "Arab News": 31,
+    "Al-Monitor": 21,
+    "Arab News": 35,
     "PressTV": 1,
-    "The Guardian": 3,
+    "The Guardian": 6,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 45,
+    "Reuters": 49,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 6,
-    "The New York Times": 20,
-    "WSJ": 10,
+    "Financial Times": 8,
+    "The New York Times": 22,
+    "WSJ": 12,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 21,
+    "Saudi Gazette": 24,
     "BBC": 2,
     "Bloomberg": 1,
     "Dark Reading": 1,
@@ -39731,7 +39737,7 @@
     "GZERO Media": 1,
     "Bloomberg.com": 8,
     "Spiegel": 2,
-    "The Economist": 5,
+    "The Economist": 7,
     "Foreign Affairs": 1,
     "Railway Supply": 1,
     "شبكة تواصل الإخبارية": 2,
@@ -39760,7 +39766,7 @@
     "International Railway Journal": 1,
     "The Defense Post": 1,
     "Al Jazeera": 1,
-    "المتداول العربي": 1,
+    "المتداول العربي": 2,
     "TaiyangNews": 1,
     "Railway Gazette International": 1,
     "Al Arabiya English": 3,
@@ -39778,9 +39784,13 @@
     "جريدة القدس": 1,
     "Condé Nast Traveller Middle East": 1,
     "Cureus": 1,
-    "Foreign Policy": 1,
-    "صحيفة سبق الإلكترونية": 1,
-    "Atlantic Council": 1
+    "Foreign Policy": 2,
+    "صحيفة سبق الإلكترونية": 2,
+    "Atlantic Council": 2,
+    "玩具人 TOY PEOPLE": 1,
+    "France 24": 2,
+    "Israel Hayom": 1,
+    "Legis1": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39790,12 +39800,12 @@
     ],
     "Al-Monitor": [
      0,
-     17,
+     21,
      0
     ],
     "Arab News": [
      0,
-     31,
+     35,
      0
     ],
     "PressTV": [
@@ -39805,7 +39815,7 @@
     ],
     "The Guardian": [
      0,
-     3,
+     6,
      0
     ],
     "FXStreet": [
@@ -39820,7 +39830,7 @@
     ],
     "Reuters": [
      0,
-     45,
+     49,
      0
     ],
     "The Jerusalem Post": [
@@ -39835,17 +39845,17 @@
     ],
     "Financial Times": [
      0,
-     6,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     20,
+     22,
      0
     ],
     "WSJ": [
      0,
-     10,
+     12,
      0
     ],
     "Le Monde.fr": [
@@ -39855,7 +39865,7 @@
     ],
     "Saudi Gazette": [
      0,
-     21,
+     24,
      0
     ],
     "BBC": [
@@ -40010,7 +40020,7 @@
     ],
     "The Economist": [
      0,
-     5,
+     7,
      0
     ],
     "Foreign Affairs": [
@@ -40155,7 +40165,7 @@
     ],
     "المتداول العربي": [
      0,
-     1,
+     2,
      0
     ],
     "TaiyangNews": [
@@ -40245,15 +40255,35 @@
     ],
     "Foreign Policy": [
      0,
-     1,
+     2,
      0
     ],
     "صحيفة سبق الإلكترونية": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "玩具人 TOY PEOPLE": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "Legis1": [
      0,
      1,
      0
