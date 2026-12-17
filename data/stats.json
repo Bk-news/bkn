@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 480,
-   "news": 458,
+   "total": 481,
+   "news": 459,
    "articles": 22,
    "positive": 0,
-   "neutral": 480,
+   "neutral": 481,
    "critical": 0,
    "mbs": 12,
    "countries": {
     "US": 117,
     "SA": 79,
-    "GB": 99,
+    "GB": 100,
     "FR": 3,
     "DE": 2
    },
@@ -39707,7 +39707,7 @@
     "WSJ": 13,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
-    "BBC": 2,
+    "BBC": 3,
     "Bloomberg": 1,
     "Dark Reading": 1,
     "Arab News PK": 4,
@@ -39901,7 +39901,7 @@
     ],
     "BBC": [
      0,
-     2,
+     3,
      0
     ],
     "Bloomberg": [
