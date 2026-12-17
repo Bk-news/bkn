@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 630,
-   "news": 614,
+   "total": 632,
+   "news": 616,
    "articles": 16,
    "positive": 0,
-   "neutral": 630,
+   "neutral": 632,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 159,
+    "GB": 161,
     "FR": 79,
     "US": 120,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 127,
+    "Reuters": 129,
     "France 24": 77,
     "WSJ": 10,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     127,
+     129,
      0
     ],
     "France 24": [
@@ -38718,29 +38718,29 @@
    }
   },
   "2026-12-16": {
-   "total": 504,
-   "news": 499,
+   "total": 506,
+   "news": 501,
    "articles": 5,
    "positive": 0,
-   "neutral": 504,
+   "neutral": 506,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 109,
+    "SA": 110,
     "US": 96,
     "HK": 7,
-    "GB": 91,
+    "GB": 92,
     "FR": 8,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 85,
+    "Arab News": 86,
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 66,
+    "Reuters": 67,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38889,7 +38889,7 @@
     ],
     "Arab News": [
      0,
-     85,
+     86,
      0
     ],
     "Bloomberg.com": [
@@ -38909,7 +38909,7 @@
     ],
     "Reuters": [
      0,
-     66,
+     67,
      0
     ],
     "The Guardian": [
