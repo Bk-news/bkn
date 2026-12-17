@@ -38718,19 +38718,19 @@
    }
   },
   "2026-12-16": {
-   "total": 547,
-   "news": 542,
-   "articles": 5,
+   "total": 549,
+   "news": 543,
+   "articles": 6,
    "positive": 0,
-   "neutral": 547,
+   "neutral": 549,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 119,
     "US": 104,
     "HK": 7,
-    "GB": 102,
-    "FR": 8,
+    "GB": 103,
+    "FR": 9,
     "JP": 1
    },
    "topics": {},
@@ -38801,7 +38801,7 @@
     "Dealroom": 1,
     "وكالة الأنباء السعودية": 3,
     "Atlantic Council": 3,
-    "Le Monde.fr": 3,
+    "Le Monde.fr": 4,
     "France 24": 5,
     "JFeed": 1,
     "Enab Baladi": 1,
@@ -38868,7 +38868,7 @@
     "Aviation Pros": 1,
     "Foreign Policy": 1,
     "Sada Elbalad English": 1,
-    "The Economist": 1,
+    "The Economist": 2,
     "Yahoo News Canada": 1,
     "TechPowerUp": 1,
     "ThinkChina": 1,
@@ -39223,7 +39223,7 @@
     ],
     "Le Monde.fr": [
      0,
-     3,
+     4,
      0
     ],
     "France 24": [
@@ -39558,7 +39558,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Yahoo News Canada": [
@@ -39664,37 +39664,38 @@
    }
   },
   "2026-12-17": {
-   "total": 72,
-   "news": 72,
-   "articles": 0,
+   "total": 110,
+   "news": 108,
+   "articles": 2,
    "positive": 0,
-   "neutral": 72,
+   "neutral": 110,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 3,
    "countries": {
-    "US": 11,
-    "SA": 12,
-    "GB": 15,
-    "FR": 1
+    "US": 26,
+    "SA": 18,
+    "GB": 24,
+    "FR": 1,
+    "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 4,
-    "Arab News": 5,
+    "Al-Monitor": 7,
+    "Arab News": 8,
     "PressTV": 1,
-    "The Guardian": 1,
+    "The Guardian": 3,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 9,
+    "Reuters": 12,
     "The Jerusalem Post": 1,
     "MEED": 1,
-    "Financial Times": 4,
-    "The New York Times": 1,
-    "WSJ": 3,
+    "Financial Times": 6,
+    "The New York Times": 4,
+    "WSJ": 6,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 8,
-    "BBC": 1,
+    "Saudi Gazette": 12,
+    "BBC": 2,
     "Bloomberg": 1,
     "Dark Reading": 1,
     "Arab News PK": 1,
@@ -39710,7 +39711,7 @@
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 2,
-    "AP News": 1,
+    "AP News": 3,
     "Newsday": 1,
     "New Age BD": 1,
     "PCMag Middle East": 1,
@@ -39719,7 +39720,16 @@
     "Deccan Chronicle": 1,
     "United News of Bangladesh": 1,
     "Army Recognition": 1,
-    "CMB News": 1
+    "CMB News": 1,
+    "Amnesty International": 1,
+    "GZERO Media": 1,
+    "Bloomberg.com": 3,
+    "Spiegel": 2,
+    "The Economist": 1,
+    "Foreign Affairs": 1,
+    "Railway Supply": 1,
+    "شبكة تواصل الإخبارية": 1,
+    "Knews, Kathimerini": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39729,12 +39739,12 @@
     ],
     "Al-Monitor": [
      0,
-     4,
+     7,
      0
     ],
     "Arab News": [
      0,
-     5,
+     8,
      0
     ],
     "PressTV": [
@@ -39744,7 +39754,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     3,
      0
     ],
     "FXStreet": [
@@ -39759,7 +39769,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     12,
      0
     ],
     "The Jerusalem Post": [
@@ -39774,17 +39784,17 @@
     ],
     "Financial Times": [
      0,
-     4,
+     6,
      0
     ],
     "The New York Times": [
      0,
-     1,
+     4,
      0
     ],
     "WSJ": [
      0,
-     3,
+     6,
      0
     ],
     "Le Monde.fr": [
@@ -39794,12 +39804,12 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     12,
      0
     ],
     "BBC": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg": [
@@ -39879,7 +39889,7 @@
     ],
     "AP News": [
      0,
-     1,
+     3,
      0
     ],
     "Newsday": [
@@ -39923,6 +39933,51 @@
      0
     ],
     "CMB News": [
+     0,
+     1,
+     0
+    ],
+    "Amnesty International": [
+     0,
+     1,
+     0
+    ],
+    "GZERO Media": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     3,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     1,
+     0
+    ],
+    "Railway Supply": [
+     0,
+     1,
+     0
+    ],
+    "شبكة تواصل الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Knews, Kathimerini": [
      0,
      1,
      0
