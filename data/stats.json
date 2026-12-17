@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 60,
-   "news": 60,
+   "total": 61,
+   "news": 61,
    "articles": 0,
    "positive": 0,
-   "neutral": 60,
+   "neutral": 61,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39701,7 +39701,8 @@
     "AP News": 1,
     "Newsday": 1,
     "New Age BD": 1,
-    "PCMag Middle East": 1
+    "PCMag Middle East": 1,
+    "Belt and Road Portal": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39875,6 +39876,11 @@
      0
     ],
     "PCMag Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Belt and Road Portal": [
      0,
      1,
      0
