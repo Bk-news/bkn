@@ -39670,11 +39670,11 @@
    }
   },
   "2026-12-17": {
-   "total": 215,
-   "news": 213,
+   "total": 231,
+   "news": 229,
    "articles": 2,
    "positive": 0,
-   "neutral": 215,
+   "neutral": 231,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -39712,7 +39712,7 @@
     "i24NEWS": 1,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 4,
+    "https://houseofsaud.com/": 9,
     "Bioengineer.org": 1,
     "US Muslims": 2,
     "Sherdog": 1,
@@ -39742,7 +39742,7 @@
     "JFeed": 1,
     "Electric Vehicles": 1,
     "A News": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "WTOP News": 1,
     "Zamin.uz": 1,
     "Washington Examiner": 1,
@@ -39763,7 +39763,15 @@
     "المتداول العربي": 1,
     "TaiyangNews": 1,
     "Railway Gazette International": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 3,
+    "Firstpost": 1,
+    "Garowe Online": 1,
+    "Legal 500": 1,
+    "ABC News - Breaking News, Latest News and Videos": 1,
+    "Anadolu Ajansı": 1,
+    "Yeni Safak English": 1,
+    "Türkiye Today": 1,
+    "Press Start Australia": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39898,7 +39906,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     9,
      0
     ],
     "Bioengineer.org": [
@@ -40048,7 +40056,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "WTOP News": [
@@ -40152,6 +40160,46 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     3,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Garowe Online": [
+     0,
+     1,
+     0
+    ],
+    "Legal 500": [
+     0,
+     1,
+     0
+    ],
+    "ABC News - Breaking News, Latest News and Videos": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Press Start Australia": [
      0,
      1,
      0
