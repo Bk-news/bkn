@@ -39670,15 +39670,15 @@
    }
   },
   "2026-12-17": {
-   "total": 258,
-   "news": 256,
+   "total": 266,
+   "news": 264,
    "articles": 2,
    "positive": 0,
-   "neutral": 258,
+   "neutral": 266,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
-    "US": 58,
+    "US": 62,
     "SA": 41,
     "GB": 53,
     "FR": 1,
@@ -39687,7 +39687,7 @@
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 15,
+    "Al-Monitor": 17,
     "Arab News": 29,
     "PressTV": 1,
     "The Guardian": 3,
@@ -39697,7 +39697,7 @@
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 6,
-    "The New York Times": 19,
+    "The New York Times": 20,
     "WSJ": 9,
     "Le Monde.fr": 1,
     "Saudi Gazette": 21,
@@ -39717,7 +39717,7 @@
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 4,
-    "AP News": 5,
+    "AP News": 6,
     "Newsday": 1,
     "New Age BD": 3,
     "PCMag Middle East": 1,
@@ -39734,7 +39734,7 @@
     "The Economist": 1,
     "Foreign Affairs": 1,
     "Railway Supply": 1,
-    "شبكة تواصل الإخبارية": 1,
+    "شبكة تواصل الإخبارية": 2,
     "Knews, Kathimerini": 1,
     "Zawya": 1,
     "Howl.Link": 1,
@@ -39773,8 +39773,10 @@
     "Türkiye Today": 1,
     "Press Start Australia": 1,
     "سبق": 1,
-    "وكالة الأنباء السعودية": 1,
-    "Legit.ng": 1
+    "وكالة الأنباء السعودية": 2,
+    "Legit.ng": 1,
+    "جريدة القدس": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39784,7 +39786,7 @@
     ],
     "Al-Monitor": [
      0,
-     15,
+     17,
      0
     ],
     "Arab News": [
@@ -39834,7 +39836,7 @@
     ],
     "The New York Times": [
      0,
-     19,
+     20,
      0
     ],
     "WSJ": [
@@ -39934,7 +39936,7 @@
     ],
     "AP News": [
      0,
-     5,
+     6,
      0
     ],
     "Newsday": [
@@ -40019,7 +40021,7 @@
     ],
     "شبكة تواصل الإخبارية": [
      0,
-     1,
+     2,
      0
     ],
     "Knews, Kathimerini": [
@@ -40214,10 +40216,20 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Legit.ng": [
+     0,
+     1,
+     0
+    ],
+    "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
