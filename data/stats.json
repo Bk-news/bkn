@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 469,
-   "news": 447,
+   "total": 470,
+   "news": 448,
    "articles": 22,
    "positive": 0,
-   "neutral": 469,
+   "neutral": 470,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39817,7 +39817,8 @@
     "شبكة يافا الإخبارية": 1,
     "Dhaka Tribune": 1,
     "e-architect": 1,
-    "Rubryka": 1
+    "Rubryka": 1,
+    "WSLS": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40446,6 +40447,11 @@
      0
     ],
     "Rubryka": [
+     0,
+     1,
+     0
+    ],
+    "WSLS": [
      0,
      1,
      0
