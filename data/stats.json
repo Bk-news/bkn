@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 582,
-   "news": 574,
+   "total": 583,
+   "news": 575,
    "articles": 8,
    "positive": 0,
-   "neutral": 582,
+   "neutral": 583,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 121,
     "US": 106,
     "HK": 7,
-    "GB": 127,
+    "GB": 128,
     "FR": 11,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 97,
+    "Reuters": 98,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38920,7 +38920,7 @@
     ],
     "Reuters": [
      0,
-     97,
+     98,
      0
     ],
     "The Guardian": [
@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 398,
-   "news": 385,
-   "articles": 13,
+   "total": 402,
+   "news": 388,
+   "articles": 14,
    "positive": 0,
-   "neutral": 398,
+   "neutral": 402,
    "critical": 0,
    "mbs": 12,
    "countries": {
-    "US": 90,
+    "US": 93,
     "SA": 70,
     "GB": 83,
     "FR": 3,
@@ -39693,7 +39693,7 @@
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 31,
+    "Al-Monitor": 32,
     "Arab News": 53,
     "PressTV": 1,
     "The Guardian": 6,
@@ -39735,7 +39735,7 @@
     "CMB News": 1,
     "Amnesty International": 1,
     "GZERO Media": 1,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 9,
     "Spiegel": 2,
     "The Economist": 7,
     "Foreign Affairs": 1,
@@ -39786,7 +39786,7 @@
     "Cureus": 1,
     "Foreign Policy": 2,
     "صحيفة سبق الإلكترونية": 2,
-    "Atlantic Council": 3,
+    "Atlantic Council": 4,
     "玩具人 TOY PEOPLE": 1,
     "France 24": 2,
     "Israel Hayom": 1,
@@ -39807,7 +39807,8 @@
     "The Daily Star": 1,
     "Pinsent Masons": 1,
     "Yahoo Sports": 1,
-    "Qazinform": 1
+    "Qazinform": 1,
+    "MMA Fighting": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39817,7 +39818,7 @@
     ],
     "Al-Monitor": [
      0,
-     31,
+     32,
      0
     ],
     "Arab News": [
@@ -40027,7 +40028,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     9,
      0
     ],
     "Spiegel": [
@@ -40282,7 +40283,7 @@
     ],
     "Atlantic Council": [
      0,
-     3,
+     4,
      0
     ],
     "玩具人 TOY PEOPLE": [
@@ -40386,6 +40387,11 @@
      0
     ],
     "Qazinform": [
+     0,
+     1,
+     0
+    ],
+    "MMA Fighting": [
      0,
      1,
      0
