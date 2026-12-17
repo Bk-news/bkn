@@ -39616,17 +39616,17 @@
    }
   },
   "2026-12-17": {
-   "total": 8,
-   "news": 8,
+   "total": 9,
+   "news": 9,
    "articles": 0,
    "positive": 0,
-   "neutral": 8,
+   "neutral": 9,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 3,
     "SA": 1,
-    "GB": 1
+    "GB": 2
    },
    "topics": {},
    "sources": {
@@ -39636,7 +39636,8 @@
     "PressTV": 1,
     "The Guardian": 1,
     "FXStreet": 1,
-    "CNN": 1
+    "CNN": 1,
+    "Reuters": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39670,6 +39671,11 @@
      0
     ],
     "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
      0,
      1,
      0
