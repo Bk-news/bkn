@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 662,
-   "news": 643,
+   "total": 663,
+   "news": 644,
    "articles": 19,
    "positive": 0,
-   "neutral": 662,
+   "neutral": 663,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 173,
+    "GB": 174,
     "FR": 80,
     "US": 128,
     "HK": 11,
@@ -37875,7 +37875,7 @@
     "Foreign Policy": 5,
     "The New York Times": 24,
     "The Economist": 3,
-    "Financial Times": 16,
+    "Financial Times": 17,
     "AP News": 7,
     "Spiegel": 1,
     "CNN": 4,
@@ -38152,7 +38152,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     17,
      0
     ],
     "AP News": [
@@ -39676,34 +39676,34 @@
    }
   },
   "2026-12-17": {
-   "total": 402,
-   "news": 388,
-   "articles": 14,
+   "total": 441,
+   "news": 421,
+   "articles": 20,
    "positive": 0,
-   "neutral": 402,
+   "neutral": 441,
    "critical": 0,
    "mbs": 12,
    "countries": {
-    "US": 93,
-    "SA": 70,
-    "GB": 83,
+    "US": 111,
+    "SA": 75,
+    "GB": 91,
     "FR": 3,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 32,
-    "Arab News": 53,
+    "Al-Monitor": 36,
+    "Arab News": 59,
     "PressTV": 1,
     "The Guardian": 6,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 60,
+    "Reuters": 66,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 9,
-    "The New York Times": 24,
+    "Financial Times": 10,
+    "The New York Times": 28,
     "WSJ": 12,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
@@ -39735,9 +39735,9 @@
     "CMB News": 1,
     "Amnesty International": 1,
     "GZERO Media": 1,
-    "Bloomberg.com": 9,
+    "Bloomberg.com": 12,
     "Spiegel": 2,
-    "The Economist": 7,
+    "The Economist": 8,
     "Foreign Affairs": 1,
     "Railway Supply": 1,
     "شبكة تواصل الإخبارية": 2,
@@ -39774,7 +39774,7 @@
     "Garowe Online": 1,
     "Legal 500": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "Yeni Safak English": 2,
     "Türkiye Today": 1,
     "Press Start Australia": 1,
@@ -39786,12 +39786,12 @@
     "Cureus": 1,
     "Foreign Policy": 2,
     "صحيفة سبق الإلكترونية": 2,
-    "Atlantic Council": 4,
+    "Atlantic Council": 9,
     "玩具人 TOY PEOPLE": 1,
     "France 24": 2,
     "Israel Hayom": 1,
     "Legis1": 2,
-    "Formula 1": 3,
+    "Formula 1": 4,
     "Periódico Digital Centroamericano y del Caribe": 1,
     "Middle East Eye": 2,
     "Crain Currency": 1,
@@ -39808,7 +39808,13 @@
     "Pinsent Masons": 1,
     "Yahoo Sports": 1,
     "Qazinform": 1,
-    "MMA Fighting": 1
+    "MMA Fighting": 1,
+    "The Washington Post": 2,
+    "وكالة خبر للأنباء": 1,
+    "Mirage News": 1,
+    "TradeArabia": 1,
+    "Sports Business Journal": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39818,12 +39824,12 @@
     ],
     "Al-Monitor": [
      0,
-     32,
+     36,
      0
     ],
     "Arab News": [
      0,
-     53,
+     59,
      0
     ],
     "PressTV": [
@@ -39848,7 +39854,7 @@
     ],
     "Reuters": [
      0,
-     60,
+     66,
      0
     ],
     "The Jerusalem Post": [
@@ -39863,12 +39869,12 @@
     ],
     "Financial Times": [
      0,
-     9,
+     10,
      0
     ],
     "The New York Times": [
      0,
-     24,
+     28,
      0
     ],
     "WSJ": [
@@ -40028,7 +40034,7 @@
     ],
     "Bloomberg.com": [
      0,
-     9,
+     12,
      0
     ],
     "Spiegel": [
@@ -40038,7 +40044,7 @@
     ],
     "The Economist": [
      0,
-     7,
+     8,
      0
     ],
     "Foreign Affairs": [
@@ -40223,7 +40229,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Yeni Safak English": [
@@ -40283,7 +40289,7 @@
     ],
     "Atlantic Council": [
      0,
-     4,
+     9,
      0
     ],
     "玩具人 TOY PEOPLE": [
@@ -40308,7 +40314,7 @@
     ],
     "Formula 1": [
      0,
-     3,
+     4,
      0
     ],
     "Periódico Digital Centroamericano y del Caribe": [
@@ -40392,6 +40398,36 @@
      0
     ],
     "MMA Fighting": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "وكالة خبر للأنباء": [
+     0,
+     1,
+     0
+    ],
+    "Mirage News": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "Sports Business Journal": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
