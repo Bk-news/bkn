@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 387,
-   "news": 374,
+   "total": 388,
+   "news": 375,
    "articles": 13,
    "positive": 0,
-   "neutral": 387,
+   "neutral": 388,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39805,7 +39805,8 @@
     "Modern Ghana": 1,
     "Naharnet": 1,
     "The Daily Star": 1,
-    "Pinsent Masons": 1
+    "Pinsent Masons": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40374,6 +40375,11 @@
      0
     ],
     "Pinsent Masons": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
