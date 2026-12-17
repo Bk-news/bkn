@@ -37826,31 +37826,31 @@
    }
   },
   "2026-12-15": {
-   "total": 615,
-   "news": 599,
+   "total": 624,
+   "news": 608,
    "articles": 16,
    "positive": 0,
-   "neutral": 615,
+   "neutral": 624,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 148,
+    "GB": 155,
     "FR": 79,
-    "US": 118,
+    "US": 120,
     "HK": 11,
     "SA": 97,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "Reuters": 117,
+    "Reuters": 124,
     "France 24": 77,
     "WSJ": 10,
     "Yemen Online": 2,
     "The Washington Post": 11,
     "Bloomberg": 6,
     "BBC": 8,
-    "Al-Monitor": 35,
+    "Al-Monitor": 36,
     "Social News XYZ": 1,
     "The Guardian": 10,
     "TradingView": 3,
@@ -37873,7 +37873,7 @@
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
     "Foreign Policy": 3,
-    "The New York Times": 20,
+    "The New York Times": 21,
     "The Economist": 2,
     "Financial Times": 13,
     "AP News": 7,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     117,
+     124,
      0
     ],
     "France 24": [
@@ -38027,7 +38027,7 @@
     ],
     "Al-Monitor": [
      0,
-     35,
+     36,
      0
     ],
     "Social News XYZ": [
@@ -38142,7 +38142,7 @@
     ],
     "The New York Times": [
      0,
-     20,
+     21,
      0
     ],
     "The Economist": [
@@ -38718,33 +38718,33 @@
    }
   },
   "2026-12-16": {
-   "total": 464,
-   "news": 459,
+   "total": 495,
+   "news": 490,
    "articles": 5,
    "positive": 0,
-   "neutral": 464,
+   "neutral": 495,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 98,
-    "US": 92,
+    "SA": 105,
+    "US": 95,
     "HK": 7,
-    "GB": 86,
+    "GB": 91,
     "FR": 8,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 76,
+    "Arab News": 81,
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 61,
+    "Reuters": 66,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
-    "Saudi Gazette": 26,
+    "Saudi Gazette": 28,
     "AP News": 8,
     "Financial Times": 12,
     "The New York Times": 12,
@@ -38756,7 +38756,7 @@
     "Bloomberg": 7,
     "FWDstart": 2,
     "ASHARQ AL-AWSAT English": 5,
-    "Al-Monitor": 33,
+    "Al-Monitor": 36,
     "سانا": 1,
     "The Business Standard": 2,
     "Breakingthenews.net": 1,
@@ -38782,10 +38782,10 @@
     "CNBC": 1,
     "Middle East Online": 1,
     "Yeni Safak English": 1,
-    "https://houseofsaud.com/": 11,
+    "https://houseofsaud.com/": 14,
     "ABNA English": 2,
     "Kurdistan24": 1,
-    "houseofsaud.com": 7,
+    "houseofsaud.com": 10,
     "Magzter": 1,
     "اسلام تايمز": 1,
     "DNE Africa": 2,
@@ -38799,7 +38799,7 @@
     "Zawya": 1,
     "Envanter Medya": 1,
     "Dealroom": 1,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "Atlantic Council": 3,
     "Le Monde.fr": 3,
     "France 24": 5,
@@ -38818,7 +38818,7 @@
     "Raw Story": 1,
     "DW.com": 1,
     "Cartoon Brew": 1,
-    "NewsCord": 4,
+    "NewsCord": 5,
     "Latin Times": 1,
     "A News": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
@@ -38826,7 +38826,7 @@
     "Mashable": 1,
     "Wolf's Gaming Blog": 1,
     "The National Interest": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "GamingOnLinux": 1,
     "PC Gamer": 1,
     "Pure Xbox": 1,
@@ -38860,7 +38860,7 @@
     "Game Informer": 1,
     "Push Square": 1,
     "Semafor": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Bloody Elbow": 1,
     "thenationalnews.com": 1,
     "Nikkei Asia": 1,
@@ -38872,7 +38872,13 @@
     "Yahoo News Canada": 1,
     "TechPowerUp": 1,
     "ThinkChina": 1,
-    "شفق نيوز": 1
+    "شفق نيوز": 1,
+    "UrduPoint": 1,
+    "Sudan Horizon": 1,
+    "Men's Journal": 1,
+    "Newsweek": 1,
+    "International Business Times": 1,
+    "Universidad de Navarra": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38882,7 +38888,7 @@
     ],
     "Arab News": [
      0,
-     76,
+     81,
      0
     ],
     "Bloomberg.com": [
@@ -38902,7 +38908,7 @@
     ],
     "Reuters": [
      0,
-     61,
+     66,
      0
     ],
     "The Guardian": [
@@ -38922,7 +38928,7 @@
     ],
     "Saudi Gazette": [
      0,
-     26,
+     28,
      0
     ],
     "AP News": [
@@ -38982,7 +38988,7 @@
     ],
     "Al-Monitor": [
      0,
-     33,
+     36,
      0
     ],
     "سانا": [
@@ -39112,7 +39118,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     11,
+     14,
      0
     ],
     "ABNA English": [
@@ -39127,7 +39133,7 @@
     ],
     "houseofsaud.com": [
      0,
-     7,
+     10,
      0
     ],
     "Magzter": [
@@ -39197,7 +39203,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
@@ -39292,7 +39298,7 @@
     ],
     "NewsCord": [
      0,
-     4,
+     5,
      0
     ],
     "Latin Times": [
@@ -39332,7 +39338,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "GamingOnLinux": [
@@ -39502,7 +39508,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Bloody Elbow": [
@@ -39561,6 +39567,36 @@
      0
     ],
     "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "UrduPoint": [
+     0,
+     1,
+     0
+    ],
+    "Sudan Horizon": [
+     0,
+     1,
+     0
+    ],
+    "Men's Journal": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "International Business Times": [
+     0,
+     1,
+     0
+    ],
+    "Universidad de Navarra": [
      0,
      1,
      0
