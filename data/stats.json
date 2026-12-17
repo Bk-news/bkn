@@ -38718,11 +38718,11 @@
    }
   },
   "2026-12-16": {
-   "total": 510,
-   "news": 505,
+   "total": 511,
+   "news": 506,
    "articles": 5,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -38879,7 +38879,8 @@
     "Newsweek": 1,
     "International Business Times": 1,
     "Universidad de Navarra": 1,
-    "Med-Or": 1
+    "Med-Or": 1,
+    "Hays Post": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -39603,6 +39604,11 @@
      0
     ],
     "Med-Or": [
+     0,
+     1,
+     0
+    ],
+    "Hays Post": [
      0,
      1,
      0
