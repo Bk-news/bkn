@@ -39676,16 +39676,16 @@
    }
   },
   "2026-12-17": {
-   "total": 458,
-   "news": 438,
+   "total": 461,
+   "news": 441,
    "articles": 20,
    "positive": 0,
-   "neutral": 458,
+   "neutral": 461,
    "critical": 0,
    "mbs": 12,
    "countries": {
     "US": 113,
-    "SA": 76,
+    "SA": 77,
     "GB": 96,
     "FR": 3,
     "DE": 2
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 36,
-    "Arab News": 60,
+    "Arab News": 61,
     "PressTV": 2,
     "The Guardian": 6,
     "FXStreet": 1,
@@ -39718,7 +39718,7 @@
     "i24NEWS": 2,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 16,
+    "https://houseofsaud.com/": 17,
     "Bioengineer.org": 2,
     "US Muslims": 2,
     "Sherdog": 1,
@@ -39816,7 +39816,8 @@
     "Sports Business Journal": 1,
     "شبكة يافا الإخبارية": 1,
     "Dhaka Tribune": 1,
-    "e-architect": 1
+    "e-architect": 1,
+    "Rubryka": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39831,7 +39832,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     61,
      0
     ],
     "PressTV": [
@@ -39951,7 +39952,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     16,
+     17,
      0
     ],
     "Bioengineer.org": [
@@ -40440,6 +40441,11 @@
      0
     ],
     "e-architect": [
+     0,
+     1,
+     0
+    ],
+    "Rubryka": [
      0,
      1,
      0
