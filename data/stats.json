@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 61,
-   "news": 61,
+   "total": 62,
+   "news": 62,
    "articles": 0,
    "positive": 0,
-   "neutral": 61,
+   "neutral": 62,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39702,7 +39702,8 @@
     "Newsday": 1,
     "New Age BD": 1,
     "PCMag Middle East": 1,
-    "Belt and Road Portal": 1
+    "Belt and Road Portal": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39881,6 +39882,11 @@
      0
     ],
     "Belt and Road Portal": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
