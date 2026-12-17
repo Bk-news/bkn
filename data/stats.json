@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 370,
-   "news": 357,
+   "total": 372,
+   "news": 359,
    "articles": 13,
    "positive": 0,
-   "neutral": 370,
+   "neutral": 372,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -39801,7 +39801,9 @@
     "sabanew.net": 1,
     "ESPN": 1,
     "Hiiraan Online": 1,
-    "IntelliNews": 1
+    "IntelliNews": 1,
+    "Modern Ghana": 1,
+    "Naharnet": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40350,6 +40352,16 @@
      0
     ],
     "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
      0,
      1,
      0
