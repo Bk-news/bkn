@@ -39676,16 +39676,16 @@
    }
   },
   "2026-12-17": {
-   "total": 374,
-   "news": 361,
+   "total": 376,
+   "news": 363,
    "articles": 13,
    "positive": 0,
-   "neutral": 374,
+   "neutral": 376,
    "critical": 0,
    "mbs": 12,
    "countries": {
     "US": 84,
-    "SA": 60,
+    "SA": 61,
     "GB": 81,
     "FR": 3,
     "DE": 2
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 28,
-    "Arab News": 43,
+    "Arab News": 44,
     "PressTV": 1,
     "The Guardian": 6,
     "FXStreet": 1,
@@ -39803,7 +39803,8 @@
     "Hiiraan Online": 1,
     "IntelliNews": 1,
     "Modern Ghana": 1,
-    "Naharnet": 1
+    "Naharnet": 1,
+    "The Daily Star": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39818,7 +39819,7 @@
     ],
     "Arab News": [
      0,
-     43,
+     44,
      0
     ],
     "PressTV": [
@@ -40362,6 +40363,11 @@
      0
     ],
     "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Star": [
      0,
      1,
      0
