@@ -37826,11 +37826,11 @@
    }
   },
   "2026-12-15": {
-   "total": 654,
-   "news": 635,
+   "total": 655,
+   "news": 636,
    "articles": 19,
    "positive": 0,
-   "neutral": 654,
+   "neutral": 655,
    "critical": 0,
    "mbs": 30,
    "countries": {
@@ -37838,7 +37838,7 @@
     "FR": 80,
     "US": 127,
     "HK": 11,
-    "SA": 106,
+    "SA": 107,
     "DE": 2
    },
    "topics": {},
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 80,
+    "Arab News": 81,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 11,
@@ -38057,7 +38057,7 @@
     ],
     "Arab News": [
      0,
-     80,
+     81,
      0
     ],
     "Arabian Business": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 553,
-   "news": 546,
+   "total": 561,
+   "news": 554,
    "articles": 7,
    "positive": 0,
-   "neutral": 553,
+   "neutral": 561,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 120,
-    "US": 104,
+    "US": 105,
     "HK": 7,
-    "GB": 104,
+    "GB": 111,
     "FR": 9,
     "JP": 1
    },
@@ -38740,14 +38740,14 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 75,
+    "Reuters": 82,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 28,
     "AP News": 10,
     "Financial Times": 14,
-    "The New York Times": 17,
+    "The New York Times": 18,
     "The Washington Post": 3,
     "WSJ": 11,
     "Egyptian Gazette": 1,
@@ -38919,7 +38919,7 @@
     ],
     "Reuters": [
      0,
-     75,
+     82,
      0
     ],
     "The Guardian": [
@@ -38954,7 +38954,7 @@
     ],
     "The New York Times": [
      0,
-     17,
+     18,
      0
     ],
     "The Washington Post": [
@@ -39670,31 +39670,31 @@
    }
   },
   "2026-12-17": {
-   "total": 184,
-   "news": 182,
+   "total": 215,
+   "news": 213,
    "articles": 2,
    "positive": 0,
-   "neutral": 184,
+   "neutral": 215,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "US": 52,
+    "US": 53,
     "SA": 34,
-    "GB": 36,
+    "GB": 47,
     "FR": 1,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 13,
-    "Arab News": 20,
+    "Al-Monitor": 14,
+    "Arab News": 23,
     "PressTV": 1,
     "The Guardian": 3,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 24,
-    "The Jerusalem Post": 1,
+    "Reuters": 35,
+    "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 6,
     "The New York Times": 17,
@@ -39712,14 +39712,14 @@
     "i24NEWS": 1,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 4,
     "Bioengineer.org": 1,
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 3,
     "AP News": 4,
     "Newsday": 1,
-    "New Age BD": 2,
+    "New Age BD": 3,
     "PCMag Middle East": 1,
     "Belt and Road Portal": 1,
     "Yahoo Finance": 1,
@@ -39742,7 +39742,7 @@
     "JFeed": 1,
     "Electric Vehicles": 1,
     "A News": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "WTOP News": 1,
     "Zamin.uz": 1,
     "Washington Examiner": 1,
@@ -39751,7 +39751,19 @@
     "The Media Line": 1,
     "The Reporter Ethiopia": 1,
     "GamerBraves": 1,
-    "hrme.economictimes.indiatimes.com": 1
+    "hrme.economictimes.indiatimes.com": 1,
+    "The Express Tribune": 1,
+    "Modern Diplomacy": 1,
+    "Charlotte Observer": 1,
+    "Newsweek": 1,
+    "Nuclear Engineering International": 1,
+    "International Railway Journal": 1,
+    "The Defense Post": 1,
+    "Al Jazeera": 1,
+    "المتداول العربي": 1,
+    "TaiyangNews": 1,
+    "Railway Gazette International": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39761,12 +39773,12 @@
     ],
     "Al-Monitor": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
      0,
-     20,
+     23,
      0
     ],
     "PressTV": [
@@ -39791,12 +39803,12 @@
     ],
     "Reuters": [
      0,
-     24,
+     35,
      0
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "MEED": [
@@ -39886,7 +39898,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     4,
      0
     ],
     "Bioengineer.org": [
@@ -39921,7 +39933,7 @@
     ],
     "New Age BD": [
      0,
-     2,
+     3,
      0
     ],
     "PCMag Middle East": [
@@ -40036,7 +40048,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "WTOP News": [
@@ -40080,6 +40092,66 @@
      0
     ],
     "hrme.economictimes.indiatimes.com": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "Charlotte Observer": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "Nuclear Engineering International": [
+     0,
+     1,
+     0
+    ],
+    "International Railway Journal": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "المتداول العربي": [
+     0,
+     1,
+     0
+    ],
+    "TaiyangNews": [
+     0,
+     1,
+     0
+    ],
+    "Railway Gazette International": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
