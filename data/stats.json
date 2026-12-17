@@ -39670,17 +39670,17 @@
    }
   },
   "2026-12-17": {
-   "total": 274,
-   "news": 271,
-   "articles": 3,
+   "total": 277,
+   "news": 272,
+   "articles": 5,
    "positive": 0,
-   "neutral": 274,
+   "neutral": 277,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 63,
+    "US": 64,
     "SA": 43,
-    "GB": 56,
+    "GB": 57,
     "FR": 1,
     "DE": 2
    },
@@ -39731,7 +39731,7 @@
     "GZERO Media": 1,
     "Bloomberg.com": 7,
     "Spiegel": 2,
-    "The Economist": 1,
+    "The Economist": 2,
     "Foreign Affairs": 1,
     "Railway Supply": 1,
     "شبكة تواصل الإخبارية": 2,
@@ -39778,7 +39778,9 @@
     "جريدة القدس": 1,
     "Condé Nast Traveller Middle East": 1,
     "Cureus": 1,
-    "Foreign Policy": 1
+    "Foreign Policy": 1,
+    "صحيفة سبق الإلكترونية": 1,
+    "Atlantic Council": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40008,7 +40010,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Foreign Affairs": [
@@ -40242,6 +40244,16 @@
      0
     ],
     "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة سبق الإلكترونية": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
      0,
      1,
      0
