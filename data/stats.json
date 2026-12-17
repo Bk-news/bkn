@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 470,
-   "news": 448,
+   "total": 473,
+   "news": 451,
    "articles": 22,
    "positive": 0,
-   "neutral": 470,
+   "neutral": 473,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39772,7 +39772,7 @@
     "Al Arabiya English": 3,
     "Firstpost": 1,
     "Garowe Online": 1,
-    "Legal 500": 1,
+    "Legal 500": 2,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "Anadolu Ajansı": 3,
     "Yeni Safak English": 2,
@@ -39818,7 +39818,9 @@
     "Dhaka Tribune": 1,
     "e-architect": 1,
     "Rubryka": 1,
-    "WSLS": 1
+    "WSLS": 1,
+    "WFMZ.com": 1,
+    "www.marketscreener.com": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40223,7 +40225,7 @@
     ],
     "Legal 500": [
      0,
-     1,
+     2,
      0
     ],
     "ABC News - Breaking News, Latest News and Videos": [
@@ -40452,6 +40454,16 @@
      0
     ],
     "WSLS": [
+     0,
+     1,
+     0
+    ],
+    "WFMZ.com": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
      0,
      1,
      0
