@@ -39652,17 +39652,17 @@
    }
   },
   "2026-12-17": {
-   "total": 55,
-   "news": 55,
+   "total": 57,
+   "news": 57,
    "articles": 0,
    "positive": 0,
-   "neutral": 55,
+   "neutral": 57,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 10,
+    "US": 11,
     "SA": 10,
-    "GB": 10,
+    "GB": 11,
     "FR": 1
    },
    "topics": {},
@@ -39674,12 +39674,12 @@
     "The Guardian": 1,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 4,
+    "Reuters": 5,
     "The Jerusalem Post": 1,
     "MEED": 1,
     "Financial Times": 4,
     "The New York Times": 1,
-    "WSJ": 2,
+    "WSJ": 3,
     "Le Monde.fr": 1,
     "Saudi Gazette": 8,
     "BBC": 1,
@@ -39738,7 +39738,7 @@
     ],
     "Reuters": [
      0,
-     4,
+     5,
      0
     ],
     "The Jerusalem Post": [
@@ -39763,7 +39763,7 @@
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "Le Monde.fr": [
