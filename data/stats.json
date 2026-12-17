@@ -37826,11 +37826,11 @@
    }
   },
   "2026-12-15": {
-   "total": 628,
-   "news": 612,
+   "total": 630,
+   "news": 614,
    "articles": 16,
    "positive": 0,
-   "neutral": 628,
+   "neutral": 630,
    "critical": 0,
    "mbs": 30,
    "countries": {
@@ -37838,7 +37838,7 @@
     "FR": 79,
     "US": 120,
     "HK": 11,
-    "SA": 97,
+    "SA": 99,
     "DE": 2
    },
    "topics": {},
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 71,
+    "Arab News": 73,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 11,
@@ -38057,7 +38057,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     73,
      0
     ],
     "Arabian Business": [
@@ -38718,16 +38718,16 @@
    }
   },
   "2026-12-16": {
-   "total": 497,
-   "news": 492,
+   "total": 504,
+   "news": 499,
    "articles": 5,
    "positive": 0,
-   "neutral": 497,
+   "neutral": 504,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 105,
-    "US": 95,
+    "SA": 109,
+    "US": 96,
     "HK": 7,
     "GB": 91,
     "FR": 8,
@@ -38736,7 +38736,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 81,
+    "Arab News": 85,
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
@@ -38745,7 +38745,7 @@
     "BBC": 6,
     "https://www.newsage.in/": 1,
     "Saudi Gazette": 28,
-    "AP News": 8,
+    "AP News": 9,
     "Financial Times": 12,
     "The New York Times": 12,
     "The Washington Post": 3,
@@ -38785,7 +38785,7 @@
     "https://houseofsaud.com/": 15,
     "ABNA English": 2,
     "Kurdistan24": 1,
-    "houseofsaud.com": 10,
+    "houseofsaud.com": 11,
     "Magzter": 1,
     "اسلام تايمز": 1,
     "DNE Africa": 2,
@@ -38878,7 +38878,8 @@
     "Men's Journal": 1,
     "Newsweek": 1,
     "International Business Times": 1,
-    "Universidad de Navarra": 1
+    "Universidad de Navarra": 1,
+    "Med-Or": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38888,7 +38889,7 @@
     ],
     "Arab News": [
      0,
-     81,
+     85,
      0
     ],
     "Bloomberg.com": [
@@ -38933,7 +38934,7 @@
     ],
     "AP News": [
      0,
-     8,
+     9,
      0
     ],
     "Financial Times": [
@@ -39133,7 +39134,7 @@
     ],
     "houseofsaud.com": [
      0,
-     10,
+     11,
      0
     ],
     "Magzter": [
@@ -39597,6 +39598,11 @@
      0
     ],
     "Universidad de Navarra": [
+     0,
+     1,
+     0
+    ],
+    "Med-Or": [
      0,
      1,
      0
