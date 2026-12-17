@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 660,
-   "news": 641,
+   "total": 661,
+   "news": 642,
    "articles": 19,
    "positive": 0,
-   "neutral": 660,
+   "neutral": 661,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 172,
+    "GB": 173,
     "FR": 80,
     "US": 127,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 136,
+    "Reuters": 137,
     "France 24": 78,
     "WSJ": 11,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     136,
+     137,
      0
     ],
     "France 24": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 571,
-   "news": 563,
+   "total": 573,
+   "news": 565,
    "articles": 8,
    "positive": 0,
-   "neutral": 571,
+   "neutral": 573,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 121,
     "US": 106,
     "HK": 7,
-    "GB": 116,
+    "GB": 118,
     "FR": 11,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 86,
+    "Reuters": 88,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38920,7 +38920,7 @@
     ],
     "Reuters": [
      0,
-     86,
+     88,
      0
     ],
     "The Guardian": [
@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 356,
-   "news": 343,
+   "total": 370,
+   "news": 357,
    "articles": 13,
    "positive": 0,
-   "neutral": 356,
+   "neutral": 370,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 28,
-    "Arab News": 42,
+    "Arab News": 43,
     "PressTV": 1,
     "The Guardian": 6,
     "FXStreet": 1,
@@ -39718,11 +39718,11 @@
     "i24NEWS": 1,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 11,
+    "https://houseofsaud.com/": 13,
     "Bioengineer.org": 2,
     "US Muslims": 2,
     "Sherdog": 1,
-    "houseofsaud.com": 4,
+    "houseofsaud.com": 7,
     "AP News": 6,
     "Newsday": 1,
     "New Age BD": 3,
@@ -39790,12 +39790,18 @@
     "玩具人 TOY PEOPLE": 1,
     "France 24": 2,
     "Israel Hayom": 1,
-    "Legis1": 1,
-    "Formula 1": 1,
+    "Legis1": 2,
+    "Formula 1": 2,
     "Periódico Digital Centroamericano y del Caribe": 1,
     "Middle East Eye": 1,
     "Crain Currency": 1,
-    "Latin Times": 1
+    "Latin Times": 1,
+    "Yahoo Finance UK": 1,
+    "thecradle.co": 1,
+    "sabanew.net": 1,
+    "ESPN": 1,
+    "Hiiraan Online": 1,
+    "IntelliNews": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39810,7 +39816,7 @@
     ],
     "Arab News": [
      0,
-     42,
+     43,
      0
     ],
     "PressTV": [
@@ -39930,7 +39936,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     11,
+     13,
      0
     ],
     "Bioengineer.org": [
@@ -39950,7 +39956,7 @@
     ],
     "houseofsaud.com": [
      0,
-     4,
+     7,
      0
     ],
     "AP News": [
@@ -40290,12 +40296,12 @@
     ],
     "Legis1": [
      0,
-     1,
+     2,
      0
     ],
     "Formula 1": [
      0,
-     1,
+     2,
      0
     ],
     "Periódico Digital Centroamericano y del Caribe": [
@@ -40314,6 +40320,36 @@
      0
     ],
     "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance UK": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "sabanew.net": [
+     0,
+     1,
+     0
+    ],
+    "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
      0,
      1,
      0
