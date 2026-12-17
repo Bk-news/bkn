@@ -39670,11 +39670,11 @@
    }
   },
   "2026-12-17": {
-   "total": 246,
-   "news": 244,
+   "total": 247,
+   "news": 245,
    "articles": 2,
    "positive": 0,
-   "neutral": 246,
+   "neutral": 247,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -39773,7 +39773,8 @@
     "Türkiye Today": 1,
     "Press Start Australia": 1,
     "سبق": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "Legit.ng": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40212,6 +40213,11 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Legit.ng": [
      0,
      1,
      0
