@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 642,
-   "news": 626,
-   "articles": 16,
+   "total": 644,
+   "news": 627,
+   "articles": 17,
    "positive": 0,
-   "neutral": 642,
+   "neutral": 644,
    "critical": 0,
    "mbs": 30,
    "countries": {
     "GB": 164,
     "FR": 79,
-    "US": 123,
+    "US": 125,
     "HK": 11,
     "SA": 103,
     "DE": 2
@@ -37848,7 +37848,7 @@
     "WSJ": 11,
     "Yemen Online": 2,
     "The Washington Post": 11,
-    "Bloomberg": 7,
+    "Bloomberg": 8,
     "BBC": 9,
     "Al-Monitor": 36,
     "Social News XYZ": 1,
@@ -37872,7 +37872,7 @@
     "وكالة الأنباء السعودية": 3,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
-    "Foreign Policy": 3,
+    "Foreign Policy": 4,
     "The New York Times": 22,
     "The Economist": 2,
     "Financial Times": 13,
@@ -38017,7 +38017,7 @@
     ],
     "Bloomberg": [
      0,
-     7,
+     8,
      0
     ],
     "BBC": [
@@ -38137,7 +38137,7 @@
     ],
     "Foreign Policy": [
      0,
-     3,
+     4,
      0
     ],
     "The New York Times": [
@@ -39652,17 +39652,17 @@
    }
   },
   "2026-12-17": {
-   "total": 53,
-   "news": 53,
+   "total": 55,
+   "news": 55,
    "articles": 0,
    "positive": 0,
-   "neutral": 53,
+   "neutral": 55,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "US": 9,
+    "US": 10,
     "SA": 10,
-    "GB": 9,
+    "GB": 10,
     "FR": 1
    },
    "topics": {},
@@ -39674,7 +39674,7 @@
     "The Guardian": 1,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 3,
+    "Reuters": 4,
     "The Jerusalem Post": 1,
     "MEED": 1,
     "Financial Times": 4,
@@ -39697,7 +39697,8 @@
     "Bioengineer.org": 1,
     "US Muslims": 2,
     "Sherdog": 1,
-    "houseofsaud.com": 2
+    "houseofsaud.com": 2,
+    "AP News": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39737,7 +39738,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     4,
      0
     ],
     "The Jerusalem Post": [
@@ -39853,6 +39854,11 @@
     "houseofsaud.com": [
      0,
      2,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
      0
     ]
    }
