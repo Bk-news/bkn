@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 481,
-   "news": 459,
+   "total": 482,
+   "news": 460,
    "articles": 22,
    "positive": 0,
-   "neutral": 481,
+   "neutral": 482,
    "critical": 0,
    "mbs": 12,
    "countries": {
@@ -39821,7 +39821,8 @@
     "WSLS": 1,
     "WFMZ.com": 1,
     "www.marketscreener.com": 1,
-    "AOL.co.uk": 1
+    "AOL.co.uk": 1,
+    "Pakistan Matters": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40470,6 +40471,11 @@
      0
     ],
     "AOL.co.uk": [
+     0,
+     1,
+     0
+    ],
+    "Pakistan Matters": [
      0,
      1,
      0
