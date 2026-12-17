@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 659,
-   "news": 640,
+   "total": 660,
+   "news": 641,
    "articles": 19,
    "positive": 0,
-   "neutral": 659,
+   "neutral": 660,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 171,
+    "GB": 172,
     "FR": 80,
     "US": 127,
     "HK": 11,
@@ -37875,7 +37875,7 @@
     "Foreign Policy": 5,
     "The New York Times": 23,
     "The Economist": 3,
-    "Financial Times": 15,
+    "Financial Times": 16,
     "AP News": 7,
     "Spiegel": 1,
     "CNN": 4,
@@ -38152,7 +38152,7 @@
     ],
     "Financial Times": [
      0,
-     15,
+     16,
      0
     ],
     "AP News": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 570,
-   "news": 562,
+   "total": 571,
+   "news": 563,
    "articles": 8,
    "positive": 0,
-   "neutral": 570,
+   "neutral": 571,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 121,
     "US": 106,
     "HK": 7,
-    "GB": 115,
+    "GB": 116,
     "FR": 11,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 85,
+    "Reuters": 86,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38920,7 +38920,7 @@
     ],
     "Reuters": [
      0,
-     85,
+     86,
      0
     ],
     "The Guardian": [
@@ -39676,41 +39676,41 @@
    }
   },
   "2026-12-17": {
-   "total": 318,
-   "news": 306,
-   "articles": 12,
+   "total": 356,
+   "news": 343,
+   "articles": 13,
    "positive": 0,
-   "neutral": 318,
+   "neutral": 356,
    "critical": 0,
-   "mbs": 10,
+   "mbs": 11,
    "countries": {
-    "US": 76,
-    "SA": 50,
-    "GB": 71,
+    "US": 84,
+    "SA": 60,
+    "GB": 81,
     "FR": 3,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 21,
-    "Arab News": 35,
+    "Al-Monitor": 28,
+    "Arab News": 42,
     "PressTV": 1,
     "The Guardian": 6,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 49,
+    "Reuters": 58,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 8,
+    "Financial Times": 9,
     "The New York Times": 22,
     "WSJ": 12,
     "Le Monde.fr": 1,
-    "Saudi Gazette": 24,
+    "Saudi Gazette": 27,
     "BBC": 2,
     "Bloomberg": 1,
     "Dark Reading": 1,
-    "Arab News PK": 1,
+    "Arab News PK": 4,
     "Yardbarker": 1,
     "MMA Mania": 1,
     "Global Times": 1,
@@ -39774,23 +39774,28 @@
     "Garowe Online": 1,
     "Legal 500": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Yeni Safak English": 2,
     "Türkiye Today": 1,
     "Press Start Australia": 1,
     "سبق": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "Legit.ng": 1,
     "جريدة القدس": 1,
     "Condé Nast Traveller Middle East": 1,
     "Cureus": 1,
     "Foreign Policy": 2,
     "صحيفة سبق الإلكترونية": 2,
-    "Atlantic Council": 2,
+    "Atlantic Council": 3,
     "玩具人 TOY PEOPLE": 1,
     "France 24": 2,
     "Israel Hayom": 1,
-    "Legis1": 1
+    "Legis1": 1,
+    "Formula 1": 1,
+    "Periódico Digital Centroamericano y del Caribe": 1,
+    "Middle East Eye": 1,
+    "Crain Currency": 1,
+    "Latin Times": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39800,12 +39805,12 @@
     ],
     "Al-Monitor": [
      0,
-     21,
+     28,
      0
     ],
     "Arab News": [
      0,
-     35,
+     42,
      0
     ],
     "PressTV": [
@@ -39830,7 +39835,7 @@
     ],
     "Reuters": [
      0,
-     49,
+     58,
      0
     ],
     "The Jerusalem Post": [
@@ -39845,7 +39850,7 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "The New York Times": [
@@ -39865,7 +39870,7 @@
     ],
     "Saudi Gazette": [
      0,
-     24,
+     27,
      0
     ],
     "BBC": [
@@ -39885,7 +39890,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     4,
      0
     ],
     "Yardbarker": [
@@ -40205,7 +40210,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Yeni Safak English": [
@@ -40230,7 +40235,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Legit.ng": [
@@ -40265,7 +40270,7 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     3,
      0
     ],
     "玩具人 TOY PEOPLE": [
@@ -40284,6 +40289,31 @@
      0
     ],
     "Legis1": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "Periódico Digital Centroamericano y del Caribe": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Crain Currency": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
      0,
      1,
      0
