@@ -39670,16 +39670,16 @@
    }
   },
   "2026-12-17": {
-   "total": 234,
-   "news": 232,
+   "total": 238,
+   "news": 236,
    "articles": 2,
    "positive": 0,
-   "neutral": 234,
+   "neutral": 238,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "US": 54,
-    "SA": 35,
+    "US": 56,
+    "SA": 36,
     "GB": 47,
     "FR": 1,
     "DE": 2
@@ -39688,7 +39688,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 14,
-    "Arab News": 23,
+    "Arab News": 24,
     "PressTV": 1,
     "The Guardian": 3,
     "FXStreet": 1,
@@ -39697,7 +39697,7 @@
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 6,
-    "The New York Times": 18,
+    "The New York Times": 19,
     "WSJ": 8,
     "Le Monde.fr": 1,
     "Saudi Gazette": 19,
@@ -39717,7 +39717,7 @@
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 3,
-    "AP News": 4,
+    "AP News": 5,
     "Newsday": 1,
     "New Age BD": 3,
     "PCMag Middle East": 1,
@@ -39771,7 +39771,8 @@
     "Anadolu Ajansı": 1,
     "Yeni Safak English": 1,
     "Türkiye Today": 1,
-    "Press Start Australia": 1
+    "Press Start Australia": 1,
+    "سبق": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39786,7 +39787,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     24,
      0
     ],
     "PressTV": [
@@ -39831,7 +39832,7 @@
     ],
     "The New York Times": [
      0,
-     18,
+     19,
      0
     ],
     "WSJ": [
@@ -39931,7 +39932,7 @@
     ],
     "AP News": [
      0,
-     4,
+     5,
      0
     ],
     "Newsday": [
@@ -40200,6 +40201,11 @@
      0
     ],
     "Press Start Australia": [
+     0,
+     1,
+     0
+    ],
+    "سبق": [
      0,
      1,
      0
