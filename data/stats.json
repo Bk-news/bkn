@@ -39670,15 +39670,15 @@
    }
   },
   "2026-12-17": {
-   "total": 272,
+   "total": 273,
    "news": 270,
-   "articles": 2,
+   "articles": 3,
    "positive": 0,
-   "neutral": 272,
+   "neutral": 273,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 62,
+    "US": 63,
     "SA": 43,
     "GB": 56,
     "FR": 1,
@@ -39777,7 +39777,8 @@
     "Legit.ng": 1,
     "جريدة القدس": 1,
     "Condé Nast Traveller Middle East": 1,
-    "Cureus": 1
+    "Cureus": 1,
+    "Foreign Policy": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40236,6 +40237,11 @@
      0
     ],
     "Cureus": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
      0,
      1,
      0
