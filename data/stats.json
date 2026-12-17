@@ -37826,11 +37826,11 @@
    }
   },
   "2026-12-15": {
-   "total": 647,
-   "news": 630,
+   "total": 648,
+   "news": 631,
    "articles": 17,
    "positive": 0,
-   "neutral": 647,
+   "neutral": 648,
    "critical": 0,
    "mbs": 30,
    "countries": {
@@ -37838,7 +37838,7 @@
     "FR": 80,
     "US": 125,
     "HK": 11,
-    "SA": 104,
+    "SA": 105,
     "DE": 2
    },
    "topics": {},
@@ -37856,7 +37856,7 @@
     "TradingView": 3,
     "The Jerusalem Post": 2,
     "Українські Національні Новини (УНН)": 1,
-    "Arab News": 78,
+    "Arab News": 79,
     "Arabian Business": 2,
     "The Arab Weekly": 3,
     "South China Morning Post": 11,
@@ -38057,7 +38057,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     79,
      0
     ],
     "Arabian Business": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 540,
-   "news": 535,
+   "total": 541,
+   "news": 536,
    "articles": 5,
    "positive": 0,
-   "neutral": 540,
+   "neutral": 541,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 119,
     "US": 103,
     "HK": 7,
-    "GB": 98,
+    "GB": 99,
     "FR": 8,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 71,
+    "Reuters": 72,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38916,7 +38916,7 @@
     ],
     "Reuters": [
      0,
-     71,
+     72,
      0
     ],
     "The Guardian": [
@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 63,
-   "news": 63,
+   "total": 64,
+   "news": 64,
    "articles": 0,
    "positive": 0,
-   "neutral": 63,
+   "neutral": 64,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39704,7 +39704,8 @@
     "PCMag Middle East": 1,
     "Belt and Road Portal": 1,
     "Yahoo Finance": 1,
-    "Deccan Chronicle": 1
+    "Deccan Chronicle": 1,
+    "United News of Bangladesh": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39893,6 +39894,11 @@
      0
     ],
     "Deccan Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "United News of Bangladesh": [
      0,
      1,
      0
