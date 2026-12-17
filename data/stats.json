@@ -37826,15 +37826,15 @@
    }
   },
   "2026-12-15": {
-   "total": 649,
-   "news": 631,
+   "total": 651,
+   "news": 633,
    "articles": 18,
    "positive": 0,
-   "neutral": 649,
+   "neutral": 651,
    "critical": 0,
    "mbs": 30,
    "countries": {
-    "GB": 165,
+    "GB": 167,
     "FR": 80,
     "US": 126,
     "HK": 11,
@@ -37843,7 +37843,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 133,
+    "Reuters": 135,
     "France 24": 78,
     "WSJ": 11,
     "Yemen Online": 2,
@@ -37992,7 +37992,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     133,
+     135,
      0
     ],
     "France 24": [
@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 543,
-   "news": 538,
+   "total": 547,
+   "news": 542,
    "articles": 5,
    "positive": 0,
-   "neutral": 543,
+   "neutral": 547,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 119,
     "US": 104,
     "HK": 7,
-    "GB": 99,
+    "GB": 102,
     "FR": 8,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 18,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 72,
+    "Reuters": 75,
     "The Guardian": 8,
     "BBC": 6,
     "https://www.newsage.in/": 1,
@@ -38887,7 +38887,8 @@
     "کردپرس": 1,
     "Cureus": 1,
     "Yahoo Finance": 1,
-    "X": 1
+    "X": 1,
+    "TV7 Israel News": 1
    },
    "sourceTone": {
     "EIN News": [
@@ -38917,7 +38918,7 @@
     ],
     "Reuters": [
      0,
-     72,
+     75,
      0
     ],
     "The Guardian": [
@@ -39654,21 +39655,26 @@
      0,
      1,
      0
+    ],
+    "TV7 Israel News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-17": {
-   "total": 69,
-   "news": 69,
+   "total": 72,
+   "news": 72,
    "articles": 0,
    "positive": 0,
-   "neutral": 69,
+   "neutral": 72,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 11,
     "SA": 12,
-    "GB": 12,
+    "GB": 15,
     "FR": 1
    },
    "topics": {},
@@ -39680,7 +39686,7 @@
     "The Guardian": 1,
     "FXStreet": 1,
     "CNN": 1,
-    "Reuters": 6,
+    "Reuters": 9,
     "The Jerusalem Post": 1,
     "MEED": 1,
     "Financial Times": 4,
@@ -39753,7 +39759,7 @@
     ],
     "Reuters": [
      0,
-     6,
+     9,
      0
     ],
     "The Jerusalem Post": [
