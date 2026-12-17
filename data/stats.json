@@ -39652,11 +39652,11 @@
    }
   },
   "2026-12-17": {
-   "total": 62,
-   "news": 62,
+   "total": 63,
+   "news": 63,
    "articles": 0,
    "positive": 0,
-   "neutral": 62,
+   "neutral": 63,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39703,7 +39703,8 @@
     "New Age BD": 1,
     "PCMag Middle East": 1,
     "Belt and Road Portal": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "Deccan Chronicle": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39887,6 +39888,11 @@
      0
     ],
     "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "Deccan Chronicle": [
      0,
      1,
      0
