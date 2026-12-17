@@ -37826,17 +37826,17 @@
    }
   },
   "2026-12-15": {
-   "total": 648,
+   "total": 649,
    "news": 631,
-   "articles": 17,
+   "articles": 18,
    "positive": 0,
-   "neutral": 648,
+   "neutral": 649,
    "critical": 0,
    "mbs": 30,
    "countries": {
     "GB": 165,
     "FR": 80,
-    "US": 125,
+    "US": 126,
     "HK": 11,
     "SA": 105,
     "DE": 2
@@ -37872,7 +37872,7 @@
     "وكالة الأنباء السعودية": 3,
     "Atlantic Council": 4,
     "Foreign Affairs": 7,
-    "Foreign Policy": 4,
+    "Foreign Policy": 5,
     "The New York Times": 22,
     "The Economist": 2,
     "Financial Times": 13,
@@ -38137,7 +38137,7 @@
     ],
     "Foreign Policy": [
      0,
-     4,
+     5,
      0
     ],
     "The New York Times": [
@@ -39658,11 +39658,11 @@
    }
   },
   "2026-12-17": {
-   "total": 66,
-   "news": 66,
+   "total": 67,
+   "news": 67,
    "articles": 0,
    "positive": 0,
-   "neutral": 66,
+   "neutral": 67,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -39712,7 +39712,8 @@
     "Yahoo Finance": 1,
     "Deccan Chronicle": 1,
     "United News of Bangladesh": 1,
-    "Army Recognition": 1
+    "Army Recognition": 1,
+    "CMB News": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39911,6 +39912,11 @@
      0
     ],
     "Army Recognition": [
+     0,
+     1,
+     0
+    ],
+    "CMB News": [
      0,
      1,
      0
