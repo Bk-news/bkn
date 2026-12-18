@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 593,
-   "news": 585,
+   "total": 594,
+   "news": 586,
    "articles": 8,
    "positive": 0,
-   "neutral": 593,
+   "neutral": 594,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 122,
     "US": 111,
     "HK": 7,
-    "GB": 132,
+    "GB": 133,
     "FR": 11,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 20,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 99,
+    "Reuters": 100,
     "The Guardian": 8,
     "BBC": 7,
     "https://www.newsage.in/": 1,
@@ -38920,7 +38920,7 @@
     ],
     "Reuters": [
      0,
-     99,
+     100,
      0
     ],
     "The Guardian": [
@@ -39676,39 +39676,39 @@
    }
   },
   "2026-12-17": {
-   "total": 490,
-   "news": 468,
-   "articles": 22,
+   "total": 509,
+   "news": 486,
+   "articles": 23,
    "positive": 0,
-   "neutral": 490,
+   "neutral": 509,
    "critical": 0,
-   "mbs": 12,
+   "mbs": 13,
    "countries": {
-    "US": 122,
+    "US": 127,
     "SA": 80,
-    "GB": 100,
-    "FR": 3,
+    "GB": 103,
+    "FR": 4,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 36,
+    "Al-Monitor": 37,
     "Arab News": 64,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 2,
-    "Reuters": 71,
+    "Reuters": 74,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 11,
-    "The New York Times": 32,
+    "The New York Times": 34,
     "WSJ": 13,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
     "BBC": 3,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "Dark Reading": 1,
     "Arab News PK": 4,
     "Yardbarker": 1,
@@ -39718,11 +39718,11 @@
     "i24NEWS": 2,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 20,
+    "https://houseofsaud.com/": 24,
     "Bioengineer.org": 2,
     "US Muslims": 2,
     "Sherdog": 1,
-    "houseofsaud.com": 10,
+    "houseofsaud.com": 12,
     "AP News": 7,
     "Newsday": 1,
     "New Age BD": 3,
@@ -39786,12 +39786,12 @@
     "Cureus": 1,
     "Foreign Policy": 2,
     "صحيفة سبق الإلكترونية": 2,
-    "Atlantic Council": 11,
+    "Atlantic Council": 12,
     "玩具人 TOY PEOPLE": 1,
-    "France 24": 2,
+    "France 24": 3,
     "Israel Hayom": 1,
     "Legis1": 2,
-    "Formula 1": 7,
+    "Formula 1": 10,
     "Periódico Digital Centroamericano y del Caribe": 1,
     "Middle East Eye": 2,
     "Crain Currency": 1,
@@ -39823,7 +39823,8 @@
     "www.marketscreener.com": 1,
     "AOL.co.uk": 1,
     "Pakistan Matters": 1,
-    "Daily Mail": 1
+    "Daily Mail": 1,
+    "The Japan Times": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39833,7 +39834,7 @@
     ],
     "Al-Monitor": [
      0,
-     36,
+     37,
      0
     ],
     "Arab News": [
@@ -39863,7 +39864,7 @@
     ],
     "Reuters": [
      0,
-     71,
+     74,
      0
     ],
     "The Jerusalem Post": [
@@ -39883,7 +39884,7 @@
     ],
     "The New York Times": [
      0,
-     32,
+     34,
      0
     ],
     "WSJ": [
@@ -39908,7 +39909,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "Dark Reading": [
@@ -39958,7 +39959,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     20,
+     24,
      0
     ],
     "Bioengineer.org": [
@@ -39978,7 +39979,7 @@
     ],
     "houseofsaud.com": [
      0,
-     10,
+     12,
      0
     ],
     "AP News": [
@@ -40298,7 +40299,7 @@
     ],
     "Atlantic Council": [
      0,
-     11,
+     12,
      0
     ],
     "玩具人 TOY PEOPLE": [
@@ -40308,7 +40309,7 @@
     ],
     "France 24": [
      0,
-     2,
+     3,
      0
     ],
     "Israel Hayom": [
@@ -40323,7 +40324,7 @@
     ],
     "Formula 1": [
      0,
-     7,
+     10,
      0
     ],
     "Periódico Digital Centroamericano y del Caribe": [
@@ -40482,6 +40483,66 @@
      0
     ],
     "Daily Mail": [
+     0,
+     1,
+     0
+    ],
+    "The Japan Times": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-18": {
+   "total": 9,
+   "news": 9,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 9,
+   "critical": 0,
+   "mbs": 1,
+   "countries": {
+    "US": 2,
+    "GB": 2,
+    "SA": 2
+   },
+   "topics": {},
+   "sources": {
+    "The Washington Post": 2,
+    "Reuters": 2,
+    "Ynetnews": 1,
+    "Egyptian Gazette": 1,
+    "Arab News": 2,
+    "Upstream Online": 1
+   },
+   "sourceTone": {
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "Reuters": [
+     0,
+     2,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     2,
+     0
+    ],
+    "Upstream Online": [
      0,
      1,
      0
