@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 584,
-   "news": 561,
+   "total": 585,
+   "news": 562,
    "articles": 23,
    "positive": 0,
-   "neutral": 584,
+   "neutral": 585,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 179,
+    "US": 180,
     "SA": 81,
     "GB": 110,
     "FR": 4,
@@ -39703,7 +39703,7 @@
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 17,
-    "The New York Times": 84,
+    "The New York Times": 85,
     "WSJ": 14,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
@@ -39890,7 +39890,7 @@
     ],
     "The New York Times": [
      0,
-     84,
+     85,
      0
     ],
     "WSJ": [
@@ -40531,15 +40531,15 @@
    }
   },
   "2026-12-18": {
-   "total": 100,
-   "news": 100,
+   "total": 101,
+   "news": 101,
    "articles": 0,
    "positive": 0,
-   "neutral": 100,
+   "neutral": 101,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "US": 27,
+    "US": 28,
     "GB": 10,
     "SA": 12,
     "JP": 1
@@ -40583,7 +40583,8 @@
     "WGME": 1,
     "شبكة يافا الإخبارية": 1,
     "The National": 1,
-    "Tasnim": 1
+    "Tasnim": 1,
+    "Bloomberg": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40772,6 +40773,11 @@
      0
     ],
     "Tasnim": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
      0,
      1,
      0
