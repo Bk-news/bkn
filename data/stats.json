@@ -40579,11 +40579,11 @@
    }
   },
   "2026-12-18": {
-   "total": 515,
-   "news": 506,
+   "total": 517,
+   "news": 508,
    "articles": 9,
    "positive": 0,
-   "neutral": 515,
+   "neutral": 517,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40715,7 +40715,9 @@
     "Business and Human Rights Centre": 1,
     "The Telegraph": 1,
     "شفق نيوز": 1,
-    "Pakistan Today": 1
+    "Pakistan Today": 1,
+    "Data Portuaria": 1,
+    "Digg": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41314,6 +41316,16 @@
      0
     ],
     "Pakistan Today": [
+     0,
+     1,
+     0
+    ],
+    "Data Portuaria": [
+     0,
+     1,
+     0
+    ],
+    "Digg": [
      0,
      1,
      0
