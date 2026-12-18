@@ -40567,16 +40567,16 @@
    }
   },
   "2026-12-18": {
-   "total": 225,
-   "news": 224,
+   "total": 229,
+   "news": 228,
    "articles": 1,
    "positive": 0,
-   "neutral": 225,
+   "neutral": 229,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 65,
-    "GB": 26,
+    "US": 66,
+    "GB": 27,
     "SA": 21,
     "JP": 2,
     "FR": 1,
@@ -40584,14 +40584,14 @@
    },
    "topics": {},
    "sources": {
-    "The Washington Post": 6,
-    "Reuters": 15,
+    "The Washington Post": 7,
+    "Reuters": 16,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
     "Arab News": 14,
     "Upstream Online": 1,
     "Formula 1": 12,
-    "houseofsaud.com": 18,
+    "houseofsaud.com": 19,
     "The New York Times": 35,
     "ASHARQ AL-AWSAT English": 4,
     "Financial Times": 8,
@@ -40654,17 +40654,18 @@
     "Daily Sabah": 1,
     "Digital Watch Observatory": 1,
     "ummid.com": 1,
-    "Minute Mirror": 1
+    "Minute Mirror": 1,
+    "MS NOW": 1
    },
    "sourceTone": {
     "The Washington Post": [
      0,
-     6,
+     7,
      0
     ],
     "Reuters": [
      0,
-     15,
+     16,
      0
     ],
     "Ynetnews": [
@@ -40694,7 +40695,7 @@
     ],
     "houseofsaud.com": [
      0,
-     18,
+     19,
      0
     ],
     "The New York Times": [
@@ -41008,6 +41009,11 @@
      0
     ],
     "Minute Mirror": [
+     0,
+     1,
+     0
+    ],
+    "MS NOW": [
      0,
      1,
      0
