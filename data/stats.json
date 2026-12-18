@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 585,
-   "news": 562,
+   "total": 586,
+   "news": 563,
    "articles": 23,
    "positive": 0,
-   "neutral": 585,
+   "neutral": 586,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -39802,7 +39802,7 @@
     "ESPN": 1,
     "Hiiraan Online": 1,
     "IntelliNews": 1,
-    "Modern Ghana": 3,
+    "Modern Ghana": 4,
     "Naharnet": 1,
     "The Daily Star": 1,
     "Pinsent Masons": 1,
@@ -40385,7 +40385,7 @@
     ],
     "Modern Ghana": [
      0,
-     3,
+     4,
      0
     ],
     "Naharnet": [
@@ -40531,11 +40531,11 @@
    }
   },
   "2026-12-18": {
-   "total": 102,
-   "news": 102,
+   "total": 104,
+   "news": 104,
    "articles": 0,
    "positive": 0,
-   "neutral": 102,
+   "neutral": 104,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -40553,7 +40553,7 @@
     "Arab News": 6,
     "Upstream Online": 1,
     "Formula 1": 9,
-    "houseofsaud.com": 10,
+    "houseofsaud.com": 11,
     "The New York Times": 16,
     "ASHARQ AL-AWSAT English": 2,
     "Financial Times": 3,
@@ -40585,7 +40585,8 @@
     "The National": 1,
     "Tasnim": 1,
     "Bloomberg": 1,
-    "The Guardian": 1
+    "The Guardian": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40625,7 +40626,7 @@
     ],
     "houseofsaud.com": [
      0,
-     10,
+     11,
      0
     ],
     "The New York Times": [
@@ -40784,6 +40785,11 @@
      0
     ],
     "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
