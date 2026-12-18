@@ -40573,11 +40573,11 @@
    }
   },
   "2026-12-18": {
-   "total": 510,
-   "news": 501,
+   "total": 511,
+   "news": 502,
    "articles": 9,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40708,7 +40708,8 @@
     "Fana News -": 1,
     "Business and Human Rights Centre": 1,
     "The Telegraph": 1,
-    "شفق نيوز": 1
+    "شفق نيوز": 1,
+    "Pakistan Today": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41302,6 +41303,11 @@
      0
     ],
     "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Pakistan Today": [
      0,
      1,
      0
