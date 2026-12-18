@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 674,
-   "news": 651,
+   "total": 675,
+   "news": 652,
    "articles": 23,
    "positive": 0,
-   "neutral": 674,
+   "neutral": 675,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -39837,7 +39837,8 @@
     "Egyptian Gazette": 7,
     "EnergyNow.com": 5,
     "MyMMANews": 1,
-    "Pragativadi": 1
+    "Pragativadi": 1,
+    "Peradaban.id": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40569,19 +40570,24 @@
      0,
      1,
      0
+    ],
+    "Peradaban.id": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 512,
-   "news": 503,
+   "total": 513,
+   "news": 504,
    "articles": 9,
    "positive": 0,
-   "neutral": 512,
+   "neutral": 513,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 145,
+    "US": 146,
     "GB": 108,
     "SA": 67,
     "JP": 2,
@@ -40598,7 +40604,7 @@
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
-    "The New York Times": 84,
+    "The New York Times": 85,
     "ASHARQ AL-AWSAT English": 6,
     "Financial Times": 26,
     "Firstpost": 2,
@@ -40754,7 +40760,7 @@
     ],
     "The New York Times": [
      0,
-     84,
+     85,
      0
     ],
     "ASHARQ AL-AWSAT English": [
