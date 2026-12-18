@@ -38718,15 +38718,15 @@
    }
   },
   "2026-12-16": {
-   "total": 594,
-   "news": 586,
+   "total": 597,
+   "news": 589,
    "articles": 8,
    "positive": 0,
-   "neutral": 594,
+   "neutral": 597,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 122,
+    "SA": 125,
     "US": 111,
     "HK": 7,
     "GB": 133,
@@ -38736,7 +38736,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 98,
+    "Arab News": 101,
     "Bloomberg.com": 20,
     "South China Morning Post": 7,
     "CNN": 2,
@@ -38900,7 +38900,7 @@
     ],
     "Arab News": [
      0,
-     98,
+     101,
      0
     ],
     "Bloomberg.com": [
@@ -39676,16 +39676,16 @@
    }
   },
   "2026-12-17": {
-   "total": 522,
-   "news": 499,
+   "total": 523,
+   "news": 500,
    "articles": 23,
    "positive": 0,
-   "neutral": 522,
+   "neutral": 523,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 128,
-    "SA": 80,
+    "SA": 81,
     "GB": 106,
     "FR": 4,
     "DE": 2
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 37,
-    "Arab News": 64,
+    "Arab News": 65,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
@@ -39841,7 +39841,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "PressTV": [
@@ -40507,29 +40507,46 @@
    }
   },
   "2026-12-18": {
-   "total": 21,
-   "news": 21,
+   "total": 57,
+   "news": 57,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 57,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "US": 3,
-    "GB": 3,
-    "SA": 2
+    "US": 17,
+    "GB": 6,
+    "SA": 8,
+    "JP": 1
    },
    "topics": {},
    "sources": {
     "The Washington Post": 2,
-    "Reuters": 3,
+    "Reuters": 4,
     "Ynetnews": 1,
     "Egyptian Gazette": 1,
-    "Arab News": 2,
+    "Arab News": 4,
     "Upstream Online": 1,
     "Formula 1": 3,
     "houseofsaud.com": 7,
-    "The New York Times": 1
+    "The New York Times": 7,
+    "ASHARQ AL-AWSAT English": 2,
+    "Financial Times": 2,
+    "Firstpost": 1,
+    "Saudi Gazette": 5,
+    "WSJ": 1,
+    "Al-Monitor": 5,
+    "Bloomberg.com": 1,
+    "Nikkei Asia": 1,
+    "AP News": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Vietnam.vn": 2,
+    "Bluefield Daily Telegraph": 1,
+    "Dawn": 1,
+    "ARYnews.tv": 1,
+    "United News of Bangladesh": 1,
+    "الحرة": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40539,7 +40556,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     4,
      0
     ],
     "Ynetnews": [
@@ -40554,7 +40571,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     4,
      0
     ],
     "Upstream Online": [
@@ -40573,6 +40590,86 @@
      0
     ],
     "The New York Times": [
+     0,
+     7,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     5,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     5,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Vietnam.vn": [
+     0,
+     2,
+     0
+    ],
+    "Bluefield Daily Telegraph": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
+     0,
+     1,
+     0
+    ],
+    "ARYnews.tv": [
+     0,
+     1,
+     0
+    ],
+    "United News of Bangladesh": [
+     0,
+     1,
+     0
+    ],
+    "الحرة": [
      0,
      1,
      0
