@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 582,
-   "news": 559,
+   "total": 583,
+   "news": 560,
    "articles": 23,
    "positive": 0,
-   "neutral": 582,
+   "neutral": 583,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 179,
     "SA": 81,
-    "GB": 108,
+    "GB": 109,
     "FR": 4,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 2,
-    "Reuters": 74,
+    "Reuters": 75,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 16,
@@ -39870,7 +39870,7 @@
     ],
     "Reuters": [
      0,
-     74,
+     75,
      0
     ],
     "The Jerusalem Post": [
@@ -40531,11 +40531,11 @@
    }
   },
   "2026-12-18": {
-   "total": 98,
-   "news": 98,
+   "total": 99,
+   "news": 99,
    "articles": 0,
    "positive": 0,
-   "neutral": 98,
+   "neutral": 99,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -40582,7 +40582,8 @@
     "People Matters Global": 1,
     "WGME": 1,
     "شبكة يافا الإخبارية": 1,
-    "The National": 1
+    "The National": 1,
+    "Tasnim": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40766,6 +40767,11 @@
      0
     ],
     "The National": [
+     0,
+     1,
+     0
+    ],
+    "Tasnim": [
      0,
      1,
      0
