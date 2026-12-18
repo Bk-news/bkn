@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 390,
-   "news": 384,
+   "total": 393,
+   "news": 387,
    "articles": 6,
    "positive": 0,
-   "neutral": 390,
+   "neutral": 393,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 128,
-    "GB": 53,
+    "GB": 55,
     "SA": 49,
     "JP": 2,
     "FR": 1,
@@ -40591,7 +40591,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 28,
+    "Reuters": 30,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
     "Arab News": 38,
@@ -40687,7 +40687,8 @@
     "The Financial Express": 1,
     "Employee Happiness Daily": 1,
     "Breakingthenews.net": 1,
-    "StreetInsider": 1
+    "StreetInsider": 1,
+    "Internazionale": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40697,7 +40698,7 @@
     ],
     "Reuters": [
      0,
-     28,
+     30,
      0
     ],
     "Ynetnews": [
@@ -41176,6 +41177,11 @@
      0
     ],
     "StreetInsider": [
+     0,
+     1,
+     0
+    ],
+    "Internazionale": [
      0,
      1,
      0
