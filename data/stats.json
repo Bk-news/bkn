@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 587,
-   "news": 564,
+   "total": 598,
+   "news": 575,
    "articles": 23,
    "positive": 0,
-   "neutral": 587,
+   "neutral": 598,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 181,
-    "SA": 81,
-    "GB": 110,
+    "US": 183,
+    "SA": 84,
+    "GB": 113,
     "FR": 4,
     "DE": 2
    },
@@ -39694,12 +39694,12 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 37,
-    "Arab News": 65,
+    "Arab News": 68,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
-    "CNN": 2,
-    "Reuters": 75,
+    "CNN": 3,
+    "Reuters": 78,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 17,
@@ -39809,7 +39809,7 @@
     "Yahoo Sports": 1,
     "Qazinform": 1,
     "MMA Fighting": 1,
-    "The Washington Post": 4,
+    "The Washington Post": 5,
     "وكالة خبر للأنباء": 1,
     "Mirage News": 1,
     "TradeArabia": 1,
@@ -39830,7 +39830,10 @@
     "mxdwn Games": 1,
     "Diario AS": 1,
     "ARYnews.tv": 2,
-    "Avi-Go": 1
+    "Avi-Go": 1,
+    "cwibc.co.id": 1,
+    "The Daily Reckoning": 1,
+    "Times of Islamabad": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39845,7 +39848,7 @@
     ],
     "Arab News": [
      0,
-     65,
+     68,
      0
     ],
     "PressTV": [
@@ -39865,12 +39868,12 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "Reuters": [
      0,
-     75,
+     78,
      0
     ],
     "The Jerusalem Post": [
@@ -40420,7 +40423,7 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "وكالة خبر للأنباء": [
@@ -40527,21 +40530,36 @@
      0,
      1,
      0
+    ],
+    "cwibc.co.id": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Reckoning": [
+     0,
+     1,
+     0
+    ],
+    "Times of Islamabad": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 146,
-   "news": 145,
+   "total": 175,
+   "news": 174,
    "articles": 1,
    "positive": 0,
-   "neutral": 146,
+   "neutral": 175,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
-    "US": 43,
-    "GB": 20,
-    "SA": 18,
+    "US": 54,
+    "GB": 25,
+    "SA": 20,
     "JP": 2,
     "FR": 1,
     "HK": 1
@@ -40549,20 +40567,20 @@
    "topics": {},
    "sources": {
     "The Washington Post": 5,
-    "Reuters": 10,
+    "Reuters": 14,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 9,
+    "Arab News": 11,
     "Upstream Online": 1,
-    "Formula 1": 9,
+    "Formula 1": 10,
     "houseofsaud.com": 13,
-    "The New York Times": 20,
-    "ASHARQ AL-AWSAT English": 2,
-    "Financial Times": 7,
+    "The New York Times": 27,
+    "ASHARQ AL-AWSAT English": 3,
+    "Financial Times": 8,
     "Firstpost": 2,
     "Saudi Gazette": 11,
     "WSJ": 2,
-    "Al-Monitor": 10,
+    "Al-Monitor": 14,
     "Bloomberg.com": 2,
     "Nikkei Asia": 2,
     "AP News": 2,
@@ -40571,7 +40589,7 @@
     "Bluefield Daily Telegraph": 1,
     "Dawn": 1,
     "ARYnews.tv": 1,
-    "United News of Bangladesh": 1,
+    "United News of Bangladesh": 2,
     "الحرة": 1,
     "Gulf News": 1,
     "Eurasia Review": 1,
@@ -40595,8 +40613,15 @@
     "Curly Tales": 1,
     "South China Morning Post": 1,
     "BBC": 1,
-    "Arab News PK": 2,
-    "Staffing Industry Analysts": 1
+    "Arab News PK": 3,
+    "Staffing Industry Analysts": 1,
+    "Українські Національні Новини (УНН)": 1,
+    "The Straits Times": 1,
+    "Britannica": 1,
+    "Fast Company Middle East": 1,
+    "Responsible Statecraft": 1,
+    "Bioengineer.org": 1,
+    "Yahoo Finance": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40606,7 +40631,7 @@
     ],
     "Reuters": [
      0,
-     10,
+     14,
      0
     ],
     "Ynetnews": [
@@ -40621,7 +40646,7 @@
     ],
     "Arab News": [
      0,
-     9,
+     11,
      0
     ],
     "Upstream Online": [
@@ -40631,7 +40656,7 @@
     ],
     "Formula 1": [
      0,
-     9,
+     10,
      0
     ],
     "houseofsaud.com": [
@@ -40641,17 +40666,17 @@
     ],
     "The New York Times": [
      0,
-     20,
+     27,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
      0,
-     7,
+     8,
      0
     ],
     "Firstpost": [
@@ -40671,7 +40696,7 @@
     ],
     "Al-Monitor": [
      0,
-     10,
+     14,
      0
     ],
     "Bloomberg.com": [
@@ -40716,7 +40741,7 @@
     ],
     "United News of Bangladesh": [
      0,
-     1,
+     2,
      0
     ],
     "الحرة": [
@@ -40836,10 +40861,45 @@
     ],
     "Arab News PK": [
      0,
-     2,
+     3,
      0
     ],
     "Staffing Industry Analysts": [
+     0,
+     1,
+     0
+    ],
+    "Українські Національні Новини (УНН)": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Responsible Statecraft": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
      0,
      1,
      0
