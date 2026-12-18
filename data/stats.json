@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 521,
-   "news": 498,
+   "total": 522,
+   "news": 499,
    "articles": 23,
    "positive": 0,
-   "neutral": 521,
+   "neutral": 522,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -39825,7 +39825,8 @@
     "Pakistan Matters": 1,
     "Daily Mail": 1,
     "The Japan Times": 1,
-    "Haaretz": 1
+    "Haaretz": 1,
+    "The News Pakistan": 1
    },
    "sourceTone": {
     "Container News": [
@@ -40494,6 +40495,11 @@
      0
     ],
     "Haaretz": [
+     0,
+     1,
+     0
+    ],
+    "The News Pakistan": [
      0,
      1,
      0
