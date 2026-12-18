@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 501,
-   "news": 492,
+   "total": 505,
+   "news": 496,
    "articles": 9,
    "positive": 0,
-   "neutral": 501,
+   "neutral": 505,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 143,
-    "GB": 105,
+    "US": 144,
+    "GB": 107,
     "SA": 65,
     "JP": 2,
     "FR": 1,
@@ -40591,7 +40591,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 70,
+    "Reuters": 72,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 54,
@@ -40605,7 +40605,7 @@
     "Saudi Gazette": 22,
     "WSJ": 5,
     "Al-Monitor": 32,
-    "Bloomberg.com": 3,
+    "Bloomberg.com": 4,
     "Nikkei Asia": 2,
     "AP News": 4,
     "وكالة الأنباء السعودية": 2,
@@ -40705,7 +40705,8 @@
     "BioBuzz": 1,
     "RideApart.com": 1,
     "marketscreener.com": 1,
-    "Fana News -": 1
+    "Fana News -": 1,
+    "Business and Human Rights Centre": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40715,7 +40716,7 @@
     ],
     "Reuters": [
      0,
-     70,
+     72,
      0
     ],
     "Ynetnews": [
@@ -40785,7 +40786,7 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "Nikkei Asia": [
@@ -41284,6 +41285,11 @@
      0
     ],
     "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "Business and Human Rights Centre": [
      0,
      1,
      0
