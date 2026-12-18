@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 579,
-   "news": 556,
+   "total": 581,
+   "news": 558,
    "articles": 23,
    "positive": 0,
-   "neutral": 579,
+   "neutral": 581,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 177,
+    "US": 178,
     "SA": 81,
-    "GB": 107,
+    "GB": 108,
     "FR": 4,
     "DE": 2
    },
@@ -39702,8 +39702,8 @@
     "Reuters": 74,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 15,
-    "The New York Times": 82,
+    "Financial Times": 16,
+    "The New York Times": 83,
     "WSJ": 14,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
@@ -39885,12 +39885,12 @@
     ],
     "Financial Times": [
      0,
-     15,
+     16,
      0
     ],
     "The New York Times": [
      0,
-     82,
+     83,
      0
     ],
     "WSJ": [
@@ -40531,11 +40531,11 @@
    }
   },
   "2026-12-18": {
-   "total": 94,
-   "news": 94,
+   "total": 95,
+   "news": 95,
    "articles": 0,
    "positive": 0,
-   "neutral": 94,
+   "neutral": 95,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -40581,7 +40581,8 @@
     "ANTARA News": 1,
     "People Matters Global": 1,
     "WGME": 1,
-    "شبكة يافا الإخبارية": 1
+    "شبكة يافا الإخبارية": 1,
+    "The National": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40760,6 +40761,11 @@
      0
     ],
     "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
      0,
      1,
      0
