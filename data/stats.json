@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 659,
-   "news": 636,
+   "total": 660,
+   "news": 637,
    "articles": 23,
    "positive": 0,
-   "neutral": 659,
+   "neutral": 660,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 207,
     "SA": 86,
-    "GB": 133,
+    "GB": 134,
     "FR": 5,
     "DE": 2
    },
@@ -39702,7 +39702,7 @@
     "Reuters": 88,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 27,
+    "Financial Times": 28,
     "The New York Times": 109,
     "WSJ": 14,
     "Le Monde.fr": 3,
@@ -39892,7 +39892,7 @@
     ],
     "Financial Times": [
      0,
-     27,
+     28,
      0
     ],
     "The New York Times": [
@@ -40573,38 +40573,38 @@
    }
   },
   "2026-12-18": {
-   "total": 413,
-   "news": 406,
-   "articles": 7,
+   "total": 452,
+   "news": 443,
+   "articles": 9,
    "positive": 0,
-   "neutral": 413,
+   "neutral": 452,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 132,
-    "GB": 68,
-    "SA": 50,
+    "US": 142,
+    "GB": 81,
+    "SA": 58,
     "JP": 2,
     "FR": 1,
-    "HK": 2
+    "HK": 3
    },
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 42,
+    "Reuters": 49,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 39,
+    "Arab News": 46,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 76,
+    "The New York Times": 82,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 18,
+    "Financial Times": 23,
     "Firstpost": 2,
-    "Saudi Gazette": 20,
+    "Saudi Gazette": 22,
     "WSJ": 5,
-    "Al-Monitor": 29,
+    "Al-Monitor": 32,
     "Bloomberg.com": 3,
     "Nikkei Asia": 2,
     "AP News": 4,
@@ -40633,11 +40633,11 @@
     "Condé Nast Traveller Middle East": 1,
     "TRT World": 1,
     "France 24": 1,
-    "The Economist": 2,
+    "The Economist": 3,
     "Curly Tales": 1,
-    "South China Morning Post": 2,
+    "South China Morning Post": 3,
     "BBC": 2,
-    "Arab News PK": 5,
+    "Arab News PK": 6,
     "Staffing Industry Analysts": 1,
     "Українські Національні Новини (УНН)": 1,
     "The Straits Times": 1,
@@ -40664,7 +40664,7 @@
     "MS NOW": 1,
     "EnergyNow.com": 3,
     "www.marketscreener.com": 1,
-    "Atlantic Council": 4,
+    "Atlantic Council": 5,
     "Daily Times": 1,
     "SPEEDWEEK.com": 2,
     "Forbes Middle East": 1,
@@ -40691,7 +40691,12 @@
     "Internazionale": 1,
     "وكالة الانباء الاردنية": 1,
     "DNE Africa": 1,
-    "Foreign Policy": 1
+    "Foreign Policy": 1,
+    "朝日新聞": 1,
+    "ABNA English": 1,
+    "Crypto Briefing": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "Morning Star | The People’s Daily | Morning Star": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40701,7 +40706,7 @@
     ],
     "Reuters": [
      0,
-     42,
+     49,
      0
     ],
     "Ynetnews": [
@@ -40716,7 +40721,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     46,
      0
     ],
     "Upstream Online": [
@@ -40736,7 +40741,7 @@
     ],
     "The New York Times": [
      0,
-     76,
+     82,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40746,7 +40751,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     23,
      0
     ],
     "Firstpost": [
@@ -40756,7 +40761,7 @@
     ],
     "Saudi Gazette": [
      0,
-     20,
+     22,
      0
     ],
     "WSJ": [
@@ -40766,7 +40771,7 @@
     ],
     "Al-Monitor": [
      0,
-     29,
+     32,
      0
     ],
     "Bloomberg.com": [
@@ -40911,7 +40916,7 @@
     ],
     "The Economist": [
      0,
-     2,
+     3,
      0
     ],
     "Curly Tales": [
@@ -40921,7 +40926,7 @@
     ],
     "South China Morning Post": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
@@ -40931,7 +40936,7 @@
     ],
     "Arab News PK": [
      0,
-     5,
+     6,
      0
     ],
     "Staffing Industry Analysts": [
@@ -41066,7 +41071,7 @@
     ],
     "Atlantic Council": [
      0,
-     4,
+     5,
      0
     ],
     "Daily Times": [
@@ -41200,6 +41205,31 @@
      0
     ],
     "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "朝日新聞": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "Morning Star | The People’s Daily | Morning Star": [
      0,
      1,
      0
