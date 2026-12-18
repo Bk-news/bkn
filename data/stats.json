@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 405,
-   "news": 399,
-   "articles": 6,
+   "total": 408,
+   "news": 401,
+   "articles": 7,
    "positive": 0,
-   "neutral": 405,
+   "neutral": 408,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 129,
-    "GB": 64,
+    "US": 130,
+    "GB": 66,
     "SA": 49,
     "JP": 2,
     "FR": 1,
@@ -40591,7 +40591,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 39,
+    "Reuters": 40,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
     "Arab News": 38,
@@ -40600,7 +40600,7 @@
     "houseofsaud.com": 19,
     "The New York Times": 74,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 17,
+    "Financial Times": 18,
     "Firstpost": 2,
     "Saudi Gazette": 20,
     "WSJ": 5,
@@ -40690,7 +40690,8 @@
     "StreetInsider": 1,
     "Internazionale": 1,
     "وكالة الانباء الاردنية": 1,
-    "DNE Africa": 1
+    "DNE Africa": 1,
+    "Foreign Policy": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40700,7 +40701,7 @@
     ],
     "Reuters": [
      0,
-     39,
+     40,
      0
     ],
     "Ynetnews": [
@@ -40745,7 +40746,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     18,
      0
     ],
     "Firstpost": [
@@ -41194,6 +41195,11 @@
      0
     ],
     "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
      0,
      1,
      0
