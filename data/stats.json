@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 652,
-   "news": 629,
+   "total": 653,
+   "news": 630,
    "articles": 23,
    "positive": 0,
-   "neutral": 652,
+   "neutral": 653,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 207,
     "SA": 86,
-    "GB": 126,
+    "GB": 127,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 82,
+    "Reuters": 83,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 26,
@@ -39877,7 +39877,7 @@
     ],
     "Reuters": [
      0,
-     82,
+     83,
      0
     ],
     "The Jerusalem Post": [
@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 380,
-   "news": 376,
+   "total": 383,
+   "news": 379,
    "articles": 4,
    "positive": 0,
-   "neutral": 380,
+   "neutral": 383,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 125,
-    "GB": 49,
+    "US": 126,
+    "GB": 50,
     "SA": 49,
     "JP": 2,
     "FR": 1,
@@ -40591,14 +40591,14 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 25,
+    "Reuters": 26,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
     "Arab News": 38,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 72,
+    "The New York Times": 73,
     "ASHARQ AL-AWSAT English": 6,
     "Financial Times": 16,
     "Firstpost": 2,
@@ -40685,7 +40685,8 @@
     "Avi-Go": 1,
     "Middle East Forum": 1,
     "The Financial Express": 1,
-    "Employee Happiness Daily": 1
+    "Employee Happiness Daily": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40695,7 +40696,7 @@
     ],
     "Reuters": [
      0,
-     25,
+     26,
      0
     ],
     "Ynetnews": [
@@ -40730,7 +40731,7 @@
     ],
     "The New York Times": [
      0,
-     72,
+     73,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -41164,6 +41165,11 @@
      0
     ],
     "Employee Happiness Daily": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
