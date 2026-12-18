@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 643,
-   "news": 620,
+   "total": 646,
+   "news": 623,
    "articles": 23,
    "positive": 0,
-   "neutral": 643,
+   "neutral": 646,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 207,
     "SA": 86,
-    "GB": 117,
+    "GB": 120,
     "FR": 5,
     "DE": 2
    },
@@ -39702,7 +39702,7 @@
     "Reuters": 81,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 18,
+    "Financial Times": 21,
     "The New York Times": 109,
     "WSJ": 14,
     "Le Monde.fr": 3,
@@ -39892,7 +39892,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     21,
      0
     ],
     "The New York Times": [
@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 350,
-   "news": 347,
+   "total": 356,
+   "news": 353,
    "articles": 3,
    "positive": 0,
-   "neutral": 350,
+   "neutral": 356,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 118,
-    "GB": 40,
+    "US": 120,
+    "GB": 42,
     "SA": 45,
     "JP": 2,
     "FR": 1,
@@ -40598,13 +40598,13 @@
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 67,
+    "The New York Times": 68,
     "ASHARQ AL-AWSAT English": 5,
-    "Financial Times": 9,
+    "Financial Times": 11,
     "Firstpost": 2,
     "Saudi Gazette": 20,
     "WSJ": 5,
-    "Al-Monitor": 28,
+    "Al-Monitor": 29,
     "Bloomberg.com": 3,
     "Nikkei Asia": 2,
     "AP News": 4,
@@ -40680,7 +40680,9 @@
     "internationalfinance.com": 1,
     "Sports Illustrated": 1,
     "New Age BD": 1,
-    "RealClearDefense": 1
+    "RealClearDefense": 1,
+    "Howl.link": 1,
+    "Avi-Go": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40725,7 +40727,7 @@
     ],
     "The New York Times": [
      0,
-     67,
+     68,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40735,7 +40737,7 @@
     ],
     "Financial Times": [
      0,
-     9,
+     11,
      0
     ],
     "Firstpost": [
@@ -40755,7 +40757,7 @@
     ],
     "Al-Monitor": [
      0,
-     28,
+     29,
      0
     ],
     "Bloomberg.com": [
@@ -41134,6 +41136,16 @@
      0
     ],
     "RealClearDefense": [
+     0,
+     1,
+     0
+    ],
+    "Howl.link": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
      0,
      1,
      0
