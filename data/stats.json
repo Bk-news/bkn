@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 509,
-   "news": 486,
+   "total": 511,
+   "news": 488,
    "articles": 23,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 511,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 127,
     "SA": 80,
-    "GB": 103,
+    "GB": 104,
     "FR": 4,
     "DE": 2
    },
@@ -39702,7 +39702,7 @@
     "Reuters": 74,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 11,
+    "Financial Times": 12,
     "The New York Times": 34,
     "WSJ": 13,
     "Le Monde.fr": 2,
@@ -39824,7 +39824,8 @@
     "AOL.co.uk": 1,
     "Pakistan Matters": 1,
     "Daily Mail": 1,
-    "The Japan Times": 1
+    "The Japan Times": 1,
+    "Haaretz": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39879,7 +39880,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     12,
      0
     ],
     "The New York Times": [
@@ -40491,26 +40492,31 @@
      0,
      1,
      0
+    ],
+    "Haaretz": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 9,
-   "news": 9,
+   "total": 10,
+   "news": 10,
    "articles": 0,
    "positive": 0,
-   "neutral": 9,
+   "neutral": 10,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "US": 2,
-    "GB": 2,
+    "GB": 3,
     "SA": 2
    },
    "topics": {},
    "sources": {
     "The Washington Post": 2,
-    "Reuters": 2,
+    "Reuters": 3,
     "Ynetnews": 1,
     "Egyptian Gazette": 1,
     "Arab News": 2,
@@ -40524,7 +40530,7 @@
     ],
     "Reuters": [
      0,
-     2,
+     3,
      0
     ],
     "Ynetnews": [
