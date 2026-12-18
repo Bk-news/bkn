@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 371,
-   "news": 367,
+   "total": 376,
+   "news": 372,
    "articles": 4,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 376,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 125,
-    "GB": 46,
+    "GB": 47,
     "SA": 49,
     "JP": 2,
     "FR": 1,
@@ -40600,7 +40600,7 @@
     "houseofsaud.com": 19,
     "The New York Times": 72,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 14,
+    "Financial Times": 15,
     "Firstpost": 2,
     "Saudi Gazette": 20,
     "WSJ": 5,
@@ -40619,7 +40619,7 @@
     "Eurasia Review": 1,
     "The Economic Times": 1,
     "Escudo Digital": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "VnExpress International": 1,
     "https://houseofsaud.com/": 9,
     "ANTARA News": 1,
@@ -40650,7 +40650,7 @@
     "Boston 25 News": 1,
     "Newsweek": 1,
     "NewsCord": 1,
-    "Al Arabiya English": 1,
+    "Al Arabiya English": 2,
     "Marine Insight": 1,
     "The Circuit": 1,
     "Modern Diplomacy": 1,
@@ -40683,7 +40683,9 @@
     "RealClearDefense": 1,
     "Howl.link": 1,
     "Avi-Go": 1,
-    "Middle East Forum": 1
+    "Middle East Forum": 1,
+    "The Financial Express": 1,
+    "Employee Happiness Daily": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40738,7 +40740,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     15,
      0
     ],
     "Firstpost": [
@@ -40833,7 +40835,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "VnExpress International": [
@@ -40988,7 +40990,7 @@
     ],
     "Al Arabiya English": [
      0,
-     1,
+     2,
      0
     ],
     "Marine Insight": [
@@ -41152,6 +41154,16 @@
      0
     ],
     "Middle East Forum": [
+     0,
+     1,
+     0
+    ],
+    "The Financial Express": [
+     0,
+     1,
+     0
+    ],
+    "Employee Happiness Daily": [
      0,
      1,
      0
