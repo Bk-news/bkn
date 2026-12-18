@@ -40573,17 +40573,17 @@
    }
   },
   "2026-12-18": {
-   "total": 367,
-   "news": 363,
+   "total": 370,
+   "news": 366,
    "articles": 4,
    "positive": 0,
-   "neutral": 367,
+   "neutral": 370,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 125,
     "GB": 46,
-    "SA": 46,
+    "SA": 48,
     "JP": 2,
     "FR": 1,
     "HK": 2
@@ -40594,7 +40594,7 @@
     "Reuters": 25,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 35,
+    "Arab News": 37,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
@@ -40682,7 +40682,8 @@
     "New Age BD": 1,
     "RealClearDefense": 1,
     "Howl.link": 1,
-    "Avi-Go": 1
+    "Avi-Go": 1,
+    "Middle East Forum": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40707,7 +40708,7 @@
     ],
     "Arab News": [
      0,
-     35,
+     37,
      0
     ],
     "Upstream Online": [
@@ -41146,6 +41147,11 @@
      0
     ],
     "Avi-Go": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Forum": [
      0,
      1,
      0
