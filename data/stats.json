@@ -40573,11 +40573,11 @@
    }
   },
   "2026-12-18": {
-   "total": 393,
-   "news": 387,
+   "total": 394,
+   "news": 388,
    "articles": 6,
    "positive": 0,
-   "neutral": 393,
+   "neutral": 394,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40688,7 +40688,8 @@
     "Employee Happiness Daily": 1,
     "Breakingthenews.net": 1,
     "StreetInsider": 1,
-    "Internazionale": 1
+    "Internazionale": 1,
+    "وكالة الانباء الاردنية": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41182,6 +41183,11 @@
      0
     ],
     "Internazionale": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء الاردنية": [
      0,
      1,
      0
