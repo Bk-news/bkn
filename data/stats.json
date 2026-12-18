@@ -40567,15 +40567,15 @@
    }
   },
   "2026-12-18": {
-   "total": 230,
-   "news": 229,
+   "total": 235,
+   "news": 234,
    "articles": 1,
    "positive": 0,
-   "neutral": 230,
+   "neutral": 235,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 67,
+    "US": 71,
     "GB": 27,
     "SA": 21,
     "JP": 2,
@@ -40584,7 +40584,7 @@
    },
    "topics": {},
    "sources": {
-    "The Washington Post": 7,
+    "The Washington Post": 8,
     "Reuters": 16,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
@@ -40592,7 +40592,7 @@
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 36,
+    "The New York Times": 39,
     "ASHARQ AL-AWSAT English": 4,
     "Financial Times": 8,
     "Firstpost": 2,
@@ -40655,12 +40655,13 @@
     "Digital Watch Observatory": 1,
     "ummid.com": 1,
     "Minute Mirror": 1,
-    "MS NOW": 1
+    "MS NOW": 1,
+    "EnergyNow.com": 1
    },
    "sourceTone": {
     "The Washington Post": [
      0,
-     7,
+     8,
      0
     ],
     "Reuters": [
@@ -40700,7 +40701,7 @@
     ],
     "The New York Times": [
      0,
-     36,
+     39,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -41014,6 +41015,11 @@
      0
     ],
     "MS NOW": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
      0,
      1,
      0
