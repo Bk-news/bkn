@@ -40567,11 +40567,11 @@
    }
   },
   "2026-12-18": {
-   "total": 224,
-   "news": 223,
+   "total": 225,
+   "news": 224,
    "articles": 1,
    "positive": 0,
-   "neutral": 224,
+   "neutral": 225,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40653,7 +40653,8 @@
     "Gulf Business": 1,
     "Daily Sabah": 1,
     "Digital Watch Observatory": 1,
-    "ummid.com": 1
+    "ummid.com": 1,
+    "Minute Mirror": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41002,6 +41003,11 @@
      0
     ],
     "ummid.com": [
+     0,
+     1,
+     0
+    ],
+    "Minute Mirror": [
      0,
      1,
      0
