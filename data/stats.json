@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 518,
-   "news": 509,
+   "total": 520,
+   "news": 511,
    "articles": 9,
    "positive": 0,
-   "neutral": 518,
+   "neutral": 520,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 146,
     "GB": 110,
-    "SA": 67,
+    "SA": 68,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40600,7 +40600,7 @@
     "Reuters": 74,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 56,
+    "Arab News": 57,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40717,7 +40717,8 @@
     "شفق نيوز": 1,
     "Pakistan Today": 1,
     "Data Portuaria": 1,
-    "Digg": 1
+    "Digg": 1,
+    "India Today": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40742,7 +40743,7 @@
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "Upstream Online": [
@@ -41326,6 +41327,11 @@
      0
     ],
     "Digg": [
+     0,
+     1,
+     0
+    ],
+    "India Today": [
      0,
      1,
      0
