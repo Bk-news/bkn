@@ -39676,16 +39676,16 @@
    }
   },
   "2026-12-17": {
-   "total": 632,
-   "news": 609,
+   "total": 635,
+   "news": 612,
    "articles": 23,
    "positive": 0,
-   "neutral": 632,
+   "neutral": 635,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 203,
-    "SA": 84,
+    "SA": 85,
     "GB": 114,
     "FR": 5,
     "DE": 2
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 37,
-    "Arab News": 68,
+    "Arab News": 69,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
@@ -39834,7 +39834,7 @@
     "cwibc.co.id": 1,
     "The Daily Reckoning": 1,
     "Times of Islamabad": 1,
-    "Egyptian Gazette": 5,
+    "Egyptian Gazette": 7,
     "EnergyNow.com": 5,
     "MyMMANews": 1,
     "Pragativadi": 1
@@ -39852,7 +39852,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     69,
      0
     ],
     "PressTV": [
@@ -40552,7 +40552,7 @@
     ],
     "Egyptian Gazette": [
      0,
-     5,
+     7,
      0
     ],
     "EnergyNow.com": [
@@ -40573,17 +40573,17 @@
    }
   },
   "2026-12-18": {
-   "total": 285,
-   "news": 282,
+   "total": 322,
+   "news": 319,
    "articles": 3,
    "positive": 0,
-   "neutral": 285,
+   "neutral": 322,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 94,
+    "US": 107,
     "GB": 35,
-    "SA": 33,
+    "SA": 45,
     "JP": 2,
     "FR": 1,
     "HK": 2
@@ -40594,20 +40594,20 @@
     "Reuters": 20,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 20,
+    "Arab News": 33,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 47,
-    "ASHARQ AL-AWSAT English": 4,
+    "The New York Times": 59,
+    "ASHARQ AL-AWSAT English": 5,
     "Financial Times": 9,
     "Firstpost": 2,
-    "Saudi Gazette": 19,
-    "WSJ": 4,
-    "Al-Monitor": 24,
+    "Saudi Gazette": 20,
+    "WSJ": 5,
+    "Al-Monitor": 25,
     "Bloomberg.com": 3,
     "Nikkei Asia": 2,
-    "AP News": 3,
+    "AP News": 4,
     "وكالة الأنباء السعودية": 2,
     "Vietnam.vn": 2,
     "Bluefield Daily Telegraph": 1,
@@ -40619,7 +40619,7 @@
     "Eurasia Review": 1,
     "The Economic Times": 1,
     "Escudo Digital": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "VnExpress International": 1,
     "https://houseofsaud.com/": 5,
     "ANTARA News": 1,
@@ -40669,7 +40669,13 @@
     "SPEEDWEEK.com": 1,
     "Forbes Middle East": 1,
     "A News": 1,
-    "MEMRI | Middle East Media Research Institute": 1
+    "MEMRI | Middle East Media Research Institute": 1,
+    "TechSpot": 1,
+    "Sada Elbalad English": 1,
+    "Geo News": 1,
+    "www.mees.com": 1,
+    "International Crisis Group": 1,
+    "sanad.uk": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40694,7 +40700,7 @@
     ],
     "Arab News": [
      0,
-     20,
+     33,
      0
     ],
     "Upstream Online": [
@@ -40714,12 +40720,12 @@
     ],
     "The New York Times": [
      0,
-     47,
+     59,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "Financial Times": [
@@ -40734,17 +40740,17 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     20,
      0
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "Al-Monitor": [
      0,
-     24,
+     25,
      0
     ],
     "Bloomberg.com": [
@@ -40759,7 +40765,7 @@
     ],
     "AP News": [
      0,
-     3,
+     4,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -40819,7 +40825,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "VnExpress International": [
@@ -41068,6 +41074,36 @@
      0
     ],
     "MEMRI | Middle East Media Research Institute": [
+     0,
+     1,
+     0
+    ],
+    "TechSpot": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "www.mees.com": [
+     0,
+     1,
+     0
+    ],
+    "International Crisis Group": [
+     0,
+     1,
+     0
+    ],
+    "sanad.uk": [
      0,
      1,
      0
