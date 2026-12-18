@@ -40573,15 +40573,15 @@
    }
   },
   "2026-12-18": {
-   "total": 385,
-   "news": 381,
-   "articles": 4,
+   "total": 388,
+   "news": 382,
+   "articles": 6,
    "positive": 0,
-   "neutral": 385,
+   "neutral": 388,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 126,
+    "US": 128,
     "GB": 51,
     "SA": 49,
     "JP": 2,
@@ -40664,7 +40664,7 @@
     "MS NOW": 1,
     "EnergyNow.com": 3,
     "www.marketscreener.com": 1,
-    "Atlantic Council": 2,
+    "Atlantic Council": 4,
     "Daily Times": 1,
     "SPEEDWEEK.com": 2,
     "Forbes Middle East": 1,
@@ -40686,7 +40686,8 @@
     "Middle East Forum": 1,
     "The Financial Express": 1,
     "Employee Happiness Daily": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "StreetInsider": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41061,7 +41062,7 @@
     ],
     "Atlantic Council": [
      0,
-     2,
+     4,
      0
     ],
     "Daily Times": [
@@ -41170,6 +41171,11 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "StreetInsider": [
      0,
      1,
      0
