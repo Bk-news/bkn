@@ -38718,15 +38718,15 @@
    }
   },
   "2026-12-16": {
-   "total": 597,
-   "news": 589,
+   "total": 599,
+   "news": 591,
    "articles": 8,
    "positive": 0,
-   "neutral": 597,
+   "neutral": 599,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 125,
+    "SA": 127,
     "US": 111,
     "HK": 7,
     "GB": 133,
@@ -38736,7 +38736,7 @@
    "topics": {},
    "sources": {
     "EIN News": 1,
-    "Arab News": 101,
+    "Arab News": 103,
     "Bloomberg.com": 20,
     "South China Morning Post": 7,
     "CNN": 2,
@@ -38900,7 +38900,7 @@
     ],
     "Arab News": [
      0,
-     101,
+     103,
      0
     ],
     "Bloomberg.com": [
@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 523,
-   "news": 500,
+   "total": 534,
+   "news": 511,
    "articles": 23,
    "positive": 0,
-   "neutral": 523,
+   "neutral": 534,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 128,
+    "US": 136,
     "SA": 81,
     "GB": 106,
     "FR": 4,
@@ -39703,7 +39703,7 @@
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 14,
-    "The New York Times": 34,
+    "The New York Times": 42,
     "WSJ": 13,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
@@ -39785,7 +39785,7 @@
     "Condé Nast Traveller Middle East": 1,
     "Cureus": 1,
     "Foreign Policy": 2,
-    "صحيفة سبق الإلكترونية": 2,
+    "صحيفة سبق الإلكترونية": 3,
     "Atlantic Council": 12,
     "玩具人 TOY PEOPLE": 1,
     "France 24": 3,
@@ -39826,7 +39826,9 @@
     "Daily Mail": 1,
     "The Japan Times": 1,
     "Haaretz": 1,
-    "The News Pakistan": 1
+    "The News Pakistan": 1,
+    "mxdwn Games": 1,
+    "Diario AS": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39886,7 +39888,7 @@
     ],
     "The New York Times": [
      0,
-     34,
+     42,
      0
     ],
     "WSJ": [
@@ -40296,7 +40298,7 @@
     ],
     "صحيفة سبق الإلكترونية": [
      0,
-     2,
+     3,
      0
     ],
     "Atlantic Council": [
@@ -40503,21 +40505,31 @@
      0,
      1,
      0
+    ],
+    "mxdwn Games": [
+     0,
+     1,
+     0
+    ],
+    "Diario AS": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 57,
-   "news": 57,
+   "total": 84,
+   "news": 84,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 84,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 4,
    "countries": {
-    "US": 17,
+    "US": 25,
     "GB": 6,
-    "SA": 8,
+    "SA": 11,
     "JP": 1
    },
    "topics": {},
@@ -40528,13 +40540,13 @@
     "Egyptian Gazette": 1,
     "Arab News": 4,
     "Upstream Online": 1,
-    "Formula 1": 3,
-    "houseofsaud.com": 7,
-    "The New York Times": 7,
+    "Formula 1": 9,
+    "houseofsaud.com": 10,
+    "The New York Times": 15,
     "ASHARQ AL-AWSAT English": 2,
     "Financial Times": 2,
     "Firstpost": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 8,
     "WSJ": 1,
     "Al-Monitor": 5,
     "Bloomberg.com": 1,
@@ -40546,7 +40558,14 @@
     "Dawn": 1,
     "ARYnews.tv": 1,
     "United News of Bangladesh": 1,
-    "الحرة": 1
+    "الحرة": 1,
+    "Gulf News": 1,
+    "Eurasia Review": 1,
+    "The Economic Times": 1,
+    "Escudo Digital": 1,
+    "Anadolu Ajansı": 1,
+    "VnExpress International": 1,
+    "https://houseofsaud.com/": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40581,17 +40600,17 @@
     ],
     "Formula 1": [
      0,
-     3,
+     9,
      0
     ],
     "houseofsaud.com": [
      0,
-     7,
+     10,
      0
     ],
     "The New York Times": [
      0,
-     7,
+     15,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40611,7 +40630,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     8,
      0
     ],
     "WSJ": [
@@ -40670,6 +40689,41 @@
      0
     ],
     "الحرة": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "Eurasia Review": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "Escudo Digital": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "VnExpress International": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
      0,
      1,
      0
