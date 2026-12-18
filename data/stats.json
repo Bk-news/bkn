@@ -40567,11 +40567,11 @@
    }
   },
   "2026-12-18": {
-   "total": 244,
-   "news": 243,
+   "total": 245,
+   "news": 244,
    "articles": 1,
    "positive": 0,
-   "neutral": 244,
+   "neutral": 245,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40656,7 +40656,8 @@
     "ummid.com": 1,
     "Minute Mirror": 1,
     "MS NOW": 1,
-    "EnergyNow.com": 1
+    "EnergyNow.com": 1,
+    "www.marketscreener.com": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41020,6 +41021,11 @@
      0
     ],
     "EnergyNow.com": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
      0,
      1,
      0
