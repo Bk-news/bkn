@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 656,
-   "news": 633,
+   "total": 657,
+   "news": 634,
    "articles": 23,
    "positive": 0,
-   "neutral": 656,
+   "neutral": 657,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 207,
     "SA": 86,
-    "GB": 130,
+    "GB": 131,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 85,
+    "Reuters": 86,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 27,
@@ -39877,7 +39877,7 @@
     ],
     "Reuters": [
      0,
-     85,
+     86,
      0
     ],
     "The Jerusalem Post": [
@@ -40573,16 +40573,16 @@
    }
   },
   "2026-12-18": {
-   "total": 394,
-   "news": 388,
+   "total": 398,
+   "news": 392,
    "articles": 6,
    "positive": 0,
-   "neutral": 394,
+   "neutral": 398,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 128,
-    "GB": 55,
+    "US": 129,
+    "GB": 57,
     "SA": 49,
     "JP": 2,
     "FR": 1,
@@ -40591,14 +40591,14 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 30,
+    "Reuters": 32,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
     "Arab News": 38,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 73,
+    "The New York Times": 74,
     "ASHARQ AL-AWSAT English": 6,
     "Financial Times": 17,
     "Firstpost": 2,
@@ -40689,7 +40689,8 @@
     "Breakingthenews.net": 1,
     "StreetInsider": 1,
     "Internazionale": 1,
-    "وكالة الانباء الاردنية": 1
+    "وكالة الانباء الاردنية": 1,
+    "DNE Africa": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40699,7 +40700,7 @@
     ],
     "Reuters": [
      0,
-     30,
+     32,
      0
     ],
     "Ynetnews": [
@@ -40734,7 +40735,7 @@
     ],
     "The New York Times": [
      0,
-     73,
+     74,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -41188,6 +41189,11 @@
      0
     ],
     "وكالة الانباء الاردنية": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
      0,
      1,
      0
