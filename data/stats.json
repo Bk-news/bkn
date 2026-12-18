@@ -40573,11 +40573,11 @@
    }
   },
   "2026-12-18": {
-   "total": 509,
-   "news": 500,
+   "total": 510,
+   "news": 501,
    "articles": 9,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 510,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40707,7 +40707,8 @@
     "marketscreener.com": 1,
     "Fana News -": 1,
     "Business and Human Rights Centre": 1,
-    "The Telegraph": 1
+    "The Telegraph": 1,
+    "شفق نيوز": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41296,6 +41297,11 @@
      0
     ],
     "The Telegraph": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
      0,
      1,
      0
