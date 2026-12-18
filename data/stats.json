@@ -39676,18 +39676,18 @@
    }
   },
   "2026-12-17": {
-   "total": 628,
-   "news": 605,
+   "total": 632,
+   "news": 609,
    "articles": 23,
    "positive": 0,
-   "neutral": 628,
+   "neutral": 632,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 203,
     "SA": 84,
-    "GB": 113,
-    "FR": 4,
+    "GB": 114,
+    "FR": 5,
     "DE": 2
    },
    "topics": {},
@@ -39702,10 +39702,10 @@
     "Reuters": 78,
     "The Jerusalem Post": 2,
     "MEED": 1,
-    "Financial Times": 17,
+    "Financial Times": 18,
     "The New York Times": 105,
     "WSJ": 14,
-    "Le Monde.fr": 2,
+    "Le Monde.fr": 3,
     "Saudi Gazette": 27,
     "BBC": 3,
     "Bloomberg": 2,
@@ -39834,9 +39834,10 @@
     "cwibc.co.id": 1,
     "The Daily Reckoning": 1,
     "Times of Islamabad": 1,
-    "Egyptian Gazette": 4,
+    "Egyptian Gazette": 5,
     "EnergyNow.com": 5,
-    "MyMMANews": 1
+    "MyMMANews": 1,
+    "Pragativadi": 1
    },
    "sourceTone": {
     "Container News": [
@@ -39891,7 +39892,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     18,
      0
     ],
     "The New York Times": [
@@ -39906,7 +39907,7 @@
     ],
     "Le Monde.fr": [
      0,
-     2,
+     3,
      0
     ],
     "Saudi Gazette": [
@@ -40551,7 +40552,7 @@
     ],
     "Egyptian Gazette": [
      0,
-     4,
+     5,
      0
     ],
     "EnergyNow.com": [
@@ -40563,21 +40564,26 @@
      0,
      1,
      0
+    ],
+    "Pragativadi": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 249,
-   "news": 248,
-   "articles": 1,
+   "total": 285,
+   "news": 282,
+   "articles": 3,
    "positive": 0,
-   "neutral": 249,
+   "neutral": 285,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 80,
-    "GB": 27,
-    "SA": 25,
+    "US": 94,
+    "GB": 35,
+    "SA": 33,
     "JP": 2,
     "FR": 1,
     "HK": 2
@@ -40585,23 +40591,23 @@
    "topics": {},
    "sources": {
     "The Washington Post": 8,
-    "Reuters": 16,
+    "Reuters": 20,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 16,
+    "Arab News": 20,
     "Upstream Online": 1,
     "Formula 1": 12,
     "houseofsaud.com": 19,
-    "The New York Times": 43,
+    "The New York Times": 47,
     "ASHARQ AL-AWSAT English": 4,
-    "Financial Times": 8,
+    "Financial Times": 9,
     "Firstpost": 2,
-    "Saudi Gazette": 15,
-    "WSJ": 2,
-    "Al-Monitor": 20,
+    "Saudi Gazette": 19,
+    "WSJ": 4,
+    "Al-Monitor": 24,
     "Bloomberg.com": 3,
     "Nikkei Asia": 2,
-    "AP News": 2,
+    "AP News": 3,
     "وكالة الأنباء السعودية": 2,
     "Vietnam.vn": 2,
     "Bluefield Daily Telegraph": 1,
@@ -40622,15 +40628,15 @@
     "شبكة يافا الإخبارية": 1,
     "The National": 1,
     "Tasnim": 1,
-    "Bloomberg": 3,
-    "The Guardian": 1,
+    "Bloomberg": 5,
+    "The Guardian": 2,
     "Condé Nast Traveller Middle East": 1,
     "TRT World": 1,
     "France 24": 1,
-    "The Economist": 1,
+    "The Economist": 2,
     "Curly Tales": 1,
     "South China Morning Post": 2,
-    "BBC": 1,
+    "BBC": 2,
     "Arab News PK": 4,
     "Staffing Industry Analysts": 1,
     "Українські Національні Новини (УНН)": 1,
@@ -40638,7 +40644,7 @@
     "Britannica": 1,
     "Fast Company Middle East": 3,
     "Responsible Statecraft": 1,
-    "Bioengineer.org": 3,
+    "Bioengineer.org": 4,
     "Yahoo Finance": 1,
     "Somoy News": 1,
     "Boston 25 News": 1,
@@ -40657,7 +40663,13 @@
     "Minute Mirror": 1,
     "MS NOW": 1,
     "EnergyNow.com": 1,
-    "www.marketscreener.com": 1
+    "www.marketscreener.com": 1,
+    "Atlantic Council": 1,
+    "Daily Times": 1,
+    "SPEEDWEEK.com": 1,
+    "Forbes Middle East": 1,
+    "A News": 1,
+    "MEMRI | Middle East Media Research Institute": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40667,7 +40679,7 @@
     ],
     "Reuters": [
      0,
-     16,
+     20,
      0
     ],
     "Ynetnews": [
@@ -40682,7 +40694,7 @@
     ],
     "Arab News": [
      0,
-     16,
+     20,
      0
     ],
     "Upstream Online": [
@@ -40702,7 +40714,7 @@
     ],
     "The New York Times": [
      0,
-     43,
+     47,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40712,7 +40724,7 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "Firstpost": [
@@ -40722,17 +40734,17 @@
     ],
     "Saudi Gazette": [
      0,
-     15,
+     19,
      0
     ],
     "WSJ": [
      0,
-     2,
+     4,
      0
     ],
     "Al-Monitor": [
      0,
-     20,
+     24,
      0
     ],
     "Bloomberg.com": [
@@ -40747,7 +40759,7 @@
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -40852,12 +40864,12 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     5,
      0
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "Condé Nast Traveller Middle East": [
@@ -40877,7 +40889,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Curly Tales": [
@@ -40892,7 +40904,7 @@
     ],
     "BBC": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News PK": [
@@ -40932,7 +40944,7 @@
     ],
     "Bioengineer.org": [
      0,
-     3,
+     4,
      0
     ],
     "Yahoo Finance": [
@@ -41026,6 +41038,36 @@
      0
     ],
     "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "Daily Times": [
+     0,
+     1,
+     0
+    ],
+    "SPEEDWEEK.com": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "MEMRI | Middle East Media Research Institute": [
      0,
      1,
      0
