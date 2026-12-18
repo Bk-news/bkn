@@ -40531,23 +40531,23 @@
    }
   },
   "2026-12-18": {
-   "total": 90,
-   "news": 90,
+   "total": 93,
+   "news": 93,
    "articles": 0,
    "positive": 0,
-   "neutral": 90,
+   "neutral": 93,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 25,
-    "GB": 7,
+    "GB": 9,
     "SA": 11,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "The Washington Post": 2,
-    "Reuters": 5,
+    "Reuters": 7,
     "Ynetnews": 1,
     "Egyptian Gazette": 1,
     "Arab News": 4,
@@ -40580,7 +40580,8 @@
     "https://houseofsaud.com/": 2,
     "ANTARA News": 1,
     "People Matters Global": 1,
-    "WGME": 1
+    "WGME": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40590,7 +40591,7 @@
     ],
     "Reuters": [
      0,
-     5,
+     7,
      0
     ],
     "Ynetnews": [
@@ -40754,6 +40755,11 @@
      0
     ],
     "WGME": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
