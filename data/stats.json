@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 673,
-   "news": 650,
+   "total": 674,
+   "news": 651,
    "articles": 23,
    "positive": 0,
-   "neutral": 673,
+   "neutral": 674,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 210,
     "SA": 86,
-    "GB": 144,
+    "GB": 145,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 97,
+    "Reuters": 98,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 29,
@@ -39877,7 +39877,7 @@
     ],
     "Reuters": [
      0,
-     97,
+     98,
      0
     ],
     "The Jerusalem Post": [
@@ -40573,11 +40573,11 @@
    }
   },
   "2026-12-18": {
-   "total": 508,
-   "news": 499,
+   "total": 509,
+   "news": 500,
    "articles": 9,
    "positive": 0,
-   "neutral": 508,
+   "neutral": 509,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40706,7 +40706,8 @@
     "RideApart.com": 1,
     "marketscreener.com": 1,
     "Fana News -": 1,
-    "Business and Human Rights Centre": 1
+    "Business and Human Rights Centre": 1,
+    "The Telegraph": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41290,6 +41291,11 @@
      0
     ],
     "Business and Human Rights Centre": [
+     0,
+     1,
+     0
+    ],
+    "The Telegraph": [
      0,
      1,
      0
