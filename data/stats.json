@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 586,
-   "news": 563,
+   "total": 587,
+   "news": 564,
    "articles": 23,
    "positive": 0,
-   "neutral": 586,
+   "neutral": 587,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 180,
+    "US": 181,
     "SA": 81,
     "GB": 110,
     "FR": 4,
@@ -39723,7 +39723,7 @@
     "US Muslims": 2,
     "Sherdog": 1,
     "houseofsaud.com": 15,
-    "AP News": 8,
+    "AP News": 9,
     "Newsday": 1,
     "New Age BD": 3,
     "PCMag Middle East": 1,
@@ -39990,7 +39990,7 @@
     ],
     "AP News": [
      0,
-     8,
+     9,
      0
     ],
     "Newsday": [
@@ -40531,40 +40531,42 @@
    }
   },
   "2026-12-18": {
-   "total": 107,
-   "news": 107,
-   "articles": 0,
+   "total": 146,
+   "news": 145,
+   "articles": 1,
    "positive": 0,
-   "neutral": 107,
+   "neutral": 146,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 7,
    "countries": {
-    "US": 29,
-    "GB": 11,
-    "SA": 12,
-    "JP": 1
+    "US": 43,
+    "GB": 20,
+    "SA": 18,
+    "JP": 2,
+    "FR": 1,
+    "HK": 1
    },
    "topics": {},
    "sources": {
-    "The Washington Post": 2,
-    "Reuters": 7,
+    "The Washington Post": 5,
+    "Reuters": 10,
     "Ynetnews": 1,
-    "Egyptian Gazette": 1,
-    "Arab News": 6,
+    "Egyptian Gazette": 2,
+    "Arab News": 9,
     "Upstream Online": 1,
     "Formula 1": 9,
     "houseofsaud.com": 13,
-    "The New York Times": 17,
+    "The New York Times": 20,
     "ASHARQ AL-AWSAT English": 2,
-    "Financial Times": 3,
+    "Financial Times": 7,
     "Firstpost": 2,
-    "Saudi Gazette": 8,
-    "WSJ": 1,
-    "Al-Monitor": 6,
-    "Bloomberg.com": 1,
-    "Nikkei Asia": 1,
-    "AP News": 1,
-    "وكالة الأنباء السعودية": 1,
+    "Saudi Gazette": 11,
+    "WSJ": 2,
+    "Al-Monitor": 10,
+    "Bloomberg.com": 2,
+    "Nikkei Asia": 2,
+    "AP News": 2,
+    "وكالة الأنباء السعودية": 2,
     "Vietnam.vn": 2,
     "Bluefield Daily Telegraph": 1,
     "Dawn": 1,
@@ -40584,19 +40586,27 @@
     "شبكة يافا الإخبارية": 1,
     "The National": 1,
     "Tasnim": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "The Guardian": 1,
-    "Condé Nast Traveller Middle East": 1
+    "Condé Nast Traveller Middle East": 1,
+    "TRT World": 1,
+    "France 24": 1,
+    "The Economist": 1,
+    "Curly Tales": 1,
+    "South China Morning Post": 1,
+    "BBC": 1,
+    "Arab News PK": 2,
+    "Staffing Industry Analysts": 1
    },
    "sourceTone": {
     "The Washington Post": [
      0,
-     2,
+     5,
      0
     ],
     "Reuters": [
      0,
-     7,
+     10,
      0
     ],
     "Ynetnews": [
@@ -40606,12 +40616,12 @@
     ],
     "Egyptian Gazette": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News": [
      0,
-     6,
+     9,
      0
     ],
     "Upstream Online": [
@@ -40631,7 +40641,7 @@
     ],
     "The New York Times": [
      0,
-     17,
+     20,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40641,7 +40651,7 @@
     ],
     "Financial Times": [
      0,
-     3,
+     7,
      0
     ],
     "Firstpost": [
@@ -40651,37 +40661,37 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     11,
      0
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     10,
      0
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "AP News": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Vietnam.vn": [
@@ -40781,7 +40791,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "The Guardian": [
@@ -40790,6 +40800,46 @@
      0
     ],
     "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Curly Tales": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     2,
+     0
+    ],
+    "Staffing Industry Analysts": [
      0,
      1,
      0
