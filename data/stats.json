@@ -39676,11 +39676,11 @@
    }
   },
   "2026-12-17": {
-   "total": 520,
-   "news": 497,
+   "total": 521,
+   "news": 498,
    "articles": 23,
    "positive": 0,
-   "neutral": 520,
+   "neutral": 521,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -39718,7 +39718,7 @@
     "i24NEWS": 2,
     "Simulation Daily": 1,
     "eu.36kr.com": 1,
-    "https://houseofsaud.com/": 24,
+    "https://houseofsaud.com/": 25,
     "Bioengineer.org": 2,
     "US Muslims": 2,
     "Sherdog": 1,
@@ -39960,7 +39960,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     24,
+     25,
      0
     ],
     "Bioengineer.org": [
@@ -40501,11 +40501,11 @@
    }
   },
   "2026-12-18": {
-   "total": 12,
-   "news": 12,
+   "total": 16,
+   "news": 16,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 16,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -40521,7 +40521,8 @@
     "Egyptian Gazette": 1,
     "Arab News": 2,
     "Upstream Online": 1,
-    "Formula 1": 2
+    "Formula 1": 2,
+    "houseofsaud.com": 4
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40557,6 +40558,11 @@
     "Formula 1": [
      0,
      2,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     4,
      0
     ]
    }
