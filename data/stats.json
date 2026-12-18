@@ -38718,18 +38718,18 @@
    }
   },
   "2026-12-16": {
-   "total": 617,
-   "news": 609,
+   "total": 618,
+   "news": 610,
    "articles": 8,
    "positive": 0,
-   "neutral": 617,
+   "neutral": 618,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 128,
     "US": 128,
     "HK": 7,
-    "GB": 133,
+    "GB": 134,
     "FR": 11,
     "JP": 1
    },
@@ -38740,7 +38740,7 @@
     "Bloomberg.com": 20,
     "South China Morning Post": 7,
     "CNN": 2,
-    "Reuters": 100,
+    "Reuters": 101,
     "The Guardian": 8,
     "BBC": 7,
     "https://www.newsage.in/": 1,
@@ -38920,7 +38920,7 @@
     ],
     "Reuters": [
      0,
-     100,
+     101,
      0
     ],
     "The Guardian": [
@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 598,
-   "news": 575,
+   "total": 612,
+   "news": 589,
    "articles": 23,
    "positive": 0,
-   "neutral": 598,
+   "neutral": 612,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 183,
+    "US": 193,
     "SA": 84,
     "GB": 113,
     "FR": 4,
@@ -39703,7 +39703,7 @@
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 17,
-    "The New York Times": 85,
+    "The New York Times": 95,
     "WSJ": 14,
     "Le Monde.fr": 2,
     "Saudi Gazette": 27,
@@ -39833,7 +39833,8 @@
     "Avi-Go": 1,
     "cwibc.co.id": 1,
     "The Daily Reckoning": 1,
-    "Times of Islamabad": 1
+    "Times of Islamabad": 1,
+    "Egyptian Gazette": 4
    },
    "sourceTone": {
     "Container News": [
@@ -39893,7 +39894,7 @@
     ],
     "The New York Times": [
      0,
-     85,
+     95,
      0
     ],
     "WSJ": [
@@ -40545,19 +40546,24 @@
      0,
      1,
      0
+    ],
+    "Egyptian Gazette": [
+     0,
+     4,
+     0
     ]
    }
   },
   "2026-12-18": {
-   "total": 175,
-   "news": 174,
+   "total": 200,
+   "news": 199,
    "articles": 1,
    "positive": 0,
-   "neutral": 175,
+   "neutral": 200,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 54,
+    "US": 61,
     "GB": 25,
     "SA": 20,
     "JP": 2,
@@ -40566,22 +40572,22 @@
    },
    "topics": {},
    "sources": {
-    "The Washington Post": 5,
+    "The Washington Post": 6,
     "Reuters": 14,
     "Ynetnews": 1,
     "Egyptian Gazette": 2,
-    "Arab News": 11,
+    "Arab News": 13,
     "Upstream Online": 1,
-    "Formula 1": 10,
-    "houseofsaud.com": 13,
-    "The New York Times": 27,
-    "ASHARQ AL-AWSAT English": 3,
+    "Formula 1": 11,
+    "houseofsaud.com": 15,
+    "The New York Times": 33,
+    "ASHARQ AL-AWSAT English": 4,
     "Financial Times": 8,
     "Firstpost": 2,
-    "Saudi Gazette": 11,
+    "Saudi Gazette": 12,
     "WSJ": 2,
     "Al-Monitor": 14,
-    "Bloomberg.com": 2,
+    "Bloomberg.com": 3,
     "Nikkei Asia": 2,
     "AP News": 2,
     "وكالة الأنباء السعودية": 2,
@@ -40597,7 +40603,7 @@
     "Escudo Digital": 1,
     "Anadolu Ajansı": 1,
     "VnExpress International": 1,
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 3,
     "ANTARA News": 1,
     "People Matters Global": 1,
     "WGME": 1,
@@ -40613,7 +40619,7 @@
     "Curly Tales": 1,
     "South China Morning Post": 1,
     "BBC": 1,
-    "Arab News PK": 3,
+    "Arab News PK": 4,
     "Staffing Industry Analysts": 1,
     "Українські Національні Новини (УНН)": 1,
     "The Straits Times": 1,
@@ -40621,12 +40627,20 @@
     "Fast Company Middle East": 1,
     "Responsible Statecraft": 1,
     "Bioengineer.org": 1,
-    "Yahoo Finance": 1
+    "Yahoo Finance": 1,
+    "Somoy News": 1,
+    "Boston 25 News": 1,
+    "Newsweek": 1,
+    "NewsCord": 1,
+    "Al Arabiya English": 1,
+    "Marine Insight": 1,
+    "The Circuit": 1,
+    "Modern Diplomacy": 1
    },
    "sourceTone": {
     "The Washington Post": [
      0,
-     5,
+     6,
      0
     ],
     "Reuters": [
@@ -40646,7 +40660,7 @@
     ],
     "Arab News": [
      0,
-     11,
+     13,
      0
     ],
     "Upstream Online": [
@@ -40656,22 +40670,22 @@
     ],
     "Formula 1": [
      0,
-     10,
+     11,
      0
     ],
     "houseofsaud.com": [
      0,
-     13,
+     15,
      0
     ],
     "The New York Times": [
      0,
-     27,
+     33,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Financial Times": [
@@ -40686,7 +40700,7 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     12,
      0
     ],
     "WSJ": [
@@ -40701,7 +40715,7 @@
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "Nikkei Asia": [
@@ -40781,7 +40795,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     3,
      0
     ],
     "ANTARA News": [
@@ -40861,7 +40875,7 @@
     ],
     "Arab News PK": [
      0,
-     3,
+     4,
      0
     ],
     "Staffing Industry Analysts": [
@@ -40900,6 +40914,46 @@
      0
     ],
     "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "Somoy News": [
+     0,
+     1,
+     0
+    ],
+    "Boston 25 News": [
+     0,
+     1,
+     0
+    ],
+    "Newsweek": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Marine Insight": [
+     0,
+     1,
+     0
+    ],
+    "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
      0,
      1,
      0
