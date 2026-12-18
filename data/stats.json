@@ -40531,16 +40531,16 @@
    }
   },
   "2026-12-18": {
-   "total": 101,
-   "news": 101,
+   "total": 102,
+   "news": 102,
    "articles": 0,
    "positive": 0,
-   "neutral": 101,
+   "neutral": 102,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "US": 28,
-    "GB": 10,
+    "GB": 11,
     "SA": 12,
     "JP": 1
    },
@@ -40584,7 +40584,8 @@
     "شبكة يافا الإخبارية": 1,
     "The National": 1,
     "Tasnim": 1,
-    "Bloomberg": 1
+    "Bloomberg": 1,
+    "The Guardian": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -40778,6 +40779,11 @@
      0
     ],
     "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
      0,
      1,
      0
