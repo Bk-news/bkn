@@ -41357,18 +41357,18 @@
    }
   },
   "2026-12-19": {
-   "total": 176,
-   "news": 175,
+   "total": 216,
+   "news": 215,
    "articles": 1,
    "positive": 0,
-   "neutral": 176,
+   "neutral": 216,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 38,
-    "SA": 21,
-    "US": 36,
-    "FR": 3,
+    "GB": 49,
+    "SA": 30,
+    "US": 48,
+    "FR": 4,
     "DE": 1
    },
    "topics": {},
@@ -41378,20 +41378,20 @@
     "IQAir": 2,
     "Howl.link": 3,
     "The New Arab": 1,
-    "The Guardian": 2,
-    "Arab News": 15,
+    "The Guardian": 3,
+    "Arab News": 20,
     "USA Herald": 1,
-    "Bloomberg": 4,
-    "AP News": 2,
+    "Bloomberg": 5,
+    "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 15,
+    "The New York Times": 20,
     "Yardbarker": 1,
-    "Al-Monitor": 10,
+    "Al-Monitor": 13,
     "CNN": 3,
-    "Financial Times": 14,
+    "Financial Times": 19,
     "ABNA English": 3,
     "Kurdistan24": 1,
-    "Flightradar24": 1,
+    "Flightradar24": 2,
     "Arab News PK": 4,
     "Inquirer.net": 1,
     "ABS-CBN": 1,
@@ -41406,11 +41406,11 @@
     "Yeni Safak English": 1,
     "DW.com": 1,
     "Al Arabiya English": 1,
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 16,
     "The Filipino Times": 1,
-    "France 24": 3,
-    "Reuters": 20,
-    "The Washington Post": 2,
+    "France 24": 4,
+    "Reuters": 25,
+    "The Washington Post": 3,
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
     "The Economist": 1,
@@ -41444,7 +41444,14 @@
     "Internazionale": 1,
     "The National Interest": 1,
     "Mehr News Agency": 1,
-    "thekabultribune.com": 1
+    "thekabultribune.com": 1,
+    "Al Jazeera": 1,
+    "Daily Observer": 1,
+    "Breakingthenews.net": 1,
+    "Bloomberg.com": 1,
+    "Electric Vehicles": 1,
+    "Business Insider Africa": 1,
+    "IntelliNews": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41474,12 +41481,12 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "Arab News": [
      0,
-     15,
+     20,
      0
     ],
     "USA Herald": [
@@ -41489,12 +41496,12 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     5,
      0
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "Facebook": [
@@ -41504,7 +41511,7 @@
     ],
     "The New York Times": [
      0,
-     15,
+     20,
      0
     ],
     "Yardbarker": [
@@ -41514,7 +41521,7 @@
     ],
     "Al-Monitor": [
      0,
-     10,
+     13,
      0
     ],
     "CNN": [
@@ -41524,7 +41531,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     19,
      0
     ],
     "ABNA English": [
@@ -41539,7 +41546,7 @@
     ],
     "Flightradar24": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News PK": [
@@ -41614,7 +41621,7 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     16,
      0
     ],
     "The Filipino Times": [
@@ -41624,17 +41631,17 @@
     ],
     "France 24": [
      0,
-     3,
+     4,
      0
     ],
     "Reuters": [
      0,
-     20,
+     25,
      0
     ],
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "Latest news from Azerbaijan": [
@@ -41803,6 +41810,41 @@
      0
     ],
     "thekabultribune.com": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Daily Observer": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Electric Vehicles": [
+     0,
+     1,
+     0
+    ],
+    "Business Insider Africa": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
      0,
      1,
      0
