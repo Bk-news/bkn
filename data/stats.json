@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 326,
-   "news": 325,
+   "total": 328,
+   "news": 327,
    "articles": 1,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 328,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -41477,14 +41477,15 @@
     "The Straits Times": 1,
     "News of Bahrain": 1,
     "Ancient Origins": 1,
-    "ABC News & Headlines – Australian Broadcasting Corporation": 1,
+    "ABC News & Headlines – Australian Broadcasting Corporation": 2,
     "https://www.newsage.in/": 1,
     "Atalayar": 1,
     "thecradle.co": 1,
     "www.daily-sun.com": 1,
     "NPR": 1,
     "Fana News -": 1,
-    "EnergyNow": 1
+    "EnergyNow": 1,
+    "A News": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -42009,7 +42010,7 @@
     ],
     "ABC News & Headlines – Australian Broadcasting Corporation": [
      0,
-     1,
+     2,
      0
     ],
     "https://www.newsage.in/": [
@@ -42043,6 +42044,11 @@
      0
     ],
     "EnergyNow": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
      0,
      1,
      0
