@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 574,
-   "news": 563,
+   "total": 575,
+   "news": 564,
    "articles": 11,
    "positive": 0,
-   "neutral": 574,
+   "neutral": 575,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 166,
-    "GB": 134,
+    "GB": 135,
     "SA": 75,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 79,
+    "Reuters": 80,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 64,
@@ -40730,7 +40730,7 @@
     ],
     "Reuters": [
      0,
-     79,
+     80,
      0
     ],
     "Ynetnews": [
@@ -41351,15 +41351,15 @@
    }
   },
   "2026-12-19": {
-   "total": 41,
-   "news": 41,
+   "total": 46,
+   "news": 46,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 46,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 5,
+    "GB": 7,
     "SA": 1,
     "US": 9
    },
@@ -41380,8 +41380,8 @@
     "Yardbarker": 1,
     "Al-Monitor": 2,
     "CNN": 1,
-    "Financial Times": 3,
-    "ABNA English": 1,
+    "Financial Times": 5,
+    "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 1,
     "Arab News PK": 1,
@@ -41393,7 +41393,8 @@
     "The AFC": 1,
     "Formula 1": 1,
     "Anadolu Ajansı": 1,
-    "Oil & Gas Middle East": 1
+    "Oil & Gas Middle East": 1,
+    "Britannica": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41473,12 +41474,12 @@
     ],
     "Financial Times": [
      0,
-     3,
+     5,
      0
     ],
     "ABNA English": [
      0,
-     1,
+     3,
      0
     ],
     "Kurdistan24": [
@@ -41537,6 +41538,11 @@
      0
     ],
     "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Britannica": [
      0,
      1,
      0
