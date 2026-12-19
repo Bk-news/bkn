@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 707,
-   "news": 684,
+   "total": 717,
+   "news": 694,
    "articles": 23,
    "positive": 0,
-   "neutral": 707,
+   "neutral": 717,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 216,
     "SA": 92,
-    "GB": 165,
+    "GB": 175,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 110,
+    "Reuters": 120,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 37,
@@ -39878,7 +39878,7 @@
     ],
     "Reuters": [
      0,
-     110,
+     120,
      0
     ],
     "The Jerusalem Post": [
@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 638,
-   "news": 626,
+   "total": 648,
+   "news": 636,
    "articles": 12,
    "positive": 0,
-   "neutral": 638,
+   "neutral": 648,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 177,
-    "GB": 178,
-    "SA": 79,
+    "GB": 187,
+    "SA": 80,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40597,10 +40597,10 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 111,
+    "Reuters": 120,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 68,
+    "Arab News": 69,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     111,
+     120,
      0
     ],
     "Ynetnews": [
@@ -40746,7 +40746,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     69,
      0
     ],
     "Upstream Online": [
@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 239,
-   "news": 238,
+   "total": 253,
+   "news": 252,
    "articles": 1,
    "positive": 0,
-   "neutral": 239,
+   "neutral": 253,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 50,
-    "SA": 30,
+    "GB": 51,
+    "SA": 39,
     "US": 55,
     "FR": 4,
     "DE": 1
@@ -41379,7 +41379,7 @@
     "Howl.link": 3,
     "The New Arab": 1,
     "The Guardian": 3,
-    "Arab News": 20,
+    "Arab News": 29,
     "USA Herald": 1,
     "Bloomberg": 7,
     "AP News": 3,
@@ -41414,7 +41414,7 @@
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
     "The Economist": 1,
-    "BBC": 1,
+    "BBC": 2,
     "The Defense Post": 1,
     "Daily Cannon": 1,
     "The Daily Inqilab": 1,
@@ -41429,7 +41429,7 @@
     "اسلام تايمز": 1,
     "Ynetnews": 1,
     "Bluefield Daily Telegraph": 1,
-    "Sada Elbalad English": 1,
+    "Sada Elbalad English": 2,
     "Geo News": 1,
     "The Diplomatic Insight": 1,
     "صحيفة مال": 2,
@@ -41460,7 +41460,10 @@
     "La Revue des Hôtels": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Firstpost": 1,
-    "Gulf Today": 1
+    "Gulf Today": 1,
+    "MMA Junkie": 1,
+    "Egyptian Gazette": 1,
+    "Emirates 24|7": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41495,7 +41498,7 @@
     ],
     "Arab News": [
      0,
-     20,
+     29,
      0
     ],
     "USA Herald": [
@@ -41670,7 +41673,7 @@
     ],
     "BBC": [
      0,
-     1,
+     2,
      0
     ],
     "The Defense Post": [
@@ -41745,7 +41748,7 @@
     ],
     "Sada Elbalad English": [
      0,
-     1,
+     2,
      0
     ],
     "Geo News": [
@@ -41899,6 +41902,21 @@
      0
     ],
     "Gulf Today": [
+     0,
+     1,
+     0
+    ],
+    "MMA Junkie": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Emirates 24|7": [
      0,
      1,
      0
