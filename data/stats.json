@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 701,
-   "news": 678,
+   "total": 702,
+   "news": 679,
    "articles": 23,
    "positive": 0,
-   "neutral": 701,
+   "neutral": 702,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 215,
     "SA": 92,
-    "GB": 160,
+    "GB": 161,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 105,
+    "Reuters": 106,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 37,
@@ -39878,7 +39878,7 @@
     ],
     "Reuters": [
      0,
-     105,
+     106,
      0
     ],
     "The Jerusalem Post": [
@@ -40579,15 +40579,15 @@
    }
   },
   "2026-12-18": {
-   "total": 600,
-   "news": 589,
+   "total": 601,
+   "news": 590,
    "articles": 11,
    "positive": 0,
-   "neutral": 600,
+   "neutral": 601,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 172,
+    "US": 173,
     "GB": 151,
     "SA": 78,
     "JP": 3,
@@ -40609,7 +40609,7 @@
     "Financial Times": 55,
     "Firstpost": 2,
     "Saudi Gazette": 22,
-    "WSJ": 5,
+    "WSJ": 6,
     "Al-Monitor": 32,
     "Bloomberg.com": 4,
     "Nikkei Asia": 3,
@@ -40790,7 +40790,7 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "Al-Monitor": [
@@ -41351,11 +41351,11 @@
    }
   },
   "2026-12-19": {
-   "total": 112,
-   "news": 111,
+   "total": 128,
+   "news": 127,
    "articles": 1,
    "positive": 0,
-   "neutral": 112,
+   "neutral": 128,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -41373,7 +41373,7 @@
     "Howl.link": 2,
     "The New Arab": 1,
     "The Guardian": 2,
-    "Arab News": 11,
+    "Arab News": 13,
     "USA Herald": 1,
     "Bloomberg": 4,
     "AP News": 2,
@@ -41386,11 +41386,11 @@
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 1,
-    "Arab News PK": 2,
+    "Arab News PK": 3,
     "Inquirer.net": 1,
     "ABS-CBN": 1,
     "Yahoo": 1,
-    "The Arab Weekly": 1,
+    "The Arab Weekly": 2,
     "Mid-Day": 2,
     "The AFC": 1,
     "Formula 1": 2,
@@ -41418,7 +41418,18 @@
     "Ammon News": 1,
     "sabahnews.net": 1,
     "LinkedIn": 1,
-    "Hitachi Energy": 1
+    "Hitachi Energy": 1,
+    "アラブニュース": 1,
+    "اسلام تايمز": 1,
+    "Ynetnews": 1,
+    "Bluefield Daily Telegraph": 1,
+    "Sada Elbalad English": 1,
+    "Geo News": 1,
+    "The Diplomatic Insight": 1,
+    "صحيفة مال": 2,
+    "Middle East Eye": 1,
+    "شبكة يافا الإخبارية": 1,
+    "The Business Standard": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41453,7 +41464,7 @@
     ],
     "Arab News": [
      0,
-     11,
+     13,
      0
     ],
     "USA Herald": [
@@ -41518,7 +41529,7 @@
     ],
     "Arab News PK": [
      0,
-     2,
+     3,
      0
     ],
     "Inquirer.net": [
@@ -41538,7 +41549,7 @@
     ],
     "The Arab Weekly": [
      0,
-     1,
+     2,
      0
     ],
     "Mid-Day": [
@@ -41677,6 +41688,61 @@
      0
     ],
     "Hitachi Energy": [
+     0,
+     1,
+     0
+    ],
+    "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Bluefield Daily Telegraph": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Diplomatic Insight": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     2,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
      0,
      1,
      0
