@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 259,
-   "news": 258,
+   "total": 260,
+   "news": 259,
    "articles": 1,
    "positive": 0,
-   "neutral": 259,
+   "neutral": 260,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -41464,7 +41464,8 @@
     "MMA Junkie": 1,
     "Egyptian Gazette": 1,
     "Emirates 24|7": 1,
-    "WSJ": 1
+    "WSJ": 1,
+    "Goal.com": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41923,6 +41924,11 @@
      0
     ],
     "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
      0,
      1,
      0
