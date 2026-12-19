@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 648,
-   "news": 636,
+   "total": 649,
+   "news": 637,
    "articles": 12,
    "positive": 0,
-   "neutral": 648,
+   "neutral": 649,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 177,
-    "GB": 187,
+    "GB": 188,
     "SA": 80,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 120,
+    "Reuters": 121,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 69,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     120,
+     121,
      0
     ],
     "Ynetnews": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 253,
-   "news": 252,
+   "total": 255,
+   "news": 254,
    "articles": 1,
    "positive": 0,
-   "neutral": 253,
+   "neutral": 255,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 51,
     "SA": 39,
-    "US": 55,
+    "US": 56,
     "FR": 4,
     "DE": 1
    },
@@ -41439,7 +41439,7 @@
     "巴士的報": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "The Times of Israel": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 3,
     "StreetInsider": 1,
     "Internazionale": 1,
     "The National Interest": 1,
@@ -41463,7 +41463,8 @@
     "Gulf Today": 1,
     "MMA Junkie": 1,
     "Egyptian Gazette": 1,
-    "Emirates 24|7": 1
+    "Emirates 24|7": 1,
+    "WSJ": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41798,7 +41799,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "StreetInsider": [
@@ -41917,6 +41918,11 @@
      0
     ],
     "Emirates 24|7": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
      0,
      1,
      0
