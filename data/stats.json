@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 693,
-   "news": 670,
+   "total": 701,
+   "news": 678,
    "articles": 23,
    "positive": 0,
-   "neutral": 693,
+   "neutral": 701,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 214,
-    "SA": 87,
-    "GB": 158,
+    "US": 215,
+    "SA": 92,
+    "GB": 160,
     "FR": 5,
     "DE": 2
    },
@@ -39694,16 +39694,16 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 38,
-    "Arab News": 71,
+    "Arab News": 76,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 103,
+    "Reuters": 105,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 37,
-    "The New York Times": 114,
+    "The New York Times": 115,
     "WSJ": 14,
     "Le Monde.fr": 3,
     "Saudi Gazette": 27,
@@ -39853,7 +39853,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     76,
      0
     ],
     "PressTV": [
@@ -39878,7 +39878,7 @@
     ],
     "Reuters": [
      0,
-     103,
+     105,
      0
     ],
     "The Jerusalem Post": [
@@ -39898,7 +39898,7 @@
     ],
     "The New York Times": [
      0,
-     114,
+     115,
      0
     ],
     "WSJ": [
@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 585,
-   "news": 574,
+   "total": 600,
+   "news": 589,
    "articles": 11,
    "positive": 0,
-   "neutral": 585,
+   "neutral": 600,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 168,
-    "GB": 141,
-    "SA": 77,
+    "US": 172,
+    "GB": 151,
+    "SA": 78,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40597,16 +40597,16 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 81,
+    "Reuters": 87,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 66,
+    "Arab News": 67,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
-    "The New York Times": 100,
+    "The New York Times": 104,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 51,
+    "Financial Times": 55,
     "Firstpost": 2,
     "Saudi Gazette": 22,
     "WSJ": 5,
@@ -40730,7 +40730,7 @@
     ],
     "Reuters": [
      0,
-     81,
+     87,
      0
     ],
     "Ynetnews": [
@@ -40745,7 +40745,7 @@
     ],
     "Arab News": [
      0,
-     66,
+     67,
      0
     ],
     "Upstream Online": [
@@ -40765,7 +40765,7 @@
     ],
     "The New York Times": [
      0,
-     100,
+     104,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -40775,7 +40775,7 @@
     ],
     "Financial Times": [
      0,
-     51,
+     55,
      0
     ],
     "Firstpost": [
@@ -41351,17 +41351,17 @@
    }
   },
   "2026-12-19": {
-   "total": 95,
-   "news": 94,
+   "total": 112,
+   "news": 111,
    "articles": 1,
    "positive": 0,
-   "neutral": 95,
+   "neutral": 112,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 18,
+    "GB": 23,
     "SA": 10,
-    "US": 25,
+    "US": 28,
     "FR": 3,
     "DE": 1
    },
@@ -41373,16 +41373,16 @@
     "Howl.link": 2,
     "The New Arab": 1,
     "The Guardian": 2,
-    "Arab News": 10,
+    "Arab News": 11,
     "USA Herald": 1,
     "Bloomberg": 4,
     "AP News": 2,
     "Facebook": 1,
     "The New York Times": 8,
     "Yardbarker": 1,
-    "Al-Monitor": 6,
+    "Al-Monitor": 9,
     "CNN": 3,
-    "Financial Times": 10,
+    "Financial Times": 14,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 1,
@@ -41403,14 +41403,22 @@
     "Saudi Gazette": 2,
     "The Filipino Times": 1,
     "France 24": 3,
-    "Reuters": 4,
+    "Reuters": 5,
     "The Washington Post": 2,
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
     "The Economist": 1,
     "BBC": 1,
     "The Defense Post": 1,
-    "Daily Cannon": 1
+    "Daily Cannon": 1,
+    "The Daily Inqilab": 1,
+    "IndiaWest": 1,
+    "The Express Tribune": 1,
+    "FWDstart": 1,
+    "Ammon News": 1,
+    "sabahnews.net": 1,
+    "LinkedIn": 1,
+    "Hitachi Energy": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41445,7 +41453,7 @@
     ],
     "Arab News": [
      0,
-     10,
+     11,
      0
     ],
     "USA Herald": [
@@ -41480,7 +41488,7 @@
     ],
     "Al-Monitor": [
      0,
-     6,
+     9,
      0
     ],
     "CNN": [
@@ -41490,7 +41498,7 @@
     ],
     "Financial Times": [
      0,
-     10,
+     14,
      0
     ],
     "ABNA English": [
@@ -41595,7 +41603,7 @@
     ],
     "Reuters": [
      0,
-     4,
+     5,
      0
     ],
     "The Washington Post": [
@@ -41629,6 +41637,46 @@
      0
     ],
     "Daily Cannon": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Inqilab": [
+     0,
+     1,
+     0
+    ],
+    "IndiaWest": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "FWDstart": [
+     0,
+     1,
+     0
+    ],
+    "Ammon News": [
+     0,
+     1,
+     0
+    ],
+    "sabahnews.net": [
+     0,
+     1,
+     0
+    ],
+    "LinkedIn": [
+     0,
+     1,
+     0
+    ],
+    "Hitachi Energy": [
      0,
      1,
      0
