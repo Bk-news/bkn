@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 702,
-   "news": 679,
+   "total": 703,
+   "news": 680,
    "articles": 23,
    "positive": 0,
-   "neutral": 702,
+   "neutral": 703,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 215,
     "SA": 92,
-    "GB": 161,
+    "GB": 162,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 106,
+    "Reuters": 107,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 37,
@@ -39878,7 +39878,7 @@
     ],
     "Reuters": [
      0,
-     106,
+     107,
      0
     ],
     "The Jerusalem Post": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 145,
-   "news": 144,
+   "total": 148,
+   "news": 147,
    "articles": 1,
    "positive": 0,
-   "neutral": 145,
+   "neutral": 148,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 26,
+    "GB": 27,
     "SA": 11,
-    "US": 32,
+    "US": 33,
     "FR": 3,
     "DE": 1
    },
@@ -41384,7 +41384,7 @@
     "Bloomberg": 4,
     "AP News": 2,
     "Facebook": 2,
-    "The New York Times": 12,
+    "The New York Times": 13,
     "Yardbarker": 1,
     "Al-Monitor": 9,
     "CNN": 3,
@@ -41409,7 +41409,7 @@
     "Saudi Gazette": 2,
     "The Filipino Times": 1,
     "France 24": 3,
-    "Reuters": 8,
+    "Reuters": 9,
     "The Washington Post": 2,
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
@@ -41441,7 +41441,8 @@
     "The Times of Israel": 1,
     "وكالة الأنباء السعودية": 1,
     "StreetInsider": 1,
-    "Internazionale": 1
+    "Internazionale": 1,
+    "The National Interest": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41501,7 +41502,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     13,
      0
     ],
     "Yardbarker": [
@@ -41626,7 +41627,7 @@
     ],
     "Reuters": [
      0,
-     8,
+     9,
      0
     ],
     "The Washington Post": [
@@ -41785,6 +41786,11 @@
      0
     ],
     "Internazionale": [
+     0,
+     1,
+     0
+    ],
+    "The National Interest": [
      0,
      1,
      0
