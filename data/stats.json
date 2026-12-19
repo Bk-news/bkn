@@ -41351,11 +41351,11 @@
    }
   },
   "2026-12-19": {
-   "total": 52,
-   "news": 52,
+   "total": 53,
+   "news": 53,
    "articles": 0,
    "positive": 0,
-   "neutral": 52,
+   "neutral": 53,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -41395,7 +41395,8 @@
     "Anadolu Ajansı": 1,
     "Oil & Gas Middle East": 1,
     "Britannica": 1,
-    "Yeni Safak English": 1
+    "Yeni Safak English": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41549,6 +41550,11 @@
      0
     ],
     "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
