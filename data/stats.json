@@ -40579,11 +40579,11 @@
    }
   },
   "2026-12-18": {
-   "total": 607,
-   "news": 596,
+   "total": 608,
+   "news": 597,
    "articles": 11,
    "positive": 0,
-   "neutral": 607,
+   "neutral": 608,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40720,7 +40720,8 @@
     "Digg": 1,
     "India Today": 1,
     "Palestine Chronicle": 1,
-    "GMA Network": 1
+    "GMA Network": 1,
+    "EnergyNow": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41347,21 +41348,26 @@
      0,
      1,
      0
+    ],
+    "EnergyNow": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-19": {
-   "total": 141,
-   "news": 140,
+   "total": 142,
+   "news": 141,
    "articles": 1,
    "positive": 0,
-   "neutral": 141,
+   "neutral": 142,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 25,
     "SA": 11,
-    "US": 30,
+    "US": 31,
     "FR": 3,
     "DE": 1
    },
@@ -41378,7 +41384,7 @@
     "Bloomberg": 4,
     "AP News": 2,
     "Facebook": 2,
-    "The New York Times": 10,
+    "The New York Times": 11,
     "Yardbarker": 1,
     "Al-Monitor": 9,
     "CNN": 3,
@@ -41494,7 +41500,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "Yardbarker": [
