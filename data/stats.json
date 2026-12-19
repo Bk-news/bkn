@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 314,
-   "news": 313,
+   "total": 317,
+   "news": 316,
    "articles": 1,
    "positive": 0,
-   "neutral": 314,
+   "neutral": 317,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
     "GB": 63,
     "SA": 47,
-    "US": 67,
+    "US": 68,
     "FR": 5,
     "DE": 2
    },
@@ -41384,7 +41384,7 @@
     "Bloomberg": 8,
     "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 34,
+    "The New York Times": 35,
     "Yardbarker": 1,
     "Al-Monitor": 13,
     "CNN": 3,
@@ -41403,7 +41403,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 1,
-    "Yeni Safak English": 2,
+    "Yeni Safak English": 3,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41483,7 +41483,8 @@
     "thecradle.co": 1,
     "www.daily-sun.com": 1,
     "NPR": 1,
-    "Fana News -": 1
+    "Fana News -": 1,
+    "EnergyNow": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41543,7 +41544,7 @@
     ],
     "The New York Times": [
      0,
-     34,
+     35,
      0
     ],
     "Yardbarker": [
@@ -41638,7 +41639,7 @@
     ],
     "Yeni Safak English": [
      0,
-     2,
+     3,
      0
     ],
     "DW.com": [
@@ -42037,6 +42038,11 @@
      0
     ],
     "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow": [
      0,
      1,
      0
