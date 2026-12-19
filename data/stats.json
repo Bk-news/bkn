@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 403,
-   "news": 402,
+   "total": 404,
+   "news": 403,
    "articles": 1,
    "positive": 0,
-   "neutral": 403,
+   "neutral": 404,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -41500,7 +41500,8 @@
     "Daily Mail": 1,
     "Tennisuptodate.com": 1,
     "MyMMANews": 1,
-    "New Age BD": 1
+    "New Age BD": 1,
+    "Palestine Chronicle": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -42134,6 +42135,11 @@
      0
     ],
     "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "Palestine Chronicle": [
      0,
      1,
      0
