@@ -39676,16 +39676,16 @@
    }
   },
   "2026-12-17": {
-   "total": 688,
-   "news": 665,
+   "total": 689,
+   "news": 666,
    "articles": 23,
    "positive": 0,
-   "neutral": 688,
+   "neutral": 689,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 212,
-    "SA": 86,
+    "SA": 87,
     "GB": 156,
     "FR": 5,
     "DE": 2
@@ -39694,7 +39694,7 @@
    "sources": {
     "Container News": 1,
     "Al-Monitor": 37,
-    "Arab News": 70,
+    "Arab News": 71,
     "PressTV": 2,
     "The Guardian": 8,
     "FXStreet": 1,
@@ -39853,7 +39853,7 @@
     ],
     "Arab News": [
      0,
-     70,
+     71,
      0
     ],
     "PressTV": [
@@ -41351,17 +41351,17 @@
    }
   },
   "2026-12-19": {
-   "total": 12,
-   "news": 12,
+   "total": 13,
+   "news": 13,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 13,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 1,
     "SA": 1,
-    "US": 2
+    "US": 3
    },
    "topics": {},
    "sources": {
@@ -41375,7 +41375,8 @@
     "USA Herald": 1,
     "Bloomberg": 1,
     "AP News": 1,
-    "Facebook": 1
+    "Facebook": 1,
+    "The New York Times": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41429,6 +41430,11 @@
      0
     ],
     "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
      0,
      1,
      0
