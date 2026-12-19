@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 332,
-   "news": 331,
+   "total": 334,
+   "news": 333,
    "articles": 1,
    "positive": 0,
-   "neutral": 332,
+   "neutral": 334,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 67,
-    "SA": 49,
+    "SA": 50,
     "US": 72,
     "FR": 5,
     "DE": 2
@@ -41379,7 +41379,7 @@
     "Howl.link": 4,
     "The New Arab": 1,
     "The Guardian": 4,
-    "Arab News": 39,
+    "Arab News": 40,
     "USA Herald": 1,
     "Bloomberg": 8,
     "AP News": 3,
@@ -41486,7 +41486,8 @@
     "Fana News -": 1,
     "EnergyNow": 1,
     "A News": 1,
-    "مركز سوث24": 1
+    "مركز سوث24": 1,
+    "Mereja": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41521,7 +41522,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     40,
      0
     ],
     "USA Herald": [
@@ -42055,6 +42056,11 @@
      0
     ],
     "مركز سوث24": [
+     0,
+     1,
+     0
+    ],
+    "Mereja": [
      0,
      1,
      0
