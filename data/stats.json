@@ -41351,11 +41351,11 @@
    }
   },
   "2026-12-19": {
-   "total": 136,
-   "news": 135,
+   "total": 138,
+   "news": 137,
    "articles": 1,
    "positive": 0,
-   "neutral": 136,
+   "neutral": 138,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -41431,7 +41431,9 @@
     "شبكة يافا الإخبارية": 1,
     "The Business Standard": 1,
     "巴士的報": 1,
-    "ABC News - Breaking News, Latest News and Videos": 1
+    "ABC News - Breaking News, Latest News and Videos": 1,
+    "The Times of Israel": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41755,6 +41757,16 @@
      0
     ],
     "ABC News - Breaking News, Latest News and Videos": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
