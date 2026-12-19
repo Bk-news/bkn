@@ -39676,17 +39676,17 @@
    }
   },
   "2026-12-17": {
-   "total": 703,
-   "news": 680,
+   "total": 704,
+   "news": 681,
    "articles": 23,
    "positive": 0,
-   "neutral": 703,
+   "neutral": 704,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "US": 215,
     "SA": 92,
-    "GB": 162,
+    "GB": 163,
     "FR": 5,
     "DE": 2
    },
@@ -39699,7 +39699,7 @@
     "The Guardian": 8,
     "FXStreet": 1,
     "CNN": 3,
-    "Reuters": 107,
+    "Reuters": 108,
     "The Jerusalem Post": 2,
     "MEED": 1,
     "Financial Times": 37,
@@ -39878,7 +39878,7 @@
     ],
     "Reuters": [
      0,
-     107,
+     108,
      0
     ],
     "The Jerusalem Post": [
@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 612,
-   "news": 601,
+   "total": 615,
+   "news": 604,
    "articles": 11,
    "positive": 0,
-   "neutral": 612,
+   "neutral": 615,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 176,
-    "GB": 157,
+    "GB": 158,
     "SA": 79,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 91,
+    "Reuters": 92,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 68,
@@ -40668,7 +40668,7 @@
     "ummid.com": 1,
     "Minute Mirror": 1,
     "MS NOW": 1,
-    "EnergyNow.com": 4,
+    "EnergyNow.com": 6,
     "www.marketscreener.com": 2,
     "Atlantic Council": 7,
     "Daily Times": 1,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     91,
+     92,
      0
     ],
     "Ynetnews": [
@@ -41086,7 +41086,7 @@
     ],
     "EnergyNow.com": [
      0,
-     4,
+     6,
      0
     ],
     "www.marketscreener.com": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 165,
-   "news": 164,
+   "total": 167,
+   "news": 166,
    "articles": 1,
    "positive": 0,
-   "neutral": 165,
+   "neutral": 167,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 33,
     "SA": 20,
-    "US": 33,
+    "US": 34,
     "FR": 3,
     "DE": 1
    },
@@ -41386,7 +41386,7 @@
     "Facebook": 2,
     "The New York Times": 13,
     "Yardbarker": 1,
-    "Al-Monitor": 9,
+    "Al-Monitor": 10,
     "CNN": 3,
     "Financial Times": 14,
     "ABNA English": 3,
@@ -41443,7 +41443,8 @@
     "StreetInsider": 1,
     "Internazionale": 1,
     "The National Interest": 1,
-    "Mehr News Agency": 1
+    "Mehr News Agency": 1,
+    "thekabultribune.com": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41513,7 +41514,7 @@
     ],
     "Al-Monitor": [
      0,
-     9,
+     10,
      0
     ],
     "CNN": [
@@ -41797,6 +41798,11 @@
      0
     ],
     "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "thekabultribune.com": [
      0,
      1,
      0
