@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 328,
-   "news": 327,
+   "total": 331,
+   "news": 330,
    "articles": 1,
    "positive": 0,
-   "neutral": 328,
+   "neutral": 331,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 67,
     "SA": 49,
-    "US": 70,
+    "US": 71,
     "FR": 5,
     "DE": 2
    },
@@ -41384,7 +41384,7 @@
     "Bloomberg": 8,
     "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 36,
+    "The New York Times": 37,
     "Yardbarker": 1,
     "Al-Monitor": 14,
     "CNN": 3,
@@ -41403,7 +41403,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 1,
-    "Yeni Safak English": 3,
+    "Yeni Safak English": 4,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41485,7 +41485,8 @@
     "NPR": 1,
     "Fana News -": 1,
     "EnergyNow": 1,
-    "A News": 1
+    "A News": 1,
+    "مركز سوث24": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41545,7 +41546,7 @@
     ],
     "The New York Times": [
      0,
-     36,
+     37,
      0
     ],
     "Yardbarker": [
@@ -41640,7 +41641,7 @@
     ],
     "Yeni Safak English": [
      0,
-     3,
+     4,
      0
     ],
     "DW.com": [
@@ -42049,6 +42050,11 @@
      0
     ],
     "A News": [
+     0,
+     1,
+     0
+    ],
+    "مركز سوث24": [
      0,
      1,
      0
