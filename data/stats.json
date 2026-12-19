@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 669,
-   "news": 657,
+   "total": 671,
+   "news": 659,
    "articles": 12,
    "positive": 0,
-   "neutral": 669,
+   "neutral": 671,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 185,
     "GB": 197,
-    "SA": 83,
+    "SA": 85,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40600,7 +40600,7 @@
     "Reuters": 130,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 72,
+    "Arab News": 74,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40746,7 +40746,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     74,
      0
     ],
     "Upstream Online": [
@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 384,
-   "news": 383,
+   "total": 385,
+   "news": 384,
    "articles": 1,
    "positive": 0,
-   "neutral": 384,
+   "neutral": 385,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -41494,7 +41494,8 @@
     "Nikkei Asia": 1,
     "Bloody Elbow": 1,
     "PressTV": 1,
-    "Xinhua": 1
+    "Xinhua": 1,
+    "DNE Africa": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -42098,6 +42099,11 @@
      0
     ],
     "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
      0,
      1,
      0
