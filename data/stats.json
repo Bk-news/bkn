@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 538,
-   "news": 527,
+   "total": 543,
+   "news": 532,
    "articles": 11,
    "positive": 0,
-   "neutral": 538,
+   "neutral": 543,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 160,
-    "GB": 112,
-    "SA": 68,
+    "GB": 115,
+    "SA": 70,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40597,16 +40597,16 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 76,
+    "Reuters": 77,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 57,
+    "Arab News": 59,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
     "The New York Times": 95,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 27,
+    "Financial Times": 29,
     "Firstpost": 2,
     "Saudi Gazette": 22,
     "WSJ": 5,
@@ -40729,7 +40729,7 @@
     ],
     "Reuters": [
      0,
-     76,
+     77,
      0
     ],
     "Ynetnews": [
@@ -40744,7 +40744,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     59,
      0
     ],
     "Upstream Online": [
@@ -40774,7 +40774,7 @@
     ],
     "Financial Times": [
      0,
-     27,
+     29,
      0
     ],
     "Firstpost": [
@@ -41345,15 +41345,16 @@
    }
   },
   "2026-12-19": {
-   "total": 7,
-   "news": 7,
+   "total": 8,
+   "news": 8,
    "articles": 0,
    "positive": 0,
-   "neutral": 7,
+   "neutral": 8,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 1
+    "GB": 1,
+    "SA": 1
    },
    "topics": {},
    "sources": {
@@ -41362,7 +41363,8 @@
     "IQAir": 2,
     "Howl.link": 1,
     "The New Arab": 1,
-    "The Guardian": 1
+    "The Guardian": 1,
+    "Arab News": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41391,6 +41393,11 @@
      0
     ],
     "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
      0,
      1,
      0
