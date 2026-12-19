@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 691,
-   "news": 668,
+   "total": 692,
+   "news": 669,
    "articles": 23,
    "positive": 0,
-   "neutral": 691,
+   "neutral": 692,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 212,
+    "US": 213,
     "SA": 87,
     "GB": 158,
     "FR": 5,
@@ -39693,7 +39693,7 @@
    "topics": {},
    "sources": {
     "Container News": 1,
-    "Al-Monitor": 37,
+    "Al-Monitor": 38,
     "Arab News": 71,
     "PressTV": 2,
     "The Guardian": 8,
@@ -39848,7 +39848,7 @@
     ],
     "Al-Monitor": [
      0,
-     37,
+     38,
      0
     ],
     "Arab News": [
@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 571,
-   "news": 560,
+   "total": 573,
+   "news": 562,
    "articles": 11,
    "positive": 0,
-   "neutral": 571,
+   "neutral": 573,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 166,
-    "GB": 131,
+    "GB": 133,
     "SA": 75,
     "JP": 3,
     "FR": 1,
@@ -40606,7 +40606,7 @@
     "houseofsaud.com": 22,
     "The New York Times": 100,
     "ASHARQ AL-AWSAT English": 6,
-    "Financial Times": 44,
+    "Financial Times": 46,
     "Firstpost": 2,
     "Saudi Gazette": 22,
     "WSJ": 5,
@@ -40775,7 +40775,7 @@
     ],
     "Financial Times": [
      0,
-     44,
+     46,
      0
     ],
     "Firstpost": [
@@ -41351,11 +41351,11 @@
    }
   },
   "2026-12-19": {
-   "total": 37,
-   "news": 37,
+   "total": 38,
+   "news": 38,
    "articles": 0,
    "positive": 0,
-   "neutral": 37,
+   "neutral": 38,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -41390,7 +41390,8 @@
     "Yahoo": 1,
     "The Arab Weekly": 1,
     "Mid-Day": 2,
-    "The AFC": 1
+    "The AFC": 1,
+    "Formula 1": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41519,6 +41520,11 @@
      0
     ],
     "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
      0,
      1,
      0
