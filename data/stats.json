@@ -40579,11 +40579,11 @@
    }
   },
   "2026-12-18": {
-   "total": 549,
-   "news": 538,
+   "total": 550,
+   "news": 539,
    "articles": 11,
    "positive": 0,
-   "neutral": 549,
+   "neutral": 550,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -40719,7 +40719,8 @@
     "Data Portuaria": 1,
     "Digg": 1,
     "India Today": 1,
-    "Palestine Chronicle": 1
+    "Palestine Chronicle": 1,
+    "GMA Network": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -41338,6 +41339,11 @@
      0
     ],
     "Palestine Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "GMA Network": [
      0,
      1,
      0
