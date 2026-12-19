@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 394,
-   "news": 393,
+   "total": 396,
+   "news": 395,
    "articles": 1,
    "positive": 0,
-   "neutral": 394,
+   "neutral": 396,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -41498,7 +41498,9 @@
     "DNE Africa": 1,
     "يمن مونيتور": 1,
     "Daily Mail": 1,
-    "Tennisuptodate.com": 1
+    "Tennisuptodate.com": 1,
+    "MyMMANews": 1,
+    "New Age BD": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -42122,6 +42124,16 @@
      0
     ],
     "Tennisuptodate.com": [
+     0,
+     1,
+     0
+    ],
+    "MyMMANews": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
      0,
      1,
      0
