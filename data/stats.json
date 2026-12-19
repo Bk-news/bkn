@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 142,
-   "news": 141,
+   "total": 144,
+   "news": 143,
    "articles": 1,
    "positive": 0,
-   "neutral": 142,
+   "neutral": 144,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 25,
+    "GB": 26,
     "SA": 11,
     "US": 31,
     "FR": 3,
@@ -41409,7 +41409,7 @@
     "Saudi Gazette": 2,
     "The Filipino Times": 1,
     "France 24": 3,
-    "Reuters": 7,
+    "Reuters": 8,
     "The Washington Post": 2,
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
@@ -41440,7 +41440,8 @@
     "ABC News - Breaking News, Latest News and Videos": 1,
     "The Times of Israel": 1,
     "وكالة الأنباء السعودية": 1,
-    "StreetInsider": 1
+    "StreetInsider": 1,
+    "Internazionale": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41625,7 +41626,7 @@
     ],
     "Reuters": [
      0,
-     7,
+     8,
      0
     ],
     "The Washington Post": [
@@ -41779,6 +41780,11 @@
      0
     ],
     "StreetInsider": [
+     0,
+     1,
+     0
+    ],
+    "Internazionale": [
      0,
      1,
      0
