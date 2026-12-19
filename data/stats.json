@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 265,
-   "news": 264,
+   "total": 266,
+   "news": 265,
    "articles": 1,
    "positive": 0,
-   "neutral": 265,
+   "neutral": 266,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -41467,7 +41467,8 @@
     "WSJ": 1,
     "Goal.com": 1,
     "ANHA": 1,
-    "Jordan Times": 1
+    "Jordan Times": 1,
+    "الأمانة العامة لمجلس التعاون لدول الخليج العربية": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41941,6 +41942,11 @@
      0
     ],
     "Jordan Times": [
+     0,
+     1,
+     0
+    ],
+    "الأمانة العامة لمجلس التعاون لدول الخليج العربية": [
      0,
      1,
      0

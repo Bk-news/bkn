@@ -1,17 +1,20 @@
 {
- "run": "2026-12-19T17:55:01.359Z",
+ "run": "2026-12-19T17:56:02.260Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 24,
+ "feedsOk": 22,
  "feedsFailed": [
-  "تلقرام alarabiyaBr: The operation was aborted due to timeout"
+  "واس الملكية: HTTP 429",
+  "BBC: HTTP 429",
+  "Atlantic Council: HTTP 429"
  ],
- "fetched": 820,
+ "fetched": 784,
  "fresh": 1,
  "world": 1,
  "analyzed": 0,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBWnKJ3UnRni26WnHiSz\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBWqkDKAU7nPQeggDT1k\"}",
+ "telegram": 20,
  "royal": 0,
  "mt": 1,
  "keyRejected": true,
