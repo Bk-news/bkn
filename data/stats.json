@@ -41345,21 +41345,24 @@
    }
   },
   "2026-12-19": {
-   "total": 6,
-   "news": 6,
+   "total": 7,
+   "news": 7,
    "articles": 0,
    "positive": 0,
-   "neutral": 6,
+   "neutral": 7,
    "critical": 0,
    "mbs": 0,
-   "countries": {},
+   "countries": {
+    "GB": 1
+   },
    "topics": {},
    "sources": {
     "MMA Mania": 1,
     "NST Online": 1,
     "IQAir": 2,
     "Howl.link": 1,
-    "The New Arab": 1
+    "The New Arab": 1,
+    "The Guardian": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41383,6 +41386,11 @@
      0
     ],
     "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
      0,
      1,
      0
