@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 334,
-   "news": 333,
+   "total": 335,
+   "news": 334,
    "articles": 1,
    "positive": 0,
-   "neutral": 334,
+   "neutral": 335,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -41487,7 +41487,8 @@
     "EnergyNow": 1,
     "A News": 1,
     "مركز سوث24": 1,
-    "Mereja": 1
+    "Mereja": 1,
+    "ThePrint": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -42061,6 +42062,11 @@
      0
     ],
     "Mereja": [
+     0,
+     1,
+     0
+    ],
+    "ThePrint": [
      0,
      1,
      0
