@@ -39676,15 +39676,15 @@
    }
   },
   "2026-12-17": {
-   "total": 720,
-   "news": 697,
+   "total": 721,
+   "news": 698,
    "articles": 23,
    "positive": 0,
-   "neutral": 720,
+   "neutral": 721,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "US": 216,
+    "US": 217,
     "SA": 93,
     "GB": 177,
     "FR": 5,
@@ -39704,7 +39704,7 @@
     "MEED": 1,
     "Financial Times": 37,
     "The New York Times": 115,
-    "WSJ": 14,
+    "WSJ": 15,
     "Le Monde.fr": 3,
     "Saudi Gazette": 27,
     "BBC": 3,
@@ -39903,7 +39903,7 @@
     ],
     "WSJ": [
      0,
-     14,
+     15,
      0
     ],
     "Le Monde.fr": [
@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 650,
-   "news": 638,
+   "total": 653,
+   "news": 641,
    "articles": 12,
    "positive": 0,
-   "neutral": 650,
+   "neutral": 653,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 178,
-    "GB": 188,
+    "US": 179,
+    "GB": 190,
     "SA": 80,
     "JP": 3,
     "FR": 1,
@@ -40597,14 +40597,14 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 121,
+    "Reuters": 123,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 69,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
-    "The New York Times": 108,
+    "The New York Times": 109,
     "ASHARQ AL-AWSAT English": 6,
     "Financial Times": 57,
     "Firstpost": 2,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     121,
+     123,
      0
     ],
     "Ynetnews": [
@@ -40766,7 +40766,7 @@
     ],
     "The New York Times": [
      0,
-     108,
+     109,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -41357,18 +41357,18 @@
    }
   },
   "2026-12-19": {
-   "total": 272,
-   "news": 271,
+   "total": 308,
+   "news": 307,
    "articles": 1,
    "positive": 0,
-   "neutral": 272,
+   "neutral": 308,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 54,
-    "SA": 40,
-    "US": 59,
-    "FR": 4,
+    "GB": 63,
+    "SA": 47,
+    "US": 67,
+    "FR": 5,
     "DE": 2
    },
    "topics": {},
@@ -41378,13 +41378,13 @@
     "IQAir": 2,
     "Howl.link": 3,
     "The New Arab": 1,
-    "The Guardian": 3,
-    "Arab News": 30,
+    "The Guardian": 4,
+    "Arab News": 37,
     "USA Herald": 1,
-    "Bloomberg": 7,
+    "Bloomberg": 8,
     "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 28,
+    "The New York Times": 34,
     "Yardbarker": 1,
     "Al-Monitor": 13,
     "CNN": 3,
@@ -41400,18 +41400,18 @@
     "Mid-Day": 2,
     "The AFC": 1,
     "Formula 1": 4,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 1,
-    "Yeni Safak English": 1,
+    "Yeni Safak English": 2,
     "DW.com": 1,
     "Al Arabiya English": 1,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 4,
-    "Reuters": 27,
+    "Reuters": 35,
     "The Washington Post": 3,
-    "Latest news from Azerbaijan": 2,
+    "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
     "The Economist": 1,
     "BBC": 3,
@@ -41445,7 +41445,7 @@
     "The National Interest": 1,
     "Mehr News Agency": 1,
     "thekabultribune.com": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "Daily Observer": 1,
     "Breakingthenews.net": 1,
     "Bloomberg.com": 1,
@@ -41464,14 +41464,20 @@
     "MMA Junkie": 1,
     "Egyptian Gazette": 1,
     "Emirates 24|7": 1,
-    "WSJ": 1,
+    "WSJ": 2,
     "Goal.com": 1,
     "ANHA": 1,
     "Jordan Times": 1,
     "الأمانة العامة لمجلس التعاون لدول الخليج العربية": 1,
     "Energies Media": 1,
     "صوت الإمارات": 1,
-    "NewsCord": 1
+    "NewsCord": 1,
+    "Le Monde Evénements Abonnés": 1,
+    "The Media Line": 1,
+    "The Straits Times": 1,
+    "News of Bahrain": 1,
+    "Ancient Origins": 1,
+    "ABC News & Headlines – Australian Broadcasting Corporation": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41501,12 +41507,12 @@
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News": [
      0,
-     30,
+     37,
      0
     ],
     "USA Herald": [
@@ -41516,7 +41522,7 @@
     ],
     "Bloomberg": [
      0,
-     7,
+     8,
      0
     ],
     "AP News": [
@@ -41531,7 +41537,7 @@
     ],
     "The New York Times": [
      0,
-     28,
+     34,
      0
     ],
     "Yardbarker": [
@@ -41611,7 +41617,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Oil & Gas Middle East": [
@@ -41626,7 +41632,7 @@
     ],
     "Yeni Safak English": [
      0,
-     1,
+     2,
      0
     ],
     "DW.com": [
@@ -41641,7 +41647,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     18,
      0
     ],
     "The Filipino Times": [
@@ -41656,7 +41662,7 @@
     ],
     "Reuters": [
      0,
-     27,
+     35,
      0
     ],
     "The Washington Post": [
@@ -41666,7 +41672,7 @@
     ],
     "Latest news from Azerbaijan": [
      0,
-     2,
+     3,
      0
     ],
     "Spiegel": [
@@ -41836,7 +41842,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "Daily Observer": [
@@ -41931,7 +41937,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Goal.com": [
@@ -41965,6 +41971,36 @@
      0
     ],
     "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde Evénements Abonnés": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Ancient Origins": [
+     0,
+     1,
+     0
+    ],
+    "ABC News & Headlines – Australian Broadcasting Corporation": [
      0,
      1,
      0
