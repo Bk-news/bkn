@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 159,
-   "news": 158,
+   "total": 160,
+   "news": 159,
    "articles": 1,
    "positive": 0,
-   "neutral": 159,
+   "neutral": 160,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -41442,7 +41442,8 @@
     "وكالة الأنباء السعودية": 1,
     "StreetInsider": 1,
     "Internazionale": 1,
-    "The National Interest": 1
+    "The National Interest": 1,
+    "Mehr News Agency": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41791,6 +41792,11 @@
      0
     ],
     "The National Interest": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
      0,
      1,
      0
