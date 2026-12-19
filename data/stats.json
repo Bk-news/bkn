@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 573,
-   "news": 562,
+   "total": 574,
+   "news": 563,
    "articles": 11,
    "positive": 0,
-   "neutral": 573,
+   "neutral": 574,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 166,
-    "GB": 133,
+    "GB": 134,
     "SA": 75,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 78,
+    "Reuters": 79,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 64,
@@ -40730,7 +40730,7 @@
     ],
     "Reuters": [
      0,
-     78,
+     79,
      0
     ],
     "Ynetnews": [
@@ -41351,11 +41351,11 @@
    }
   },
   "2026-12-19": {
-   "total": 38,
-   "news": 38,
+   "total": 40,
+   "news": 40,
    "articles": 0,
    "positive": 0,
-   "neutral": 38,
+   "neutral": 40,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -41391,7 +41391,9 @@
     "The Arab Weekly": 1,
     "Mid-Day": 2,
     "The AFC": 1,
-    "Formula 1": 1
+    "Formula 1": 1,
+    "Anadolu Ajansı": 1,
+    "Oil & Gas Middle East": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41525,6 +41527,16 @@
      0
     ],
     "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
      0,
      1,
      0
