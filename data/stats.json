@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 657,
-   "news": 645,
+   "total": 658,
+   "news": 646,
    "articles": 12,
    "positive": 0,
-   "neutral": 657,
+   "neutral": 658,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 182,
-    "GB": 191,
+    "GB": 192,
     "SA": 80,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 9,
-    "Reuters": 124,
+    "Reuters": 125,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 69,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     124,
+     125,
      0
     ],
     "Ynetnews": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 339,
-   "news": 338,
+   "total": 343,
+   "news": 342,
    "articles": 1,
    "positive": 0,
-   "neutral": 339,
+   "neutral": 343,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 69,
-    "SA": 50,
-    "US": 74,
+    "SA": 51,
+    "US": 76,
     "FR": 5,
     "DE": 2
    },
@@ -41379,12 +41379,12 @@
     "Howl.link": 4,
     "The New Arab": 1,
     "The Guardian": 4,
-    "Arab News": 40,
+    "Arab News": 41,
     "USA Herald": 1,
-    "Bloomberg": 8,
+    "Bloomberg": 9,
     "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 39,
+    "The New York Times": 40,
     "Yardbarker": 1,
     "Al-Monitor": 15,
     "CNN": 3,
@@ -41488,7 +41488,8 @@
     "A News": 1,
     "مركز سوث24": 1,
     "Mereja": 1,
-    "ThePrint": 1
+    "ThePrint": 1,
+    "The Daily Star": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41523,7 +41524,7 @@
     ],
     "Arab News": [
      0,
-     40,
+     41,
      0
     ],
     "USA Herald": [
@@ -41533,7 +41534,7 @@
     ],
     "Bloomberg": [
      0,
-     8,
+     9,
      0
     ],
     "AP News": [
@@ -41548,7 +41549,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     40,
      0
     ],
     "Yardbarker": [
@@ -42067,6 +42068,11 @@
      0
     ],
     "ThePrint": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Star": [
      0,
      1,
      0
