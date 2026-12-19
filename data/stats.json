@@ -40579,15 +40579,15 @@
    }
   },
   "2026-12-18": {
-   "total": 584,
-   "news": 573,
+   "total": 585,
+   "news": 574,
    "articles": 11,
    "positive": 0,
-   "neutral": 584,
+   "neutral": 585,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 167,
+    "US": 168,
     "GB": 141,
     "SA": 77,
     "JP": 3,
@@ -40613,7 +40613,7 @@
     "Al-Monitor": 32,
     "Bloomberg.com": 4,
     "Nikkei Asia": 3,
-    "AP News": 6,
+    "AP News": 7,
     "وكالة الأنباء السعودية": 2,
     "Vietnam.vn": 2,
     "Bluefield Daily Telegraph": 1,
@@ -40810,7 +40810,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -41351,17 +41351,19 @@
    }
   },
   "2026-12-19": {
-   "total": 56,
-   "news": 56,
-   "articles": 0,
+   "total": 95,
+   "news": 94,
+   "articles": 1,
    "positive": 0,
-   "neutral": 56,
+   "neutral": 95,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
-    "GB": 9,
-    "SA": 4,
-    "US": 10
+    "GB": 18,
+    "SA": 10,
+    "US": 25,
+    "FR": 3,
+    "DE": 1
    },
    "topics": {},
    "sources": {
@@ -41371,20 +41373,20 @@
     "Howl.link": 2,
     "The New Arab": 1,
     "The Guardian": 2,
-    "Arab News": 6,
+    "Arab News": 10,
     "USA Herald": 1,
-    "Bloomberg": 2,
-    "AP News": 1,
+    "Bloomberg": 4,
+    "AP News": 2,
     "Facebook": 1,
-    "The New York Times": 4,
+    "The New York Times": 8,
     "Yardbarker": 1,
-    "Al-Monitor": 2,
-    "CNN": 1,
-    "Financial Times": 7,
+    "Al-Monitor": 6,
+    "CNN": 3,
+    "Financial Times": 10,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 1,
-    "Arab News PK": 1,
+    "Arab News PK": 2,
     "Inquirer.net": 1,
     "ABS-CBN": 1,
     "Yahoo": 1,
@@ -41397,7 +41399,18 @@
     "Britannica": 1,
     "Yeni Safak English": 1,
     "DW.com": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "Saudi Gazette": 2,
+    "The Filipino Times": 1,
+    "France 24": 3,
+    "Reuters": 4,
+    "The Washington Post": 2,
+    "Latest news from Azerbaijan": 1,
+    "Spiegel": 1,
+    "The Economist": 1,
+    "BBC": 1,
+    "The Defense Post": 1,
+    "Daily Cannon": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41432,7 +41445,7 @@
     ],
     "Arab News": [
      0,
-     6,
+     10,
      0
     ],
     "USA Herald": [
@@ -41442,12 +41455,12 @@
     ],
     "Bloomberg": [
      0,
-     2,
+     4,
      0
     ],
     "AP News": [
      0,
-     1,
+     2,
      0
     ],
     "Facebook": [
@@ -41457,7 +41470,7 @@
     ],
     "The New York Times": [
      0,
-     4,
+     8,
      0
     ],
     "Yardbarker": [
@@ -41467,17 +41480,17 @@
     ],
     "Al-Monitor": [
      0,
-     2,
+     6,
      0
     ],
     "CNN": [
      0,
-     1,
+     3,
      0
     ],
     "Financial Times": [
      0,
-     7,
+     10,
      0
     ],
     "ABNA English": [
@@ -41497,7 +41510,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "Inquirer.net": [
@@ -41561,6 +41574,61 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     2,
+     0
+    ],
+    "The Filipino Times": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     3,
+     0
+    ],
+    "Reuters": [
+     0,
+     4,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Daily Cannon": [
      0,
      1,
      0
