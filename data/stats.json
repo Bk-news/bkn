@@ -41351,17 +41351,17 @@
    }
   },
   "2026-12-19": {
-   "total": 139,
-   "news": 138,
+   "total": 141,
+   "news": 140,
    "articles": 1,
    "positive": 0,
-   "neutral": 139,
+   "neutral": 141,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 25,
     "SA": 11,
-    "US": 29,
+    "US": 30,
     "FR": 3,
     "DE": 1
    },
@@ -41378,7 +41378,7 @@
     "Bloomberg": 4,
     "AP News": 2,
     "Facebook": 2,
-    "The New York Times": 9,
+    "The New York Times": 10,
     "Yardbarker": 1,
     "Al-Monitor": 9,
     "CNN": 3,
@@ -41433,7 +41433,8 @@
     "巴士的報": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "The Times of Israel": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "StreetInsider": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41493,7 +41494,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     10,
      0
     ],
     "Yardbarker": [
@@ -41767,6 +41768,11 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "StreetInsider": [
      0,
      1,
      0
