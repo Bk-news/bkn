@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 604,
-   "news": 593,
+   "total": 605,
+   "news": 594,
    "articles": 11,
    "positive": 0,
-   "neutral": 604,
+   "neutral": 605,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 174,
     "GB": 153,
-    "SA": 78,
+    "SA": 79,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40600,7 +40600,7 @@
     "Reuters": 87,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 67,
+    "Arab News": 68,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40745,7 +40745,7 @@
     ],
     "Arab News": [
      0,
-     67,
+     68,
      0
     ],
     "Upstream Online": [
@@ -41351,17 +41351,17 @@
    }
   },
   "2026-12-19": {
-   "total": 131,
-   "news": 130,
+   "total": 135,
+   "news": 134,
    "articles": 1,
    "positive": 0,
-   "neutral": 131,
+   "neutral": 135,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 24,
+    "GB": 25,
     "SA": 11,
-    "US": 28,
+    "US": 29,
     "FR": 3,
     "DE": 1
    },
@@ -41378,7 +41378,7 @@
     "Bloomberg": 4,
     "AP News": 2,
     "Facebook": 1,
-    "The New York Times": 8,
+    "The New York Times": 9,
     "Yardbarker": 1,
     "Al-Monitor": 9,
     "CNN": 3,
@@ -41393,7 +41393,7 @@
     "The Arab Weekly": 2,
     "Mid-Day": 2,
     "The AFC": 1,
-    "Formula 1": 2,
+    "Formula 1": 3,
     "Anadolu Ajansı": 1,
     "Oil & Gas Middle East": 1,
     "Britannica": 1,
@@ -41403,7 +41403,7 @@
     "Saudi Gazette": 2,
     "The Filipino Times": 1,
     "France 24": 3,
-    "Reuters": 6,
+    "Reuters": 7,
     "The Washington Post": 2,
     "Latest news from Azerbaijan": 1,
     "Spiegel": 1,
@@ -41430,7 +41430,8 @@
     "Middle East Eye": 1,
     "شبكة يافا الإخبارية": 1,
     "The Business Standard": 1,
-    "巴士的報": 1
+    "巴士的報": 1,
+    "ABC News - Breaking News, Latest News and Videos": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41490,7 +41491,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "Yardbarker": [
@@ -41565,7 +41566,7 @@
     ],
     "Formula 1": [
      0,
-     2,
+     3,
      0
     ],
     "Anadolu Ajansı": [
@@ -41615,7 +41616,7 @@
     ],
     "Reuters": [
      0,
-     6,
+     7,
      0
     ],
     "The Washington Post": [
@@ -41749,6 +41750,11 @@
      0
     ],
     "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "ABC News - Breaking News, Latest News and Videos": [
      0,
      1,
      0
