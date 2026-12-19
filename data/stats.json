@@ -41357,13 +41357,13 @@
    }
   },
   "2026-12-19": {
-   "total": 390,
-   "news": 389,
+   "total": 393,
+   "news": 392,
    "articles": 1,
    "positive": 0,
-   "neutral": 390,
+   "neutral": 393,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
     "GB": 77,
     "SA": 65,
@@ -41459,7 +41459,7 @@
     "سانا": 1,
     "Yemen Online": 2,
     "La Revue des Hôtels": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "Firstpost": 1,
     "Gulf Today": 1,
     "MMA Junkie": 1,
@@ -41496,7 +41496,9 @@
     "PressTV": 1,
     "Xinhua": 1,
     "DNE Africa": 1,
-    "يمن مونيتور": 1
+    "يمن مونيتور": 1,
+    "Daily Mail": 1,
+    "Tennisuptodate.com": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41926,7 +41928,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "Firstpost": [
@@ -42110,6 +42112,16 @@
      0
     ],
     "يمن مونيتور": [
+     0,
+     1,
+     0
+    ],
+    "Daily Mail": [
+     0,
+     1,
+     0
+    ],
+    "Tennisuptodate.com": [
      0,
      1,
      0
