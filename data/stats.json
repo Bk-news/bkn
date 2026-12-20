@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 203,
-   "news": 202,
+   "total": 204,
+   "news": 203,
    "articles": 1,
    "positive": 0,
-   "neutral": 203,
+   "neutral": 204,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -42279,7 +42279,8 @@
     "Yemen Online": 1,
     "Crypto Briefing": 1,
     "NewsCord": 1,
-    "Formula 1": 1
+    "Formula 1": 1,
+    "Zawya": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42718,6 +42719,11 @@
      0
     ],
     "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
      0,
      1,
      0
