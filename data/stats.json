@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 205,
-   "news": 204,
+   "total": 206,
+   "news": 205,
    "articles": 1,
    "positive": 0,
-   "neutral": 205,
+   "neutral": 206,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -42281,7 +42281,8 @@
     "NewsCord": 1,
     "Formula 1": 1,
     "Zawya": 1,
-    "UFCESPANOL.com": 1
+    "UFCESPANOL.com": 1,
+    "Coinpaper": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42730,6 +42731,11 @@
      0
     ],
     "UFCESPANOL.com": [
+     0,
+     1,
+     0
+    ],
+    "Coinpaper": [
      0,
      1,
      0
