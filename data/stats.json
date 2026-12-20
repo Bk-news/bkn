@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 183,
-   "news": 182,
+   "total": 191,
+   "news": 190,
    "articles": 1,
    "positive": 0,
-   "neutral": 183,
+   "neutral": 191,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 23,
-    "US": 37,
+    "US": 38,
     "GB": 29,
     "FR": 3
    },
@@ -42216,7 +42216,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 2,
+    "Yeni Safak English": 4,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42268,9 +42268,14 @@
     "Euronews.com": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Arabian Business": 1,
-    "www.marketscreener.com": 1,
+    "www.marketscreener.com": 2,
     "Avi-Go": 1,
-    "Jordan Times": 1
+    "Jordan Times": 1,
+    "CNN": 1,
+    "Arageek": 1,
+    "Informed Comment": 1,
+    "Naharnet": 1,
+    "ESPN": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42395,7 +42400,7 @@
     ],
     "Yeni Safak English": [
      0,
-     2,
+     4,
      0
     ],
     "Hotelier Middle East": [
@@ -42655,7 +42660,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "Avi-Go": [
@@ -42664,6 +42669,31 @@
      0
     ],
     "Jordan Times": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Arageek": [
+     0,
+     1,
+     0
+    ],
+    "Informed Comment": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "ESPN": [
      0,
      1,
      0
