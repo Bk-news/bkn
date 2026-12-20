@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 69,
-   "news": 69,
+   "total": 71,
+   "news": 71,
    "articles": 0,
    "positive": 0,
-   "neutral": 69,
+   "neutral": 71,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 5,
-    "US": 15,
+    "US": 16,
     "GB": 16,
     "FR": 1
    },
@@ -42229,7 +42229,9 @@
     "اسلام تايمز": 2,
     "AP News": 1,
     "www.daily-sun.com": 1,
-    "Aaj TV": 1
+    "Aaj TV": 1,
+    "Al Arabiya English": 1,
+    "Bloomberg.com": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42418,6 +42420,16 @@
      0
     ],
     "Aaj TV": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
      0,
      1,
      0
