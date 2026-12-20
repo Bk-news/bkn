@@ -42171,23 +42171,23 @@
    }
   },
   "2026-12-20": {
-   "total": 54,
-   "news": 54,
+   "total": 56,
+   "news": 56,
    "articles": 0,
    "positive": 0,
-   "neutral": 54,
+   "neutral": 56,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 4,
+    "SA": 5,
     "US": 11,
-    "GB": 12,
+    "GB": 13,
     "FR": 1
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 5,
+    "Arab News": 6,
     "WSJ": 1,
     "BBC": 3,
     "The Defense Post": 2,
@@ -42199,7 +42199,7 @@
     "Bloomberg": 1,
     "Al-Monitor": 2,
     "Reuters": 7,
-    "The Guardian": 1,
+    "The Guardian": 2,
     "Le Monde.fr": 1,
     "Financial Times": 2,
     "Cartoq": 1,
@@ -42227,7 +42227,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     6,
      0
     ],
     "WSJ": [
@@ -42287,7 +42287,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "Le Monde.fr": [
