@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 369,
-   "news": 367,
+   "total": 377,
+   "news": 375,
    "articles": 2,
    "positive": 0,
-   "neutral": 369,
+   "neutral": 377,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 54,
-    "US": 80,
+    "US": 85,
     "GB": 78,
     "FR": 4,
     "DE": 1,
@@ -42201,7 +42201,7 @@
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 54,
+    "The New York Times": 59,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 3,
@@ -42270,7 +42270,7 @@
     "Euronews.com": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Arabian Business": 1,
-    "www.marketscreener.com": 2,
+    "www.marketscreener.com": 3,
     "Avi-Go": 1,
     "Jordan Times": 1,
     "CNN": 1,
@@ -42304,7 +42304,9 @@
     "ClashReport": 1,
     "A News": 1,
     "Hiiraan Online": 1,
-    "Construction Review": 1
+    "Construction Review": 1,
+    "AOL.com": 1,
+    "CNBC": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42344,7 +42346,7 @@
     ],
     "The New York Times": [
      0,
-     54,
+     59,
      0
     ],
     "Middle East Eye": [
@@ -42689,7 +42691,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     2,
+     3,
      0
     ],
     "Avi-Go": [
@@ -42858,6 +42860,16 @@
      0
     ],
     "Construction Review": [
+     0,
+     1,
+     0
+    ],
+    "AOL.com": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
      0,
      1,
      0
