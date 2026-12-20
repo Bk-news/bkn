@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 678,
-   "news": 666,
+   "total": 682,
+   "news": 670,
    "articles": 12,
    "positive": 0,
-   "neutral": 678,
+   "neutral": 682,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 189,
-    "GB": 199,
-    "SA": 86,
+    "GB": 200,
+    "SA": 89,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40597,10 +40597,10 @@
    "topics": {},
    "sources": {
     "The Washington Post": 10,
-    "Reuters": 131,
+    "Reuters": 132,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 75,
+    "Arab News": 78,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     131,
+     132,
      0
     ],
     "Ynetnews": [
@@ -40746,7 +40746,7 @@
     ],
     "Arab News": [
      0,
-     75,
+     78,
      0
     ],
     "Upstream Online": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 439,
-   "news": 438,
+   "total": 449,
+   "news": 448,
    "articles": 1,
    "positive": 0,
-   "neutral": 439,
+   "neutral": 449,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "GB": 94,
-    "SA": 70,
-    "US": 105,
+    "GB": 98,
+    "SA": 71,
+    "US": 108,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41380,16 +41380,16 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 61,
+    "Arab News": 62,
     "USA Herald": 1,
     "Bloomberg": 10,
-    "AP News": 3,
+    "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 58,
+    "The New York Times": 60,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 32,
+    "Financial Times": 34,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41404,18 +41404,18 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 2,
-    "Yeni Safak English": 5,
+    "Yeni Safak English": 7,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 5,
-    "Reuters": 54,
+    "Reuters": 55,
     "The Washington Post": 3,
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
     "The Economist": 1,
-    "BBC": 3,
+    "BBC": 4,
     "The Defense Post": 1,
     "Daily Cannon": 1,
     "The Daily Inqilab": 1,
@@ -41538,7 +41538,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     62,
      0
     ],
     "USA Herald": [
@@ -41553,7 +41553,7 @@
     ],
     "AP News": [
      0,
-     3,
+     4,
      0
     ],
     "Facebook": [
@@ -41563,7 +41563,7 @@
     ],
     "The New York Times": [
      0,
-     58,
+     60,
      0
     ],
     "Yardbarker": [
@@ -41583,7 +41583,7 @@
     ],
     "Financial Times": [
      0,
-     32,
+     34,
      0
     ],
     "ABNA English": [
@@ -41658,7 +41658,7 @@
     ],
     "Yeni Safak English": [
      0,
-     5,
+     7,
      0
     ],
     "DW.com": [
@@ -41688,7 +41688,7 @@
     ],
     "Reuters": [
      0,
-     54,
+     55,
      0
     ],
     "The Washington Post": [
@@ -41713,7 +41713,7 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "The Defense Post": [
@@ -42159,32 +42159,43 @@
    }
   },
   "2026-12-20": {
-   "total": 15,
-   "news": 15,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 15,
+   "neutral": 41,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 1,
-    "US": 6,
-    "GB": 1
+    "SA": 4,
+    "US": 11,
+    "GB": 10,
+    "FR": 1
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 1,
+    "Arab News": 5,
     "WSJ": 1,
-    "BBC": 1,
+    "BBC": 3,
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 3,
+    "The New York Times": 7,
     "Middle East Eye": 1,
     "United News of Bangladesh": 1,
     "Bloomberg": 1,
-    "Al-Monitor": 1
+    "Al-Monitor": 2,
+    "Reuters": 6,
+    "The Guardian": 1,
+    "Le Monde.fr": 1,
+    "Financial Times": 1,
+    "Cartoq": 1,
+    "Gulf News": 1,
+    "New Age BD": 1,
+    "cbs19.tv": 1,
+    "Israel Hayom": 1,
+    "Oil & Gas Middle East": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42194,7 +42205,7 @@
     ],
     "Arab News": [
      0,
-     1,
+     5,
      0
     ],
     "WSJ": [
@@ -42204,7 +42215,7 @@
     ],
     "BBC": [
      0,
-     1,
+     3,
      0
     ],
     "The Defense Post": [
@@ -42224,7 +42235,7 @@
     ],
     "The New York Times": [
      0,
-     3,
+     7,
      0
     ],
     "Middle East Eye": [
@@ -42243,6 +42254,56 @@
      0
     ],
     "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Reuters": [
+     0,
+     6,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "Cartoq": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "cbs19.tv": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
      0,
      1,
      0
