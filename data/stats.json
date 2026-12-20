@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 385,
-   "news": 383,
+   "total": 387,
+   "news": 385,
    "articles": 2,
    "positive": 0,
-   "neutral": 385,
+   "neutral": 387,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42197,7 +42197,7 @@
     "CGTN": 1,
     "Arab News": 47,
     "WSJ": 3,
-    "BBC": 8,
+    "BBC": 9,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
@@ -42310,7 +42310,8 @@
     "marketscreener.com": 1,
     "Yahoo": 1,
     "شبكة يافا الإخبارية": 1,
-    "thecradle.co": 1
+    "thecradle.co": 1,
+    "L'Orient Today": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42330,7 +42331,7 @@
     ],
     "BBC": [
      0,
-     8,
+     9,
      0
     ],
     "The Defense Post": [
@@ -42894,6 +42895,11 @@
      0
     ],
     "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "L'Orient Today": [
      0,
      1,
      0
