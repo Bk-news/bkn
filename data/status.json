@@ -1,17 +1,15 @@
 {
- "run": "2026-12-20T02:16:00.532Z",
+ "run": "2026-12-20T02:17:00.256Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 23,
- "feedsFailed": [
-  "The Economist: HTTP 429"
- ],
- "fetched": 771,
+ "feedsOk": 24,
+ "feedsFailed": [],
+ "fetched": 782,
  "fresh": 0,
  "world": 0,
  "analyzed": 0,
  "analyzeErrors": 0,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCAxzsF8oSPuaUjPWxSv\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCB3NhWrVxCSwEYEkW8R\"}",
  "telegram": 20,
  "royal": 0,
  "keyRejected": true,
