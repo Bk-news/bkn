@@ -40579,15 +40579,15 @@
    }
   },
   "2026-12-18": {
-   "total": 686,
-   "news": 674,
+   "total": 687,
+   "news": 675,
    "articles": 12,
    "positive": 0,
-   "neutral": 686,
+   "neutral": 687,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 189,
+    "US": 190,
     "GB": 203,
     "SA": 90,
     "JP": 3,
@@ -40613,7 +40613,7 @@
     "Al-Monitor": 32,
     "Bloomberg.com": 4,
     "Nikkei Asia": 3,
-    "AP News": 7,
+    "AP News": 8,
     "وكالة الأنباء السعودية": 2,
     "Vietnam.vn": 2,
     "Bluefield Daily Telegraph": 1,
@@ -40811,7 +40811,7 @@
     ],
     "AP News": [
      0,
-     7,
+     8,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 479,
-   "news": 478,
+   "total": 481,
+   "news": 480,
    "articles": 1,
    "positive": 0,
-   "neutral": 479,
+   "neutral": 481,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 104,
+    "GB": 106,
     "SA": 75,
     "US": 116,
     "FR": 6,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 38,
+    "Financial Times": 40,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41586,7 +41586,7 @@
     ],
     "Financial Times": [
      0,
-     38,
+     40,
      0
     ],
     "ABNA English": [
@@ -42177,35 +42177,35 @@
    }
   },
   "2026-12-20": {
-   "total": 76,
-   "news": 76,
-   "articles": 0,
+   "total": 113,
+   "news": 112,
+   "articles": 1,
    "positive": 0,
-   "neutral": 76,
+   "neutral": 113,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 6,
-    "US": 16,
-    "GB": 16,
-    "FR": 1
+    "SA": 14,
+    "US": 27,
+    "GB": 25,
+    "FR": 3
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 7,
+    "Arab News": 13,
     "WSJ": 1,
-    "BBC": 4,
+    "BBC": 6,
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 10,
+    "The New York Times": 15,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
-    "Bloomberg": 1,
-    "Al-Monitor": 2,
-    "Reuters": 9,
-    "The Guardian": 2,
+    "Bloomberg": 2,
+    "Al-Monitor": 5,
+    "Reuters": 14,
+    "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
     "Cartoq": 1,
@@ -42231,10 +42231,20 @@
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 2,
     "The Siasat Daily": 1,
     "DD News": 1,
-    "The Straits Times": 1
+    "The Straits Times": 1,
+    "Investing.com": 1,
+    "وكالة الأنباء السعودية": 1,
+    "The Washington Post": 1,
+    "Saudi Gazette": 3,
+    "France 24": 2,
+    "The Economist": 1,
+    "Investing.com India": 1,
+    "وكالة الانباء الاردنية": 1,
+    "Forbes Middle East": 1,
+    "Arise News": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42244,7 +42254,7 @@
     ],
     "Arab News": [
      0,
-     7,
+     13,
      0
     ],
     "WSJ": [
@@ -42254,7 +42264,7 @@
     ],
     "BBC": [
      0,
-     4,
+     6,
      0
     ],
     "The Defense Post": [
@@ -42274,7 +42284,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     15,
      0
     ],
     "Middle East Eye": [
@@ -42289,22 +42299,22 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     5,
      0
     ],
     "Reuters": [
      0,
-     9,
+     14,
      0
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "Le Monde.fr": [
@@ -42434,7 +42444,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "The Siasat Daily": [
@@ -42448,6 +42458,56 @@
      0
     ],
     "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "France 24": [
+     0,
+     2,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com India": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء الاردنية": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Arise News": [
      0,
      1,
      0
