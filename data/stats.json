@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 500,
-   "news": 499,
+   "total": 501,
+   "news": 500,
    "articles": 1,
    "positive": 0,
-   "neutral": 500,
+   "neutral": 501,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 116,
+    "GB": 117,
     "SA": 76,
     "US": 122,
     "FR": 6,
@@ -41415,7 +41415,7 @@
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
     "The Economist": 1,
-    "BBC": 4,
+    "BBC": 5,
     "The Defense Post": 1,
     "Daily Cannon": 1,
     "The Daily Inqilab": 1,
@@ -41716,7 +41716,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "The Defense Post": [
@@ -42177,34 +42177,34 @@
    }
   },
   "2026-12-20": {
-   "total": 300,
-   "news": 298,
+   "total": 308,
+   "news": 306,
    "articles": 2,
    "positive": 0,
-   "neutral": 300,
+   "neutral": 308,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "SA": 48,
-    "US": 61,
-    "GB": 59,
+    "SA": 49,
+    "US": 62,
+    "GB": 62,
     "FR": 4
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 39,
+    "Arab News": 40,
     "WSJ": 2,
     "BBC": 6,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 39,
+    "The New York Times": 40,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
     "Al-Monitor": 11,
-    "Reuters": 48,
+    "Reuters": 51,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
@@ -42289,7 +42289,10 @@
     "Marine Link": 1,
     "صحيفة مال": 1,
     "Ynetnews": 1,
-    "https://houseofsaud.com/": 1
+    "https://houseofsaud.com/": 1,
+    "IntelliNews": 1,
+    "وزارة الخارجية الإماراتية": 1,
+    "jawlah.co": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42299,7 +42302,7 @@
     ],
     "Arab News": [
      0,
-     39,
+     40,
      0
     ],
     "WSJ": [
@@ -42329,7 +42332,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     40,
      0
     ],
     "Middle East Eye": [
@@ -42354,7 +42357,7 @@
     ],
     "Reuters": [
      0,
-     48,
+     51,
      0
     ],
     "The Guardian": [
@@ -42778,6 +42781,21 @@
      0
     ],
     "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "وزارة الخارجية الإماراتية": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
      0,
      1,
      0
