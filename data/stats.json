@@ -40579,17 +40579,17 @@
    }
   },
   "2026-12-18": {
-   "total": 674,
-   "news": 662,
+   "total": 675,
+   "news": 663,
    "articles": 12,
    "positive": 0,
-   "neutral": 674,
+   "neutral": 675,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 187,
     "GB": 198,
-    "SA": 85,
+    "SA": 86,
     "JP": 3,
     "FR": 1,
     "HK": 3
@@ -40600,7 +40600,7 @@
     "Reuters": 130,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
-    "Arab News": 74,
+    "Arab News": 75,
     "Upstream Online": 1,
     "Formula 1": 13,
     "houseofsaud.com": 22,
@@ -40746,7 +40746,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "Upstream Online": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 407,
-   "news": 406,
+   "total": 419,
+   "news": 418,
    "articles": 1,
    "positive": 0,
-   "neutral": 407,
+   "neutral": 419,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 4,
    "countries": {
-    "GB": 80,
-    "SA": 65,
-    "US": 97,
+    "GB": 86,
+    "SA": 66,
+    "US": 101,
     "FR": 5,
     "DE": 2,
     "JP": 1
@@ -41380,16 +41380,16 @@
     "Howl.link": 4,
     "The New Arab": 1,
     "The Guardian": 4,
-    "Arab News": 56,
+    "Arab News": 57,
     "USA Herald": 1,
     "Bloomberg": 10,
     "AP News": 3,
     "Facebook": 2,
-    "The New York Times": 52,
+    "The New York Times": 56,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 28,
+    "Financial Times": 29,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41410,7 +41410,7 @@
     "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 4,
-    "Reuters": 44,
+    "Reuters": 49,
     "The Washington Post": 3,
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
@@ -41501,7 +41501,8 @@
     "Tennisuptodate.com": 1,
     "MyMMANews": 1,
     "New Age BD": 1,
-    "Palestine Chronicle": 1
+    "Palestine Chronicle": 1,
+    "وكالة الانباء الاردنية": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41536,7 +41537,7 @@
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "USA Herald": [
@@ -41561,7 +41562,7 @@
     ],
     "The New York Times": [
      0,
-     52,
+     56,
      0
     ],
     "Yardbarker": [
@@ -41581,7 +41582,7 @@
     ],
     "Financial Times": [
      0,
-     28,
+     29,
      0
     ],
     "ABNA English": [
@@ -41686,7 +41687,7 @@
     ],
     "Reuters": [
      0,
-     44,
+     49,
      0
     ],
     "The Washington Post": [
@@ -42140,6 +42141,72 @@
      0
     ],
     "Palestine Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء الاردنية": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-20": {
+   "total": 8,
+   "news": 8,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 8,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "SA": 1,
+    "US": 1,
+    "GB": 1
+   },
+   "topics": {},
+   "sources": {
+    "CGTN": 1,
+    "Arab News": 1,
+    "WSJ": 1,
+    "BBC": 1,
+    "The Defense Post": 2,
+    "The Express Tribune": 1,
+    "جريدة القدس": 1
+   },
+   "sourceTone": {
+    "CGTN": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     2,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "جريدة القدس": [
      0,
      1,
      0
