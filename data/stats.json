@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 510,
-   "news": 509,
+   "total": 511,
+   "news": 510,
    "articles": 1,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 121,
+    "GB": 122,
     "SA": 77,
     "US": 126,
     "FR": 6,
@@ -41410,7 +41410,7 @@
     "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 5,
-    "Reuters": 71,
+    "Reuters": 72,
     "The Washington Post": 4,
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
@@ -41691,7 +41691,7 @@
     ],
     "Reuters": [
      0,
-     71,
+     72,
      0
     ],
     "The Washington Post": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 330,
-   "news": 328,
+   "total": 369,
+   "news": 367,
    "articles": 2,
    "positive": 0,
-   "neutral": 330,
+   "neutral": 369,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 51,
-    "US": 68,
-    "GB": 66,
+    "SA": 54,
+    "US": 80,
+    "GB": 78,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42195,21 +42195,21 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 41,
+    "Arab News": 46,
     "WSJ": 3,
-    "BBC": 6,
+    "BBC": 8,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 43,
+    "The New York Times": 54,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 3,
     "Al-Monitor": 11,
-    "Reuters": 55,
+    "Reuters": 63,
     "The Guardian": 3,
     "Le Monde.fr": 1,
-    "Financial Times": 2,
+    "Financial Times": 4,
     "Cartoq": 1,
     "Gulf News": 3,
     "New Age BD": 1,
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 8,
+    "Yeni Safak English": 9,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42229,7 +42229,7 @@
     "Telangana Today": 1,
     "صوت الإمارات": 1,
     "اسلام تايمز": 2,
-    "AP News": 3,
+    "AP News": 4,
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
@@ -42247,12 +42247,12 @@
     "وكالة الانباء الاردنية": 1,
     "Forbes Middle East": 1,
     "Arise News": 1,
-    "houseofsaud.com": 21,
+    "houseofsaud.com": 23,
     "EEAS": 1,
     "Tempo.co English": 1,
     "Daily Observer": 1,
     "blog.google": 1,
-    "Anadolu Ajansı": 3,
+    "Anadolu Ajansı": 4,
     "The Times of India": 1,
     "شفق نيوز": 1,
     "FWDstart": 1,
@@ -42298,7 +42298,13 @@
     "Spiegel": 1,
     "Crowdfund Insider": 1,
     "ummid.com": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "The Arab Daily News": 1,
+    "The New Arab": 1,
+    "ClashReport": 1,
+    "A News": 1,
+    "Hiiraan Online": 1,
+    "Construction Review": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42308,7 +42314,7 @@
     ],
     "Arab News": [
      0,
-     41,
+     46,
      0
     ],
     "WSJ": [
@@ -42318,7 +42324,7 @@
     ],
     "BBC": [
      0,
-     6,
+     8,
      0
     ],
     "The Defense Post": [
@@ -42338,7 +42344,7 @@
     ],
     "The New York Times": [
      0,
-     43,
+     54,
      0
     ],
     "Middle East Eye": [
@@ -42363,7 +42369,7 @@
     ],
     "Reuters": [
      0,
-     55,
+     63,
      0
     ],
     "The Guardian": [
@@ -42378,7 +42384,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     4,
      0
     ],
     "Cartoq": [
@@ -42423,7 +42429,7 @@
     ],
     "Yeni Safak English": [
      0,
-     8,
+     9,
      0
     ],
     "Hotelier Middle East": [
@@ -42478,7 +42484,7 @@
     ],
     "AP News": [
      0,
-     3,
+     4,
      0
     ],
     "www.daily-sun.com": [
@@ -42568,7 +42574,7 @@
     ],
     "houseofsaud.com": [
      0,
-     21,
+     23,
      0
     ],
     "EEAS": [
@@ -42593,7 +42599,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     3,
+     4,
      0
     ],
     "The Times of India": [
@@ -42822,6 +42828,36 @@
      0
     ],
     "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Daily News": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "Construction Review": [
      0,
      1,
      0
