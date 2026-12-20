@@ -42159,16 +42159,16 @@
    }
   },
   "2026-12-20": {
-   "total": 14,
-   "news": 14,
+   "total": 15,
+   "news": 15,
    "articles": 0,
    "positive": 0,
-   "neutral": 14,
+   "neutral": 15,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 1,
-    "US": 5,
+    "US": 6,
     "GB": 1
    },
    "topics": {},
@@ -42183,7 +42183,8 @@
     "The New York Times": 3,
     "Middle East Eye": 1,
     "United News of Bangladesh": 1,
-    "Bloomberg": 1
+    "Bloomberg": 1,
+    "Al-Monitor": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42237,6 +42238,11 @@
      0
     ],
     "Bloomberg": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
      0,
      1,
      0
