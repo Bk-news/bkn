@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 512,
-   "news": 511,
+   "total": 513,
+   "news": 512,
    "articles": 1,
    "positive": 0,
-   "neutral": 512,
+   "neutral": 513,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 123,
+    "GB": 124,
     "SA": 77,
     "US": 126,
     "FR": 6,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 41,
+    "Financial Times": 42,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41586,7 +41586,7 @@
     ],
     "Financial Times": [
      0,
-     41,
+     42,
      0
     ],
     "ABNA English": [
@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 391,
-   "news": 389,
+   "total": 392,
+   "news": 390,
    "articles": 2,
    "positive": 0,
-   "neutral": 391,
+   "neutral": 392,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42311,7 +42311,8 @@
     "Yahoo": 2,
     "شبكة يافا الإخبارية": 1,
     "thecradle.co": 1,
-    "L'Orient Today": 1
+    "L'Orient Today": 1,
+    "ThePrint": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42900,6 +42901,11 @@
      0
     ],
     "L'Orient Today": [
+     0,
+     1,
+     0
+    ],
+    "ThePrint": [
      0,
      1,
      0
