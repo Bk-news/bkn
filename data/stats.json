@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 473,
-   "news": 472,
+   "total": 474,
+   "news": 473,
    "articles": 1,
    "positive": 0,
-   "neutral": 473,
+   "neutral": 474,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 103,
+    "GB": 104,
     "SA": 75,
     "US": 111,
     "FR": 6,
@@ -41410,7 +41410,7 @@
     "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 5,
-    "Reuters": 56,
+    "Reuters": 57,
     "The Washington Post": 3,
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
@@ -41691,7 +41691,7 @@
     ],
     "Reuters": [
      0,
-     56,
+     57,
      0
     ],
     "The Washington Post": [
@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 67,
-   "news": 67,
+   "total": 69,
+   "news": 69,
    "articles": 0,
    "positive": 0,
-   "neutral": 67,
+   "neutral": 69,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 5,
-    "US": 14,
+    "US": 15,
     "GB": 16,
     "FR": 1
    },
@@ -42199,7 +42199,7 @@
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 9,
+    "The New York Times": 10,
     "Middle East Eye": 1,
     "United News of Bangladesh": 1,
     "Bloomberg": 1,
@@ -42228,7 +42228,8 @@
     "صوت الإمارات": 1,
     "اسلام تايمز": 2,
     "AP News": 1,
-    "www.daily-sun.com": 1
+    "www.daily-sun.com": 1,
+    "Aaj TV": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42268,7 +42269,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     10,
      0
     ],
     "Middle East Eye": [
@@ -42412,6 +42413,11 @@
      0
     ],
     "www.daily-sun.com": [
+     0,
+     1,
+     0
+    ],
+    "Aaj TV": [
      0,
      1,
      0
