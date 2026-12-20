@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 419,
-   "news": 418,
+   "total": 425,
+   "news": 424,
    "articles": 1,
    "positive": 0,
-   "neutral": 419,
+   "neutral": 425,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 86,
+    "GB": 88,
     "SA": 66,
-    "US": 101,
+    "US": 103,
     "FR": 5,
     "DE": 2,
     "JP": 1
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 29,
+    "Financial Times": 31,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41404,7 +41404,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 2,
-    "Yeni Safak English": 4,
+    "Yeni Safak English": 5,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41449,7 +41449,7 @@
     "Al Jazeera": 2,
     "Daily Observer": 1,
     "Breakingthenews.net": 1,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 5,
     "Electric Vehicles": 1,
     "Business Insider Africa": 1,
     "IntelliNews": 1,
@@ -41465,7 +41465,7 @@
     "MMA Junkie": 1,
     "Egyptian Gazette": 1,
     "Emirates 24|7": 1,
-    "WSJ": 3,
+    "WSJ": 4,
     "Goal.com": 1,
     "ANHA": 1,
     "Jordan Times": 1,
@@ -41502,7 +41502,8 @@
     "MyMMANews": 1,
     "New Age BD": 1,
     "Palestine Chronicle": 1,
-    "وكالة الانباء الاردنية": 1
+    "وكالة الانباء الاردنية": 1,
+    "jawlah.co": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41582,7 +41583,7 @@
     ],
     "Financial Times": [
      0,
-     29,
+     31,
      0
     ],
     "ABNA English": [
@@ -41657,7 +41658,7 @@
     ],
     "Yeni Safak English": [
      0,
-     4,
+     5,
      0
     ],
     "DW.com": [
@@ -41882,7 +41883,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "Electric Vehicles": [
@@ -41962,7 +41963,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Goal.com": [
@@ -42146,6 +42147,11 @@
      0
     ],
     "وكالة الانباء الاردنية": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
      0,
      1,
      0
