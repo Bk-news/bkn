@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 60,
-   "news": 60,
+   "total": 63,
+   "news": 63,
    "articles": 0,
    "positive": 0,
-   "neutral": 60,
+   "neutral": 63,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 5,
-    "US": 12,
+    "US": 13,
     "GB": 14,
     "FR": 1
    },
@@ -42225,7 +42225,9 @@
     "CEOWORLD magazine": 1,
     "Breakingthenews.net": 1,
     "Telangana Today": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "اسلام تايمز": 2,
+    "AP News": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42394,6 +42396,16 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     2,
+     0
+    ],
+    "AP News": [
      0,
      1,
      0
