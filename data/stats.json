@@ -42177,34 +42177,34 @@
    }
   },
   "2026-12-20": {
-   "total": 210,
-   "news": 209,
-   "articles": 1,
+   "total": 250,
+   "news": 248,
+   "articles": 2,
    "positive": 0,
-   "neutral": 210,
+   "neutral": 250,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 29,
-    "US": 40,
-    "GB": 32,
-    "FR": 3
+    "SA": 41,
+    "US": 53,
+    "GB": 38,
+    "FR": 4
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 29,
-    "WSJ": 1,
+    "Arab News": 35,
+    "WSJ": 2,
     "BBC": 6,
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 25,
+    "The New York Times": 31,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
-    "Al-Monitor": 7,
-    "Reuters": 22,
+    "Al-Monitor": 11,
+    "Reuters": 27,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
@@ -42227,7 +42227,7 @@
     "Telangana Today": 1,
     "صوت الإمارات": 1,
     "اسلام تايمز": 2,
-    "AP News": 1,
+    "AP News": 3,
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
@@ -42236,21 +42236,21 @@
     "DD News": 1,
     "The Straits Times": 1,
     "Investing.com": 2,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "The Washington Post": 1,
-    "Saudi Gazette": 6,
-    "France 24": 2,
-    "The Economist": 1,
+    "Saudi Gazette": 13,
+    "France 24": 3,
+    "The Economist": 2,
     "Investing.com India": 1,
     "وكالة الانباء الاردنية": 1,
     "Forbes Middle East": 1,
     "Arise News": 1,
-    "houseofsaud.com": 12,
+    "houseofsaud.com": 14,
     "EEAS": 1,
     "Tempo.co English": 1,
     "Daily Observer": 1,
     "blog.google": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "The Times of India": 1,
     "شفق نيوز": 1,
     "FWDstart": 1,
@@ -42282,7 +42282,10 @@
     "Formula 1": 1,
     "Zawya": 1,
     "UFCESPANOL.com": 1,
-    "Coinpaper": 1
+    "Coinpaper": 1,
+    "The National": 1,
+    "وكالة فيديو الإخبارية": 1,
+    "Legit.ng": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42292,12 +42295,12 @@
     ],
     "Arab News": [
      0,
-     29,
+     35,
      0
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "BBC": [
@@ -42322,7 +42325,7 @@
     ],
     "The New York Times": [
      0,
-     25,
+     31,
      0
     ],
     "Middle East Eye": [
@@ -42342,12 +42345,12 @@
     ],
     "Al-Monitor": [
      0,
-     7,
+     11,
      0
     ],
     "Reuters": [
      0,
-     22,
+     27,
      0
     ],
     "The Guardian": [
@@ -42462,7 +42465,7 @@
     ],
     "AP News": [
      0,
-     1,
+     3,
      0
     ],
     "www.daily-sun.com": [
@@ -42507,7 +42510,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "The Washington Post": [
@@ -42517,17 +42520,17 @@
     ],
     "Saudi Gazette": [
      0,
-     6,
+     13,
      0
     ],
     "France 24": [
      0,
-     2,
+     3,
      0
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Investing.com India": [
@@ -42552,7 +42555,7 @@
     ],
     "houseofsaud.com": [
      0,
-     12,
+     14,
      0
     ],
     "EEAS": [
@@ -42577,7 +42580,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "The Times of India": [
@@ -42736,6 +42739,21 @@
      0
     ],
     "Coinpaper": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "وكالة فيديو الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Legit.ng": [
      0,
      1,
      0
