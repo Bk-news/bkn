@@ -40579,15 +40579,15 @@
    }
   },
   "2026-12-18": {
-   "total": 702,
-   "news": 690,
+   "total": 704,
+   "news": 692,
    "articles": 12,
    "positive": 0,
-   "neutral": 702,
+   "neutral": 704,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 192,
+    "US": 194,
     "GB": 212,
     "SA": 94,
     "JP": 3,
@@ -40634,7 +40634,7 @@
     "شبكة يافا الإخبارية": 1,
     "The National": 2,
     "Tasnim": 1,
-    "Bloomberg": 8,
+    "Bloomberg": 10,
     "The Guardian": 5,
     "Condé Nast Traveller Middle East": 1,
     "TRT World": 1,
@@ -40916,7 +40916,7 @@
     ],
     "Bloomberg": [
      0,
-     8,
+     10,
      0
     ],
     "The Guardian": [
@@ -42177,15 +42177,15 @@
    }
   },
   "2026-12-20": {
-   "total": 378,
-   "news": 376,
+   "total": 381,
+   "news": 379,
    "articles": 2,
    "positive": 0,
-   "neutral": 378,
+   "neutral": 381,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 54,
+    "SA": 55,
     "US": 85,
     "GB": 78,
     "FR": 4,
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 46,
+    "Arab News": 47,
     "WSJ": 3,
     "BBC": 8,
     "The Defense Post": 3,
@@ -42306,7 +42306,9 @@
     "Hiiraan Online": 1,
     "Construction Review": 1,
     "AOL.com": 1,
-    "CNBC": 1
+    "CNBC": 1,
+    "marketscreener.com": 1,
+    "Yahoo": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42316,7 +42318,7 @@
     ],
     "Arab News": [
      0,
-     46,
+     47,
      0
     ],
     "WSJ": [
@@ -42870,6 +42872,16 @@
      0
     ],
     "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
      0,
      1,
      0
