@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 397,
-   "news": 394,
+   "total": 399,
+   "news": 396,
    "articles": 3,
    "positive": 0,
-   "neutral": 397,
+   "neutral": 399,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 10,
+    "Yeni Safak English": 11,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42312,7 +42312,8 @@
     "شبكة يافا الإخبارية": 1,
     "thecradle.co": 1,
     "L'Orient Today": 1,
-    "ThePrint": 1
+    "ThePrint": 1,
+    "Turf Diario": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42437,7 +42438,7 @@
     ],
     "Yeni Safak English": [
      0,
-     10,
+     11,
      0
     ],
     "Hotelier Middle East": [
@@ -42906,6 +42907,11 @@
      0
     ],
     "ThePrint": [
+     0,
+     1,
+     0
+    ],
+    "Turf Diario": [
      0,
      1,
      0
