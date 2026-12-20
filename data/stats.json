@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 683,
-   "news": 671,
+   "total": 684,
+   "news": 672,
    "articles": 12,
    "positive": 0,
-   "neutral": 683,
+   "neutral": 684,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 189,
-    "GB": 201,
+    "GB": 202,
     "SA": 89,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 10,
-    "Reuters": 133,
+    "Reuters": 134,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 78,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     133,
+     134,
      0
     ],
     "Ynetnews": [
@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 63,
-   "news": 63,
+   "total": 64,
+   "news": 64,
    "articles": 0,
    "positive": 0,
-   "neutral": 63,
+   "neutral": 64,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42227,7 +42227,8 @@
     "Telangana Today": 1,
     "صوت الإمارات": 1,
     "اسلام تايمز": 2,
-    "AP News": 1
+    "AP News": 1,
+    "www.daily-sun.com": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42406,6 +42407,11 @@
      0
     ],
     "AP News": [
+     0,
+     1,
+     0
+    ],
+    "www.daily-sun.com": [
      0,
      1,
      0
