@@ -42159,16 +42159,16 @@
    }
   },
   "2026-12-20": {
-   "total": 9,
-   "news": 9,
+   "total": 11,
+   "news": 11,
    "articles": 0,
    "positive": 0,
-   "neutral": 9,
+   "neutral": 11,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 1,
-    "US": 2,
+    "US": 3,
     "GB": 1
    },
    "topics": {},
@@ -42180,7 +42180,8 @@
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 1
+    "The New York Times": 2,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42219,6 +42220,11 @@
      0
     ],
     "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
