@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 490,
-   "news": 489,
+   "total": 491,
+   "news": 490,
    "articles": 1,
    "positive": 0,
-   "neutral": 490,
+   "neutral": 491,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -41404,7 +41404,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 2,
-    "Yeni Safak English": 16,
+    "Yeni Safak English": 17,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41661,7 +41661,7 @@
     ],
     "Yeni Safak English": [
      0,
-     16,
+     17,
      0
     ],
     "DW.com": [
@@ -42177,39 +42177,39 @@
    }
   },
   "2026-12-20": {
-   "total": 137,
-   "news": 136,
+   "total": 166,
+   "news": 165,
    "articles": 1,
    "positive": 0,
-   "neutral": 137,
+   "neutral": 166,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 18,
-    "US": 30,
+    "SA": 19,
+    "US": 31,
     "GB": 26,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 19,
+    "Arab News": 21,
     "WSJ": 1,
     "BBC": 6,
     "The Defense Post": 2,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 18,
+    "The New York Times": 19,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
-    "Al-Monitor": 5,
+    "Al-Monitor": 6,
     "Reuters": 15,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
     "Cartoq": 1,
-    "Gulf News": 2,
+    "Gulf News": 3,
     "New Age BD": 1,
     "cbs19.tv": 1,
     "Israel Hayom": 1,
@@ -42220,7 +42220,7 @@
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
-    "Iran International": 1,
+    "Iran International": 2,
     "The AFC": 1,
     "CEOWORLD magazine": 1,
     "Breakingthenews.net": 1,
@@ -42235,27 +42235,42 @@
     "The Siasat Daily": 1,
     "DD News": 1,
     "The Straits Times": 1,
-    "Investing.com": 1,
+    "Investing.com": 2,
     "وكالة الأنباء السعودية": 1,
     "The Washington Post": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 4,
     "France 24": 2,
     "The Economist": 1,
     "Investing.com India": 1,
     "وكالة الانباء الاردنية": 1,
     "Forbes Middle East": 1,
     "Arise News": 1,
-    "houseofsaud.com": 4,
+    "houseofsaud.com": 9,
     "EEAS": 1,
     "Tempo.co English": 1,
     "Daily Observer": 1,
     "blog.google": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "The Times of India": 1,
     "شفق نيوز": 1,
     "FWDstart": 1,
     "Türkiye Today": 1,
-    "Cartoon Brew": 1
+    "Cartoon Brew": 1,
+    "Daily Sabah": 1,
+    "Al Jazeera": 1,
+    "سانا": 1,
+    "БТА": 1,
+    "TradingView": 1,
+    "NDTV": 1,
+    "The Jerusalem Post": 1,
+    "Wamda": 1,
+    "Middle East Online": 1,
+    "Euronews.com": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Arabian Business": 1,
+    "www.marketscreener.com": 1,
+    "Avi-Go": 1,
+    "Jordan Times": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42265,7 +42280,7 @@
     ],
     "Arab News": [
      0,
-     19,
+     21,
      0
     ],
     "WSJ": [
@@ -42295,7 +42310,7 @@
     ],
     "The New York Times": [
      0,
-     18,
+     19,
      0
     ],
     "Middle East Eye": [
@@ -42315,7 +42330,7 @@
     ],
     "Al-Monitor": [
      0,
-     5,
+     6,
      0
     ],
     "Reuters": [
@@ -42345,7 +42360,7 @@
     ],
     "Gulf News": [
      0,
-     2,
+     3,
      0
     ],
     "New Age BD": [
@@ -42400,7 +42415,7 @@
     ],
     "Iran International": [
      0,
-     1,
+     2,
      0
     ],
     "The AFC": [
@@ -42475,7 +42490,7 @@
     ],
     "Investing.com": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -42490,7 +42505,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     4,
      0
     ],
     "France 24": [
@@ -42525,7 +42540,7 @@
     ],
     "houseofsaud.com": [
      0,
-     4,
+     9,
      0
     ],
     "EEAS": [
@@ -42550,7 +42565,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "The Times of India": [
@@ -42574,6 +42589,81 @@
      0
     ],
     "Cartoon Brew": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "БТА": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Wamda": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Euronews.com": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
+     0,
+     1,
+     0
+    ],
+    "Jordan Times": [
      0,
      1,
      0
