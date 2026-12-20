@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 200,
-   "news": 199,
+   "total": 202,
+   "news": 201,
    "articles": 1,
    "positive": 0,
-   "neutral": 200,
+   "neutral": 202,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 27,
     "US": 39,
-    "GB": 29,
+    "GB": 30,
     "FR": 3
    },
    "topics": {},
@@ -42204,7 +42204,7 @@
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
     "Al-Monitor": 7,
-    "Reuters": 19,
+    "Reuters": 20,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
@@ -42278,7 +42278,8 @@
     "ESPN": 1,
     "Yemen Online": 1,
     "Crypto Briefing": 1,
-    "NewsCord": 1
+    "NewsCord": 1,
+    "Formula 1": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42343,7 +42344,7 @@
     ],
     "Reuters": [
      0,
-     19,
+     20,
      0
     ],
     "The Guardian": [
@@ -42712,6 +42713,11 @@
      0
     ],
     "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
      0,
      1,
      0
