@@ -42177,15 +42177,15 @@
    }
   },
   "2026-12-20": {
-   "total": 74,
-   "news": 74,
+   "total": 76,
+   "news": 76,
    "articles": 0,
    "positive": 0,
-   "neutral": 74,
+   "neutral": 76,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "SA": 5,
+    "SA": 6,
     "US": 16,
     "GB": 16,
     "FR": 1
@@ -42193,7 +42193,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 6,
+    "Arab News": 7,
     "WSJ": 1,
     "BBC": 4,
     "The Defense Post": 2,
@@ -42233,7 +42233,8 @@
     "Al Arabiya English": 1,
     "Bloomberg.com": 1,
     "The Siasat Daily": 1,
-    "DD News": 1
+    "DD News": 1,
+    "The Straits Times": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42243,7 +42244,7 @@
     ],
     "Arab News": [
      0,
-     6,
+     7,
      0
     ],
     "WSJ": [
@@ -42442,6 +42443,11 @@
      0
     ],
     "DD News": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
      0,
      1,
      0
