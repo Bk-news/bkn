@@ -41357,11 +41357,11 @@
    }
   },
   "2026-12-19": {
-   "total": 454,
-   "news": 453,
+   "total": 456,
+   "news": 455,
    "articles": 1,
    "positive": 0,
-   "neutral": 454,
+   "neutral": 456,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -41404,7 +41404,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 2,
-    "Yeni Safak English": 10,
+    "Yeni Safak English": 11,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41504,7 +41504,8 @@
     "Palestine Chronicle": 1,
     "وكالة الانباء الاردنية": 1,
     "jawlah.co": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "https://hrtoday.in/": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41659,7 +41660,7 @@
     ],
     "Yeni Safak English": [
      0,
-     10,
+     11,
      0
     ],
     "DW.com": [
@@ -42161,21 +42162,26 @@
      0,
      1,
      0
+    ],
+    "https://hrtoday.in/": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-20": {
-   "total": 51,
-   "news": 51,
+   "total": 52,
+   "news": 52,
    "articles": 0,
    "positive": 0,
-   "neutral": 51,
+   "neutral": 52,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 4,
     "US": 11,
-    "GB": 10,
+    "GB": 11,
     "FR": 1
    },
    "topics": {},
@@ -42195,7 +42201,7 @@
     "Reuters": 6,
     "The Guardian": 1,
     "Le Monde.fr": 1,
-    "Financial Times": 1,
+    "Financial Times": 2,
     "Cartoq": 1,
     "Gulf News": 2,
     "New Age BD": 1,
@@ -42290,7 +42296,7 @@
     ],
     "Financial Times": [
      0,
-     1,
+     2,
      0
     ],
     "Cartoq": [
