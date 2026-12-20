@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 699,
-   "news": 687,
+   "total": 700,
+   "news": 688,
    "articles": 12,
    "positive": 0,
-   "neutral": 699,
+   "neutral": 700,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 191,
-    "GB": 210,
+    "GB": 211,
     "SA": 94,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 10,
-    "Reuters": 142,
+    "Reuters": 143,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 83,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     142,
+     143,
      0
     ],
     "Ynetnews": [
@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 507,
-   "news": 506,
+   "total": 508,
+   "news": 507,
    "articles": 1,
    "positive": 0,
-   "neutral": 507,
+   "neutral": 508,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 121,
     "SA": 76,
-    "US": 124,
+    "US": 125,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41385,7 +41385,7 @@
     "Bloomberg": 15,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 68,
+    "The New York Times": 69,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41566,7 +41566,7 @@
     ],
     "The New York Times": [
      0,
-     68,
+     69,
      0
     ],
     "Yardbarker": [
@@ -42177,18 +42177,19 @@
    }
   },
   "2026-12-20": {
-   "total": 320,
-   "news": 318,
+   "total": 321,
+   "news": 319,
    "articles": 2,
    "positive": 0,
-   "neutral": 320,
+   "neutral": 321,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 50,
     "US": 67,
     "GB": 65,
-    "FR": 4
+    "FR": 4,
+    "DE": 1
    },
    "topics": {},
    "sources": {
@@ -42292,7 +42293,8 @@
     "https://houseofsaud.com/": 1,
     "IntelliNews": 2,
     "وزارة الخارجية الإماراتية": 1,
-    "jawlah.co": 1
+    "jawlah.co": 1,
+    "Spiegel": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42796,6 +42798,11 @@
      0
     ],
     "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
      0,
      1,
      0
