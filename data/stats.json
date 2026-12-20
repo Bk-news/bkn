@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 382,
-   "news": 380,
+   "total": 385,
+   "news": 383,
    "articles": 2,
    "positive": 0,
-   "neutral": 382,
+   "neutral": 385,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 55,
     "US": 85,
-    "GB": 78,
+    "GB": 79,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42206,7 +42206,7 @@
     "United News of Bangladesh": 1,
     "Bloomberg": 3,
     "Al-Monitor": 11,
-    "Reuters": 63,
+    "Reuters": 64,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 4,
@@ -42254,7 +42254,7 @@
     "blog.google": 1,
     "Anadolu Ajansı": 4,
     "The Times of India": 1,
-    "شفق نيوز": 1,
+    "شفق نيوز": 2,
     "FWDstart": 1,
     "Türkiye Today": 1,
     "Cartoon Brew": 1,
@@ -42309,7 +42309,8 @@
     "CNBC": 1,
     "marketscreener.com": 1,
     "Yahoo": 1,
-    "شبكة يافا الإخبارية": 1
+    "شبكة يافا الإخبارية": 1,
+    "thecradle.co": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42374,7 +42375,7 @@
     ],
     "Reuters": [
      0,
-     63,
+     64,
      0
     ],
     "The Guardian": [
@@ -42614,7 +42615,7 @@
     ],
     "شفق نيوز": [
      0,
-     1,
+     2,
      0
     ],
     "FWDstart": [
@@ -42888,6 +42889,11 @@
      0
     ],
     "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
      0,
      1,
      0
