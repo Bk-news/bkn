@@ -42159,16 +42159,16 @@
    }
   },
   "2026-12-20": {
-   "total": 13,
-   "news": 13,
+   "total": 14,
+   "news": 14,
    "articles": 0,
    "positive": 0,
-   "neutral": 13,
+   "neutral": 14,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 1,
-    "US": 4,
+    "US": 5,
     "GB": 1
    },
    "topics": {},
@@ -42182,7 +42182,8 @@
     "جريدة القدس": 1,
     "The New York Times": 3,
     "Middle East Eye": 1,
-    "United News of Bangladesh": 1
+    "United News of Bangladesh": 1,
+    "Bloomberg": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42231,6 +42232,11 @@
      0
     ],
     "United News of Bangladesh": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
      0,
      1,
      0
