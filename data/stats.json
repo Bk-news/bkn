@@ -42159,11 +42159,11 @@
    }
   },
   "2026-12-20": {
-   "total": 12,
-   "news": 12,
+   "total": 13,
+   "news": 13,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 13,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42181,7 +42181,8 @@
     "The Express Tribune": 1,
     "جريدة القدس": 1,
     "The New York Times": 3,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "United News of Bangladesh": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42225,6 +42226,11 @@
      0
     ],
     "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "United News of Bangladesh": [
      0,
      1,
      0
