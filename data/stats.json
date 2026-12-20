@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 468,
-   "news": 467,
+   "total": 471,
+   "news": 470,
    "articles": 1,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 471,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 102,
     "SA": 75,
-    "US": 109,
+    "US": 111,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41382,7 +41382,7 @@
     "The Guardian": 4,
     "Arab News": 66,
     "USA Herald": 1,
-    "Bloomberg": 10,
+    "Bloomberg": 11,
     "AP News": 4,
     "Facebook": 2,
     "The New York Times": 61,
@@ -41449,7 +41449,7 @@
     "Al Jazeera": 2,
     "Daily Observer": 1,
     "Breakingthenews.net": 1,
-    "Bloomberg.com": 5,
+    "Bloomberg.com": 6,
     "Electric Vehicles": 1,
     "Business Insider Africa": 1,
     "IntelliNews": 1,
@@ -41505,7 +41505,8 @@
     "وكالة الانباء الاردنية": 1,
     "jawlah.co": 1,
     "Iran International": 1,
-    "https://hrtoday.in/": 1
+    "https://hrtoday.in/": 1,
+    "Fast Company Middle East": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41550,7 +41551,7 @@
     ],
     "Bloomberg": [
      0,
-     10,
+     11,
      0
     ],
     "AP News": [
@@ -41885,7 +41886,7 @@
     ],
     "Bloomberg.com": [
      0,
-     5,
+     6,
      0
     ],
     "Electric Vehicles": [
@@ -42167,15 +42168,20 @@
      0,
      1,
      0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-20": {
-   "total": 59,
-   "news": 59,
+   "total": 60,
+   "news": 60,
    "articles": 0,
    "positive": 0,
-   "neutral": 59,
+   "neutral": 60,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42218,7 +42224,8 @@
     "The AFC": 1,
     "CEOWORLD magazine": 1,
     "Breakingthenews.net": 1,
-    "Telangana Today": 1
+    "Telangana Today": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42382,6 +42389,11 @@
      0
     ],
     "Telangana Today": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
