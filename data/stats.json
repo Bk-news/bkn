@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 475,
-   "news": 474,
+   "total": 479,
+   "news": 478,
    "articles": 1,
    "positive": 0,
-   "neutral": 475,
+   "neutral": 479,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 104,
     "SA": 75,
-    "US": 112,
+    "US": 116,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41382,7 +41382,7 @@
     "The Guardian": 4,
     "Arab News": 66,
     "USA Herald": 1,
-    "Bloomberg": 11,
+    "Bloomberg": 14,
     "AP News": 4,
     "Facebook": 2,
     "The New York Times": 61,
@@ -41449,7 +41449,7 @@
     "Al Jazeera": 2,
     "Daily Observer": 1,
     "Breakingthenews.net": 1,
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 7,
     "Electric Vehicles": 1,
     "Business Insider Africa": 1,
     "IntelliNews": 1,
@@ -41551,7 +41551,7 @@
     ],
     "Bloomberg": [
      0,
-     11,
+     14,
      0
     ],
     "AP News": [
@@ -41886,7 +41886,7 @@
     ],
     "Bloomberg.com": [
      0,
-     6,
+     7,
      0
     ],
     "Electric Vehicles": [
@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 71,
-   "news": 71,
+   "total": 74,
+   "news": 74,
    "articles": 0,
    "positive": 0,
-   "neutral": 71,
+   "neutral": 74,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42200,7 +42200,7 @@
     "The Express Tribune": 1,
     "جريدة القدس": 1,
     "The New York Times": 10,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 1,
     "Al-Monitor": 2,
@@ -42231,7 +42231,9 @@
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
-    "Bloomberg.com": 1
+    "Bloomberg.com": 1,
+    "The Siasat Daily": 1,
+    "DD News": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42276,7 +42278,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "United News of Bangladesh": [
@@ -42430,6 +42432,16 @@
      0
     ],
     "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "The Siasat Daily": [
+     0,
+     1,
+     0
+    ],
+    "DD News": [
      0,
      1,
      0
