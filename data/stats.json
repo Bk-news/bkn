@@ -42177,23 +42177,23 @@
    }
   },
   "2026-12-20": {
-   "total": 191,
-   "news": 190,
+   "total": 196,
+   "news": 195,
    "articles": 1,
    "positive": 0,
-   "neutral": 191,
+   "neutral": 196,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 23,
-    "US": 38,
+    "SA": 24,
+    "US": 39,
     "GB": 29,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 24,
+    "Arab News": 25,
     "WSJ": 1,
     "BBC": 6,
     "The Defense Post": 2,
@@ -42203,7 +42203,7 @@
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
-    "Al-Monitor": 6,
+    "Al-Monitor": 7,
     "Reuters": 18,
     "The Guardian": 3,
     "Le Monde.fr": 1,
@@ -42275,7 +42275,10 @@
     "Arageek": 1,
     "Informed Comment": 1,
     "Naharnet": 1,
-    "ESPN": 1
+    "ESPN": 1,
+    "Yemen Online": 1,
+    "Crypto Briefing": 1,
+    "NewsCord": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42285,7 +42288,7 @@
     ],
     "Arab News": [
      0,
-     24,
+     25,
      0
     ],
     "WSJ": [
@@ -42335,7 +42338,7 @@
     ],
     "Al-Monitor": [
      0,
-     6,
+     7,
      0
     ],
     "Reuters": [
@@ -42694,6 +42697,21 @@
      0
     ],
     "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
      0,
      1,
      0
