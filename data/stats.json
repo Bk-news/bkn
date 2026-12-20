@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 509,
-   "news": 508,
+   "total": 510,
+   "news": 509,
    "articles": 1,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 510,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 121,
     "SA": 77,
-    "US": 125,
+    "US": 126,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41385,7 +41385,7 @@
     "Bloomberg": 15,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 69,
+    "The New York Times": 70,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41566,7 +41566,7 @@
     ],
     "The New York Times": [
      0,
-     69,
+     70,
      0
     ],
     "Yardbarker": [
@@ -42177,19 +42177,20 @@
    }
   },
   "2026-12-20": {
-   "total": 328,
-   "news": 326,
+   "total": 330,
+   "news": 328,
    "articles": 2,
    "positive": 0,
-   "neutral": 328,
+   "neutral": 330,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 51,
-    "US": 67,
+    "US": 68,
     "GB": 66,
     "FR": 4,
-    "DE": 1
+    "DE": 1,
+    "HK": 1
    },
    "topics": {},
    "sources": {
@@ -42200,7 +42201,7 @@
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 3,
@@ -42296,7 +42297,8 @@
     "jawlah.co": 1,
     "Spiegel": 1,
     "Crowdfund Insider": 1,
-    "ummid.com": 1
+    "ummid.com": 1,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42336,7 +42338,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "Middle East Eye": [
@@ -42815,6 +42817,11 @@
      0
     ],
     "ummid.com": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
      0,
      1,
      0
