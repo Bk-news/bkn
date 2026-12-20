@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 495,
-   "news": 494,
+   "total": 500,
+   "news": 499,
    "articles": 1,
    "positive": 0,
-   "neutral": 495,
+   "neutral": 500,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 111,
+    "GB": 116,
     "SA": 76,
     "US": 122,
     "FR": 6,
@@ -41410,7 +41410,7 @@
     "Saudi Gazette": 18,
     "The Filipino Times": 1,
     "France 24": 5,
-    "Reuters": 62,
+    "Reuters": 67,
     "The Washington Post": 4,
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
@@ -41691,7 +41691,7 @@
     ],
     "Reuters": [
      0,
-     62,
+     67,
      0
     ],
     "The Washington Post": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 288,
-   "news": 286,
+   "total": 300,
+   "news": 298,
    "articles": 2,
    "positive": 0,
-   "neutral": 288,
+   "neutral": 300,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 48,
     "US": 61,
-    "GB": 49,
+    "GB": 59,
     "FR": 4
    },
    "topics": {},
@@ -42204,7 +42204,7 @@
     "United News of Bangladesh": 1,
     "Bloomberg": 2,
     "Al-Monitor": 11,
-    "Reuters": 38,
+    "Reuters": 48,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 2,
@@ -42216,7 +42216,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 4,
+    "Yeni Safak English": 5,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42288,7 +42288,8 @@
     "Legit.ng": 1,
     "Marine Link": 1,
     "صحيفة مال": 1,
-    "Ynetnews": 1
+    "Ynetnews": 1,
+    "https://houseofsaud.com/": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42353,7 +42354,7 @@
     ],
     "Reuters": [
      0,
-     38,
+     48,
      0
     ],
     "The Guardian": [
@@ -42413,7 +42414,7 @@
     ],
     "Yeni Safak English": [
      0,
-     4,
+     5,
      0
     ],
     "Hotelier Middle East": [
@@ -42772,6 +42773,11 @@
      0
     ],
     "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
      0,
      1,
      0
