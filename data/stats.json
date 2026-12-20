@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 381,
-   "news": 379,
+   "total": 382,
+   "news": 380,
    "articles": 2,
    "positive": 0,
-   "neutral": 381,
+   "neutral": 382,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42308,7 +42308,8 @@
     "AOL.com": 1,
     "CNBC": 1,
     "marketscreener.com": 1,
-    "Yahoo": 1
+    "Yahoo": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42882,6 +42883,11 @@
      0
     ],
     "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
