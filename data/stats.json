@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 460,
-   "news": 459,
+   "total": 467,
+   "news": 466,
    "articles": 1,
    "positive": 0,
-   "neutral": 460,
+   "neutral": 467,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 98,
-    "SA": 72,
+    "GB": 102,
+    "SA": 75,
     "US": 109,
     "FR": 6,
     "DE": 2,
@@ -41380,7 +41380,7 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 63,
+    "Arab News": 66,
     "USA Herald": 1,
     "Bloomberg": 10,
     "AP News": 4,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 34,
+    "Financial Times": 38,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41540,7 +41540,7 @@
     ],
     "Arab News": [
      0,
-     63,
+     66,
      0
     ],
     "USA Herald": [
@@ -41585,7 +41585,7 @@
     ],
     "Financial Times": [
      0,
-     34,
+     38,
      0
     ],
     "ABNA English": [
@@ -42171,11 +42171,11 @@
    }
   },
   "2026-12-20": {
-   "total": 56,
-   "news": 56,
+   "total": 57,
+   "news": 57,
    "articles": 0,
    "positive": 0,
-   "neutral": 56,
+   "neutral": 57,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42217,7 +42217,8 @@
     "Iran International": 1,
     "The AFC": 1,
     "CEOWORLD magazine": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "Telangana Today": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42376,6 +42377,11 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Telangana Today": [
      0,
      1,
      0
