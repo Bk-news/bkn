@@ -40579,16 +40579,16 @@
    }
   },
   "2026-12-18": {
-   "total": 676,
-   "news": 664,
+   "total": 677,
+   "news": 665,
    "articles": 12,
    "positive": 0,
-   "neutral": 676,
+   "neutral": 677,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 188,
-    "GB": 198,
+    "GB": 199,
     "SA": 86,
     "JP": 3,
     "FR": 1,
@@ -40597,7 +40597,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 10,
-    "Reuters": 130,
+    "Reuters": 131,
     "Ynetnews": 1,
     "Egyptian Gazette": 3,
     "Arab News": 75,
@@ -40731,7 +40731,7 @@
     ],
     "Reuters": [
      0,
-     130,
+     131,
      0
     ],
     "Ynetnews": [
@@ -42159,16 +42159,16 @@
    }
   },
   "2026-12-20": {
-   "total": 8,
-   "news": 8,
+   "total": 9,
+   "news": 9,
    "articles": 0,
    "positive": 0,
-   "neutral": 8,
+   "neutral": 9,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 1,
-    "US": 1,
+    "US": 2,
     "GB": 1
    },
    "topics": {},
@@ -42179,7 +42179,8 @@
     "BBC": 1,
     "The Defense Post": 2,
     "The Express Tribune": 1,
-    "جريدة القدس": 1
+    "جريدة القدس": 1,
+    "The New York Times": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42213,6 +42214,11 @@
      0
     ],
     "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
      0,
      1,
      0
