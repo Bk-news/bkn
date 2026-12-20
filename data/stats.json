@@ -42171,11 +42171,11 @@
    }
   },
   "2026-12-20": {
-   "total": 52,
-   "news": 52,
+   "total": 53,
+   "news": 53,
    "articles": 0,
    "positive": 0,
-   "neutral": 52,
+   "neutral": 53,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42216,7 +42216,8 @@
     "The Nation (Pakistan )": 1,
     "Iran International": 1,
     "The AFC": 1,
-    "CEOWORLD magazine": 1
+    "CEOWORLD magazine": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42370,6 +42371,11 @@
      0
     ],
     "CEOWORLD magazine": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
