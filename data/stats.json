@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 449,
-   "news": 448,
+   "total": 454,
+   "news": 453,
    "articles": 1,
    "positive": 0,
-   "neutral": 449,
+   "neutral": 454,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 98,
     "SA": 71,
-    "US": 108,
+    "US": 109,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41385,7 +41385,7 @@
     "Bloomberg": 10,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 60,
+    "The New York Times": 61,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41404,7 +41404,7 @@
     "Anadolu Ajansı": 3,
     "Oil & Gas Middle East": 1,
     "Britannica": 2,
-    "Yeni Safak English": 7,
+    "Yeni Safak English": 10,
     "DW.com": 1,
     "Al Arabiya English": 1,
     "Saudi Gazette": 18,
@@ -41503,7 +41503,8 @@
     "New Age BD": 1,
     "Palestine Chronicle": 1,
     "وكالة الانباء الاردنية": 1,
-    "jawlah.co": 1
+    "jawlah.co": 1,
+    "Iran International": 1
    },
    "sourceTone": {
     "MMA Mania": [
@@ -41563,7 +41564,7 @@
     ],
     "The New York Times": [
      0,
-     60,
+     61,
      0
     ],
     "Yardbarker": [
@@ -41658,7 +41659,7 @@
     ],
     "Yeni Safak English": [
      0,
-     7,
+     10,
      0
     ],
     "DW.com": [
@@ -42155,15 +42156,20 @@
      0,
      1,
      0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-20": {
-   "total": 41,
-   "news": 41,
+   "total": 51,
+   "news": 51,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 51,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -42191,11 +42197,20 @@
     "Le Monde.fr": 1,
     "Financial Times": 1,
     "Cartoq": 1,
-    "Gulf News": 1,
+    "Gulf News": 2,
     "New Age BD": 1,
     "cbs19.tv": 1,
     "Israel Hayom": 1,
-    "Oil & Gas Middle East": 1
+    "Oil & Gas Middle East": 1,
+    "Muslim Network TV": 1,
+    "FF News": 1,
+    "Yeni Safak English": 1,
+    "Hotelier Middle East": 1,
+    "الخبر اليمني": 1,
+    "The Nation (Pakistan )": 1,
+    "Iran International": 1,
+    "The AFC": 1,
+    "CEOWORLD magazine": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42285,7 +42300,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "New Age BD": [
@@ -42304,6 +42319,51 @@
      0
     ],
     "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Muslim Network TV": [
+     0,
+     1,
+     0
+    ],
+    "FF News": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "Hotelier Middle East": [
+     0,
+     1,
+     0
+    ],
+    "الخبر اليمني": [
+     0,
+     1,
+     0
+    ],
+    "The Nation (Pakistan )": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "CEOWORLD magazine": [
      0,
      1,
      0
