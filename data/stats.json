@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 324,
-   "news": 322,
+   "total": 326,
+   "news": 324,
    "articles": 2,
    "positive": 0,
-   "neutral": 324,
+   "neutral": 326,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42294,7 +42294,9 @@
     "IntelliNews": 2,
     "وزارة الخارجية الإماراتية": 1,
     "jawlah.co": 1,
-    "Spiegel": 1
+    "Spiegel": 1,
+    "Crowdfund Insider": 1,
+    "ummid.com": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42803,6 +42805,16 @@
      0
     ],
     "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "Crowdfund Insider": [
+     0,
+     1,
+     0
+    ],
+    "ummid.com": [
      0,
      1,
      0
