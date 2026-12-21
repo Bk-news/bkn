@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 520,
-   "news": 517,
+   "total": 532,
+   "news": 529,
    "articles": 3,
    "positive": 0,
-   "neutral": 520,
+   "neutral": 532,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 66,
+    "SA": 67,
     "US": 123,
-    "GB": 117,
+    "GB": 128,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 58,
+    "Arab News": 59,
     "WSJ": 3,
     "BBC": 12,
     "The Defense Post": 3,
@@ -42206,8 +42206,8 @@
     "United News of Bangladesh": 1,
     "Bloomberg": 8,
     "Al-Monitor": 11,
-    "Reuters": 80,
-    "The Guardian": 18,
+    "Reuters": 81,
+    "The Guardian": 28,
     "Le Monde.fr": 1,
     "Financial Times": 7,
     "Cartoq": 1,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     58,
+     59,
      0
     ],
     "WSJ": [
@@ -42391,12 +42391,12 @@
     ],
     "Reuters": [
      0,
-     80,
+     81,
      0
     ],
     "The Guardian": [
      0,
-     18,
+     28,
      0
     ],
     "Le Monde.fr": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 574,
-   "news": 568,
+   "total": 602,
+   "news": 596,
    "articles": 6,
    "positive": 0,
-   "neutral": 574,
+   "neutral": 602,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 160,
+    "US": 163,
     "FR": 7,
-    "GB": 181,
+    "GB": 192,
     "SA": 55,
     "DE": 3,
     "HK": 8
@@ -43017,17 +43017,17 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "UA.NEWS": 2,
-    "houseofsaud.com": 24,
+    "houseofsaud.com": 26,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 56,
+    "The New York Times": 59,
     "France 24": 3,
-    "Reuters": 95,
+    "Reuters": 102,
     "Bloomberg.com": 49,
-    "Arab News": 36,
+    "Arab News": 38,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 67,
+    "The Guardian": 71,
     "Al-Monitor": 37,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43062,7 +43062,7 @@
     "BBC": 9,
     "アラブニュース": 1,
     "South China Morning Post": 8,
-    "Financial Times": 11,
+    "Financial Times": 12,
     "CNN": 3,
     "Yen News": 1,
     "MEP Middle East": 1,
@@ -43074,7 +43074,7 @@
     "The Arab Weekly": 1,
     "JNS": 1,
     "Deccan Herald": 1,
-    "Türkiye Today": 1,
+    "Türkiye Today": 2,
     "Bioengineer.org": 2,
     "EA WorldView": 1,
     "Populous": 1,
@@ -43139,7 +43139,15 @@
     "BioSpace": 1,
     "The Defense Post": 1,
     "Democracy Now!": 1,
-    "Galaxy Television": 1
+    "Galaxy Television": 1,
+    "StreetInsider": 1,
+    "Real Broadcasting Network": 1,
+    "lovin.co": 1,
+    "JINSA": 1,
+    "TradeWinds News": 1,
+    "NDTV Profit": 1,
+    "Investing.com": 1,
+    "CBS News": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43154,7 +43162,7 @@
     ],
     "houseofsaud.com": [
      0,
-     24,
+     26,
      0
     ],
     "Big News Network.com": [
@@ -43184,7 +43192,7 @@
     ],
     "The New York Times": [
      0,
-     56,
+     59,
      0
     ],
     "France 24": [
@@ -43194,7 +43202,7 @@
     ],
     "Reuters": [
      0,
-     95,
+     102,
      0
     ],
     "Bloomberg.com": [
@@ -43204,7 +43212,7 @@
     ],
     "Arab News": [
      0,
-     36,
+     38,
      0
     ],
     "Gulf News": [
@@ -43294,7 +43302,7 @@
     ],
     "The Guardian": [
      0,
-     67,
+     71,
      0
     ],
     "Al-Monitor": [
@@ -43379,7 +43387,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     12,
      0
     ],
     "CNN": [
@@ -43439,7 +43447,7 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -43763,6 +43771,46 @@
      0
     ],
     "Galaxy Television": [
+     0,
+     1,
+     0
+    ],
+    "StreetInsider": [
+     0,
+     1,
+     0
+    ],
+    "Real Broadcasting Network": [
+     0,
+     1,
+     0
+    ],
+    "lovin.co": [
+     0,
+     1,
+     0
+    ],
+    "JINSA": [
+     0,
+     1,
+     0
+    ],
+    "TradeWinds News": [
+     0,
+     1,
+     0
+    ],
+    "NDTV Profit": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "CBS News": [
      0,
      1,
      0
