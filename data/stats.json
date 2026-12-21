@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 448,
-   "news": 445,
+   "total": 450,
+   "news": 447,
    "articles": 3,
    "positive": 0,
-   "neutral": 448,
+   "neutral": 450,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42298,7 +42298,7 @@
     "Spiegel": 1,
     "Crowdfund Insider": 1,
     "ummid.com": 1,
-    "South China Morning Post": 1,
+    "South China Morning Post": 2,
     "The Arab Daily News": 1,
     "The New Arab": 1,
     "ClashReport": 1,
@@ -42322,7 +42322,8 @@
     "The Tribune": 1,
     "GiveMeSport": 1,
     "DNE Africa": 1,
-    "UA.NEWS": 1
+    "UA.NEWS": 1,
+    "AFP.com": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42847,7 +42848,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     2,
      0
     ],
     "The Arab Daily News": [
@@ -42966,6 +42967,11 @@
      0
     ],
     "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "AFP.com": [
      0,
      1,
      0
