@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 559,
-   "news": 556,
+   "total": 560,
+   "news": 557,
    "articles": 3,
    "positive": 0,
-   "neutral": 559,
+   "neutral": 560,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "SA": 67,
     "US": 124,
-    "GB": 154,
+    "GB": 155,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 81,
-    "The Guardian": 54,
+    "The Guardian": 55,
     "Le Monde.fr": 1,
     "Financial Times": 7,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     54,
+     55,
      0
     ],
     "Le Monde.fr": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 625,
-   "news": 619,
+   "total": 630,
+   "news": 624,
    "articles": 6,
    "positive": 0,
-   "neutral": 625,
+   "neutral": 630,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 169,
+    "US": 170,
     "FR": 7,
-    "GB": 202,
+    "GB": 205,
     "SA": 55,
     "DE": 3,
     "HK": 8
@@ -43045,8 +43045,8 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 77,
-    "Al-Monitor": 37,
+    "The Guardian": 80,
+    "Al-Monitor": 38,
     "The Economist": 2,
     "Foreign Policy": 1,
     "AP News": 7,
@@ -43153,7 +43153,8 @@
     "Semafor": 1,
     "NewsBreak: Local News & Alerts": 1,
     "Condé Nast Traveller Middle East": 1,
-    "Egyptian Gazette": 1
+    "Egyptian Gazette": 1,
+    "Naharnet": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43308,12 +43309,12 @@
     ],
     "The Guardian": [
      0,
-     77,
+     80,
      0
     ],
     "Al-Monitor": [
      0,
-     37,
+     38,
      0
     ],
     "The Economist": [
@@ -43847,6 +43848,11 @@
      0
     ],
     "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
      0,
      1,
      0
