@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 517,
-   "news": 514,
+   "total": 520,
+   "news": 517,
    "articles": 3,
    "positive": 0,
-   "neutral": 517,
+   "neutral": 520,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "SA": 66,
-    "US": 120,
+    "US": 123,
     "GB": 117,
     "FR": 4,
     "DE": 1,
@@ -42233,7 +42233,7 @@
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
-    "Bloomberg.com": 10,
+    "Bloomberg.com": 13,
     "The Siasat Daily": 1,
     "DD News": 1,
     "The Straits Times": 1,
@@ -42526,7 +42526,7 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     13,
      0
     ],
     "The Siasat Daily": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 537,
-   "news": 531,
+   "total": 574,
+   "news": 568,
    "articles": 6,
    "positive": 0,
-   "neutral": 537,
+   "neutral": 574,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 149,
+    "US": 160,
     "FR": 7,
-    "GB": 164,
+    "GB": 181,
     "SA": 55,
     "DE": 3,
     "HK": 8
@@ -43023,10 +43023,10 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 50,
+    "The New York Times": 56,
     "France 24": 3,
-    "Reuters": 86,
-    "Bloomberg.com": 44,
+    "Reuters": 95,
+    "Bloomberg.com": 49,
     "Arab News": 36,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 58,
+    "The Guardian": 67,
     "Al-Monitor": 37,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43099,7 +43099,7 @@
     "WKZO": 1,
     "Crude Oil Prices Today | OilPrice.com": 3,
     "Energy Connects": 1,
-    "Decode39": 1,
+    "Decode39": 2,
     "WION": 1,
     "IQAir": 1,
     "Inshorts": 1,
@@ -43132,7 +43132,14 @@
     "RANE Worldview": 1,
     "Goal.com": 1,
     "Tehran Times": 1,
-    "Lloyd's List": 1
+    "Lloyd's List": 1,
+    "The Times": 1,
+    "Business Insurance": 1,
+    "Marine Link": 1,
+    "BioSpace": 1,
+    "The Defense Post": 1,
+    "Democracy Now!": 1,
+    "Galaxy Television": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43177,7 +43184,7 @@
     ],
     "The New York Times": [
      0,
-     50,
+     56,
      0
     ],
     "France 24": [
@@ -43187,12 +43194,12 @@
     ],
     "Reuters": [
      0,
-     86,
+     95,
      0
     ],
     "Bloomberg.com": [
      0,
-     44,
+     49,
      0
     ],
     "Arab News": [
@@ -43287,7 +43294,7 @@
     ],
     "The Guardian": [
      0,
-     58,
+     67,
      0
     ],
     "Al-Monitor": [
@@ -43557,7 +43564,7 @@
     ],
     "Decode39": [
      0,
-     1,
+     2,
      0
     ],
     "WION": [
@@ -43721,6 +43728,41 @@
      0
     ],
     "Lloyd's List": [
+     0,
+     1,
+     0
+    ],
+    "The Times": [
+     0,
+     1,
+     0
+    ],
+    "Business Insurance": [
+     0,
+     1,
+     0
+    ],
+    "Marine Link": [
+     0,
+     1,
+     0
+    ],
+    "BioSpace": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Democracy Now!": [
+     0,
+     1,
+     0
+    ],
+    "Galaxy Television": [
      0,
      1,
      0
