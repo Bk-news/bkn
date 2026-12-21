@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 527,
-   "news": 526,
+   "total": 530,
+   "news": 529,
    "articles": 1,
    "positive": 0,
-   "neutral": 527,
+   "neutral": 530,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 128,
-    "SA": 81,
-    "US": 132,
+    "GB": 129,
+    "SA": 82,
+    "US": 133,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41380,9 +41380,9 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 72,
+    "Arab News": 73,
     "USA Herald": 1,
-    "Bloomberg": 15,
+    "Bloomberg": 16,
     "AP News": 4,
     "Facebook": 2,
     "The New York Times": 76,
@@ -41415,7 +41415,7 @@
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
     "The Economist": 1,
-    "BBC": 6,
+    "BBC": 7,
     "The Defense Post": 1,
     "Daily Cannon": 1,
     "The Daily Inqilab": 1,
@@ -41541,7 +41541,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "USA Herald": [
@@ -41551,7 +41551,7 @@
     ],
     "Bloomberg": [
      0,
-     15,
+     16,
      0
     ],
     "AP News": [
@@ -41716,7 +41716,7 @@
     ],
     "BBC": [
      0,
-     6,
+     7,
      0
     ],
     "The Defense Post": [
@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 475,
-   "news": 472,
+   "total": 480,
+   "news": 477,
    "articles": 3,
    "positive": 0,
-   "neutral": 475,
+   "neutral": 480,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 63,
-    "US": 111,
+    "US": 113,
     "GB": 98,
     "FR": 4,
     "DE": 1,
@@ -42204,7 +42204,7 @@
     "The New York Times": 77,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
-    "Bloomberg": 5,
+    "Bloomberg": 7,
     "Al-Monitor": 11,
     "Reuters": 79,
     "The Guardian": 3,
@@ -42218,11 +42218,11 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 15,
+    "Yeni Safak English": 16,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
-    "Iran International": 2,
+    "Iran International": 3,
     "The AFC": 1,
     "CEOWORLD magazine": 1,
     "Breakingthenews.net": 2,
@@ -42325,7 +42325,8 @@
     "UA.NEWS": 1,
     "AFP.com": 1,
     "Britannica": 1,
-    "globaloilshock.com": 1
+    "globaloilshock.com": 1,
+    "وكالة سوا الإخبارية": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42380,7 +42381,7 @@
     ],
     "Bloomberg": [
      0,
-     5,
+     7,
      0
     ],
     "Al-Monitor": [
@@ -42450,7 +42451,7 @@
     ],
     "Yeni Safak English": [
      0,
-     15,
+     16,
      0
     ],
     "Hotelier Middle East": [
@@ -42470,7 +42471,7 @@
     ],
     "Iran International": [
      0,
-     2,
+     3,
      0
     ],
     "The AFC": [
@@ -42987,22 +42988,27 @@
      0,
      1,
      0
+    ],
+    "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-21": {
-   "total": 42,
-   "news": 42,
+   "total": 43,
+   "news": 43,
    "articles": 0,
    "positive": 0,
-   "neutral": 42,
+   "neutral": 43,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
     "US": 5,
     "FR": 1,
-    "GB": 15,
+    "GB": 16,
     "SA": 1
    },
    "topics": {},
@@ -43017,7 +43023,7 @@
     "Nikkei Asia": 1,
     "The New York Times": 4,
     "France 24": 1,
-    "Reuters": 15,
+    "Reuters": 16,
     "Bloomberg.com": 1,
     "Arab News": 1,
     "Gulf News": 2,
@@ -43080,7 +43086,7 @@
     ],
     "Reuters": [
      0,
-     15,
+     16,
      0
     ],
     "Bloomberg.com": [
