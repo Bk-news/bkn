@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 538,
-   "news": 537,
+   "total": 539,
+   "news": 538,
    "articles": 1,
    "positive": 0,
-   "neutral": 538,
+   "neutral": 539,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 131,
+    "GB": 132,
     "SA": 86,
     "US": 135,
     "FR": 6,
@@ -41379,7 +41379,7 @@
     "IQAir": 2,
     "Howl.link": 4,
     "The New Arab": 2,
-    "The Guardian": 5,
+    "The Guardian": 6,
     "Arab News": 77,
     "USA Herald": 1,
     "Bloomberg": 17,
@@ -41536,7 +41536,7 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "Arab News": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 239,
-   "news": 236,
+   "total": 245,
+   "news": 242,
    "articles": 3,
    "positive": 0,
-   "neutral": 239,
+   "neutral": 245,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 40,
+    "US": 41,
     "FR": 3,
-    "GB": 71,
+    "GB": 74,
     "SA": 15,
     "DE": 2,
     "HK": 6
@@ -43017,15 +43017,15 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "UA.NEWS": 1,
-    "houseofsaud.com": 18,
+    "houseofsaud.com": 19,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 19,
+    "The New York Times": 20,
     "France 24": 2,
-    "Reuters": 54,
+    "Reuters": 56,
     "Bloomberg.com": 11,
     "Arab News": 8,
     "Gulf News": 2,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 1,
     "Spiegel": 2,
-    "The Guardian": 11,
+    "The Guardian": 12,
     "Al-Monitor": 6,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43101,7 +43101,8 @@
     "Energy Connects": 1,
     "Decode39": 1,
     "WION": 1,
-    "IQAir": 1
+    "IQAir": 1,
+    "Inshorts": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43116,7 +43117,7 @@
     ],
     "houseofsaud.com": [
      0,
-     18,
+     19,
      0
     ],
     "Big News Network.com": [
@@ -43146,7 +43147,7 @@
     ],
     "The New York Times": [
      0,
-     19,
+     20,
      0
     ],
     "France 24": [
@@ -43156,7 +43157,7 @@
     ],
     "Reuters": [
      0,
-     54,
+     56,
      0
     ],
     "Bloomberg.com": [
@@ -43256,7 +43257,7 @@
     ],
     "The Guardian": [
      0,
-     11,
+     12,
      0
     ],
     "Al-Monitor": [
@@ -43535,6 +43536,11 @@
      0
     ],
     "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "Inshorts": [
      0,
      1,
      0
