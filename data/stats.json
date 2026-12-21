@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 539,
-   "news": 538,
+   "total": 540,
+   "news": 539,
    "articles": 1,
    "positive": 0,
-   "neutral": 539,
+   "neutral": 540,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 132,
     "SA": 86,
-    "US": 135,
+    "US": 136,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41382,7 +41382,7 @@
     "The Guardian": 6,
     "Arab News": 77,
     "USA Herald": 1,
-    "Bloomberg": 17,
+    "Bloomberg": 18,
     "AP News": 4,
     "Facebook": 2,
     "The New York Times": 77,
@@ -41551,7 +41551,7 @@
     ],
     "Bloomberg": [
      0,
-     17,
+     18,
      0
     ],
     "AP News": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 250,
-   "news": 247,
+   "total": 254,
+   "news": 251,
    "articles": 3,
    "positive": 0,
-   "neutral": 250,
+   "neutral": 254,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 42,
+    "US": 43,
     "FR": 3,
-    "GB": 76,
+    "GB": 77,
     "SA": 15,
     "DE": 2,
     "HK": 6
@@ -43026,7 +43026,7 @@
     "The New York Times": 20,
     "France 24": 2,
     "Reuters": 56,
-    "Bloomberg.com": 12,
+    "Bloomberg.com": 13,
     "Arab News": 9,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 1,
     "Spiegel": 2,
-    "The Guardian": 13,
+    "The Guardian": 14,
     "Al-Monitor": 6,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43103,7 +43103,9 @@
     "WION": 1,
     "IQAir": 1,
     "Inshorts": 1,
-    "Mena FN": 1
+    "Mena FN": 1,
+    "The Times of Israel": 1,
+    "thenationalnews.com": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43163,7 +43165,7 @@
     ],
     "Bloomberg.com": [
      0,
-     12,
+     13,
      0
     ],
     "Arab News": [
@@ -43258,7 +43260,7 @@
     ],
     "The Guardian": [
      0,
-     13,
+     14,
      0
     ],
     "Al-Monitor": [
@@ -43547,6 +43549,16 @@
      0
     ],
     "Mena FN": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "thenationalnews.com": [
      0,
      1,
      0
