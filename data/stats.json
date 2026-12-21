@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 553,
-   "news": 552,
+   "total": 554,
+   "news": 553,
    "articles": 1,
    "positive": 0,
-   "neutral": 553,
+   "neutral": 554,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 144,
+    "GB": 145,
     "SA": 86,
     "US": 136,
     "FR": 7,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 46,
+    "Financial Times": 47,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41586,7 +41586,7 @@
     ],
     "Financial Times": [
      0,
-     46,
+     47,
      0
     ],
     "ABNA English": [
@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 641,
-   "news": 635,
+   "total": 643,
+   "news": 637,
    "articles": 6,
    "positive": 0,
-   "neutral": 641,
+   "neutral": 643,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 177,
+    "US": 178,
     "FR": 7,
     "GB": 206,
     "SA": 56,
@@ -43026,7 +43026,7 @@
     "The New York Times": 62,
     "France 24": 3,
     "Reuters": 107,
-    "Bloomberg.com": 56,
+    "Bloomberg.com": 57,
     "Arab News": 39,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43154,7 +43154,8 @@
     "NewsBreak: Local News & Alerts": 1,
     "Condé Nast Traveller Middle East": 1,
     "Egyptian Gazette": 1,
-    "Naharnet": 1
+    "Naharnet": 1,
+    "IntelliNews": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43214,7 +43215,7 @@
     ],
     "Bloomberg.com": [
      0,
-     56,
+     57,
      0
     ],
     "Arab News": [
@@ -43853,6 +43854,11 @@
      0
     ],
     "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
      0,
      1,
      0
