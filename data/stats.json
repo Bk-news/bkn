@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 615,
-   "news": 609,
+   "total": 617,
+   "news": 611,
    "articles": 6,
    "positive": 0,
-   "neutral": 615,
+   "neutral": 617,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -43070,7 +43070,7 @@
     "Business Jet Interiors": 1,
     "ubitennis": 1,
     "The American Prospect": 1,
-    "Zawya": 2,
+    "Zawya": 3,
     "The Arab Weekly": 1,
     "JNS": 1,
     "Deccan Herald": 1,
@@ -43152,7 +43152,8 @@
     "Travel Tomorrow": 1,
     "Semafor": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "Condé Nast Traveller Middle East": 1
+    "Condé Nast Traveller Middle East": 1,
+    "Egyptian Gazette": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43432,7 +43433,7 @@
     ],
     "Zawya": [
      0,
-     2,
+     3,
      0
     ],
     "The Arab Weekly": [
@@ -43841,6 +43842,11 @@
      0
     ],
     "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
      0,
      1,
      0
