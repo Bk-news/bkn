@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 54,
-   "news": 54,
+   "total": 55,
+   "news": 55,
    "articles": 0,
    "positive": 0,
-   "neutral": 54,
+   "neutral": 55,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -43036,7 +43036,8 @@
     "Saudi Gazette": 1,
     "Nacionale": 1,
     "Mid-Day": 1,
-    "Amwaj.media": 1
+    "Amwaj.media": 1,
+    "i24NEWS": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43155,6 +43156,11 @@
      0
     ],
     "Amwaj.media": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
      0,
      1,
      0
