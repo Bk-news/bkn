@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 549,
-   "news": 548,
+   "total": 550,
+   "news": 549,
    "articles": 1,
    "positive": 0,
-   "neutral": 549,
+   "neutral": 550,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 140,
+    "GB": 141,
     "SA": 86,
     "US": 136,
     "FR": 7,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 45,
+    "Financial Times": 46,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41586,7 +41586,7 @@
     ],
     "Financial Times": [
      0,
-     45,
+     46,
      0
     ],
     "ABNA English": [
@@ -42177,15 +42177,15 @@
    }
   },
   "2026-12-20": {
-   "total": 515,
-   "news": 512,
+   "total": 516,
+   "news": 513,
    "articles": 3,
    "positive": 0,
-   "neutral": 515,
+   "neutral": 516,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 64,
+    "SA": 65,
     "US": 120,
     "GB": 117,
     "FR": 4,
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 56,
+    "Arab News": 57,
     "WSJ": 3,
     "BBC": 12,
     "The Defense Post": 3,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "WSJ": [
@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 460,
-   "news": 454,
+   "total": 498,
+   "news": 492,
    "articles": 6,
    "positive": 0,
-   "neutral": 460,
+   "neutral": 498,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 114,
+    "US": 130,
     "FR": 7,
-    "GB": 140,
-    "SA": 49,
+    "GB": 151,
+    "SA": 54,
     "DE": 3,
     "HK": 8
    },
@@ -43017,17 +43017,17 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "UA.NEWS": 2,
-    "houseofsaud.com": 22,
+    "houseofsaud.com": 23,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 38,
+    "The New York Times": 44,
     "France 24": 3,
-    "Reuters": 74,
-    "Bloomberg.com": 33,
-    "Arab News": 31,
+    "Reuters": 80,
+    "Bloomberg.com": 38,
+    "Arab News": 35,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43035,7 +43035,7 @@
     "Apa.az": 1,
     "The Times of India": 1,
     "Yeni Safak English": 1,
-    "Saudi Gazette": 23,
+    "Saudi Gazette": 24,
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
@@ -43045,8 +43045,8 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 46,
-    "Al-Monitor": 25,
+    "The Guardian": 51,
+    "Al-Monitor": 30,
     "The Economist": 2,
     "Foreign Policy": 1,
     "AP News": 6,
@@ -43091,7 +43091,7 @@
     "ESG News": 1,
     "ASHARQ AL-AWSAT English": 3,
     "Campaign Middle East": 1,
-    "The Jerusalem Post": 2,
+    "The Jerusalem Post": 3,
     "PCMag Middle East": 1,
     "BigGo Finance": 1,
     "Tempo.co English": 1,
@@ -43125,7 +43125,11 @@
     "Arageek": 1,
     "Arabian Business": 1,
     "Fana News -": 1,
-    "PressReader": 1
+    "PressReader": 1,
+    "Sada Elbalad English": 1,
+    "Khmer Times": 1,
+    "Oil & Gas Middle East": 1,
+    "RANE Worldview": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43140,7 +43144,7 @@
     ],
     "houseofsaud.com": [
      0,
-     22,
+     23,
      0
     ],
     "Big News Network.com": [
@@ -43170,7 +43174,7 @@
     ],
     "The New York Times": [
      0,
-     38,
+     44,
      0
     ],
     "France 24": [
@@ -43180,17 +43184,17 @@
     ],
     "Reuters": [
      0,
-     74,
+     80,
      0
     ],
     "Bloomberg.com": [
      0,
-     33,
+     38,
      0
     ],
     "Arab News": [
      0,
-     31,
+     35,
      0
     ],
     "Gulf News": [
@@ -43230,7 +43234,7 @@
     ],
     "Saudi Gazette": [
      0,
-     23,
+     24,
      0
     ],
     "Nacionale": [
@@ -43280,12 +43284,12 @@
     ],
     "The Guardian": [
      0,
-     46,
+     51,
      0
     ],
     "Al-Monitor": [
      0,
-     25,
+     30,
      0
     ],
     "The Economist": [
@@ -43510,7 +43514,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     2,
+     3,
      0
     ],
     "PCMag Middle East": [
@@ -43679,6 +43683,26 @@
      0
     ],
     "PressReader": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "Khmer Times": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "RANE Worldview": [
      0,
      1,
      0
