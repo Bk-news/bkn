@@ -42177,13 +42177,13 @@
    }
   },
   "2026-12-20": {
-   "total": 513,
-   "news": 510,
+   "total": 514,
+   "news": 511,
    "articles": 3,
    "positive": 0,
-   "neutral": 513,
+   "neutral": 514,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "SA": 64,
     "US": 120,
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 23,
+    "Yeni Safak English": 24,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42451,7 +42451,7 @@
     ],
     "Yeni Safak English": [
      0,
-     23,
+     24,
      0
     ],
     "Hotelier Middle East": [
@@ -42997,37 +42997,37 @@
    }
   },
   "2026-12-21": {
-   "total": 342,
-   "news": 336,
+   "total": 381,
+   "news": 375,
    "articles": 6,
    "positive": 0,
-   "neutral": 342,
+   "neutral": 381,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 71,
+    "US": 86,
     "FR": 6,
-    "GB": 107,
-    "SA": 24,
+    "GB": 119,
+    "SA": 31,
     "DE": 3,
     "HK": 8
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 3,
-    "UA.NEWS": 1,
+    "UA.NEWS": 2,
     "houseofsaud.com": 20,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 25,
+    "The New York Times": 29,
     "France 24": 3,
-    "Reuters": 62,
-    "Bloomberg.com": 21,
-    "Arab News": 17,
+    "Reuters": 65,
+    "Bloomberg.com": 24,
+    "Arab News": 21,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43035,7 +43035,7 @@
     "Apa.az": 1,
     "The Times of India": 1,
     "Yeni Safak English": 1,
-    "Saudi Gazette": 11,
+    "Saudi Gazette": 14,
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
@@ -43043,13 +43043,13 @@
     "Le Monde.fr": 2,
     "매일경제": 1,
     "Middle East Online": 1,
-    "The Washington Post": 3,
+    "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 32,
-    "Al-Monitor": 10,
+    "The Guardian": 36,
+    "Al-Monitor": 15,
     "The Economist": 2,
     "Foreign Policy": 1,
-    "AP News": 3,
+    "AP News": 6,
     "WSJ": 3,
     "Food Ingredients First": 1,
     "MiGFlug": 1,
@@ -43059,10 +43059,10 @@
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
-    "BBC": 6,
+    "BBC": 9,
     "アラブニュース": 1,
     "South China Morning Post": 8,
-    "Financial Times": 7,
+    "Financial Times": 9,
     "CNN": 3,
     "Yen News": 1,
     "MEP Middle East": 1,
@@ -43117,7 +43117,10 @@
     "The New Region": 1,
     "Foreign Affairs": 1,
     "Le Monde Evénements Abonnés": 1,
-    "Raw Story": 1
+    "Raw Story": 1,
+    "PrimeXBT": 1,
+    "UrduPoint": 1,
+    "Media Play News": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43127,7 +43130,7 @@
     ],
     "UA.NEWS": [
      0,
-     1,
+     2,
      0
     ],
     "houseofsaud.com": [
@@ -43162,7 +43165,7 @@
     ],
     "The New York Times": [
      0,
-     25,
+     29,
      0
     ],
     "France 24": [
@@ -43172,17 +43175,17 @@
     ],
     "Reuters": [
      0,
-     62,
+     65,
      0
     ],
     "Bloomberg.com": [
      0,
-     21,
+     24,
      0
     ],
     "Arab News": [
      0,
-     17,
+     21,
      0
     ],
     "Gulf News": [
@@ -43222,7 +43225,7 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     14,
      0
     ],
     "Nacionale": [
@@ -43262,7 +43265,7 @@
     ],
     "The Washington Post": [
      0,
-     3,
+     4,
      0
     ],
     "Spiegel": [
@@ -43272,12 +43275,12 @@
     ],
     "The Guardian": [
      0,
-     32,
+     36,
      0
     ],
     "Al-Monitor": [
      0,
-     10,
+     15,
      0
     ],
     "The Economist": [
@@ -43292,7 +43295,7 @@
     ],
     "AP News": [
      0,
-     3,
+     6,
      0
     ],
     "WSJ": [
@@ -43342,7 +43345,7 @@
     ],
     "BBC": [
      0,
-     6,
+     9,
      0
     ],
     "アラブニュース": [
@@ -43357,7 +43360,7 @@
     ],
     "Financial Times": [
      0,
-     7,
+     9,
      0
     ],
     "CNN": [
@@ -43631,6 +43634,21 @@
      0
     ],
     "Raw Story": [
+     0,
+     1,
+     0
+    ],
+    "PrimeXBT": [
+     0,
+     1,
+     0
+    ],
+    "UrduPoint": [
+     0,
+     1,
+     0
+    ],
+    "Media Play News": [
      0,
      1,
      0
