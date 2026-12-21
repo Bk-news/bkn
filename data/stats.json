@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 246,
-   "news": 243,
+   "total": 249,
+   "news": 246,
    "articles": 3,
    "positive": 0,
-   "neutral": 246,
+   "neutral": 249,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 41,
+    "US": 42,
     "FR": 3,
     "GB": 75,
     "SA": 15,
@@ -43026,8 +43026,8 @@
     "The New York Times": 20,
     "France 24": 2,
     "Reuters": 56,
-    "Bloomberg.com": 11,
-    "Arab News": 8,
+    "Bloomberg.com": 12,
+    "Arab News": 9,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43102,7 +43102,8 @@
     "Decode39": 1,
     "WION": 1,
     "IQAir": 1,
-    "Inshorts": 1
+    "Inshorts": 1,
+    "Mena FN": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43162,12 +43163,12 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     12,
      0
     ],
     "Arab News": [
      0,
-     8,
+     9,
      0
     ],
     "Gulf News": [
@@ -43541,6 +43542,11 @@
      0
     ],
     "Inshorts": [
+     0,
+     1,
+     0
+    ],
+    "Mena FN": [
      0,
      1,
      0
