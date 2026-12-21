@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 546,
-   "news": 545,
+   "total": 547,
+   "news": 546,
    "articles": 1,
    "positive": 0,
-   "neutral": 546,
+   "neutral": 547,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 137,
+    "GB": 138,
     "SA": 86,
     "US": 136,
     "FR": 7,
@@ -41379,7 +41379,7 @@
     "IQAir": 2,
     "Howl.link": 4,
     "The New Arab": 2,
-    "The Guardian": 10,
+    "The Guardian": 11,
     "Arab News": 77,
     "USA Herald": 1,
     "Bloomberg": 18,
@@ -41536,7 +41536,7 @@
     ],
     "The Guardian": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 510,
-   "news": 507,
+   "total": 511,
+   "news": 508,
    "articles": 3,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 64,
     "US": 119,
-    "GB": 114,
+    "GB": 115,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 16,
+    "The Guardian": 17,
     "Le Monde.fr": 1,
     "Financial Times": 6,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     16,
+     17,
      0
     ],
     "Le Monde.fr": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 294,
-   "news": 291,
+   "total": 297,
+   "news": 294,
    "articles": 3,
    "positive": 0,
-   "neutral": 294,
+   "neutral": 297,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
     "US": 51,
     "FR": 4,
-    "GB": 98,
+    "GB": 99,
     "SA": 19,
     "DE": 2,
     "HK": 6
@@ -43062,7 +43062,7 @@
     "BBC": 4,
     "アラブニュース": 1,
     "South China Morning Post": 6,
-    "Financial Times": 4,
+    "Financial Times": 5,
     "CNN": 1,
     "Yen News": 1,
     "MEP Middle East": 1,
@@ -43110,7 +43110,9 @@
     "وكالة الأنباء السعودية": 1,
     "TradeArabia": 1,
     "Windows Forum": 1,
-    "news.sbs.co.kr": 1
+    "news.sbs.co.kr": 1,
+    "THP News": 1,
+    "Yemen Online": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43350,7 +43352,7 @@
     ],
     "Financial Times": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -43589,6 +43591,16 @@
      0
     ],
     "news.sbs.co.kr": [
+     0,
+     1,
+     0
+    ],
+    "THP News": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
      0,
      1,
      0
