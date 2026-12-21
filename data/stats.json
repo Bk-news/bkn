@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 530,
-   "news": 529,
+   "total": 531,
+   "news": 530,
    "articles": 1,
    "positive": 0,
-   "neutral": 530,
+   "neutral": 531,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 129,
-    "SA": 82,
+    "SA": 83,
     "US": 133,
     "FR": 6,
     "DE": 2,
@@ -41380,7 +41380,7 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 73,
+    "Arab News": 74,
     "USA Herald": 1,
     "Bloomberg": 16,
     "AP News": 4,
@@ -41541,7 +41541,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     74,
      0
     ],
     "USA Herald": [
@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 480,
-   "news": 477,
+   "total": 482,
+   "news": 479,
    "articles": 3,
    "positive": 0,
-   "neutral": 480,
+   "neutral": 482,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 16,
+    "Yeni Safak English": 18,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42451,7 +42451,7 @@
     ],
     "Yeni Safak English": [
      0,
-     16,
+     18,
      0
     ],
     "Hotelier Middle East": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 43,
-   "news": 43,
+   "total": 45,
+   "news": 45,
    "articles": 0,
    "positive": 0,
-   "neutral": 43,
+   "neutral": 45,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
     "US": 5,
     "FR": 1,
-    "GB": 16,
+    "GB": 17,
     "SA": 1
    },
    "topics": {},
@@ -43023,7 +43023,7 @@
     "Nikkei Asia": 1,
     "The New York Times": 4,
     "France 24": 1,
-    "Reuters": 16,
+    "Reuters": 17,
     "Bloomberg.com": 1,
     "Arab News": 1,
     "Gulf News": 2,
@@ -43031,7 +43031,8 @@
     "Sky News": 1,
     "Global Times": 1,
     "Apa.az": 1,
-    "The Times of India": 1
+    "The Times of India": 1,
+    "Yeni Safak English": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43086,7 +43087,7 @@
     ],
     "Reuters": [
      0,
-     16,
+     17,
      0
     ],
     "Bloomberg.com": [
@@ -43125,6 +43126,11 @@
      0
     ],
     "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
      0,
      1,
      0
