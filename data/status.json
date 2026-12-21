@@ -1,21 +1,25 @@
 {
- "run": "2026-12-21T00:52:39.930Z",
+ "run": "2026-12-21T03:46:12.021Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 24,
- "feedsFailed": [],
- "fetched": 710,
- "fresh": 0,
- "world": 0,
- "analyzed": 0,
- "analyzeErrors": 0,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxRHWarLgNUNVze4n3E\"}",
+ "feedsOk": 23,
+ "feedsFailed": [
+  "واس الملكية (يوتيوب): HTTP 503",
+  "The Economist: HTTP 429"
+ ],
+ "fetched": 692,
+ "fresh": 56,
+ "world": 56,
+ "analyzed": 39,
+ "analyzeErrors": 1,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEBes933DvDLwjkLaUyc\"}",
  "telegram": 20,
  "royal": 0,
+ "mt": 40,
  "keyRejected": true,
- "pending": 800,
+ "pending": 840,
  "added": {
-  "news": 0,
+  "news": 40,
   "articles": 0,
   "breaking": 0
  }

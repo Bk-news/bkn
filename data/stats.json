@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 519,
-   "news": 518,
+   "total": 526,
+   "news": 525,
    "articles": 1,
    "positive": 0,
-   "neutral": 519,
+   "neutral": 526,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 127,
-    "SA": 77,
-    "US": 129,
+    "GB": 128,
+    "SA": 81,
+    "US": 131,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41380,12 +41380,12 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 68,
+    "Arab News": 72,
     "USA Herald": 1,
     "Bloomberg": 15,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 73,
+    "The New York Times": 75,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41415,7 +41415,7 @@
     "Latest news from Azerbaijan": 3,
     "Spiegel": 2,
     "The Economist": 1,
-    "BBC": 5,
+    "BBC": 6,
     "The Defense Post": 1,
     "Daily Cannon": 1,
     "The Daily Inqilab": 1,
@@ -41541,7 +41541,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     72,
      0
     ],
     "USA Herald": [
@@ -41566,7 +41566,7 @@
     ],
     "The New York Times": [
      0,
-     73,
+     75,
      0
     ],
     "Yardbarker": [
@@ -41716,7 +41716,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "The Defense Post": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 463,
-   "news": 460,
+   "total": 470,
+   "news": 467,
    "articles": 3,
    "positive": 0,
-   "neutral": 463,
+   "neutral": 470,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 61,
-    "US": 107,
-    "GB": 97,
+    "SA": 63,
+    "US": 111,
+    "GB": 98,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42195,13 +42195,13 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 53,
+    "Arab News": 55,
     "WSJ": 3,
-    "BBC": 10,
+    "BBC": 11,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 74,
+    "The New York Times": 77,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 5,
@@ -42233,7 +42233,7 @@
     "www.daily-sun.com": 1,
     "Aaj TV": 1,
     "Al Arabiya English": 1,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 9,
     "The Siasat Daily": 1,
     "DD News": 1,
     "The Straits Times": 1,
@@ -42333,7 +42333,7 @@
     ],
     "Arab News": [
      0,
-     53,
+     55,
      0
     ],
     "WSJ": [
@@ -42343,7 +42343,7 @@
     ],
     "BBC": [
      0,
-     10,
+     11,
      0
     ],
     "The Defense Post": [
@@ -42363,7 +42363,7 @@
     ],
     "The New York Times": [
      0,
-     74,
+     77,
      0
     ],
     "Middle East Eye": [
@@ -42523,7 +42523,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     9,
      0
     ],
     "The Siasat Daily": [
@@ -42979,22 +42979,39 @@
    }
   },
   "2026-12-21": {
-   "total": 6,
-   "news": 6,
+   "total": 32,
+   "news": 32,
    "articles": 0,
    "positive": 0,
-   "neutral": 6,
+   "neutral": 32,
    "critical": 0,
    "mbs": 0,
-   "countries": {},
+   "countries": {
+    "JP": 1,
+    "US": 5,
+    "FR": 1,
+    "GB": 9,
+    "SA": 1
+   },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
     "UA.NEWS": 1,
-    "houseofsaud.com": 1,
+    "houseofsaud.com": 4,
     "Big News Network.com": 1,
     "Geo News": 1,
-    "The Express Tribune": 1
+    "The Express Tribune": 1,
+    "The AFC": 1,
+    "Nikkei Asia": 1,
+    "The New York Times": 4,
+    "France 24": 1,
+    "Reuters": 9,
+    "Bloomberg.com": 1,
+    "Arab News": 1,
+    "Gulf News": 2,
+    "chinadailyhk": 1,
+    "Sky News": 1,
+    "Global Times": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43009,7 +43026,7 @@
     ],
     "houseofsaud.com": [
      0,
-     1,
+     4,
      0
     ],
     "Big News Network.com": [
@@ -43023,6 +43040,61 @@
      0
     ],
     "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     4,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     9,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     2,
+     0
+    ],
+    "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "Sky News": [
+     0,
+     1,
+     0
+    ],
+    "Global Times": [
      0,
      1,
      0
