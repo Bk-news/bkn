@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 59,
-   "news": 59,
+   "total": 61,
+   "news": 61,
    "articles": 0,
    "positive": 0,
-   "neutral": 59,
+   "neutral": 61,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
-    "US": 9,
+    "US": 10,
     "FR": 2,
     "GB": 19,
     "SA": 2
@@ -43021,7 +43021,7 @@
     "The Express Tribune": 1,
     "The AFC": 1,
     "Nikkei Asia": 1,
-    "The New York Times": 8,
+    "The New York Times": 9,
     "France 24": 1,
     "Reuters": 19,
     "Bloomberg.com": 1,
@@ -43038,7 +43038,8 @@
     "Mid-Day": 1,
     "Amwaj.media": 1,
     "i24NEWS": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 1,
+    "매일경제": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43083,7 +43084,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     9,
      0
     ],
     "France 24": [
@@ -43167,6 +43168,11 @@
      0
     ],
     "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "매일경제": [
      0,
      1,
      0
