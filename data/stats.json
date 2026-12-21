@@ -42979,11 +42979,11 @@
    }
   },
   "2026-12-21": {
-   "total": 3,
-   "news": 3,
+   "total": 4,
+   "news": 4,
    "articles": 0,
    "positive": 0,
-   "neutral": 3,
+   "neutral": 4,
    "critical": 0,
    "mbs": 0,
    "countries": {},
@@ -42991,7 +42991,8 @@
    "sources": {
     "Anadolu Ajansı": 1,
     "UA.NEWS": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "Big News Network.com": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43005,6 +43006,11 @@
      0
     ],
     "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Big News Network.com": [
      0,
      1,
      0
