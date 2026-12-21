@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 537,
-   "news": 536,
+   "total": 538,
+   "news": 537,
    "articles": 1,
    "positive": 0,
-   "neutral": 537,
+   "neutral": 538,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 130,
+    "GB": 131,
     "SA": 86,
     "US": 135,
     "FR": 6,
@@ -41379,7 +41379,7 @@
     "IQAir": 2,
     "Howl.link": 4,
     "The New Arab": 2,
-    "The Guardian": 4,
+    "The Guardian": 5,
     "Arab News": 77,
     "USA Herald": 1,
     "Bloomberg": 17,
@@ -41536,7 +41536,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     5,
      0
     ],
     "Arab News": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 498,
-   "news": 495,
+   "total": 499,
+   "news": 496,
    "articles": 3,
    "positive": 0,
-   "neutral": 498,
+   "neutral": 499,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 64,
     "US": 118,
-    "GB": 103,
+    "GB": 104,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 7,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 6,
+    "The Guardian": 7,
     "Le Monde.fr": 1,
     "Financial Times": 5,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     6,
+     7,
      0
     ],
     "Le Monde.fr": [
@@ -42997,27 +42997,27 @@
    }
   },
   "2026-12-21": {
-   "total": 166,
-   "news": 163,
+   "total": 204,
+   "news": 201,
    "articles": 3,
    "positive": 0,
-   "neutral": 166,
+   "neutral": 204,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
     "US": 38,
     "FR": 3,
-    "GB": 49,
+    "GB": 68,
     "SA": 15,
     "DE": 2,
     "HK": 5
    },
    "topics": {},
    "sources": {
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "UA.NEWS": 1,
-    "houseofsaud.com": 9,
+    "houseofsaud.com": 12,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 1,
@@ -43025,8 +43025,8 @@
     "Nikkei Asia": 2,
     "The New York Times": 18,
     "France 24": 2,
-    "Reuters": 34,
-    "Bloomberg.com": 9,
+    "Reuters": 53,
+    "Bloomberg.com": 10,
     "Arab News": 8,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 1,
     "Spiegel": 2,
-    "The Guardian": 7,
+    "The Guardian": 8,
     "Al-Monitor": 6,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43054,7 +43054,7 @@
     "Food Ingredients First": 1,
     "MiGFlug": 1,
     "Dezeen": 1,
-    "Legit.ng": 2,
+    "Legit.ng": 3,
     "Al Arabiya English": 1,
     "سانا": 1,
     "TradingView": 1,
@@ -43074,12 +43074,23 @@
     "The Arab Weekly": 1,
     "JNS": 1,
     "Deccan Herald": 1,
-    "Türkiye Today": 1
+    "Türkiye Today": 1,
+    "Bioengineer.org": 2,
+    "EA WorldView": 1,
+    "Populous": 1,
+    "NDTV": 1,
+    "صحيفة مال": 1,
+    "ssbulten.com.tr": 1,
+    "Electric Vehicles": 1,
+    "اسلام تايمز": 1,
+    "Finimize": 1,
+    "Quantum Commodity Intelligence": 1,
+    "Baird Maritime": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "UA.NEWS": [
@@ -43089,7 +43100,7 @@
     ],
     "houseofsaud.com": [
      0,
-     9,
+     12,
      0
     ],
     "Big News Network.com": [
@@ -43129,12 +43140,12 @@
     ],
     "Reuters": [
      0,
-     34,
+     53,
      0
     ],
     "Bloomberg.com": [
      0,
-     9,
+     10,
      0
     ],
     "Arab News": [
@@ -43229,7 +43240,7 @@
     ],
     "The Guardian": [
      0,
-     7,
+     8,
      0
     ],
     "Al-Monitor": [
@@ -43274,7 +43285,7 @@
     ],
     "Legit.ng": [
      0,
-     2,
+     3,
      0
     ],
     "Al Arabiya English": [
@@ -43373,6 +43384,61 @@
      0
     ],
     "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     2,
+     0
+    ],
+    "EA WorldView": [
+     0,
+     1,
+     0
+    ],
+    "Populous": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "ssbulten.com.tr": [
+     0,
+     1,
+     0
+    ],
+    "Electric Vehicles": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "Finimize": [
+     0,
+     1,
+     0
+    ],
+    "Quantum Commodity Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "Baird Maritime": [
      0,
      1,
      0
