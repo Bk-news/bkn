@@ -42997,17 +42997,17 @@
    }
   },
   "2026-12-21": {
-   "total": 58,
-   "news": 58,
+   "total": 59,
+   "news": 59,
    "articles": 0,
    "positive": 0,
-   "neutral": 58,
+   "neutral": 59,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
     "US": 9,
-    "FR": 1,
+    "FR": 2,
     "GB": 19,
     "SA": 2
    },
@@ -43037,7 +43037,8 @@
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
-    "i24NEWS": 1
+    "i24NEWS": 1,
+    "Le Monde.fr": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43161,6 +43162,11 @@
      0
     ],
     "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
      0,
      1,
      0
