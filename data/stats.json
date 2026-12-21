@@ -42979,11 +42979,11 @@
    }
   },
   "2026-12-21": {
-   "total": 5,
-   "news": 5,
+   "total": 6,
+   "news": 6,
    "articles": 0,
    "positive": 0,
-   "neutral": 5,
+   "neutral": 6,
    "critical": 0,
    "mbs": 0,
    "countries": {},
@@ -42993,7 +42993,8 @@
     "UA.NEWS": 1,
     "houseofsaud.com": 1,
     "Big News Network.com": 1,
-    "Geo News": 1
+    "Geo News": 1,
+    "The Express Tribune": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43017,6 +43018,11 @@
      0
     ],
     "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
      0,
      1,
      0
