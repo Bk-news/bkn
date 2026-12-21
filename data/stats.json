@@ -42997,36 +42997,36 @@
    }
   },
   "2026-12-21": {
-   "total": 204,
-   "news": 201,
+   "total": 235,
+   "news": 232,
    "articles": 3,
    "positive": 0,
-   "neutral": 204,
+   "neutral": 235,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 38,
+    "US": 40,
     "FR": 3,
-    "GB": 68,
+    "GB": 69,
     "SA": 15,
     "DE": 2,
-    "HK": 5
+    "HK": 6
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 2,
     "UA.NEWS": 1,
-    "houseofsaud.com": 12,
+    "houseofsaud.com": 17,
     "Big News Network.com": 1,
     "Geo News": 1,
-    "The Express Tribune": 1,
+    "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 18,
+    "The New York Times": 19,
     "France 24": 2,
-    "Reuters": 53,
-    "Bloomberg.com": 10,
+    "Reuters": 54,
+    "Bloomberg.com": 11,
     "Arab News": 8,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 1,
     "Spiegel": 2,
-    "The Guardian": 8,
+    "The Guardian": 9,
     "Al-Monitor": 6,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43054,14 +43054,14 @@
     "Food Ingredients First": 1,
     "MiGFlug": 1,
     "Dezeen": 1,
-    "Legit.ng": 3,
+    "Legit.ng": 4,
     "Al Arabiya English": 1,
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
     "BBC": 3,
     "アラブニュース": 1,
-    "South China Morning Post": 5,
+    "South China Morning Post": 6,
     "Financial Times": 3,
     "CNN": 1,
     "Yen News": 1,
@@ -43079,13 +43079,29 @@
     "EA WorldView": 1,
     "Populous": 1,
     "NDTV": 1,
-    "صحيفة مال": 1,
+    "صحيفة مال": 2,
     "ssbulten.com.tr": 1,
     "Electric Vehicles": 1,
     "اسلام تايمز": 1,
     "Finimize": 1,
     "Quantum Commodity Intelligence": 1,
-    "Baird Maritime": 1
+    "Baird Maritime": 1,
+    "ABNA English": 1,
+    "Hindustan Times": 1,
+    "ESG News": 1,
+    "ASHARQ AL-AWSAT English": 3,
+    "Campaign Middle East": 1,
+    "The Jerusalem Post": 1,
+    "PCMag Middle East": 1,
+    "BigGo Finance": 1,
+    "Tempo.co English": 1,
+    "Forbes": 1,
+    "WKZO": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1,
+    "Energy Connects": 1,
+    "Decode39": 1,
+    "WION": 1,
+    "IQAir": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43100,7 +43116,7 @@
     ],
     "houseofsaud.com": [
      0,
-     12,
+     17,
      0
     ],
     "Big News Network.com": [
@@ -43115,7 +43131,7 @@
     ],
     "The Express Tribune": [
      0,
-     1,
+     2,
      0
     ],
     "The AFC": [
@@ -43130,7 +43146,7 @@
     ],
     "The New York Times": [
      0,
-     18,
+     19,
      0
     ],
     "France 24": [
@@ -43140,12 +43156,12 @@
     ],
     "Reuters": [
      0,
-     53,
+     54,
      0
     ],
     "Bloomberg.com": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
@@ -43240,7 +43256,7 @@
     ],
     "The Guardian": [
      0,
-     8,
+     9,
      0
     ],
     "Al-Monitor": [
@@ -43285,7 +43301,7 @@
     ],
     "Legit.ng": [
      0,
-     3,
+     4,
      0
     ],
     "Al Arabiya English": [
@@ -43320,7 +43336,7 @@
     ],
     "South China Morning Post": [
      0,
-     5,
+     6,
      0
     ],
     "Financial Times": [
@@ -43410,7 +43426,7 @@
     ],
     "صحيفة مال": [
      0,
-     1,
+     2,
      0
     ],
     "ssbulten.com.tr": [
@@ -43439,6 +43455,86 @@
      0
     ],
     "Baird Maritime": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     1,
+     0
+    ],
+    "Hindustan Times": [
+     0,
+     1,
+     0
+    ],
+    "ESG News": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     3,
+     0
+    ],
+    "Campaign Middle East": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "PCMag Middle East": [
+     0,
+     1,
+     0
+    ],
+    "BigGo Finance": [
+     0,
+     1,
+     0
+    ],
+    "Tempo.co English": [
+     0,
+     1,
+     0
+    ],
+    "Forbes": [
+     0,
+     1,
+     0
+    ],
+    "WKZO": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
+     0,
+     1,
+     0
+    ],
+    "Energy Connects": [
+     0,
+     1,
+     0
+    ],
+    "Decode39": [
+     0,
+     1,
+     0
+    ],
+    "WION": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
      0,
      1,
      0

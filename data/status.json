@@ -1,24 +1,25 @@
 {
- "run": "2026-12-21T11:19:02.506Z",
+ "run": "2026-12-21T11:20:02.314Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 23,
+ "feedsOk": 22,
  "feedsFailed": [
-  "South China Morning Post: HTTP 429"
+  "AP: HTTP 429",
+  "Foreign Affairs: HTTP 429"
  ],
- "fetched": 745,
- "fresh": 67,
- "world": 67,
- "analyzed": 39,
+ "fetched": 737,
+ "fresh": 31,
+ "world": 31,
+ "analyzed": 30,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEnBiCLz8wo5zuEnFqvH\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEnGCtcUwsih3avYtWwr\"}",
  "telegram": 20,
  "royal": 0,
- "mt": 40,
+ "mt": 31,
  "keyRejected": true,
- "pending": 840,
+ "pending": 831,
  "added": {
-  "news": 40,
+  "news": 31,
   "articles": 0,
   "breaking": 0
  }
