@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 534,
-   "news": 533,
+   "total": 535,
+   "news": 534,
    "articles": 1,
    "positive": 0,
-   "neutral": 534,
+   "neutral": 535,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 129,
+    "GB": 130,
     "SA": 86,
     "US": 133,
     "FR": 6,
@@ -41389,7 +41389,7 @@
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
-    "Financial Times": 44,
+    "Financial Times": 45,
     "ABNA English": 3,
     "Kurdistan24": 1,
     "Flightradar24": 2,
@@ -41586,7 +41586,7 @@
     ],
     "Financial Times": [
      0,
-     44,
+     45,
      0
     ],
     "ABNA English": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 489,
-   "news": 486,
+   "total": 491,
+   "news": 488,
    "articles": 3,
    "positive": 0,
-   "neutral": 489,
+   "neutral": 491,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 64,
-    "US": 114,
-    "GB": 100,
+    "US": 115,
+    "GB": 101,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42197,7 +42197,7 @@
     "CGTN": 1,
     "Arab News": 56,
     "WSJ": 3,
-    "BBC": 11,
+    "BBC": 12,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
@@ -42273,7 +42273,7 @@
     "www.marketscreener.com": 3,
     "Avi-Go": 1,
     "Jordan Times": 1,
-    "CNN": 2,
+    "CNN": 3,
     "Arageek": 1,
     "Informed Comment": 1,
     "Naharnet": 1,
@@ -42346,7 +42346,7 @@
     ],
     "BBC": [
      0,
-     11,
+     12,
      0
     ],
     "The Defense Post": [
@@ -42726,7 +42726,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "Arageek": [
@@ -42997,20 +42997,21 @@
    }
   },
   "2026-12-21": {
-   "total": 98,
-   "news": 95,
+   "total": 135,
+   "news": 132,
    "articles": 3,
    "positive": 0,
-   "neutral": 98,
+   "neutral": 135,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "JP": 1,
-    "US": 20,
+    "JP": 2,
+    "US": 31,
     "FR": 3,
-    "GB": 28,
-    "SA": 8,
-    "DE": 2
+    "GB": 39,
+    "SA": 12,
+    "DE": 2,
+    "HK": 5
    },
    "topics": {},
    "sources": {
@@ -43021,12 +43022,12 @@
     "Geo News": 1,
     "The Express Tribune": 1,
     "The AFC": 1,
-    "Nikkei Asia": 1,
-    "The New York Times": 9,
+    "Nikkei Asia": 2,
+    "The New York Times": 14,
     "France 24": 2,
-    "Reuters": 19,
-    "Bloomberg.com": 1,
-    "Arab News": 7,
+    "Reuters": 24,
+    "Bloomberg.com": 6,
+    "Arab News": 8,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43034,7 +43035,7 @@
     "Apa.az": 1,
     "The Times of India": 1,
     "Yeni Safak English": 1,
-    "Saudi Gazette": 1,
+    "Saudi Gazette": 5,
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
@@ -43057,7 +43058,15 @@
     "Al Arabiya English": 1,
     "سانا": 1,
     "TradingView": 1,
-    "Daily Voice Of Asia": 1
+    "Daily Voice Of Asia": 1,
+    "BBC": 3,
+    "アラブニュース": 1,
+    "South China Morning Post": 5,
+    "Financial Times": 3,
+    "CNN": 1,
+    "Yen News": 1,
+    "MEP Middle East": 1,
+    "Daily Sabah": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43097,12 +43106,12 @@
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
      0,
-     9,
+     14,
      0
     ],
     "France 24": [
@@ -43112,17 +43121,17 @@
     ],
     "Reuters": [
      0,
-     19,
+     24,
      0
     ],
     "Bloomberg.com": [
      0,
-     1,
+     6,
      0
     ],
     "Arab News": [
      0,
-     7,
+     8,
      0
     ],
     "Gulf News": [
@@ -43162,7 +43171,7 @@
     ],
     "Saudi Gazette": [
      0,
-     1,
+     5,
      0
     ],
     "Nacionale": [
@@ -43276,6 +43285,46 @@
      0
     ],
     "Daily Voice Of Asia": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     3,
+     0
+    ],
+    "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     5,
+     0
+    ],
+    "Financial Times": [
+     0,
+     3,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Yen News": [
+     0,
+     1,
+     0
+    ],
+    "MEP Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
      0,
      1,
      0

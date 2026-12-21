@@ -1,35 +1,27 @@
 {
- "run": "2026-12-21T11:16:03.038Z",
+ "run": "2026-12-21T11:17:03.003Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 13,
+ "feedsOk": 21,
  "feedsFailed": [
   "Global – Crown Prince: HTTP 429",
-  "Reuters: HTTP 429",
-  "Bloomberg: HTTP 429",
-  "The New York Times: HTTP 429",
-  "Financial Times: HTTP 429",
-  "BBC: HTTP 429",
-  "Foreign Affairs: HTTP 429",
-  "Atlantic Council: HTTP 429",
-  "Nikkei Asia: HTTP 429",
-  "South China Morning Post: HTTP 429",
-  "Saudi Gazette: HTTP 429"
+  "The Guardian: HTTP 429",
+  "Der Spiegel: HTTP 429"
  ],
- "fetched": 327,
- "fresh": 104,
- "world": 104,
+ "fetched": 710,
+ "fresh": 139,
+ "world": 139,
  "analyzed": 39,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEmxWxJamJ8eV9WjoiPo\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEn2vWGQzJ9LpU2ZqnYG\"}",
  "telegram": 20,
  "royal": 0,
  "mt": 40,
  "keyRejected": true,
  "pending": 840,
  "added": {
-  "news": 37,
-  "articles": 3,
-  "breaking": 3
+  "news": 40,
+  "articles": 0,
+  "breaking": 0
  }
 }
