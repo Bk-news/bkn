@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 505,
-   "news": 502,
+   "total": 506,
+   "news": 503,
    "articles": 3,
    "positive": 0,
-   "neutral": 505,
+   "neutral": 506,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 64,
     "US": 119,
-    "GB": 109,
+    "GB": 110,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 11,
+    "The Guardian": 12,
     "Le Monde.fr": 1,
     "Financial Times": 6,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     11,
+     12,
      0
     ],
     "Le Monde.fr": [
@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 274,
-   "news": 271,
+   "total": 277,
+   "news": 274,
    "articles": 3,
    "positive": 0,
-   "neutral": 274,
+   "neutral": 277,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 46,
+    "US": 48,
     "FR": 4,
     "GB": 90,
     "SA": 16,
@@ -43023,10 +43023,10 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 20,
+    "The New York Times": 21,
     "France 24": 2,
     "Reuters": 60,
-    "Bloomberg.com": 16,
+    "Bloomberg.com": 17,
     "Arab News": 9,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43107,7 +43107,8 @@
     "The Times of Israel": 1,
     "thenationalnews.com": 1,
     "LoyaltyLobby": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "TradeArabia": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43152,7 +43153,7 @@
     ],
     "The New York Times": [
      0,
-     20,
+     21,
      0
     ],
     "France 24": [
@@ -43167,7 +43168,7 @@
     ],
     "Bloomberg.com": [
      0,
-     16,
+     17,
      0
     ],
     "Arab News": [
@@ -43571,6 +43572,11 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
      0,
      1,
      0
