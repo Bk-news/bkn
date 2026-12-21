@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 289,
-   "news": 286,
+   "total": 291,
+   "news": 288,
    "articles": 3,
    "positive": 0,
-   "neutral": 289,
+   "neutral": 291,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -43009,7 +43009,7 @@
     "US": 51,
     "FR": 4,
     "GB": 95,
-    "SA": 18,
+    "SA": 19,
     "DE": 2,
     "HK": 6
    },
@@ -43027,7 +43027,7 @@
     "France 24": 2,
     "Reuters": 60,
     "Bloomberg.com": 18,
-    "Arab News": 11,
+    "Arab News": 12,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43109,7 +43109,8 @@
     "LoyaltyLobby": 1,
     "وكالة الأنباء السعودية": 1,
     "TradeArabia": 1,
-    "Windows Forum": 1
+    "Windows Forum": 1,
+    "news.sbs.co.kr": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43174,7 +43175,7 @@
     ],
     "Arab News": [
      0,
-     11,
+     12,
      0
     ],
     "Gulf News": [
@@ -43583,6 +43584,11 @@
      0
     ],
     "Windows Forum": [
+     0,
+     1,
+     0
+    ],
+    "news.sbs.co.kr": [
      0,
      1,
      0
