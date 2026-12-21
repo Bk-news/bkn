@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 420,
-   "news": 414,
+   "total": 460,
+   "news": 454,
    "articles": 6,
    "positive": 0,
-   "neutral": 420,
+   "neutral": 460,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 99,
+    "US": 114,
     "FR": 7,
-    "GB": 130,
-    "SA": 39,
+    "GB": 140,
+    "SA": 49,
     "DE": 3,
     "HK": 8
    },
@@ -43023,11 +43023,11 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 33,
+    "The New York Times": 38,
     "France 24": 3,
-    "Reuters": 69,
-    "Bloomberg.com": 28,
-    "Arab News": 25,
+    "Reuters": 74,
+    "Bloomberg.com": 33,
+    "Arab News": 31,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43035,7 +43035,7 @@
     "Apa.az": 1,
     "The Times of India": 1,
     "Yeni Safak English": 1,
-    "Saudi Gazette": 18,
+    "Saudi Gazette": 23,
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
@@ -43045,8 +43045,8 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 41,
-    "Al-Monitor": 20,
+    "The Guardian": 46,
+    "Al-Monitor": 25,
     "The Economist": 2,
     "Foreign Policy": 1,
     "AP News": 6,
@@ -43091,7 +43091,7 @@
     "ESG News": 1,
     "ASHARQ AL-AWSAT English": 3,
     "Campaign Middle East": 1,
-    "The Jerusalem Post": 1,
+    "The Jerusalem Post": 2,
     "PCMag Middle East": 1,
     "BigGo Finance": 1,
     "Tempo.co English": 1,
@@ -43107,7 +43107,7 @@
     "The Times of Israel": 1,
     "thenationalnews.com": 1,
     "LoyaltyLobby": 1,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "TradeArabia": 1,
     "Windows Forum": 1,
     "news.sbs.co.kr": 1,
@@ -43123,7 +43123,9 @@
     "Media Play News": 1,
     "Chronicle NG": 1,
     "Arageek": 1,
-    "Arabian Business": 1
+    "Arabian Business": 1,
+    "Fana News -": 1,
+    "PressReader": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43168,7 +43170,7 @@
     ],
     "The New York Times": [
      0,
-     33,
+     38,
      0
     ],
     "France 24": [
@@ -43178,17 +43180,17 @@
     ],
     "Reuters": [
      0,
-     69,
+     74,
      0
     ],
     "Bloomberg.com": [
      0,
-     28,
+     33,
      0
     ],
     "Arab News": [
      0,
-     25,
+     31,
      0
     ],
     "Gulf News": [
@@ -43228,7 +43230,7 @@
     ],
     "Saudi Gazette": [
      0,
-     18,
+     23,
      0
     ],
     "Nacionale": [
@@ -43278,12 +43280,12 @@
     ],
     "The Guardian": [
      0,
-     41,
+     46,
      0
     ],
     "Al-Monitor": [
      0,
-     20,
+     25,
      0
     ],
     "The Economist": [
@@ -43508,7 +43510,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "PCMag Middle East": [
@@ -43588,7 +43590,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "TradeArabia": [
@@ -43667,6 +43669,16 @@
      0
     ],
     "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "PressReader": [
      0,
      1,
      0
