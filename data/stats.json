@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 563,
-   "news": 560,
+   "total": 564,
+   "news": 561,
    "articles": 3,
    "positive": 0,
-   "neutral": 563,
+   "neutral": 564,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "SA": 67,
     "US": 124,
-    "GB": 158,
+    "GB": 159,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42209,7 +42209,7 @@
     "Reuters": 81,
     "The Guardian": 58,
     "Le Monde.fr": 1,
-    "Financial Times": 7,
+    "Financial Times": 8,
     "Cartoq": 1,
     "Gulf News": 3,
     "New Age BD": 1,
@@ -42406,7 +42406,7 @@
     ],
     "Financial Times": [
      0,
-     7,
+     8,
      0
     ],
     "Cartoq": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 660,
-   "news": 654,
+   "total": 667,
+   "news": 661,
    "articles": 6,
    "positive": 0,
-   "neutral": 660,
+   "neutral": 667,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 184,
+    "US": 188,
     "FR": 7,
-    "GB": 213,
+    "GB": 214,
     "SA": 57,
     "DE": 3,
     "HK": 8
@@ -43023,9 +43023,9 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 63,
+    "The New York Times": 67,
     "France 24": 3,
-    "Reuters": 112,
+    "Reuters": 113,
     "Bloomberg.com": 60,
     "Arab News": 40,
     "Gulf News": 2,
@@ -43155,10 +43155,11 @@
     "Condé Nast Traveller Middle East": 1,
     "Egyptian Gazette": 1,
     "Naharnet": 1,
-    "IntelliNews": 1,
+    "IntelliNews": 2,
     "DW.com": 1,
     "KHOU": 1,
-    "Detroit Free Press": 1
+    "Detroit Free Press": 1,
+    "SOCRadar": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43203,7 +43204,7 @@
     ],
     "The New York Times": [
      0,
-     63,
+     67,
      0
     ],
     "France 24": [
@@ -43213,7 +43214,7 @@
     ],
     "Reuters": [
      0,
-     112,
+     113,
      0
     ],
     "Bloomberg.com": [
@@ -43863,7 +43864,7 @@
     ],
     "IntelliNews": [
      0,
-     1,
+     2,
      0
     ],
     "DW.com": [
@@ -43877,6 +43878,11 @@
      0
     ],
     "Detroit Free Press": [
+     0,
+     1,
+     0
+    ],
+    "SOCRadar": [
      0,
      1,
      0
