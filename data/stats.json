@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 504,
-   "news": 501,
+   "total": 505,
+   "news": 502,
    "articles": 3,
    "positive": 0,
-   "neutral": 504,
+   "neutral": 505,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 64,
     "US": 119,
-    "GB": 108,
+    "GB": 109,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 10,
+    "The Guardian": 11,
     "Le Monde.fr": 1,
     "Financial Times": 6,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     10,
+     11,
      0
     ],
     "Le Monde.fr": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 269,
-   "news": 266,
+   "total": 274,
+   "news": 271,
    "articles": 3,
    "positive": 0,
-   "neutral": 269,
+   "neutral": 274,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 44,
+    "US": 46,
     "FR": 4,
-    "GB": 89,
+    "GB": 90,
     "SA": 16,
     "DE": 2,
     "HK": 6
@@ -43026,7 +43026,7 @@
     "The New York Times": 20,
     "France 24": 2,
     "Reuters": 60,
-    "Bloomberg.com": 14,
+    "Bloomberg.com": 16,
     "Arab News": 9,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 1,
     "Spiegel": 2,
-    "The Guardian": 21,
+    "The Guardian": 22,
     "Al-Monitor": 6,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43105,7 +43105,9 @@
     "Inshorts": 1,
     "Mena FN": 1,
     "The Times of Israel": 1,
-    "thenationalnews.com": 1
+    "thenationalnews.com": 1,
+    "LoyaltyLobby": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43165,7 +43167,7 @@
     ],
     "Bloomberg.com": [
      0,
-     14,
+     16,
      0
     ],
     "Arab News": [
@@ -43260,7 +43262,7 @@
     ],
     "The Guardian": [
      0,
-     21,
+     22,
      0
     ],
     "Al-Monitor": [
@@ -43559,6 +43561,16 @@
      0
     ],
     "thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "LoyaltyLobby": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
