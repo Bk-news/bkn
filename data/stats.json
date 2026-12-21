@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 535,
-   "news": 534,
+   "total": 537,
+   "news": 536,
    "articles": 1,
    "positive": 0,
-   "neutral": 535,
+   "neutral": 537,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 130,
     "SA": 86,
-    "US": 133,
+    "US": 135,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41382,10 +41382,10 @@
     "The Guardian": 4,
     "Arab News": 77,
     "USA Herald": 1,
-    "Bloomberg": 16,
+    "Bloomberg": 17,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 76,
+    "The New York Times": 77,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41551,7 +41551,7 @@
     ],
     "Bloomberg": [
      0,
-     16,
+     17,
      0
     ],
     "AP News": [
@@ -41566,7 +41566,7 @@
     ],
     "The New York Times": [
      0,
-     76,
+     77,
      0
     ],
     "Yardbarker": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 491,
-   "news": 488,
+   "total": 498,
+   "news": 495,
    "articles": 3,
    "positive": 0,
-   "neutral": 491,
+   "neutral": 498,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 7,
    "countries": {
     "SA": 64,
-    "US": 115,
-    "GB": 101,
+    "US": 118,
+    "GB": 103,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42201,13 +42201,13 @@
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 78,
+    "The New York Times": 81,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 7,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 4,
+    "The Guardian": 6,
     "Le Monde.fr": 1,
     "Financial Times": 5,
     "Cartoq": 1,
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 21,
+    "Yeni Safak English": 23,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42366,7 +42366,7 @@
     ],
     "The New York Times": [
      0,
-     78,
+     81,
      0
     ],
     "Middle East Eye": [
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     6,
      0
     ],
     "Le Monde.fr": [
@@ -42451,7 +42451,7 @@
     ],
     "Yeni Safak English": [
      0,
-     21,
+     23,
      0
     ],
     "Hotelier Middle East": [
@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 135,
-   "news": 132,
+   "total": 166,
+   "news": 163,
    "articles": 3,
    "positive": 0,
-   "neutral": 135,
+   "neutral": 166,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 2,
-    "US": 31,
+    "US": 38,
     "FR": 3,
-    "GB": 39,
-    "SA": 12,
+    "GB": 49,
+    "SA": 15,
     "DE": 2,
     "HK": 5
    },
@@ -43017,16 +43017,16 @@
    "sources": {
     "Anadolu Ajansı": 1,
     "UA.NEWS": 1,
-    "houseofsaud.com": 8,
+    "houseofsaud.com": 9,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 1,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 14,
+    "The New York Times": 18,
     "France 24": 2,
-    "Reuters": 24,
-    "Bloomberg.com": 6,
+    "Reuters": 34,
+    "Bloomberg.com": 9,
     "Arab News": 8,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43035,7 +43035,7 @@
     "Apa.az": 1,
     "The Times of India": 1,
     "Yeni Safak English": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 8,
     "Nacionale": 1,
     "Mid-Day": 1,
     "Amwaj.media": 1,
@@ -43054,7 +43054,7 @@
     "Food Ingredients First": 1,
     "MiGFlug": 1,
     "Dezeen": 1,
-    "Legit.ng": 1,
+    "Legit.ng": 2,
     "Al Arabiya English": 1,
     "سانا": 1,
     "TradingView": 1,
@@ -43066,7 +43066,15 @@
     "CNN": 1,
     "Yen News": 1,
     "MEP Middle East": 1,
-    "Daily Sabah": 1
+    "Daily Sabah": 1,
+    "Business Jet Interiors": 1,
+    "ubitennis": 1,
+    "The American Prospect": 1,
+    "Zawya": 2,
+    "The Arab Weekly": 1,
+    "JNS": 1,
+    "Deccan Herald": 1,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43081,7 +43089,7 @@
     ],
     "houseofsaud.com": [
      0,
-     8,
+     9,
      0
     ],
     "Big News Network.com": [
@@ -43111,7 +43119,7 @@
     ],
     "The New York Times": [
      0,
-     14,
+     18,
      0
     ],
     "France 24": [
@@ -43121,12 +43129,12 @@
     ],
     "Reuters": [
      0,
-     24,
+     34,
      0
     ],
     "Bloomberg.com": [
      0,
-     6,
+     9,
      0
     ],
     "Arab News": [
@@ -43171,7 +43179,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     8,
      0
     ],
     "Nacionale": [
@@ -43266,7 +43274,7 @@
     ],
     "Legit.ng": [
      0,
-     1,
+     2,
      0
     ],
     "Al Arabiya English": [
@@ -43325,6 +43333,46 @@
      0
     ],
     "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "Business Jet Interiors": [
+     0,
+     1,
+     0
+    ],
+    "ubitennis": [
+     0,
+     1,
+     0
+    ],
+    "The American Prospect": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     2,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "JNS": [
+     0,
+     1,
+     0
+    ],
+    "Deccan Herald": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
      0,
      1,
      0
