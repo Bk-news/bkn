@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 654,
-   "news": 648,
+   "total": 655,
+   "news": 649,
    "articles": 6,
    "positive": 0,
-   "neutral": 654,
+   "neutral": 655,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -43155,7 +43155,8 @@
     "Condé Nast Traveller Middle East": 1,
     "Egyptian Gazette": 1,
     "Naharnet": 1,
-    "IntelliNews": 1
+    "IntelliNews": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43859,6 +43860,11 @@
      0
     ],
     "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
