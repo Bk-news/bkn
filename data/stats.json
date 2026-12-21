@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 531,
-   "news": 530,
+   "total": 532,
+   "news": 531,
    "articles": 1,
    "positive": 0,
-   "neutral": 531,
+   "neutral": 532,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 129,
-    "SA": 83,
+    "SA": 84,
     "US": 133,
     "FR": 6,
     "DE": 2,
@@ -41380,7 +41380,7 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 74,
+    "Arab News": 75,
     "USA Herald": 1,
     "Bloomberg": 16,
     "AP News": 4,
@@ -41541,7 +41541,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "USA Herald": [
@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 47,
-   "news": 47,
+   "total": 48,
+   "news": 48,
    "articles": 0,
    "positive": 0,
-   "neutral": 47,
+   "neutral": 48,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -43009,7 +43009,7 @@
     "US": 6,
     "FR": 1,
     "GB": 18,
-    "SA": 1
+    "SA": 2
    },
    "topics": {},
    "sources": {
@@ -43032,7 +43032,8 @@
     "Global Times": 1,
     "Apa.az": 1,
     "The Times of India": 1,
-    "Yeni Safak English": 1
+    "Yeni Safak English": 1,
+    "Saudi Gazette": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43131,6 +43132,11 @@
      0
     ],
     "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
      0,
      1,
      0
