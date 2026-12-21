@@ -41357,16 +41357,16 @@
    }
   },
   "2026-12-19": {
-   "total": 533,
-   "news": 532,
+   "total": 534,
+   "news": 533,
    "articles": 1,
    "positive": 0,
-   "neutral": 533,
+   "neutral": 534,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 129,
-    "SA": 85,
+    "SA": 86,
     "US": 133,
     "FR": 6,
     "DE": 2,
@@ -41380,7 +41380,7 @@
     "Howl.link": 4,
     "The New Arab": 2,
     "The Guardian": 4,
-    "Arab News": 76,
+    "Arab News": 77,
     "USA Herald": 1,
     "Bloomberg": 16,
     "AP News": 4,
@@ -41541,7 +41541,7 @@
     ],
     "Arab News": [
      0,
-     76,
+     77,
      0
     ],
     "USA Herald": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 487,
-   "news": 484,
+   "total": 489,
+   "news": 486,
    "articles": 3,
    "positive": 0,
-   "neutral": 487,
+   "neutral": 489,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 63,
+    "SA": 64,
     "US": 114,
-    "GB": 99,
+    "GB": 100,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 55,
+    "Arab News": 56,
     "WSJ": 3,
     "BBC": 11,
     "The Defense Post": 3,
@@ -42207,7 +42207,7 @@
     "Bloomberg": 7,
     "Al-Monitor": 11,
     "Reuters": 80,
-    "The Guardian": 3,
+    "The Guardian": 4,
     "Le Monde.fr": 1,
     "Financial Times": 5,
     "Cartoq": 1,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     55,
+     56,
      0
     ],
     "WSJ": [
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "Le Monde.fr": [
@@ -42997,19 +42997,20 @@
    }
   },
   "2026-12-21": {
-   "total": 61,
-   "news": 61,
-   "articles": 0,
+   "total": 98,
+   "news": 95,
+   "articles": 3,
    "positive": 0,
-   "neutral": 61,
+   "neutral": 98,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
-    "US": 10,
-    "FR": 2,
-    "GB": 19,
-    "SA": 2
+    "US": 20,
+    "FR": 3,
+    "GB": 28,
+    "SA": 8,
+    "DE": 2
    },
    "topics": {},
    "sources": {
@@ -43022,10 +43023,10 @@
     "The AFC": 1,
     "Nikkei Asia": 1,
     "The New York Times": 9,
-    "France 24": 1,
+    "France 24": 2,
     "Reuters": 19,
     "Bloomberg.com": 1,
-    "Arab News": 1,
+    "Arab News": 7,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43039,7 +43040,24 @@
     "Amwaj.media": 1,
     "i24NEWS": 1,
     "Le Monde.fr": 1,
-    "매일경제": 1
+    "매일경제": 1,
+    "Middle East Online": 1,
+    "The Washington Post": 1,
+    "Spiegel": 2,
+    "The Guardian": 7,
+    "Al-Monitor": 6,
+    "The Economist": 2,
+    "Foreign Policy": 1,
+    "AP News": 1,
+    "WSJ": 1,
+    "Food Ingredients First": 1,
+    "MiGFlug": 1,
+    "Dezeen": 1,
+    "Legit.ng": 1,
+    "Al Arabiya English": 1,
+    "سانا": 1,
+    "TradingView": 1,
+    "Daily Voice Of Asia": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43089,7 +43107,7 @@
     ],
     "France 24": [
      0,
-     1,
+     2,
      0
     ],
     "Reuters": [
@@ -43104,7 +43122,7 @@
     ],
     "Arab News": [
      0,
-     1,
+     7,
      0
     ],
     "Gulf News": [
@@ -43173,6 +43191,91 @@
      0
     ],
     "매일경제": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "The Guardian": [
+     0,
+     7,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     6,
+     0
+    ],
+    "The Economist": [
+     0,
+     2,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Food Ingredients First": [
+     0,
+     1,
+     0
+    ],
+    "MiGFlug": [
+     0,
+     1,
+     0
+    ],
+    "Dezeen": [
+     0,
+     1,
+     0
+    ],
+    "Legit.ng": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "Daily Voice Of Asia": [
      0,
      1,
      0
