@@ -1,27 +1,26 @@
 {
- "run": "2026-12-21T12:06:04.222Z",
+ "run": "2026-12-21T12:07:04.044Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 22,
+ "feedsOk": 21,
  "feedsFailed": [
-  "واس الملكية: HTTP 429",
-  "Foreign Policy: HTTP 429",
-  "Foreign Affairs: HTTP 429"
+  "The Guardian: HTTP 429",
+  "Al-Monitor: HTTP 429",
+  "Atlantic Council: HTTP 429"
  ],
- "fetched": 797,
- "fresh": 1,
- "world": 1,
+ "fetched": 694,
+ "fresh": 0,
+ "world": 0,
  "analyzed": 0,
- "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEqmiffuvjqonDAVAHrh\"}",
+ "analyzeErrors": 0,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEqrAHe65gY46bonwTfM\"}",
  "telegram": 20,
  "royal": 0,
- "mt": 1,
  "keyRejected": true,
- "pending": 801,
+ "pending": 800,
  "added": {
-  "news": 1,
+  "news": 0,
   "articles": 0,
-  "breaking": 2
+  "breaking": 1
  }
 }
