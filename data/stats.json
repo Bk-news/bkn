@@ -41357,15 +41357,15 @@
    }
   },
   "2026-12-19": {
-   "total": 550,
-   "news": 549,
+   "total": 551,
+   "news": 550,
    "articles": 1,
    "positive": 0,
-   "neutral": 550,
+   "neutral": 551,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 141,
+    "GB": 142,
     "SA": 86,
     "US": 136,
     "FR": 7,
@@ -41379,7 +41379,7 @@
     "IQAir": 2,
     "Howl.link": 4,
     "The New Arab": 2,
-    "The Guardian": 13,
+    "The Guardian": 14,
     "Arab News": 77,
     "USA Herald": 1,
     "Bloomberg": 18,
@@ -41536,7 +41536,7 @@
     ],
     "The Guardian": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 532,
-   "news": 529,
+   "total": 551,
+   "news": 548,
    "articles": 3,
    "positive": 0,
-   "neutral": 532,
+   "neutral": 551,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "SA": 67,
     "US": 123,
-    "GB": 128,
+    "GB": 147,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42207,7 +42207,7 @@
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 81,
-    "The Guardian": 28,
+    "The Guardian": 47,
     "Le Monde.fr": 1,
     "Financial Times": 7,
     "Cartoq": 1,
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     28,
+     47,
      0
     ],
     "Le Monde.fr": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 602,
-   "news": 596,
+   "total": 608,
+   "news": 602,
    "articles": 6,
    "positive": 0,
-   "neutral": 602,
+   "neutral": 608,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
     "US": 163,
     "FR": 7,
-    "GB": 192,
+    "GB": 193,
     "SA": 55,
     "DE": 3,
     "HK": 8
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 71,
+    "The Guardian": 72,
     "Al-Monitor": 37,
     "The Economist": 2,
     "Foreign Policy": 1,
@@ -43147,7 +43147,12 @@
     "TradeWinds News": 1,
     "NDTV Profit": 1,
     "Investing.com": 1,
-    "CBS News": 1
+    "CBS News": 1,
+    "The Circuit": 1,
+    "Travel Tomorrow": 1,
+    "Semafor": 1,
+    "NewsBreak: Local News & Alerts": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43302,7 +43307,7 @@
     ],
     "The Guardian": [
      0,
-     71,
+     72,
      0
     ],
     "Al-Monitor": [
@@ -43811,6 +43816,31 @@
      0
     ],
     "CBS News": [
+     0,
+     1,
+     0
+    ],
+    "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "Travel Tomorrow": [
+     0,
+     1,
+     0
+    ],
+    "Semafor": [
+     0,
+     1,
+     0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
