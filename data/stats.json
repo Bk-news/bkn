@@ -41357,17 +41357,17 @@
    }
   },
   "2026-12-19": {
-   "total": 526,
-   "news": 525,
+   "total": 527,
+   "news": 526,
    "articles": 1,
    "positive": 0,
-   "neutral": 526,
+   "neutral": 527,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 128,
     "SA": 81,
-    "US": 131,
+    "US": 132,
     "FR": 6,
     "DE": 2,
     "JP": 1
@@ -41385,7 +41385,7 @@
     "Bloomberg": 15,
     "AP News": 4,
     "Facebook": 2,
-    "The New York Times": 75,
+    "The New York Times": 76,
     "Yardbarker": 1,
     "Al-Monitor": 19,
     "CNN": 3,
@@ -41566,7 +41566,7 @@
     ],
     "The New York Times": [
      0,
-     75,
+     76,
      0
     ],
     "Yardbarker": [
@@ -42177,11 +42177,11 @@
    }
   },
   "2026-12-20": {
-   "total": 470,
-   "news": 467,
+   "total": 475,
+   "news": 472,
    "articles": 3,
    "positive": 0,
-   "neutral": 470,
+   "neutral": 475,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -42218,7 +42218,7 @@
     "Oil & Gas Middle East": 1,
     "Muslim Network TV": 1,
     "FF News": 1,
-    "Yeni Safak English": 12,
+    "Yeni Safak English": 15,
     "Hotelier Middle East": 1,
     "الخبر اليمني": 1,
     "The Nation (Pakistan )": 1,
@@ -42323,7 +42323,9 @@
     "GiveMeSport": 1,
     "DNE Africa": 1,
     "UA.NEWS": 1,
-    "AFP.com": 1
+    "AFP.com": 1,
+    "Britannica": 1,
+    "globaloilshock.com": 1
    },
    "sourceTone": {
     "CGTN": [
@@ -42448,7 +42450,7 @@
     ],
     "Yeni Safak English": [
      0,
-     12,
+     15,
      0
     ],
     "Hotelier Middle East": [
@@ -42975,29 +42977,39 @@
      0,
      1,
      0
+    ],
+    "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "globaloilshock.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-21": {
-   "total": 32,
-   "news": 32,
+   "total": 42,
+   "news": 42,
    "articles": 0,
    "positive": 0,
-   "neutral": 32,
+   "neutral": 42,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "JP": 1,
     "US": 5,
     "FR": 1,
-    "GB": 9,
+    "GB": 15,
     "SA": 1
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 1,
     "UA.NEWS": 1,
-    "houseofsaud.com": 4,
+    "houseofsaud.com": 6,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 1,
@@ -43005,13 +43017,15 @@
     "Nikkei Asia": 1,
     "The New York Times": 4,
     "France 24": 1,
-    "Reuters": 9,
+    "Reuters": 15,
     "Bloomberg.com": 1,
     "Arab News": 1,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
-    "Global Times": 1
+    "Global Times": 1,
+    "Apa.az": 1,
+    "The Times of India": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43026,7 +43040,7 @@
     ],
     "houseofsaud.com": [
      0,
-     4,
+     6,
      0
     ],
     "Big News Network.com": [
@@ -43066,7 +43080,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     15,
      0
     ],
     "Bloomberg.com": [
@@ -43095,6 +43109,16 @@
      0
     ],
     "Global Times": [
+     0,
+     1,
+     0
+    ],
+    "Apa.az": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
      0,
      1,
      0
