@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 455,
-   "news": 452,
+   "total": 457,
+   "news": 454,
    "articles": 3,
    "positive": 0,
-   "neutral": 455,
+   "neutral": 457,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 60,
-    "US": 104,
-    "GB": 94,
+    "US": 105,
+    "GB": 95,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42201,12 +42201,12 @@
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 71,
+    "The New York Times": 72,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 5,
     "Al-Monitor": 11,
-    "Reuters": 76,
+    "Reuters": 77,
     "The Guardian": 3,
     "Le Monde.fr": 1,
     "Financial Times": 5,
@@ -42363,7 +42363,7 @@
     ],
     "The New York Times": [
      0,
-     71,
+     72,
      0
     ],
     "Middle East Eye": [
@@ -42388,7 +42388,7 @@
     ],
     "Reuters": [
      0,
-     76,
+     77,
      0
     ],
     "The Guardian": [
@@ -42979,11 +42979,11 @@
    }
   },
   "2026-12-21": {
-   "total": 4,
-   "news": 4,
+   "total": 5,
+   "news": 5,
    "articles": 0,
    "positive": 0,
-   "neutral": 4,
+   "neutral": 5,
    "critical": 0,
    "mbs": 0,
    "countries": {},
@@ -42992,7 +42992,8 @@
     "Anadolu Ajansı": 1,
     "UA.NEWS": 1,
     "houseofsaud.com": 1,
-    "Big News Network.com": 1
+    "Big News Network.com": 1,
+    "Geo News": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43011,6 +43012,11 @@
      0
     ],
     "Big News Network.com": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
      0,
      1,
      0
