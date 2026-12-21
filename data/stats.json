@@ -42177,15 +42177,15 @@
    }
   },
   "2026-12-20": {
-   "total": 516,
-   "news": 513,
+   "total": 517,
+   "news": 514,
    "articles": 3,
    "positive": 0,
-   "neutral": 516,
+   "neutral": 517,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 65,
+    "SA": 66,
     "US": 120,
     "GB": 117,
     "FR": 4,
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 57,
+    "Arab News": 58,
     "WSJ": 3,
     "BBC": 12,
     "The Defense Post": 3,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     58,
      0
     ],
     "WSJ": [
@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 498,
-   "news": 492,
+   "total": 537,
+   "news": 531,
    "articles": 6,
    "positive": 0,
-   "neutral": 498,
+   "neutral": 537,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "JP": 2,
-    "US": 130,
+    "US": 149,
     "FR": 7,
-    "GB": 151,
-    "SA": 54,
+    "GB": 164,
+    "SA": 55,
     "DE": 3,
     "HK": 8
    },
@@ -43017,17 +43017,17 @@
    "sources": {
     "Anadolu Ajansı": 3,
     "UA.NEWS": 2,
-    "houseofsaud.com": 23,
+    "houseofsaud.com": 24,
     "Big News Network.com": 1,
     "Geo News": 1,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 44,
+    "The New York Times": 50,
     "France 24": 3,
-    "Reuters": 80,
-    "Bloomberg.com": 38,
-    "Arab News": 35,
+    "Reuters": 86,
+    "Bloomberg.com": 44,
+    "Arab News": 36,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43045,11 +43045,11 @@
     "Middle East Online": 1,
     "The Washington Post": 4,
     "Spiegel": 3,
-    "The Guardian": 51,
-    "Al-Monitor": 30,
+    "The Guardian": 58,
+    "Al-Monitor": 37,
     "The Economist": 2,
     "Foreign Policy": 1,
-    "AP News": 6,
+    "AP News": 7,
     "WSJ": 3,
     "Food Ingredients First": 1,
     "MiGFlug": 1,
@@ -43089,7 +43089,7 @@
     "ABNA English": 1,
     "Hindustan Times": 1,
     "ESG News": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 4,
     "Campaign Middle East": 1,
     "The Jerusalem Post": 3,
     "PCMag Middle East": 1,
@@ -43129,7 +43129,10 @@
     "Sada Elbalad English": 1,
     "Khmer Times": 1,
     "Oil & Gas Middle East": 1,
-    "RANE Worldview": 1
+    "RANE Worldview": 1,
+    "Goal.com": 1,
+    "Tehran Times": 1,
+    "Lloyd's List": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43144,7 +43147,7 @@
     ],
     "houseofsaud.com": [
      0,
-     23,
+     24,
      0
     ],
     "Big News Network.com": [
@@ -43174,7 +43177,7 @@
     ],
     "The New York Times": [
      0,
-     44,
+     50,
      0
     ],
     "France 24": [
@@ -43184,17 +43187,17 @@
     ],
     "Reuters": [
      0,
-     80,
+     86,
      0
     ],
     "Bloomberg.com": [
      0,
-     38,
+     44,
      0
     ],
     "Arab News": [
      0,
-     35,
+     36,
      0
     ],
     "Gulf News": [
@@ -43284,12 +43287,12 @@
     ],
     "The Guardian": [
      0,
-     51,
+     58,
      0
     ],
     "Al-Monitor": [
      0,
-     30,
+     37,
      0
     ],
     "The Economist": [
@@ -43304,7 +43307,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "WSJ": [
@@ -43504,7 +43507,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Campaign Middle East": [
@@ -43703,6 +43706,21 @@
      0
     ],
     "RANE Worldview": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Tehran Times": [
+     0,
+     1,
+     0
+    ],
+    "Lloyd's List": [
      0,
      1,
      0
