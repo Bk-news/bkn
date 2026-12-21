@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 631,
-   "news": 625,
+   "total": 637,
+   "news": 631,
    "articles": 6,
    "positive": 0,
-   "neutral": 631,
+   "neutral": 637,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 171,
+    "US": 175,
     "FR": 7,
-    "GB": 205,
+    "GB": 206,
     "SA": 55,
     "DE": 3,
     "HK": 8
@@ -43025,8 +43025,8 @@
     "Nikkei Asia": 2,
     "The New York Times": 62,
     "France 24": 3,
-    "Reuters": 106,
-    "Bloomberg.com": 53,
+    "Reuters": 107,
+    "Bloomberg.com": 56,
     "Arab News": 38,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43034,7 +43034,7 @@
     "Global Times": 1,
     "Apa.az": 1,
     "The Times of India": 1,
-    "Yeni Safak English": 1,
+    "Yeni Safak English": 2,
     "Saudi Gazette": 24,
     "Nacionale": 1,
     "Mid-Day": 1,
@@ -43043,7 +43043,7 @@
     "Le Monde.fr": 3,
     "매일경제": 1,
     "Middle East Online": 1,
-    "The Washington Post": 4,
+    "The Washington Post": 5,
     "Spiegel": 3,
     "The Guardian": 80,
     "Al-Monitor": 38,
@@ -43209,12 +43209,12 @@
     ],
     "Reuters": [
      0,
-     106,
+     107,
      0
     ],
     "Bloomberg.com": [
      0,
-     53,
+     56,
      0
     ],
     "Arab News": [
@@ -43254,7 +43254,7 @@
     ],
     "Yeni Safak English": [
      0,
-     1,
+     2,
      0
     ],
     "Saudi Gazette": [
@@ -43299,7 +43299,7 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "Spiegel": [
