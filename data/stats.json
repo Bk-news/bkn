@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 163,
-   "news": 162,
+   "total": 167,
+   "news": 166,
    "articles": 1,
    "positive": 0,
-   "neutral": 163,
+   "neutral": 167,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -44029,7 +44029,11 @@
     "The Economist": 1,
     "Middle East Monitor": 1,
     "Українські Національні Новини (УНН)": 1,
-    "energynews.pro": 1
+    "energynews.pro": 1,
+    "Dealroom": 1,
+    "The Arab Weekly": 1,
+    "Türkiye Today": 1,
+    "Al Jazeera": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44378,6 +44382,26 @@
      0
     ],
     "energynews.pro": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
      0,
      1,
      0
