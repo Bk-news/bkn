@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 791,
-   "news": 783,
+   "total": 792,
+   "news": 784,
    "articles": 8,
    "positive": 0,
-   "neutral": 791,
+   "neutral": 792,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 224,
+    "US": 225,
     "FR": 8,
     "GB": 266,
     "SA": 70,
@@ -43026,7 +43026,7 @@
     "The New York Times": 84,
     "France 24": 3,
     "Reuters": 148,
-    "Bloomberg.com": 67,
+    "Bloomberg.com": 68,
     "Arab News": 55,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43226,7 +43226,7 @@
     ],
     "Bloomberg.com": [
      0,
-     67,
+     68,
      0
     ],
     "Arab News": [
@@ -43932,11 +43932,11 @@
    }
   },
   "2026-12-22": {
-   "total": 36,
-   "news": 36,
+   "total": 37,
+   "news": 37,
    "articles": 0,
    "positive": 0,
-   "neutral": 36,
+   "neutral": 37,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -43960,7 +43960,8 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 1
+    "Arab News": 1,
+    "Macau Business": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44039,6 +44040,11 @@
      0
     ],
     "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "Macau Business": [
      0,
      1,
      0
