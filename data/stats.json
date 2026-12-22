@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 842,
-   "news": 834,
+   "total": 843,
+   "news": 835,
    "articles": 8,
    "positive": 0,
-   "neutral": 842,
+   "neutral": 843,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 240,
+    "US": 241,
     "FR": 9,
     "GB": 292,
     "SA": 76,
@@ -43023,7 +43023,7 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 94,
+    "The New York Times": 95,
     "France 24": 4,
     "Reuters": 161,
     "Bloomberg.com": 69,
@@ -43213,7 +43213,7 @@
     ],
     "The New York Times": [
      0,
-     94,
+     95,
      0
     ],
     "France 24": [
@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 371,
-   "news": 367,
+   "total": 377,
+   "news": 373,
    "articles": 4,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 377,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 73,
+    "US": 76,
     "GB": 109,
-    "SA": 41,
+    "SA": 42,
     "FR": 3,
     "HK": 3,
     "DE": 1
@@ -43986,11 +43986,11 @@
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
-    "The New York Times": 27,
+    "The New York Times": 29,
     "Financial Times": 3,
-    "Saudi Gazette": 22,
+    "Saudi Gazette": 23,
     "AP News": 3,
-    "Al-Monitor": 11,
+    "Al-Monitor": 12,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 4,
@@ -44076,7 +44076,8 @@
     "IQAir": 1,
     "IranWire": 1,
     "Army Technology": 1,
-    "IntelliNews": 1
+    "IntelliNews": 2,
+    "www.sabanew.net": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44206,7 +44207,7 @@
     ],
     "The New York Times": [
      0,
-     27,
+     29,
      0
     ],
     "Financial Times": [
@@ -44216,7 +44217,7 @@
     ],
     "Saudi Gazette": [
      0,
-     22,
+     23,
      0
     ],
     "AP News": [
@@ -44226,7 +44227,7 @@
     ],
     "Al-Monitor": [
      0,
-     11,
+     12,
      0
     ],
     "سانا": [
@@ -44655,6 +44656,11 @@
      0
     ],
     "IntelliNews": [
+     0,
+     2,
+     0
+    ],
+    "www.sabanew.net": [
      0,
      1,
      0
