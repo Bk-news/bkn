@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 552,
-   "news": 544,
+   "total": 553,
+   "news": 545,
    "articles": 8,
    "positive": 0,
-   "neutral": 552,
+   "neutral": 553,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -44107,7 +44107,8 @@
     "sightmagazine.com.au": 1,
     "شبكة يافا الإخبارية": 1,
     "Fathom Journal": 1,
-    "International Business Times": 1
+    "International Business Times": 1,
+    "Last Word On Sports": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44836,6 +44837,11 @@
      0
     ],
     "International Business Times": [
+     0,
+     1,
+     0
+    ],
+    "Last Word On Sports": [
      0,
      1,
      0
