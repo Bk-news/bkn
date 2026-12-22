@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 536,
-   "news": 530,
+   "total": 539,
+   "news": 533,
    "articles": 6,
    "positive": 0,
-   "neutral": 536,
+   "neutral": 539,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "US": 115,
-    "GB": 164,
+    "US": 116,
+    "GB": 165,
     "SA": 62,
     "FR": 4,
     "HK": 3,
@@ -43966,7 +43966,7 @@
     "Anadolu Ajansı": 7,
     "WSJ": 7,
     "Reuters": 72,
-    "The Guardian": 27,
+    "The Guardian": 28,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43987,7 +43987,7 @@
     "Le Monde.fr": 4,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 51,
+    "The New York Times": 52,
     "Financial Times": 6,
     "Saudi Gazette": 26,
     "AP News": 6,
@@ -44105,7 +44105,8 @@
     "صحيفة مال": 1,
     "WealthBriefing": 1,
     "sightmagazine.com.au": 1,
-    "شبكة يافا الإخبارية": 1
+    "شبكة يافا الإخبارية": 1,
+    "Fathom Journal": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44130,7 +44131,7 @@
     ],
     "The Guardian": [
      0,
-     27,
+     28,
      0
     ],
     "Palestine Chronicle": [
@@ -44235,7 +44236,7 @@
     ],
     "The New York Times": [
      0,
-     51,
+     52,
      0
     ],
     "Financial Times": [
@@ -44824,6 +44825,11 @@
      0
     ],
     "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Fathom Journal": [
      0,
      1,
      0
