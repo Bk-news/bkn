@@ -43938,16 +43938,16 @@
    }
   },
   "2026-12-22": {
-   "total": 43,
-   "news": 43,
+   "total": 45,
+   "news": 45,
    "articles": 0,
    "positive": 0,
-   "neutral": 43,
+   "neutral": 45,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 5,
-    "GB": 22
+    "GB": 23
    },
    "topics": {},
    "sources": {
@@ -43955,7 +43955,7 @@
     "Anadolu Ajansı": 1,
     "WSJ": 2,
     "Reuters": 20,
-    "The Guardian": 2,
+    "The Guardian": 3,
     "Palestine Chronicle": 1,
     "CNBC": 1,
     "The Times of India": 1,
@@ -43969,7 +43969,8 @@
     "Arab News": 1,
     "Macau Business": 1,
     "联合早报": 1,
-    "Dubai Eye 103.8": 1
+    "Dubai Eye 103.8": 1,
+    "The Tribune": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -43994,7 +43995,7 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "Palestine Chronicle": [
@@ -44063,6 +44064,11 @@
      0
     ],
     "Dubai Eye 103.8": [
+     0,
+     1,
+     0
+    ],
+    "The Tribune": [
      0,
      1,
      0
