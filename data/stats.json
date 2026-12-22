@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 355,
-   "news": 351,
+   "total": 357,
+   "news": 353,
    "articles": 4,
    "positive": 0,
-   "neutral": 355,
+   "neutral": 357,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 72,
-    "GB": 101,
+    "GB": 102,
     "SA": 38,
     "FR": 3,
     "HK": 3,
@@ -43964,7 +43964,7 @@
     "Bloomberg.com": 23,
     "Anadolu Ajansı": 6,
     "WSJ": 6,
-    "Reuters": 62,
+    "Reuters": 63,
     "The Guardian": 21,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44072,7 +44072,8 @@
     "The Defense Post": 1,
     "PPC Land": 1,
     "Hürriyet Daily News": 1,
-    "Quantum Commodity Intelligence": 1
+    "Quantum Commodity Intelligence": 1,
+    "IQAir": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44092,7 +44093,7 @@
     ],
     "Reuters": [
      0,
-     62,
+     63,
      0
     ],
     "The Guardian": [
@@ -44631,6 +44632,11 @@
      0
     ],
     "Quantum Commodity Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
      0,
      1,
      0
