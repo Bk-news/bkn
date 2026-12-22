@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 156,
-   "news": 155,
+   "total": 157,
+   "news": 156,
    "articles": 1,
    "positive": 0,
-   "neutral": 156,
+   "neutral": 157,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -44026,7 +44026,8 @@
     "HKTDC Research": 1,
     "The Manila Times": 1,
     "US Muslims": 1,
-    "The Economist": 1
+    "The Economist": 1,
+    "Middle East Monitor": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44360,6 +44361,11 @@
      0
     ],
     "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Monitor": [
      0,
      1,
      0
