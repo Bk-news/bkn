@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 405,
-   "news": 401,
+   "total": 406,
+   "news": 402,
    "articles": 4,
    "positive": 0,
-   "neutral": 405,
+   "neutral": 406,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -44084,7 +44084,8 @@
     "The Media Line": 1,
     "The Korea Times": 1,
     "The Edge Malaysia": 1,
-    "Goal.com": 1
+    "Goal.com": 1,
+    "Mehr News Agency": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44703,6 +44704,11 @@
      0
     ],
     "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
      0,
      1,
      0
