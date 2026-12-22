@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 838,
-   "news": 830,
+   "total": 839,
+   "news": 831,
    "articles": 8,
    "positive": 0,
-   "neutral": 838,
+   "neutral": 839,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -43009,7 +43009,7 @@
     "US": 240,
     "FR": 9,
     "GB": 289,
-    "SA": 75,
+    "SA": 76,
     "DE": 3,
     "HK": 9
    },
@@ -43027,7 +43027,7 @@
     "France 24": 4,
     "Reuters": 161,
     "Bloomberg.com": 69,
-    "Arab News": 60,
+    "Arab News": 61,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43233,7 +43233,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     61,
      0
     ],
     "Gulf News": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 361,
-   "news": 357,
+   "total": 365,
+   "news": 361,
    "articles": 4,
    "positive": 0,
-   "neutral": 361,
+   "neutral": 365,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 72,
-    "GB": 103,
+    "US": 73,
+    "GB": 104,
     "SA": 41,
     "FR": 3,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Anadolu Ajansı": 6,
     "WSJ": 6,
     "Reuters": 64,
-    "The Guardian": 21,
+    "The Guardian": 22,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43989,7 +43989,7 @@
     "The New York Times": 27,
     "Financial Times": 3,
     "Saudi Gazette": 22,
-    "AP News": 2,
+    "AP News": 3,
     "Al-Monitor": 11,
     "سانا": 1,
     "Bol News": 1,
@@ -44073,7 +44073,9 @@
     "PPC Land": 1,
     "Hürriyet Daily News": 1,
     "Quantum Commodity Intelligence": 1,
-    "IQAir": 1
+    "IQAir": 1,
+    "IranWire": 1,
+    "Army Technology": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44098,7 +44100,7 @@
     ],
     "The Guardian": [
      0,
-     21,
+     22,
      0
     ],
     "Palestine Chronicle": [
@@ -44218,7 +44220,7 @@
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "Al-Monitor": [
@@ -44637,6 +44639,16 @@
      0
     ],
     "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "IranWire": [
+     0,
+     1,
+     0
+    ],
+    "Army Technology": [
      0,
      1,
      0
