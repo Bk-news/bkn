@@ -42177,16 +42177,16 @@
    }
   },
   "2026-12-20": {
-   "total": 575,
-   "news": 572,
+   "total": 578,
+   "news": 575,
    "articles": 3,
    "positive": 0,
-   "neutral": 575,
+   "neutral": 578,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 69,
-    "US": 125,
+    "SA": 71,
+    "US": 126,
     "GB": 167,
     "FR": 4,
     "DE": 1,
@@ -42195,13 +42195,13 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 61,
+    "Arab News": 63,
     "WSJ": 3,
     "BBC": 13,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 83,
+    "The New York Times": 84,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 8,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     63,
      0
     ],
     "WSJ": [
@@ -42366,7 +42366,7 @@
     ],
     "The New York Times": [
      0,
-     83,
+     84,
      0
     ],
     "Middle East Eye": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 803,
-   "news": 795,
+   "total": 810,
+   "news": 802,
    "articles": 8,
    "positive": 0,
-   "neutral": 803,
+   "neutral": 810,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 229,
+    "US": 232,
     "FR": 8,
-    "GB": 270,
+    "GB": 274,
     "SA": 72,
     "DE": 3,
     "HK": 9
@@ -43023,9 +43023,9 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 85,
+    "The New York Times": 88,
     "France 24": 3,
-    "Reuters": 148,
+    "Reuters": 152,
     "Bloomberg.com": 68,
     "Arab News": 57,
     "Gulf News": 2,
@@ -43212,7 +43212,7 @@
     ],
     "The New York Times": [
      0,
-     85,
+     88,
      0
     ],
     "France 24": [
@@ -43222,7 +43222,7 @@
     ],
     "Reuters": [
      0,
-     148,
+     152,
      0
     ],
     "Bloomberg.com": [
@@ -43938,61 +43938,66 @@
    }
   },
   "2026-12-22": {
-   "total": 82,
-   "news": 82,
+   "total": 112,
+   "news": 112,
    "articles": 0,
    "positive": 0,
-   "neutral": 82,
+   "neutral": 112,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 15,
-    "GB": 33,
-    "SA": 6,
+    "US": 21,
+    "GB": 43,
+    "SA": 12,
     "FR": 1,
     "HK": 3
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 6,
+    "Bloomberg.com": 10,
     "Anadolu Ajansı": 1,
     "WSJ": 3,
-    "Reuters": 23,
-    "The Guardian": 6,
+    "Reuters": 27,
+    "The Guardian": 12,
     "Palestine Chronicle": 1,
     "CNBC": 1,
     "The Times of India": 1,
-    "ClashReport": 1,
+    "ClashReport": 2,
     "Ynetnews": 1,
     "houseofsaud.com": 2,
     "Firstpost": 1,
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 5,
+    "Arab News": 9,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 3,
+    "BBC": 4,
     "Le Monde.fr": 1,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 1,
-    "The New York Times": 3,
+    "The New York Times": 5,
     "Financial Times": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 5,
     "AP News": 2,
     "Al-Monitor": 1,
     "سانا": 1,
     "Bol News": 1,
-    "Zawya": 1,
-    "Free Malaysia Today": 1
+    "Zawya": 2,
+    "Free Malaysia Today": 1,
+    "Dailyhunt": 1,
+    "Al Arabiya English": 1,
+    "Israel Hayom": 1,
+    "Jordan News": 1,
+    "The Diplomatic Insight": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     6,
+     10,
      0
     ],
     "Anadolu Ajansı": [
@@ -44007,12 +44012,12 @@
     ],
     "Reuters": [
      0,
-     23,
+     27,
      0
     ],
     "The Guardian": [
      0,
-     6,
+     12,
      0
     ],
     "Palestine Chronicle": [
@@ -44032,7 +44037,7 @@
     ],
     "ClashReport": [
      0,
-     1,
+     2,
      0
     ],
     "Ynetnews": [
@@ -44067,7 +44072,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     9,
      0
     ],
     "Macau Business": [
@@ -44097,7 +44102,7 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "Le Monde.fr": [
@@ -44117,7 +44122,7 @@
     ],
     "The New York Times": [
      0,
-     3,
+     5,
      0
     ],
     "Financial Times": [
@@ -44127,7 +44132,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     5,
      0
     ],
     "AP News": [
@@ -44152,10 +44157,35 @@
     ],
     "Zawya": [
      0,
-     1,
+     2,
      0
     ],
     "Free Malaysia Today": [
+     0,
+     1,
+     0
+    ],
+    "Dailyhunt": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
+     0,
+     1,
+     0
+    ],
+    "Jordan News": [
+     0,
+     1,
+     0
+    ],
+    "The Diplomatic Insight": [
      0,
      1,
      0
