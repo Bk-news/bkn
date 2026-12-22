@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 839,
-   "news": 831,
+   "total": 842,
+   "news": 834,
    "articles": 8,
    "positive": 0,
-   "neutral": 839,
+   "neutral": 842,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 240,
     "FR": 9,
-    "GB": 289,
+    "GB": 292,
     "SA": 76,
     "DE": 3,
     "HK": 9
@@ -43059,7 +43059,7 @@
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
-    "BBC": 14,
+    "BBC": 17,
     "アラブニュース": 1,
     "South China Morning Post": 9,
     "Financial Times": 19,
@@ -43393,7 +43393,7 @@
     ],
     "BBC": [
      0,
-     14,
+     17,
      0
     ],
     "アラブニュース": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 365,
-   "news": 361,
+   "total": 371,
+   "news": 367,
    "articles": 4,
    "positive": 0,
-   "neutral": 365,
+   "neutral": 371,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 73,
-    "GB": 104,
+    "GB": 109,
     "SA": 41,
     "FR": 3,
     "HK": 3,
@@ -43982,7 +43982,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 15,
+    "BBC": 20,
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
@@ -44075,7 +44075,8 @@
     "Quantum Commodity Intelligence": 1,
     "IQAir": 1,
     "IranWire": 1,
-    "Army Technology": 1
+    "Army Technology": 1,
+    "IntelliNews": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44185,7 +44186,7 @@
     ],
     "BBC": [
      0,
-     15,
+     20,
      0
     ],
     "Le Monde.fr": [
@@ -44649,6 +44650,11 @@
      0
     ],
     "Army Technology": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
      0,
      1,
      0
