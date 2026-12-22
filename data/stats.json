@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 833,
-   "news": 825,
+   "total": 835,
+   "news": 827,
    "articles": 8,
    "positive": 0,
-   "neutral": 833,
+   "neutral": 835,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 240,
     "FR": 9,
-    "GB": 287,
+    "GB": 289,
     "SA": 72,
     "DE": 3,
     "HK": 9
@@ -43059,7 +43059,7 @@
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
-    "BBC": 12,
+    "BBC": 14,
     "アラブニュース": 1,
     "South China Morning Post": 9,
     "Financial Times": 19,
@@ -43393,7 +43393,7 @@
     ],
     "BBC": [
      0,
-     12,
+     14,
      0
     ],
     "アラブニュース": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 351,
-   "news": 347,
+   "total": 355,
+   "news": 351,
    "articles": 4,
    "positive": 0,
-   "neutral": 351,
+   "neutral": 355,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 72,
-    "GB": 98,
+    "GB": 101,
     "SA": 38,
     "FR": 3,
     "HK": 3,
@@ -43964,7 +43964,7 @@
     "Bloomberg.com": 23,
     "Anadolu Ajansı": 6,
     "WSJ": 6,
-    "Reuters": 60,
+    "Reuters": 62,
     "The Guardian": 21,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43982,7 +43982,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 14,
+    "BBC": 15,
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
@@ -44071,7 +44071,8 @@
     "AI Insider": 1,
     "The Defense Post": 1,
     "PPC Land": 1,
-    "Hürriyet Daily News": 1
+    "Hürriyet Daily News": 1,
+    "Quantum Commodity Intelligence": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44091,7 +44092,7 @@
     ],
     "Reuters": [
      0,
-     60,
+     62,
      0
     ],
     "The Guardian": [
@@ -44181,7 +44182,7 @@
     ],
     "BBC": [
      0,
-     14,
+     15,
      0
     ],
     "Le Monde.fr": [
@@ -44625,6 +44626,11 @@
      0
     ],
     "Hürriyet Daily News": [
+     0,
+     1,
+     0
+    ],
+    "Quantum Commodity Intelligence": [
      0,
      1,
      0
