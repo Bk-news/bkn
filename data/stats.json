@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 531,
-   "news": 525,
+   "total": 535,
+   "news": 529,
    "articles": 6,
    "positive": 0,
-   "neutral": 531,
+   "neutral": 535,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "US": 115,
-    "GB": 161,
+    "GB": 164,
     "SA": 62,
     "FR": 4,
     "HK": 3,
@@ -43965,8 +43965,8 @@
     "Bloomberg.com": 28,
     "Anadolu Ajansı": 7,
     "WSJ": 7,
-    "Reuters": 71,
-    "The Guardian": 26,
+    "Reuters": 72,
+    "The Guardian": 27,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43983,7 +43983,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 2,
-    "BBC": 59,
+    "BBC": 60,
     "Le Monde.fr": 4,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
@@ -44103,7 +44103,8 @@
     "TRT World": 1,
     "Nacionale": 1,
     "صحيفة مال": 1,
-    "WealthBriefing": 1
+    "WealthBriefing": 1,
+    "sightmagazine.com.au": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44123,12 +44124,12 @@
     ],
     "Reuters": [
      0,
-     71,
+     72,
      0
     ],
     "The Guardian": [
      0,
-     26,
+     27,
      0
     ],
     "Palestine Chronicle": [
@@ -44213,7 +44214,7 @@
     ],
     "BBC": [
      0,
-     59,
+     60,
      0
     ],
     "Le Monde.fr": [
@@ -44812,6 +44813,11 @@
      0
     ],
     "WealthBriefing": [
+     0,
+     1,
+     0
+    ],
+    "sightmagazine.com.au": [
      0,
      1,
      0
