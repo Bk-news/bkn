@@ -42177,17 +42177,17 @@
    }
   },
   "2026-12-20": {
-   "total": 565,
-   "news": 562,
+   "total": 571,
+   "news": 568,
    "articles": 3,
    "positive": 0,
-   "neutral": 565,
+   "neutral": 571,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 67,
-    "US": 124,
-    "GB": 160,
+    "SA": 68,
+    "US": 125,
+    "GB": 164,
     "FR": 4,
     "DE": 1,
     "HK": 1
@@ -42195,19 +42195,19 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 59,
+    "Arab News": 60,
     "WSJ": 3,
     "BBC": 13,
     "The Defense Post": 3,
     "The Express Tribune": 1,
     "جريدة القدس": 1,
-    "The New York Times": 82,
+    "The New York Times": 83,
     "Middle East Eye": 2,
     "United News of Bangladesh": 1,
     "Bloomberg": 8,
     "Al-Monitor": 11,
     "Reuters": 81,
-    "The Guardian": 58,
+    "The Guardian": 62,
     "Le Monde.fr": 1,
     "Financial Times": 8,
     "Cartoq": 1,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     60,
      0
     ],
     "WSJ": [
@@ -42366,7 +42366,7 @@
     ],
     "The New York Times": [
      0,
-     82,
+     83,
      0
     ],
     "Middle East Eye": [
@@ -42396,7 +42396,7 @@
     ],
     "The Guardian": [
      0,
-     58,
+     62,
      0
     ],
     "Le Monde.fr": [
@@ -42997,37 +42997,37 @@
    }
   },
   "2026-12-21": {
-   "total": 722,
-   "news": 714,
+   "total": 746,
+   "news": 738,
    "articles": 8,
    "positive": 0,
-   "neutral": 722,
+   "neutral": 746,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 216,
+    "US": 223,
     "FR": 8,
-    "GB": 226,
-    "SA": 67,
+    "GB": 233,
+    "SA": 70,
     "DE": 3,
     "HK": 9
    },
    "topics": {},
    "sources": {
     "Anadolu Ajansı": 3,
-    "UA.NEWS": 2,
-    "houseofsaud.com": 26,
+    "UA.NEWS": 3,
+    "houseofsaud.com": 27,
     "Big News Network.com": 1,
     "Geo News": 2,
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 76,
+    "The New York Times": 83,
     "France 24": 3,
-    "Reuters": 113,
+    "Reuters": 115,
     "Bloomberg.com": 67,
-    "Arab News": 49,
+    "Arab News": 54,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43045,7 +43045,7 @@
     "Middle East Online": 1,
     "The Washington Post": 11,
     "Spiegel": 3,
-    "The Guardian": 89,
+    "The Guardian": 94,
     "Al-Monitor": 46,
     "The Economist": 3,
     "Foreign Policy": 1,
@@ -43104,7 +43104,7 @@
     "IQAir": 1,
     "Inshorts": 1,
     "Mena FN": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "thenationalnews.com": 1,
     "LoyaltyLobby": 1,
     "وكالة الأنباء السعودية": 2,
@@ -43118,7 +43118,7 @@
     "Foreign Affairs": 1,
     "Le Monde Evénements Abonnés": 1,
     "Raw Story": 1,
-    "PrimeXBT": 1,
+    "PrimeXBT": 2,
     "UrduPoint": 1,
     "Media Play News": 1,
     "Chronicle NG": 1,
@@ -43160,7 +43160,8 @@
     "KHOU": 1,
     "Detroit Free Press": 1,
     "SOCRadar": 1,
-    "A News": 3
+    "A News": 3,
+    "Ynetnews": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43170,12 +43171,12 @@
     ],
     "UA.NEWS": [
      0,
-     2,
+     3,
      0
     ],
     "houseofsaud.com": [
      0,
-     26,
+     27,
      0
     ],
     "Big News Network.com": [
@@ -43205,7 +43206,7 @@
     ],
     "The New York Times": [
      0,
-     76,
+     83,
      0
     ],
     "France 24": [
@@ -43215,7 +43216,7 @@
     ],
     "Reuters": [
      0,
-     113,
+     115,
      0
     ],
     "Bloomberg.com": [
@@ -43225,7 +43226,7 @@
     ],
     "Arab News": [
      0,
-     49,
+     54,
      0
     ],
     "Gulf News": [
@@ -43315,7 +43316,7 @@
     ],
     "The Guardian": [
      0,
-     89,
+     94,
      0
     ],
     "Al-Monitor": [
@@ -43610,7 +43611,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "thenationalnews.com": [
@@ -43680,7 +43681,7 @@
     ],
     "PrimeXBT": [
      0,
-     1,
+     2,
      0
     ],
     "UrduPoint": [
@@ -43892,27 +43893,32 @@
      0,
      3,
      0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-22": {
-   "total": 24,
-   "news": 24,
+   "total": 34,
+   "news": 34,
    "articles": 0,
    "positive": 0,
-   "neutral": 24,
+   "neutral": 34,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 5,
-    "GB": 10
+    "GB": 17
    },
    "topics": {},
    "sources": {
     "Bloomberg.com": 3,
     "Anadolu Ajansı": 1,
     "WSJ": 2,
-    "Reuters": 9,
+    "Reuters": 16,
     "The Guardian": 1,
     "Palestine Chronicle": 1,
     "CNBC": 1,
@@ -43921,7 +43927,10 @@
     "Ynetnews": 1,
     "houseofsaud.com": 1,
     "Firstpost": 1,
-    "India Today": 1
+    "India Today": 1,
+    "UA.NEWS": 1,
+    "People's Daily Online": 1,
+    "Arab News": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -43941,7 +43950,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     16,
      0
     ],
     "The Guardian": [
@@ -43985,6 +43994,21 @@
      0
     ],
     "India Today": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "People's Daily Online": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
      0,
      1,
      0
