@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 694,
-   "news": 686,
+   "total": 722,
+   "news": 714,
    "articles": 8,
    "positive": 0,
-   "neutral": 694,
+   "neutral": 722,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 199,
+    "US": 216,
     "FR": 8,
-    "GB": 221,
-    "SA": 61,
+    "GB": 226,
+    "SA": 67,
     "DE": 3,
     "HK": 9
    },
@@ -43023,11 +43023,11 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 70,
+    "The New York Times": 76,
     "France 24": 3,
     "Reuters": 113,
-    "Bloomberg.com": 61,
-    "Arab News": 43,
+    "Bloomberg.com": 67,
+    "Arab News": 49,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43045,8 +43045,8 @@
     "Middle East Online": 1,
     "The Washington Post": 11,
     "Spiegel": 3,
-    "The Guardian": 84,
-    "Al-Monitor": 41,
+    "The Guardian": 89,
+    "Al-Monitor": 46,
     "The Economist": 3,
     "Foreign Policy": 1,
     "AP News": 8,
@@ -43205,7 +43205,7 @@
     ],
     "The New York Times": [
      0,
-     70,
+     76,
      0
     ],
     "France 24": [
@@ -43220,12 +43220,12 @@
     ],
     "Bloomberg.com": [
      0,
-     61,
+     67,
      0
     ],
     "Arab News": [
      0,
-     43,
+     49,
      0
     ],
     "Gulf News": [
@@ -43315,12 +43315,12 @@
     ],
     "The Guardian": [
      0,
-     84,
+     89,
      0
     ],
     "Al-Monitor": [
      0,
-     41,
+     46,
      0
     ],
     "The Economist": [
@@ -43896,26 +43896,32 @@
    }
   },
   "2026-12-22": {
-   "total": 12,
-   "news": 12,
+   "total": 24,
+   "news": 24,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 24,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 5,
-    "GB": 4
+    "GB": 10
    },
    "topics": {},
    "sources": {
     "Bloomberg.com": 3,
     "Anadolu Ajansı": 1,
     "WSJ": 2,
-    "Reuters": 3,
+    "Reuters": 9,
     "The Guardian": 1,
     "Palestine Chronicle": 1,
-    "CNBC": 1
+    "CNBC": 1,
+    "The Times of India": 1,
+    "ClashReport": 1,
+    "Ynetnews": 1,
+    "houseofsaud.com": 1,
+    "Firstpost": 1,
+    "India Today": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -43935,7 +43941,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     9,
      0
     ],
     "The Guardian": [
@@ -43949,6 +43955,36 @@
      0
     ],
     "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "India Today": [
      0,
      1,
      0
