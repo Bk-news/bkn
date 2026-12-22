@@ -42997,17 +42997,17 @@
    }
   },
   "2026-12-21": {
-   "total": 852,
-   "news": 844,
+   "total": 854,
+   "news": 846,
    "articles": 8,
    "positive": 0,
-   "neutral": 852,
+   "neutral": 854,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 245,
-    "FR": 9,
+    "US": 246,
+    "FR": 10,
     "GB": 297,
     "SA": 76,
     "DE": 3,
@@ -43026,7 +43026,7 @@
     "The New York Times": 98,
     "France 24": 4,
     "Reuters": 161,
-    "Bloomberg.com": 69,
+    "Bloomberg.com": 70,
     "Arab News": 61,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43040,7 +43040,7 @@
     "Mid-Day": 1,
     "Amwaj.media": 1,
     "i24NEWS": 1,
-    "Le Monde.fr": 4,
+    "Le Monde.fr": 5,
     "매일경제": 1,
     "Middle East Online": 1,
     "The Washington Post": 12,
@@ -43228,7 +43228,7 @@
     ],
     "Bloomberg.com": [
      0,
-     69,
+     70,
      0
     ],
     "Arab News": [
@@ -43298,7 +43298,7 @@
     ],
     "Le Monde.fr": [
      0,
-     4,
+     5,
      0
     ],
     "매일경제": [
@@ -43944,28 +43944,29 @@
    }
   },
   "2026-12-22": {
-   "total": 416,
-   "news": 412,
-   "articles": 4,
+   "total": 454,
+   "news": 448,
+   "articles": 6,
    "positive": 0,
-   "neutral": 416,
+   "neutral": 454,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 89,
-    "GB": 117,
-    "SA": 47,
-    "FR": 3,
+    "US": 106,
+    "GB": 128,
+    "SA": 51,
+    "FR": 4,
     "HK": 3,
-    "DE": 2
+    "DE": 2,
+    "JP": 1
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 25,
+    "Bloomberg.com": 28,
     "Anadolu Ajansı": 7,
-    "WSJ": 6,
-    "Reuters": 64,
-    "The Guardian": 22,
+    "WSJ": 7,
+    "Reuters": 67,
+    "The Guardian": 26,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43976,21 +43977,21 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 29,
+    "Arab News": 34,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 28,
-    "Le Monde.fr": 3,
+    "BBC": 32,
+    "Le Monde.fr": 4,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 38,
+    "The New York Times": 42,
     "Financial Times": 3,
     "Saudi Gazette": 26,
-    "AP News": 3,
-    "Al-Monitor": 13,
+    "AP News": 6,
+    "Al-Monitor": 18,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 4,
@@ -44040,7 +44041,7 @@
     "chinadailyhk": 1,
     "The Washington Post": 3,
     "Spiegel": 2,
-    "Atlantic Council": 1,
+    "Atlantic Council": 3,
     "Haaretz": 1,
     "World Israel News": 1,
     "The Times of Israel": 1,
@@ -44086,12 +44087,15 @@
     "The Edge Malaysia": 1,
     "Goal.com": 1,
     "Mehr News Agency": 1,
-    "Gulf News": 1
+    "Gulf News": 1,
+    "https://deeparrival.com/": 1,
+    "Nikkei Asia": 1,
+    "Business Insider Africa": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     25,
+     28,
      0
     ],
     "Anadolu Ajansı": [
@@ -44101,17 +44105,17 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Reuters": [
      0,
-     64,
+     67,
      0
     ],
     "The Guardian": [
      0,
-     22,
+     26,
      0
     ],
     "Palestine Chronicle": [
@@ -44166,7 +44170,7 @@
     ],
     "Arab News": [
      0,
-     29,
+     34,
      0
     ],
     "Macau Business": [
@@ -44196,12 +44200,12 @@
     ],
     "BBC": [
      0,
-     28,
+     32,
      0
     ],
     "Le Monde.fr": [
      0,
-     3,
+     4,
      0
     ],
     "South China Morning Post": [
@@ -44216,7 +44220,7 @@
     ],
     "The New York Times": [
      0,
-     38,
+     42,
      0
     ],
     "Financial Times": [
@@ -44231,12 +44235,12 @@
     ],
     "AP News": [
      0,
-     3,
+     6,
      0
     ],
     "Al-Monitor": [
      0,
-     13,
+     18,
      0
     ],
     "سانا": [
@@ -44486,7 +44490,7 @@
     ],
     "Atlantic Council": [
      0,
-     1,
+     3,
      0
     ],
     "Haaretz": [
@@ -44715,6 +44719,21 @@
      0
     ],
     "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "https://deeparrival.com/": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Business Insider Africa": [
      0,
      1,
      0
