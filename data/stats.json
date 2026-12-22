@@ -43944,15 +43944,15 @@
    }
   },
   "2026-12-22": {
-   "total": 401,
-   "news": 397,
+   "total": 405,
+   "news": 401,
    "articles": 4,
    "positive": 0,
-   "neutral": 401,
+   "neutral": 405,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 81,
+    "US": 85,
     "GB": 115,
     "SA": 46,
     "FR": 3,
@@ -43961,7 +43961,7 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 23,
+    "Bloomberg.com": 24,
     "Anadolu Ajansı": 6,
     "WSJ": 6,
     "Reuters": 64,
@@ -43986,11 +43986,11 @@
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 33,
+    "The New York Times": 35,
     "Financial Times": 3,
     "Saudi Gazette": 26,
     "AP News": 3,
-    "Al-Monitor": 12,
+    "Al-Monitor": 13,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 4,
@@ -44089,7 +44089,7 @@
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     23,
+     24,
      0
     ],
     "Anadolu Ajansı": [
@@ -44214,7 +44214,7 @@
     ],
     "The New York Times": [
      0,
-     33,
+     35,
      0
     ],
     "Financial Times": [
@@ -44234,7 +44234,7 @@
     ],
     "Al-Monitor": [
      0,
-     12,
+     13,
      0
     ],
     "سانا": [
