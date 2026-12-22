@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 545,
-   "news": 537,
+   "total": 547,
+   "news": 539,
    "articles": 8,
    "positive": 0,
-   "neutral": 545,
+   "neutral": 547,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -44012,7 +44012,7 @@
     "شفق نيوز": 2,
     "PUKmedia": 1,
     "PRESS Insider": 2,
-    "Yahoo Finance": 1,
+    "Yahoo Finance": 2,
     "FXStreet": 2,
     "Investing.com": 2,
     "اسلام تايمز": 1,
@@ -44106,7 +44106,8 @@
     "WealthBriefing": 1,
     "sightmagazine.com.au": 1,
     "شبكة يافا الإخبارية": 1,
-    "Fathom Journal": 1
+    "Fathom Journal": 1,
+    "International Business Times": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44361,7 +44362,7 @@
     ],
     "Yahoo Finance": [
      0,
-     1,
+     2,
      0
     ],
     "FXStreet": [
@@ -44830,6 +44831,11 @@
      0
     ],
     "Fathom Journal": [
+     0,
+     1,
+     0
+    ],
+    "International Business Times": [
      0,
      1,
      0
