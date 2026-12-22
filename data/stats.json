@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 379,
-   "news": 375,
+   "total": 382,
+   "news": 378,
    "articles": 4,
    "positive": 0,
-   "neutral": 379,
+   "neutral": 382,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 76,
+    "US": 77,
     "GB": 109,
-    "SA": 43,
+    "SA": 45,
     "FR": 3,
     "HK": 3,
     "DE": 1
@@ -43988,7 +43988,7 @@
     "Latest news from Azerbaijan": 2,
     "The New York Times": 29,
     "Financial Times": 3,
-    "Saudi Gazette": 23,
+    "Saudi Gazette": 25,
     "AP News": 3,
     "Al-Monitor": 12,
     "سانا": 1,
@@ -44078,7 +44078,8 @@
     "Army Technology": 1,
     "IntelliNews": 2,
     "www.sabanew.net": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "CNN": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44218,7 +44219,7 @@
     ],
     "Saudi Gazette": [
      0,
-     23,
+     25,
      0
     ],
     "AP News": [
@@ -44667,6 +44668,11 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
      0,
      1,
      0
