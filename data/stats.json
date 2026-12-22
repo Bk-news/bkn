@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 854,
-   "news": 846,
+   "total": 858,
+   "news": 850,
    "articles": 8,
    "positive": 0,
-   "neutral": 854,
+   "neutral": 858,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 246,
+    "US": 247,
     "FR": 10,
-    "GB": 297,
+    "GB": 300,
     "SA": 76,
     "DE": 3,
     "HK": 9
@@ -43025,8 +43025,8 @@
     "Nikkei Asia": 2,
     "The New York Times": 98,
     "France 24": 4,
-    "Reuters": 161,
-    "Bloomberg.com": 70,
+    "Reuters": 164,
+    "Bloomberg.com": 71,
     "Arab News": 61,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43223,12 +43223,12 @@
     ],
     "Reuters": [
      0,
-     161,
+     164,
      0
     ],
     "Bloomberg.com": [
      0,
-     70,
+     71,
      0
     ],
     "Arab News": [
@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 454,
-   "news": 448,
+   "total": 490,
+   "news": 484,
    "articles": 6,
    "positive": 0,
-   "neutral": 454,
+   "neutral": 490,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 106,
-    "GB": 128,
-    "SA": 51,
+    "US": 113,
+    "GB": 141,
+    "SA": 59,
     "FR": 4,
     "HK": 3,
     "DE": 2,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 28,
     "Anadolu Ajansı": 7,
     "WSJ": 7,
-    "Reuters": 67,
+    "Reuters": 70,
     "The Guardian": 26,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43977,18 +43977,18 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 34,
+    "Arab News": 43,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
-    "Ship & Bunker": 1,
-    "BBC": 32,
+    "Ship & Bunker": 2,
+    "BBC": 39,
     "Le Monde.fr": 4,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 42,
-    "Financial Times": 3,
+    "The New York Times": 49,
+    "Financial Times": 6,
     "Saudi Gazette": 26,
     "AP News": 6,
     "Al-Monitor": 18,
@@ -44056,7 +44056,7 @@
     "Kalkine": 1,
     "Мілітарний": 1,
     "BOAT International": 1,
-    "Middle East Eye": 2,
+    "Middle East Eye": 3,
     "Condé Nast Traveller Middle East": 1,
     "조선일보": 1,
     "Yemen Online": 1,
@@ -44090,7 +44090,12 @@
     "Gulf News": 1,
     "https://deeparrival.com/": 1,
     "Nikkei Asia": 1,
-    "Business Insider Africa": 1
+    "Business Insider Africa": 1,
+    "Energy Intelligence": 1,
+    "Arabian Business": 1,
+    "Envanter Medya": 1,
+    "ohchr": 1,
+    "Breaking Defense": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44110,7 +44115,7 @@
     ],
     "Reuters": [
      0,
-     67,
+     70,
      0
     ],
     "The Guardian": [
@@ -44170,7 +44175,7 @@
     ],
     "Arab News": [
      0,
-     34,
+     43,
      0
     ],
     "Macau Business": [
@@ -44195,12 +44200,12 @@
     ],
     "Ship & Bunker": [
      0,
-     1,
+     2,
      0
     ],
     "BBC": [
      0,
-     32,
+     39,
      0
     ],
     "Le Monde.fr": [
@@ -44220,12 +44225,12 @@
     ],
     "The New York Times": [
      0,
-     42,
+     49,
      0
     ],
     "Financial Times": [
      0,
-     3,
+     6,
      0
     ],
     "Saudi Gazette": [
@@ -44565,7 +44570,7 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "Condé Nast Traveller Middle East": [
@@ -44734,6 +44739,31 @@
      0
     ],
     "Business Insider Africa": [
+     0,
+     1,
+     0
+    ],
+    "Energy Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "Envanter Medya": [
+     0,
+     1,
+     0
+    ],
+    "ohchr": [
+     0,
+     1,
+     0
+    ],
+    "Breaking Defense": [
      0,
      1,
      0
