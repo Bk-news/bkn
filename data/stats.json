@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 157,
-   "news": 156,
+   "total": 159,
+   "news": 158,
    "articles": 1,
    "positive": 0,
-   "neutral": 157,
+   "neutral": 159,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "US": 24,
-    "GB": 49,
+    "GB": 50,
     "SA": 13,
     "FR": 1,
     "HK": 3
@@ -43981,7 +43981,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 4,
+    "BBC": 5,
     "Le Monde.fr": 1,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 1,
@@ -44027,7 +44027,8 @@
     "The Manila Times": 1,
     "US Muslims": 1,
     "The Economist": 1,
-    "Middle East Monitor": 1
+    "Middle East Monitor": 1,
+    "Українські Національні Новини (УНН)": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44137,7 +44138,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "Le Monde.fr": [
@@ -44366,6 +44367,11 @@
      0
     ],
     "Middle East Monitor": [
+     0,
+     1,
+     0
+    ],
+    "Українські Національні Новини (УНН)": [
      0,
      1,
      0
