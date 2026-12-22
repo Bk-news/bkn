@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 843,
-   "news": 835,
+   "total": 845,
+   "news": 837,
    "articles": 8,
    "positive": 0,
-   "neutral": 843,
+   "neutral": 845,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 241,
     "FR": 9,
-    "GB": 292,
+    "GB": 294,
     "SA": 76,
     "DE": 3,
     "HK": 9
@@ -43059,7 +43059,7 @@
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
-    "BBC": 17,
+    "BBC": 19,
     "アラブニュース": 1,
     "South China Morning Post": 9,
     "Financial Times": 19,
@@ -43393,7 +43393,7 @@
     ],
     "BBC": [
      0,
-     17,
+     19,
      0
     ],
     "アラブニュース": [
@@ -43944,20 +43944,20 @@
    }
   },
   "2026-12-22": {
-   "total": 382,
-   "news": 378,
+   "total": 387,
+   "news": 383,
    "articles": 4,
    "positive": 0,
-   "neutral": 382,
+   "neutral": 387,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 77,
-    "GB": 109,
+    "GB": 112,
     "SA": 45,
     "FR": 3,
     "HK": 3,
-    "DE": 1
+    "DE": 2
    },
    "topics": {},
    "sources": {
@@ -43982,7 +43982,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 20,
+    "BBC": 23,
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
@@ -44039,7 +44039,7 @@
     "Finimize": 1,
     "chinadailyhk": 1,
     "The Washington Post": 3,
-    "Spiegel": 1,
+    "Spiegel": 2,
     "Atlantic Council": 1,
     "Haaretz": 1,
     "World Israel News": 1,
@@ -44079,7 +44079,8 @@
     "IntelliNews": 2,
     "www.sabanew.net": 1,
     "وكالة الأنباء السعودية": 1,
-    "CNN": 1
+    "CNN": 1,
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44189,7 +44190,7 @@
     ],
     "BBC": [
      0,
-     20,
+     23,
      0
     ],
     "Le Monde.fr": [
@@ -44474,7 +44475,7 @@
     ],
     "Spiegel": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
@@ -44673,6 +44674,11 @@
      0
     ],
     "CNN": [
+     0,
+     1,
+     0
+    ],
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
      0,
      1,
      0
