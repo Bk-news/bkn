@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 167,
-   "news": 166,
+   "total": 170,
+   "news": 169,
    "articles": 1,
    "positive": 0,
-   "neutral": 167,
+   "neutral": 170,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "US": 25,
-    "GB": 50,
+    "GB": 51,
     "SA": 15,
     "FR": 1,
     "HK": 3
@@ -43963,7 +43963,7 @@
     "Bloomberg.com": 12,
     "Anadolu Ajansı": 3,
     "WSJ": 3,
-    "Reuters": 28,
+    "Reuters": 29,
     "The Guardian": 16,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44000,7 +44000,7 @@
     "Jordan News": 1,
     "The Diplomatic Insight": 1,
     "Euronews.com": 1,
-    "جريدة القدس": 1,
+    "جريدة القدس": 2,
     "Bioengineer.org": 2,
     "Retail Technology Innovation Hub": 1,
     "ASHARQ AL-AWSAT English": 1,
@@ -44033,7 +44033,8 @@
     "Dealroom": 1,
     "The Arab Weekly": 1,
     "Türkiye Today": 1,
-    "Al Jazeera": 1
+    "Al Jazeera": 1,
+    "وكالة سوا الإخبارية": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44053,7 +44054,7 @@
     ],
     "Reuters": [
      0,
-     28,
+     29,
      0
     ],
     "The Guardian": [
@@ -44238,7 +44239,7 @@
     ],
     "جريدة القدس": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -44402,6 +44403,11 @@
      0
     ],
     "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
      0,
      1,
      0
