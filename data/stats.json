@@ -42997,17 +42997,17 @@
    }
   },
   "2026-12-21": {
-   "total": 819,
-   "news": 811,
+   "total": 820,
+   "news": 812,
    "articles": 8,
    "positive": 0,
-   "neutral": 819,
+   "neutral": 820,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 233,
-    "FR": 8,
+    "FR": 9,
     "GB": 281,
     "SA": 72,
     "DE": 3,
@@ -43024,7 +43024,7 @@
     "The AFC": 1,
     "Nikkei Asia": 2,
     "The New York Times": 89,
-    "France 24": 3,
+    "France 24": 4,
     "Reuters": 158,
     "Bloomberg.com": 68,
     "Arab News": 57,
@@ -43218,7 +43218,7 @@
     ],
     "France 24": [
      0,
-     3,
+     4,
      0
     ],
     "Reuters": [
@@ -43944,27 +43944,28 @@
    }
   },
   "2026-12-22": {
-   "total": 180,
-   "news": 179,
-   "articles": 1,
+   "total": 219,
+   "news": 215,
+   "articles": 4,
    "positive": 0,
-   "neutral": 180,
+   "neutral": 219,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 27,
-    "GB": 54,
-    "SA": 17,
-    "FR": 1,
-    "HK": 3
+    "US": 41,
+    "GB": 65,
+    "SA": 23,
+    "FR": 3,
+    "HK": 3,
+    "DE": 1
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 12,
+    "Bloomberg.com": 14,
     "Anadolu Ajansı": 3,
-    "WSJ": 3,
-    "Reuters": 32,
-    "The Guardian": 16,
+    "WSJ": 5,
+    "Reuters": 34,
+    "The Guardian": 19,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43975,21 +43976,21 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 14,
+    "Arab News": 19,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 5,
-    "Le Monde.fr": 1,
+    "BBC": 7,
+    "Le Monde.fr": 3,
     "South China Morning Post": 3,
-    "Latest news from Azerbaijan": 1,
-    "The New York Times": 10,
-    "Financial Times": 1,
-    "Saudi Gazette": 6,
+    "Latest news from Azerbaijan": 2,
+    "The New York Times": 13,
+    "Financial Times": 3,
+    "Saudi Gazette": 10,
     "AP News": 2,
-    "Al-Monitor": 1,
+    "Al-Monitor": 4,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 3,
@@ -44026,7 +44027,7 @@
     "HKTDC Research": 1,
     "The Manila Times": 1,
     "US Muslims": 1,
-    "The Economist": 1,
+    "The Economist": 3,
     "Middle East Monitor": 1,
     "Українські Національні Новини (УНН)": 1,
     "energynews.pro": 1,
@@ -44036,12 +44037,16 @@
     "Al Jazeera": 1,
     "وكالة سوا الإخبارية": 1,
     "Finimize": 1,
-    "chinadailyhk": 1
+    "chinadailyhk": 1,
+    "The Washington Post": 3,
+    "Spiegel": 1,
+    "Atlantic Council": 1,
+    "Haaretz": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     12,
+     14,
      0
     ],
     "Anadolu Ajansı": [
@@ -44051,17 +44056,17 @@
     ],
     "WSJ": [
      0,
-     3,
+     5,
      0
     ],
     "Reuters": [
      0,
-     32,
+     34,
      0
     ],
     "The Guardian": [
      0,
-     16,
+     19,
      0
     ],
     "Palestine Chronicle": [
@@ -44116,7 +44121,7 @@
     ],
     "Arab News": [
      0,
-     14,
+     19,
      0
     ],
     "Macau Business": [
@@ -44146,12 +44151,12 @@
     ],
     "BBC": [
      0,
-     5,
+     7,
      0
     ],
     "Le Monde.fr": [
      0,
-     1,
+     3,
      0
     ],
     "South China Morning Post": [
@@ -44161,22 +44166,22 @@
     ],
     "Latest news from Azerbaijan": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
      0,
-     10,
+     13,
      0
     ],
     "Financial Times": [
      0,
-     1,
+     3,
      0
     ],
     "Saudi Gazette": [
      0,
-     6,
+     10,
      0
     ],
     "AP News": [
@@ -44186,7 +44191,7 @@
     ],
     "Al-Monitor": [
      0,
-     1,
+     4,
      0
     ],
     "سانا": [
@@ -44371,7 +44376,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     3,
      0
     ],
     "Middle East Monitor": [
@@ -44420,6 +44425,26 @@
      0
     ],
     "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     3,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "Haaretz": [
      0,
      1,
      0
