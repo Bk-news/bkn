@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 176,
-   "news": 175,
+   "total": 177,
+   "news": 176,
    "articles": 1,
    "positive": 0,
-   "neutral": 176,
+   "neutral": 177,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -44034,7 +44034,8 @@
     "The Arab Weekly": 1,
     "Türkiye Today": 1,
     "Al Jazeera": 1,
-    "وكالة سوا الإخبارية": 1
+    "وكالة سوا الإخبارية": 1,
+    "Finimize": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44408,6 +44409,11 @@
      0
     ],
     "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Finimize": [
      0,
      1,
      0
