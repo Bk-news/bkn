@@ -42177,15 +42177,15 @@
    }
   },
   "2026-12-20": {
-   "total": 586,
-   "news": 583,
+   "total": 587,
+   "news": 584,
    "articles": 3,
    "positive": 0,
-   "neutral": 586,
+   "neutral": 587,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "SA": 76,
+    "SA": 77,
     "US": 127,
     "GB": 169,
     "FR": 4,
@@ -42195,7 +42195,7 @@
    "topics": {},
    "sources": {
     "CGTN": 1,
-    "Arab News": 68,
+    "Arab News": 69,
     "WSJ": 3,
     "BBC": 14,
     "The Defense Post": 3,
@@ -42336,7 +42336,7 @@
     ],
     "Arab News": [
      0,
-     68,
+     69,
      0
     ],
     "WSJ": [
@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 820,
-   "news": 812,
+   "total": 821,
+   "news": 813,
    "articles": 8,
    "positive": 0,
-   "neutral": 820,
+   "neutral": 821,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 233,
     "FR": 9,
-    "GB": 281,
+    "GB": 282,
     "SA": 72,
     "DE": 3,
     "HK": 9
@@ -43062,7 +43062,7 @@
     "BBC": 11,
     "アラブニュース": 1,
     "South China Morning Post": 9,
-    "Financial Times": 17,
+    "Financial Times": 18,
     "CNN": 4,
     "Yen News": 1,
     "MEP Middle East": 1,
@@ -43408,7 +43408,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     18,
      0
     ],
     "CNN": [
@@ -43944,28 +43944,28 @@
    }
   },
   "2026-12-22": {
-   "total": 219,
-   "news": 215,
+   "total": 257,
+   "news": 253,
    "articles": 4,
    "positive": 0,
-   "neutral": 219,
+   "neutral": 257,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "US": 41,
-    "GB": 65,
-    "SA": 23,
+    "US": 55,
+    "GB": 75,
+    "SA": 31,
     "FR": 3,
     "HK": 3,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 14,
+    "Bloomberg.com": 18,
     "Anadolu Ajansı": 3,
-    "WSJ": 5,
-    "Reuters": 34,
-    "The Guardian": 19,
+    "WSJ": 6,
+    "Reuters": 39,
+    "The Guardian": 21,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43976,21 +43976,21 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 19,
+    "Arab News": 23,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 1,
-    "BBC": 7,
+    "BBC": 12,
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
-    "The New York Times": 13,
+    "The New York Times": 17,
     "Financial Times": 3,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 14,
     "AP News": 2,
-    "Al-Monitor": 4,
+    "Al-Monitor": 9,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 3,
@@ -44034,19 +44034,22 @@
     "Dealroom": 1,
     "The Arab Weekly": 1,
     "Türkiye Today": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "وكالة سوا الإخبارية": 1,
     "Finimize": 1,
     "chinadailyhk": 1,
     "The Washington Post": 3,
     "Spiegel": 1,
     "Atlantic Council": 1,
-    "Haaretz": 1
+    "Haaretz": 1,
+    "World Israel News": 1,
+    "The Times of Israel": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     14,
+     18,
      0
     ],
     "Anadolu Ajansı": [
@@ -44056,17 +44059,17 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "Reuters": [
      0,
-     34,
+     39,
      0
     ],
     "The Guardian": [
      0,
-     19,
+     21,
      0
     ],
     "Palestine Chronicle": [
@@ -44121,7 +44124,7 @@
     ],
     "Arab News": [
      0,
-     19,
+     23,
      0
     ],
     "Macau Business": [
@@ -44151,7 +44154,7 @@
     ],
     "BBC": [
      0,
-     7,
+     12,
      0
     ],
     "Le Monde.fr": [
@@ -44171,7 +44174,7 @@
     ],
     "The New York Times": [
      0,
-     13,
+     17,
      0
     ],
     "Financial Times": [
@@ -44181,7 +44184,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     14,
      0
     ],
     "AP News": [
@@ -44191,7 +44194,7 @@
     ],
     "Al-Monitor": [
      0,
-     4,
+     9,
      0
     ],
     "سانا": [
@@ -44411,7 +44414,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة سوا الإخبارية": [
@@ -44445,6 +44448,21 @@
      0
     ],
     "Haaretz": [
+     0,
+     1,
+     0
+    ],
+    "World Israel News": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
