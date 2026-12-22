@@ -43944,15 +43944,15 @@
    }
   },
   "2026-12-22": {
-   "total": 553,
-   "news": 545,
+   "total": 555,
+   "news": 547,
    "articles": 8,
    "positive": 0,
-   "neutral": 553,
+   "neutral": 555,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "US": 122,
+    "US": 123,
     "GB": 167,
     "SA": 65,
     "FR": 4,
@@ -43987,7 +43987,7 @@
     "Le Monde.fr": 4,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 54,
+    "The New York Times": 55,
     "Financial Times": 6,
     "Saudi Gazette": 26,
     "AP News": 7,
@@ -44108,7 +44108,8 @@
     "شبكة يافا الإخبارية": 1,
     "Fathom Journal": 1,
     "International Business Times": 1,
-    "Last Word On Sports": 1
+    "Last Word On Sports": 1,
+    "www.primeminister.gr": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44238,7 +44239,7 @@
     ],
     "The New York Times": [
      0,
-     54,
+     55,
      0
     ],
     "Financial Times": [
@@ -44842,6 +44843,11 @@
      0
     ],
     "Last Word On Sports": [
+     0,
+     1,
+     0
+    ],
+    "www.primeminister.gr": [
      0,
      1,
      0
