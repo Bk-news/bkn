@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 377,
-   "news": 373,
+   "total": 379,
+   "news": 375,
    "articles": 4,
    "positive": 0,
-   "neutral": 377,
+   "neutral": 379,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "US": 76,
     "GB": 109,
-    "SA": 42,
+    "SA": 43,
     "FR": 3,
     "HK": 3,
     "DE": 1
@@ -43976,7 +43976,7 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 27,
+    "Arab News": 28,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
@@ -44077,7 +44077,8 @@
     "IranWire": 1,
     "Army Technology": 1,
     "IntelliNews": 2,
-    "www.sabanew.net": 1
+    "www.sabanew.net": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44157,7 +44158,7 @@
     ],
     "Arab News": [
      0,
-     27,
+     28,
      0
     ],
     "Macau Business": [
@@ -44661,6 +44662,11 @@
      0
     ],
     "www.sabanew.net": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
