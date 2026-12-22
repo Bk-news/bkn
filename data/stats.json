@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 177,
-   "news": 176,
+   "total": 180,
+   "news": 179,
    "articles": 1,
    "positive": 0,
-   "neutral": 177,
+   "neutral": 180,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "US": 26,
-    "GB": 53,
+    "US": 27,
+    "GB": 54,
     "SA": 17,
     "FR": 1,
     "HK": 3
@@ -43963,7 +43963,7 @@
     "Bloomberg.com": 12,
     "Anadolu Ajansı": 3,
     "WSJ": 3,
-    "Reuters": 31,
+    "Reuters": 32,
     "The Guardian": 16,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43985,7 +43985,7 @@
     "Le Monde.fr": 1,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 1,
-    "The New York Times": 9,
+    "The New York Times": 10,
     "Financial Times": 1,
     "Saudi Gazette": 6,
     "AP News": 2,
@@ -44035,7 +44035,8 @@
     "Türkiye Today": 1,
     "Al Jazeera": 1,
     "وكالة سوا الإخبارية": 1,
-    "Finimize": 1
+    "Finimize": 1,
+    "chinadailyhk": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44055,7 +44056,7 @@
     ],
     "Reuters": [
      0,
-     31,
+     32,
      0
     ],
     "The Guardian": [
@@ -44165,7 +44166,7 @@
     ],
     "The New York Times": [
      0,
-     9,
+     10,
      0
     ],
     "Financial Times": [
@@ -44414,6 +44415,11 @@
      0
     ],
     "Finimize": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
      0,
      1,
      0
