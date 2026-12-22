@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 813,
-   "news": 805,
+   "total": 816,
+   "news": 808,
    "articles": 8,
    "positive": 0,
-   "neutral": 813,
+   "neutral": 816,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 232,
     "FR": 8,
-    "GB": 276,
+    "GB": 279,
     "SA": 72,
     "DE": 3,
     "HK": 9
@@ -43025,7 +43025,7 @@
     "Nikkei Asia": 2,
     "The New York Times": 88,
     "France 24": 3,
-    "Reuters": 153,
+    "Reuters": 156,
     "Bloomberg.com": 68,
     "Arab News": 57,
     "Gulf News": 2,
@@ -43223,7 +43223,7 @@
     ],
     "Reuters": [
      0,
-     153,
+     156,
      0
     ],
     "Bloomberg.com": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 142,
-   "news": 142,
+   "total": 145,
+   "news": 145,
    "articles": 0,
    "positive": 0,
-   "neutral": 142,
+   "neutral": 145,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "US": 21,
-    "GB": 44,
+    "GB": 45,
     "SA": 12,
     "FR": 1,
     "HK": 3
@@ -43963,7 +43963,7 @@
     "Bloomberg.com": 11,
     "Anadolu Ajansı": 1,
     "WSJ": 3,
-    "Reuters": 27,
+    "Reuters": 28,
     "The Guardian": 13,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44023,7 +44023,9 @@
     "The Jerusalem Post": 1,
     "The Economic Times": 1,
     "Philstar.com": 1,
-    "HKTDC Research": 1
+    "HKTDC Research": 1,
+    "The Manila Times": 1,
+    "US Muslims": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44043,7 +44045,7 @@
     ],
     "Reuters": [
      0,
-     27,
+     28,
      0
     ],
     "The Guardian": [
@@ -44342,6 +44344,16 @@
      0
     ],
     "HKTDC Research": [
+     0,
+     1,
+     0
+    ],
+    "The Manila Times": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
      0,
      1,
      0
