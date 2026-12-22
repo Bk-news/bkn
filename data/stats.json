@@ -42997,11 +42997,11 @@
    }
   },
   "2026-12-21": {
-   "total": 794,
-   "news": 786,
+   "total": 795,
+   "news": 787,
    "articles": 8,
    "positive": 0,
-   "neutral": 794,
+   "neutral": 795,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -43166,7 +43166,8 @@
     "الحرة": 1,
     "Avi-Go": 1,
     "WOODTV.com": 1,
-    "The New Arab": 1
+    "The New Arab": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "Anadolu Ajansı": [
@@ -43925,6 +43926,11 @@
      0
     ],
     "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
