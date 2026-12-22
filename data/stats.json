@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 822,
-   "news": 814,
+   "total": 831,
+   "news": 823,
    "articles": 8,
    "positive": 0,
-   "neutral": 822,
+   "neutral": 831,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 234,
+    "US": 240,
     "FR": 9,
-    "GB": 282,
+    "GB": 285,
     "SA": 72,
     "DE": 3,
     "HK": 9
@@ -43023,10 +43023,10 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 89,
+    "The New York Times": 94,
     "France 24": 4,
-    "Reuters": 158,
-    "Bloomberg.com": 68,
+    "Reuters": 160,
+    "Bloomberg.com": 69,
     "Arab News": 57,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43062,7 +43062,7 @@
     "BBC": 11,
     "アラブニュース": 1,
     "South China Morning Post": 9,
-    "Financial Times": 18,
+    "Financial Times": 19,
     "CNN": 4,
     "Yen News": 1,
     "MEP Middle East": 1,
@@ -43213,7 +43213,7 @@
     ],
     "The New York Times": [
      0,
-     89,
+     94,
      0
     ],
     "France 24": [
@@ -43223,12 +43223,12 @@
     ],
     "Reuters": [
      0,
-     158,
+     160,
      0
     ],
     "Bloomberg.com": [
      0,
-     68,
+     69,
      0
     ],
     "Arab News": [
@@ -43408,7 +43408,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     19,
      0
     ],
     "CNN": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 296,
-   "news": 292,
+   "total": 327,
+   "news": 323,
    "articles": 4,
    "positive": 0,
-   "neutral": 296,
+   "neutral": 327,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "US": 69,
-    "GB": 85,
+    "US": 72,
+    "GB": 98,
     "SA": 38,
     "FR": 3,
     "HK": 3,
@@ -43962,9 +43962,9 @@
    "topics": {},
    "sources": {
     "Bloomberg.com": 23,
-    "Anadolu Ajansı": 4,
+    "Anadolu Ajansı": 5,
     "WSJ": 6,
-    "Reuters": 47,
+    "Reuters": 60,
     "The Guardian": 21,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43986,7 +43986,7 @@
     "Le Monde.fr": 3,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 2,
-    "The New York Times": 24,
+    "The New York Times": 27,
     "Financial Times": 3,
     "Saudi Gazette": 21,
     "AP News": 2,
@@ -44002,7 +44002,7 @@
     "The Diplomatic Insight": 1,
     "Euronews.com": 1,
     "جريدة القدس": 2,
-    "Bioengineer.org": 2,
+    "Bioengineer.org": 3,
     "Retail Technology Innovation Hub": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Defense Mirror": 1,
@@ -44013,7 +44013,7 @@
     "PRESS Insider": 1,
     "Yahoo Finance": 1,
     "FXStreet": 1,
-    "Investing.com": 1,
+    "Investing.com": 2,
     "اسلام تايمز": 1,
     "TradeArabia": 1,
     "Baird Maritime": 1,
@@ -44021,7 +44021,7 @@
     "8AM Media": 1,
     "Mid-Day": 1,
     "www.irishsun.com": 1,
-    "The Jerusalem Post": 1,
+    "The Jerusalem Post": 2,
     "The Economic Times": 1,
     "Philstar.com": 1,
     "HKTDC Research": 1,
@@ -44033,7 +44033,7 @@
     "energynews.pro": 1,
     "Dealroom": 1,
     "The Arab Weekly": 1,
-    "Türkiye Today": 1,
+    "Türkiye Today": 2,
     "Al Jazeera": 2,
     "وكالة سوا الإخبارية": 1,
     "Finimize": 1,
@@ -44051,7 +44051,17 @@
     "Naharnet": 1,
     "Rigzone": 1,
     "Yeni Safak English": 1,
-    "TheSportster": 1
+    "TheSportster": 1,
+    "Kalkine": 1,
+    "Мілітарний": 1,
+    "BOAT International": 1,
+    "Middle East Eye": 1,
+    "Condé Nast Traveller Middle East": 1,
+    "조선일보": 1,
+    "Yemen Online": 1,
+    "NewsCord": 1,
+    "Arab News PK": 1,
+    "The Voice of Africa": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44061,7 +44071,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "WSJ": [
@@ -44071,7 +44081,7 @@
     ],
     "Reuters": [
      0,
-     47,
+     60,
      0
     ],
     "The Guardian": [
@@ -44181,7 +44191,7 @@
     ],
     "The New York Times": [
      0,
-     24,
+     27,
      0
     ],
     "Financial Times": [
@@ -44261,7 +44271,7 @@
     ],
     "Bioengineer.org": [
      0,
-     2,
+     3,
      0
     ],
     "Retail Technology Innovation Hub": [
@@ -44316,7 +44326,7 @@
     ],
     "Investing.com": [
      0,
-     1,
+     2,
      0
     ],
     "اسلام تايمز": [
@@ -44356,7 +44366,7 @@
     ],
     "The Jerusalem Post": [
      0,
-     1,
+     2,
      0
     ],
     "The Economic Times": [
@@ -44416,7 +44426,7 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "Al Jazeera": [
@@ -44505,6 +44515,56 @@
      0
     ],
     "TheSportster": [
+     0,
+     1,
+     0
+    ],
+    "Kalkine": [
+     0,
+     1,
+     0
+    ],
+    "Мілітарний": [
+     0,
+     1,
+     0
+    ],
+    "BOAT International": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "조선일보": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "The Voice of Africa": [
      0,
      1,
      0
