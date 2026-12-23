@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 925,
-   "news": 917,
+   "total": 926,
+   "news": 918,
    "articles": 8,
    "positive": 0,
-   "neutral": 925,
+   "neutral": 926,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 258,
+    "US": 259,
     "FR": 10,
     "GB": 346,
     "SA": 86,
@@ -43063,7 +43063,7 @@
     "アラブニュース": 1,
     "South China Morning Post": 9,
     "Financial Times": 21,
-    "CNN": 4,
+    "CNN": 5,
     "Yen News": 1,
     "MEP Middle East": 1,
     "Daily Sabah": 1,
@@ -43413,7 +43413,7 @@
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "Yen News": [
@@ -43944,18 +43944,18 @@
    }
   },
   "2026-12-22": {
-   "total": 649,
-   "news": 641,
+   "total": 650,
+   "news": 642,
    "articles": 8,
    "positive": 0,
-   "neutral": 649,
+   "neutral": 650,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 151,
     "GB": 206,
     "SA": 75,
-    "FR": 6,
+    "FR": 7,
     "HK": 3,
     "DE": 2,
     "JP": 2
@@ -43984,7 +43984,7 @@
     "The Tribune": 1,
     "Ship & Bunker": 2,
     "BBC": 72,
-    "Le Monde.fr": 5,
+    "Le Monde.fr": 6,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
     "The New York Times": 71,
@@ -44234,7 +44234,7 @@
     ],
     "Le Monde.fr": [
      0,
-     5,
+     6,
      0
     ],
     "South China Morning Post": [
@@ -44915,43 +44915,44 @@
    }
   },
   "2026-12-23": {
-   "total": 86,
-   "news": 86,
-   "articles": 0,
+   "total": 124,
+   "news": 123,
+   "articles": 1,
    "positive": 0,
-   "neutral": 86,
+   "neutral": 124,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 2,
    "countries": {
-    "US": 16,
-    "SA": 12,
-    "GB": 21,
+    "US": 31,
+    "SA": 18,
+    "GB": 30,
     "DE": 1,
-    "FR": 2
+    "FR": 3,
+    "HK": 1
    },
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 5,
-    "Arab News": 9,
+    "Al-Monitor": 8,
+    "Arab News": 12,
     "CNN": 2,
-    "BBC": 3,
-    "The Guardian": 13,
+    "BBC": 5,
+    "The Guardian": 16,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 3,
-    "The New York Times": 4,
+    "Reuters": 6,
+    "The New York Times": 7,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 4,
-    "Financial Times": 3,
-    "Bloomberg.com": 5,
+    "Saudi Gazette": 8,
+    "Financial Times": 4,
+    "Bloomberg.com": 8,
     "France 24": 1,
     "Zamin.uz": 1,
-    "AP News": 1,
-    "WSJ": 1,
+    "AP News": 3,
+    "WSJ": 3,
     "BigGo Finance": 1,
     "Mereja": 1,
     "Gulf News": 1,
@@ -44971,10 +44972,18 @@
     "TradingView": 1,
     "Egypt Oil & Gas": 1,
     "БНР Новини": 1,
-    "Le Monde.fr": 1,
+    "Le Monde.fr": 2,
     "Benzinga": 1,
     "Zawya": 1,
-    "Myanmar International TV": 1
+    "Myanmar International TV": 1,
+    "The Libya Observer": 1,
+    "oEnergetice.cz": 1,
+    "South China Morning Post": 1,
+    "Foreign Policy": 1,
+    "The Washington Post": 1,
+    "City AM": 1,
+    "Islamabad Post": 1,
+    "TRT World": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44984,12 +44993,12 @@
     ],
     "Al-Monitor": [
      0,
-     5,
+     8,
      0
     ],
     "Arab News": [
      0,
-     9,
+     12,
      0
     ],
     "CNN": [
@@ -44999,12 +45008,12 @@
     ],
     "BBC": [
      0,
-     3,
+     5,
      0
     ],
     "The Guardian": [
      0,
-     13,
+     16,
      0
     ],
     "FXStreet": [
@@ -45019,12 +45028,12 @@
     ],
     "Reuters": [
      0,
-     3,
+     6,
      0
     ],
     "The New York Times": [
      0,
-     4,
+     7,
      0
     ],
     "더파마뉴스": [
@@ -45049,17 +45058,17 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     8,
      0
     ],
     "Financial Times": [
      0,
-     3,
+     4,
      0
     ],
     "Bloomberg.com": [
      0,
-     5,
+     8,
      0
     ],
     "France 24": [
@@ -45074,12 +45083,12 @@
     ],
     "AP News": [
      0,
-     1,
+     3,
      0
     ],
     "WSJ": [
      0,
-     1,
+     3,
      0
     ],
     "BigGo Finance": [
@@ -45179,7 +45188,7 @@
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "Benzinga": [
@@ -45193,6 +45202,46 @@
      0
     ],
     "Myanmar International TV": [
+     0,
+     1,
+     0
+    ],
+    "The Libya Observer": [
+     0,
+     1,
+     0
+    ],
+    "oEnergetice.cz": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "City AM": [
+     0,
+     1,
+     0
+    ],
+    "Islamabad Post": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
      0,
      1,
      0
