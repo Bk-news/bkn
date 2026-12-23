@@ -43944,15 +43944,15 @@
    }
   },
   "2026-12-22": {
-   "total": 728,
-   "news": 720,
+   "total": 729,
+   "news": 721,
    "articles": 8,
    "positive": 0,
-   "neutral": 728,
+   "neutral": 729,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 165,
+    "US": 166,
     "GB": 262,
     "SA": 79,
     "FR": 8,
@@ -43987,7 +43987,7 @@
     "Le Monde.fr": 6,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 82,
+    "The New York Times": 83,
     "Financial Times": 11,
     "Saudi Gazette": 28,
     "AP News": 10,
@@ -44251,7 +44251,7 @@
     ],
     "The New York Times": [
      0,
-     82,
+     83,
      0
     ],
     "Financial Times": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 404,
-   "news": 394,
+   "total": 410,
+   "news": 400,
    "articles": 10,
    "positive": 0,
-   "neutral": 404,
+   "neutral": 410,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 110,
+    "US": 114,
     "SA": 60,
-    "GB": 89,
+    "GB": 90,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44952,8 +44952,8 @@
     "The Guardian": 46,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 27,
-    "The New York Times": 44,
+    "Reuters": 28,
+    "The New York Times": 48,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45061,7 +45061,8 @@
     "New Age BD": 1,
     "Bolavip US": 1,
     "Tech In Africa": 1,
-    "Yakın Doğu Haber": 1
+    "Yakın Doğu Haber": 1,
+    "jawlah.co": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45106,12 +45107,12 @@
     ],
     "Reuters": [
      0,
-     27,
+     28,
      0
     ],
     "The New York Times": [
      0,
-     44,
+     48,
      0
     ],
     "더파마뉴스": [
@@ -45650,6 +45651,11 @@
      0
     ],
     "Yakın Doğu Haber": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
      0,
      1,
      0
