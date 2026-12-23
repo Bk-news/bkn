@@ -44921,15 +44921,15 @@
    }
   },
   "2026-12-23": {
-   "total": 261,
-   "news": 254,
+   "total": 264,
+   "news": 257,
    "articles": 7,
    "positive": 0,
-   "neutral": 261,
+   "neutral": 264,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "US": 68,
+    "US": 69,
     "SA": 37,
     "GB": 50,
     "DE": 1,
@@ -44954,7 +44954,7 @@
     "Spiegel": 1,
     "Saudi Gazette": 19,
     "Financial Times": 4,
-    "Bloomberg.com": 13,
+    "Bloomberg.com": 14,
     "France 24": 1,
     "Zamin.uz": 1,
     "AP News": 3,
@@ -45030,7 +45030,9 @@
     "Jewish News": 1,
     "Inside World Football": 1,
     "Ahram Online": 1,
-    "Atlantic Council": 6
+    "Atlantic Council": 6,
+    "Yabiladi.com": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45115,7 +45117,7 @@
     ],
     "Bloomberg.com": [
      0,
-     13,
+     14,
      0
     ],
     "France 24": [
@@ -45496,6 +45498,16 @@
     "Atlantic Council": [
      0,
      6,
+     0
+    ],
+    "Yabiladi.com": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
      0
     ]
    }
