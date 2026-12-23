@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 928,
-   "news": 920,
+   "total": 930,
+   "news": 922,
    "articles": 8,
    "positive": 0,
-   "neutral": 928,
+   "neutral": 930,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
     "US": 260,
     "FR": 10,
-    "GB": 347,
-    "SA": 86,
+    "GB": 348,
+    "SA": 87,
     "DE": 3,
     "HK": 9
    },
@@ -43025,9 +43025,9 @@
     "Nikkei Asia": 2,
     "The New York Times": 108,
     "France 24": 4,
-    "Reuters": 169,
+    "Reuters": 170,
     "Bloomberg.com": 73,
-    "Arab News": 71,
+    "Arab News": 72,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43223,7 +43223,7 @@
     ],
     "Reuters": [
      0,
-     169,
+     170,
      0
     ],
     "Bloomberg.com": [
@@ -43233,7 +43233,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "Gulf News": [
@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 652,
-   "news": 644,
+   "total": 660,
+   "news": 652,
    "articles": 8,
    "positive": 0,
-   "neutral": 652,
+   "neutral": 660,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 151,
-    "GB": 208,
-    "SA": 75,
+    "GB": 213,
+    "SA": 78,
     "FR": 7,
     "HK": 3,
     "DE": 2,
@@ -43977,13 +43977,13 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 57,
+    "Arab News": 60,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 2,
-    "BBC": 73,
+    "BBC": 78,
     "Le Monde.fr": 6,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
@@ -44199,7 +44199,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     60,
      0
     ],
     "Macau Business": [
@@ -44229,7 +44229,7 @@
     ],
     "BBC": [
      0,
-     73,
+     78,
      0
     ],
     "Le Monde.fr": [
@@ -44915,17 +44915,17 @@
    }
   },
   "2026-12-23": {
-   "total": 160,
-   "news": 159,
+   "total": 190,
+   "news": 189,
    "articles": 1,
    "positive": 0,
-   "neutral": 160,
+   "neutral": 190,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "US": 43,
-    "SA": 26,
-    "GB": 38,
+    "US": 54,
+    "SA": 32,
+    "GB": 44,
     "DE": 1,
     "FR": 3,
     "HK": 1
@@ -44933,20 +44933,20 @@
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 12,
-    "Arab News": 16,
+    "Al-Monitor": 18,
+    "Arab News": 19,
     "CNN": 2,
     "BBC": 8,
-    "The Guardian": 20,
+    "The Guardian": 26,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 7,
-    "The New York Times": 11,
+    "Reuters": 8,
+    "The New York Times": 16,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 12,
+    "Saudi Gazette": 17,
     "Financial Times": 4,
     "Bloomberg.com": 11,
     "France 24": 1,
@@ -44975,7 +44975,7 @@
     "Le Monde.fr": 2,
     "Benzinga": 1,
     "Zawya": 1,
-    "Myanmar International TV": 1,
+    "Myanmar International TV": 2,
     "The Libya Observer": 1,
     "oEnergetice.cz": 1,
     "South China Morning Post": 1,
@@ -44987,7 +44987,10 @@
     "Shabelle Media Network": 1,
     "Arab News PK": 1,
     "Moneycontrol.com": 1,
-    "وكالة سوا الإخبارية": 1
+    "وكالة سوا الإخبارية": 1,
+    "Firstpost": 1,
+    "Anadolu Ajansı": 1,
+    "The Paypers": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44997,12 +45000,12 @@
     ],
     "Al-Monitor": [
      0,
-     12,
+     18,
      0
     ],
     "Arab News": [
      0,
-     16,
+     19,
      0
     ],
     "CNN": [
@@ -45017,7 +45020,7 @@
     ],
     "The Guardian": [
      0,
-     20,
+     26,
      0
     ],
     "FXStreet": [
@@ -45032,12 +45035,12 @@
     ],
     "Reuters": [
      0,
-     7,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     11,
+     16,
      0
     ],
     "더파마뉴스": [
@@ -45062,7 +45065,7 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     17,
      0
     ],
     "Financial Times": [
@@ -45207,7 +45210,7 @@
     ],
     "Myanmar International TV": [
      0,
-     1,
+     2,
      0
     ],
     "The Libya Observer": [
@@ -45266,6 +45269,21 @@
      0
     ],
     "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "The Paypers": [
      0,
      1,
      0
