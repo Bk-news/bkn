@@ -44897,17 +44897,17 @@
    }
   },
   "2026-12-23": {
-   "total": 13,
-   "news": 13,
+   "total": 14,
+   "news": 14,
    "articles": 0,
    "positive": 0,
-   "neutral": 13,
+   "neutral": 14,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 4,
     "SA": 3,
-    "GB": 2
+    "GB": 3
    },
    "topics": {},
    "sources": {
@@ -44918,7 +44918,8 @@
     "BBC": 1,
     "The Guardian": 1,
     "FXStreet": 1,
-    "The New Indian Express": 1
+    "The New Indian Express": 1,
+    "Reuters": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44957,6 +44958,11 @@
      0
     ],
     "The New Indian Express": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
      0,
      1,
      0
