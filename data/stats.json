@@ -43944,13 +43944,13 @@
    }
   },
   "2026-12-22": {
-   "total": 634,
-   "news": 626,
+   "total": 635,
+   "news": 627,
    "articles": 8,
    "positive": 0,
-   "neutral": 634,
+   "neutral": 635,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "US": 150,
     "GB": 195,
@@ -44051,7 +44051,7 @@
     "Formula 1": 2,
     "Naharnet": 1,
     "Rigzone": 1,
-    "Yeni Safak English": 1,
+    "Yeni Safak English": 2,
     "TheSportster": 1,
     "Kalkine": 1,
     "Мілітарний": 1,
@@ -44568,7 +44568,7 @@
     ],
     "Yeni Safak English": [
      0,
-     1,
+     2,
      0
     ],
     "TheSportster": [
@@ -44909,11 +44909,11 @@
    }
   },
   "2026-12-23": {
-   "total": 74,
-   "news": 74,
+   "total": 76,
+   "news": 76,
    "articles": 0,
    "positive": 0,
-   "neutral": 74,
+   "neutral": 76,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44927,7 +44927,7 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 5,
-    "Arab News": 7,
+    "Arab News": 8,
     "CNN": 2,
     "BBC": 2,
     "The Guardian": 11,
@@ -44963,7 +44963,8 @@
     "fundsforNGOs": 1,
     "Kuwait Times": 1,
     "TradingView": 1,
-    "Egypt Oil & Gas": 1
+    "Egypt Oil & Gas": 1,
+    "БНР Новини": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44978,7 +44979,7 @@
     ],
     "Arab News": [
      0,
-     7,
+     8,
      0
     ],
     "CNN": [
@@ -45157,6 +45158,11 @@
      0
     ],
     "Egypt Oil & Gas": [
+     0,
+     1,
+     0
+    ],
+    "БНР Новини": [
      0,
      1,
      0
