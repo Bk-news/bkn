@@ -44897,11 +44897,11 @@
    }
   },
   "2026-12-23": {
-   "total": 16,
-   "news": 16,
+   "total": 17,
+   "news": 17,
    "articles": 0,
    "positive": 0,
-   "neutral": 16,
+   "neutral": 17,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44920,7 +44920,8 @@
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 1,
-    "The New York Times": 1
+    "The New York Times": 1,
+    "더파마뉴스": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44969,6 +44970,11 @@
      0
     ],
     "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "더파마뉴스": [
      0,
      1,
      0
