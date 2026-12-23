@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 715,
-   "news": 707,
+   "total": 716,
+   "news": 708,
    "articles": 8,
    "positive": 0,
-   "neutral": 715,
+   "neutral": 716,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 159,
-    "GB": 256,
+    "GB": 257,
     "SA": 79,
     "FR": 7,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 35,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 92,
+    "Reuters": 93,
     "The Guardian": 35,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     92,
+     93,
      0
     ],
     "The Guardian": [
@@ -44927,16 +44927,16 @@
    }
   },
   "2026-12-23": {
-   "total": 285,
-   "news": 278,
+   "total": 287,
+   "news": 280,
    "articles": 7,
    "positive": 0,
-   "neutral": 285,
+   "neutral": 287,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "US": 76,
-    "SA": 40,
+    "SA": 41,
     "GB": 55,
     "DE": 1,
     "FR": 3,
@@ -44946,7 +44946,7 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 21,
-    "Arab News": 29,
+    "Arab News": 30,
     "CNN": 3,
     "BBC": 8,
     "The Guardian": 33,
@@ -45040,7 +45040,8 @@
     "Yabiladi.com": 1,
     "Middle East Eye": 1,
     "The Hill": 1,
-    "Israel National News": 1
+    "Israel National News": 1,
+    "Geo News": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45055,7 +45056,7 @@
     ],
     "Arab News": [
      0,
-     29,
+     30,
      0
     ],
     "CNN": [
@@ -45524,6 +45525,11 @@
      0
     ],
     "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
      0,
      1,
      0
