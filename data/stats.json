@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 278,
-   "news": 271,
+   "total": 281,
+   "news": 274,
    "articles": 7,
    "positive": 0,
-   "neutral": 278,
+   "neutral": 281,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "US": 73,
-    "SA": 39,
-    "GB": 54,
+    "SA": 40,
+    "GB": 55,
     "DE": 1,
     "FR": 3,
     "HK": 2
@@ -44946,10 +44946,10 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 21,
-    "Arab News": 28,
+    "Arab News": 29,
     "CNN": 3,
     "BBC": 8,
-    "The Guardian": 32,
+    "The Guardian": 33,
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 12,
@@ -45039,7 +45039,8 @@
     "Atlantic Council": 6,
     "Yabiladi.com": 1,
     "Middle East Eye": 1,
-    "The Hill": 1
+    "The Hill": 1,
+    "Israel National News": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45054,7 +45055,7 @@
     ],
     "Arab News": [
      0,
-     28,
+     29,
      0
     ],
     "CNN": [
@@ -45069,7 +45070,7 @@
     ],
     "The Guardian": [
      0,
-     32,
+     33,
      0
     ],
     "FXStreet": [
@@ -45518,6 +45519,11 @@
      0
     ],
     "The Hill": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
      0,
      1,
      0
