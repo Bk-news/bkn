@@ -44927,15 +44927,15 @@
    }
   },
   "2026-12-23": {
-   "total": 420,
-   "news": 410,
+   "total": 422,
+   "news": 412,
    "articles": 10,
    "positive": 0,
-   "neutral": 420,
+   "neutral": 422,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 121,
+    "US": 122,
     "SA": 60,
     "GB": 91,
     "DE": 1,
@@ -44992,7 +44992,7 @@
     "oEnergetice.cz": 1,
     "South China Morning Post": 3,
     "Foreign Policy": 1,
-    "The Washington Post": 4,
+    "The Washington Post": 5,
     "City AM": 1,
     "Islamabad Post": 1,
     "TRT World": 1,
@@ -45062,7 +45062,7 @@
     "Bolavip US": 1,
     "Tech In Africa": 1,
     "Yakın Doğu Haber": 1,
-    "jawlah.co": 1
+    "jawlah.co": 2
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45307,7 +45307,7 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "City AM": [
@@ -45657,7 +45657,7 @@
     ],
     "jawlah.co": [
      0,
-     1,
+     2,
      0
     ]
    }
