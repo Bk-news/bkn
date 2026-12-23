@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 326,
-   "news": 317,
+   "total": 366,
+   "news": 357,
    "articles": 9,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 366,
    "critical": 0,
    "mbs": 10,
    "countries": {
-    "US": 88,
-    "SA": 48,
-    "GB": 68,
+    "US": 97,
+    "SA": 59,
+    "GB": 81,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44945,20 +44945,20 @@
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 24,
-    "Arab News": 34,
+    "Al-Monitor": 27,
+    "Arab News": 41,
     "CNN": 3,
-    "BBC": 11,
-    "The Guardian": 37,
+    "BBC": 12,
+    "The Guardian": 42,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 16,
-    "The New York Times": 29,
+    "Reuters": 23,
+    "The New York Times": 35,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 22,
+    "Saudi Gazette": 26,
     "Financial Times": 5,
     "Bloomberg.com": 15,
     "France 24": 1,
@@ -45022,7 +45022,7 @@
     "وكالة الأنباء السعودية": 1,
     "The National": 2,
     "Euronews.com": 1,
-    "https://houseofsaud.com/": 1,
+    "https://houseofsaud.com/": 2,
     "Diario AS": 1,
     "The Jerusalem Post": 2,
     "Nessma TV": 1,
@@ -45045,7 +45045,13 @@
     "The Economist": 1,
     "Kun.uz": 1,
     "Managing Madrid": 1,
-    "DD News": 1
+    "DD News": 1,
+    "thecradle.co": 1,
+    "NewsCord": 1,
+    "ABNA English": 1,
+    "Ynetnews": 1,
+    "IntelliNews": 1,
+    "Morocco World News": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45055,12 +45061,12 @@
     ],
     "Al-Monitor": [
      0,
-     24,
+     27,
      0
     ],
     "Arab News": [
      0,
-     34,
+     41,
      0
     ],
     "CNN": [
@@ -45070,12 +45076,12 @@
     ],
     "BBC": [
      0,
-     11,
+     12,
      0
     ],
     "The Guardian": [
      0,
-     37,
+     42,
      0
     ],
     "FXStreet": [
@@ -45090,12 +45096,12 @@
     ],
     "Reuters": [
      0,
-     16,
+     23,
      0
     ],
     "The New York Times": [
      0,
-     29,
+     35,
      0
     ],
     "더파마뉴스": [
@@ -45120,7 +45126,7 @@
     ],
     "Saudi Gazette": [
      0,
-     22,
+     26,
      0
     ],
     "Financial Times": [
@@ -45440,7 +45446,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Diario AS": [
@@ -45554,6 +45560,36 @@
      0
     ],
     "DD News": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Morocco World News": [
      0,
      1,
      0
