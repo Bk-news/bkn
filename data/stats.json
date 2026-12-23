@@ -44909,11 +44909,11 @@
    }
   },
   "2026-12-23": {
-   "total": 80,
-   "news": 80,
+   "total": 81,
+   "news": 81,
    "articles": 0,
    "positive": 0,
-   "neutral": 80,
+   "neutral": 81,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44965,7 +44965,8 @@
     "TradingView": 1,
     "Egypt Oil & Gas": 1,
     "БНР Новини": 1,
-    "Le Monde.fr": 1
+    "Le Monde.fr": 1,
+    "Benzinga": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45169,6 +45170,11 @@
      0
     ],
     "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Benzinga": [
      0,
      1,
      0
