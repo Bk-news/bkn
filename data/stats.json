@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 637,
-   "news": 629,
+   "total": 638,
+   "news": 630,
    "articles": 8,
    "positive": 0,
-   "neutral": 637,
+   "neutral": 638,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -44118,7 +44118,8 @@
     "www.marketscreener.com": 2,
     "Oil & Gas 360": 1,
     "كونا": 1,
-    "TradingView": 1
+    "TradingView": 1,
+    "The New Arab": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44902,6 +44903,11 @@
      0
     ],
     "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "The New Arab": [
      0,
      1,
      0
