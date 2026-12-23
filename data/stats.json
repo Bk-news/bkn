@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 398,
-   "news": 388,
+   "total": 401,
+   "news": 391,
    "articles": 10,
    "positive": 0,
-   "neutral": 398,
+   "neutral": 401,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 109,
-    "SA": 59,
-    "GB": 87,
+    "SA": 60,
+    "GB": 88,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44946,13 +44946,13 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 29,
-    "Arab News": 42,
+    "Arab News": 43,
     "CNN": 3,
     "BBC": 12,
     "The Guardian": 45,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 26,
+    "Reuters": 27,
     "The New York Times": 43,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -45060,7 +45060,8 @@
     "Cosmic Book News": 1,
     "New Age BD": 1,
     "Bolavip US": 1,
-    "Tech In Africa": 1
+    "Tech In Africa": 1,
+    "Yakın Doğu Haber": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45075,7 +45076,7 @@
     ],
     "Arab News": [
      0,
-     42,
+     43,
      0
     ],
     "CNN": [
@@ -45105,7 +45106,7 @@
     ],
     "Reuters": [
      0,
-     26,
+     27,
      0
     ],
     "The New York Times": [
@@ -45644,6 +45645,11 @@
      0
     ],
     "Tech In Africa": [
+     0,
+     1,
+     0
+    ],
+    "Yakın Doğu Haber": [
      0,
      1,
      0
