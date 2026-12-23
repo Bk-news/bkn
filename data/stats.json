@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 713,
-   "news": 705,
+   "total": 714,
+   "news": 706,
    "articles": 8,
    "positive": 0,
-   "neutral": 713,
+   "neutral": 714,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -44120,7 +44120,8 @@
     "كونا": 1,
     "TradingView": 1,
     "The New Arab": 1,
-    "The Financial Express": 1
+    "The Financial Express": 1,
+    "صحيفة سبق الإلكترونية": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44914,6 +44915,11 @@
      0
     ],
     "The Financial Express": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة سبق الإلكترونية": [
      0,
      1,
      0
