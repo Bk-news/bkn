@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 717,
-   "news": 709,
+   "total": 723,
+   "news": 715,
    "articles": 8,
    "positive": 0,
-   "neutral": 717,
+   "neutral": 723,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 159,
-    "GB": 257,
+    "US": 162,
+    "GB": 260,
     "SA": 79,
     "FR": 8,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 35,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 93,
+    "Reuters": 96,
     "The Guardian": 35,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43987,7 +43987,7 @@
     "Le Monde.fr": 6,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 79,
+    "The New York Times": 82,
     "Financial Times": 10,
     "Saudi Gazette": 28,
     "AP News": 9,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     93,
+     96,
      0
     ],
     "The Guardian": [
@@ -44251,7 +44251,7 @@
     ],
     "The New York Times": [
      0,
-     79,
+     82,
      0
     ],
     "Financial Times": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 366,
-   "news": 357,
+   "total": 385,
+   "news": 376,
    "articles": 9,
    "positive": 0,
-   "neutral": 366,
+   "neutral": 385,
    "critical": 0,
-   "mbs": 10,
+   "mbs": 11,
    "countries": {
-    "US": 97,
+    "US": 102,
     "SA": 59,
-    "GB": 81,
+    "GB": 82,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44946,19 +44946,19 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 27,
-    "Arab News": 41,
+    "Arab News": 42,
     "CNN": 3,
     "BBC": 12,
     "The Guardian": 42,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 23,
-    "The New York Times": 35,
+    "Reuters": 24,
+    "The New York Times": 40,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 26,
+    "Saudi Gazette": 27,
     "Financial Times": 5,
     "Bloomberg.com": 15,
     "France 24": 1,
@@ -44967,7 +44967,7 @@
     "WSJ": 5,
     "BigGo Finance": 1,
     "Mereja": 1,
-    "Gulf News": 1,
+    "Gulf News": 2,
     "Arabian Business": 1,
     "Yeni Safak English": 2,
     "Mena FN": 1,
@@ -45001,7 +45001,7 @@
     "Moneycontrol.com": 1,
     "وكالة سوا الإخبارية": 1,
     "Firstpost": 1,
-    "Anadolu Ajansı": 3,
+    "Anadolu Ajansı": 4,
     "The Paypers": 1,
     "Dawn": 1,
     "Yemen Online": 1,
@@ -45050,8 +45050,16 @@
     "NewsCord": 1,
     "ABNA English": 1,
     "Ynetnews": 1,
-    "IntelliNews": 1,
-    "Morocco World News": 1
+    "IntelliNews": 2,
+    "Morocco World News": 1,
+    "FashionNetwork France": 1,
+    "The Business of Fashion": 1,
+    "Fana News -": 1,
+    "Grice Connect": 1,
+    "Middle East Online": 1,
+    "Cosmic Book News": 1,
+    "New Age BD": 1,
+    "Bolavip US": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45066,7 +45074,7 @@
     ],
     "Arab News": [
      0,
-     41,
+     42,
      0
     ],
     "CNN": [
@@ -45096,12 +45104,12 @@
     ],
     "Reuters": [
      0,
-     23,
+     24,
      0
     ],
     "The New York Times": [
      0,
-     35,
+     40,
      0
     ],
     "더파마뉴스": [
@@ -45126,7 +45134,7 @@
     ],
     "Saudi Gazette": [
      0,
-     26,
+     27,
      0
     ],
     "Financial Times": [
@@ -45171,7 +45179,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "Arabian Business": [
@@ -45341,7 +45349,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     3,
+     4,
      0
     ],
     "The Paypers": [
@@ -45586,10 +45594,50 @@
     ],
     "IntelliNews": [
      0,
-     1,
+     2,
      0
     ],
     "Morocco World News": [
+     0,
+     1,
+     0
+    ],
+    "FashionNetwork France": [
+     0,
+     1,
+     0
+    ],
+    "The Business of Fashion": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "Grice Connect": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Cosmic Book News": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "Bolavip US": [
      0,
      1,
      0
