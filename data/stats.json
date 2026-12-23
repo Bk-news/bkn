@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 712,
-   "news": 704,
+   "total": 713,
+   "news": 705,
    "articles": 8,
    "positive": 0,
-   "neutral": 712,
+   "neutral": 713,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 159,
-    "GB": 255,
+    "GB": 256,
     "SA": 78,
     "FR": 7,
     "HK": 3,
@@ -43966,7 +43966,7 @@
     "Anadolu Ajansı": 8,
     "WSJ": 9,
     "Reuters": 92,
-    "The Guardian": 34,
+    "The Guardian": 35,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -44145,7 +44145,7 @@
     ],
     "The Guardian": [
      0,
-     34,
+     35,
      0
     ],
     "Palestine Chronicle": [
@@ -44921,15 +44921,15 @@
    }
   },
   "2026-12-23": {
-   "total": 267,
-   "news": 260,
+   "total": 269,
+   "news": 262,
    "articles": 7,
    "positive": 0,
-   "neutral": 267,
+   "neutral": 269,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "US": 70,
+    "US": 71,
     "SA": 37,
     "GB": 50,
     "DE": 1,
@@ -44947,7 +44947,7 @@
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 10,
-    "The New York Times": 21,
+    "The New York Times": 22,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45032,7 +45032,8 @@
     "Ahram Online": 1,
     "Atlantic Council": 6,
     "Yabiladi.com": 1,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "The Hill": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45082,7 +45083,7 @@
     ],
     "The New York Times": [
      0,
-     21,
+     22,
      0
     ],
     "더파마뉴스": [
@@ -45506,6 +45507,11 @@
      0
     ],
     "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "The Hill": [
      0,
      1,
      0
