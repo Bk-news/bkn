@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 939,
-   "news": 931,
+   "total": 940,
+   "news": 932,
    "articles": 8,
    "positive": 0,
-   "neutral": 939,
+   "neutral": 940,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 262,
+    "US": 263,
     "FR": 10,
     "GB": 353,
     "SA": 89,
@@ -43049,7 +43049,7 @@
     "Al-Monitor": 49,
     "The Economist": 3,
     "Foreign Policy": 1,
-    "AP News": 9,
+    "AP News": 10,
     "WSJ": 3,
     "Food Ingredients First": 1,
     "MiGFlug": 1,
@@ -43343,7 +43343,7 @@
     ],
     "AP News": [
      0,
-     9,
+     10,
      0
     ],
     "WSJ": [
@@ -43944,18 +43944,18 @@
    }
   },
   "2026-12-22": {
-   "total": 716,
-   "news": 708,
+   "total": 717,
+   "news": 709,
    "articles": 8,
    "positive": 0,
-   "neutral": 716,
+   "neutral": 717,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 159,
     "GB": 257,
     "SA": 79,
-    "FR": 7,
+    "FR": 8,
     "HK": 3,
     "DE": 2,
     "JP": 2
@@ -44111,7 +44111,7 @@
     "Last Word On Sports": 1,
     "www.primeminister.gr": 1,
     "Greek City Times": 1,
-    "France 24": 1,
+    "France 24": 2,
     "Fox News": 1,
     "Jewish Telegraphic Agency": 1,
     "Iran International": 1,
@@ -44871,7 +44871,7 @@
     ],
     "France 24": [
      0,
-     1,
+     2,
      0
     ],
     "Fox News": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 288,
-   "news": 281,
-   "articles": 7,
+   "total": 326,
+   "news": 317,
+   "articles": 9,
    "positive": 0,
-   "neutral": 288,
+   "neutral": 326,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 10,
    "countries": {
-    "US": 77,
-    "SA": 41,
-    "GB": 55,
+    "US": 88,
+    "SA": 48,
+    "GB": 68,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44945,26 +44945,26 @@
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 21,
-    "Arab News": 30,
+    "Al-Monitor": 24,
+    "Arab News": 34,
     "CNN": 3,
-    "BBC": 8,
-    "The Guardian": 33,
+    "BBC": 11,
+    "The Guardian": 37,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 12,
-    "The New York Times": 26,
+    "Reuters": 16,
+    "The New York Times": 29,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 19,
-    "Financial Times": 4,
+    "Saudi Gazette": 22,
+    "Financial Times": 5,
     "Bloomberg.com": 15,
     "France 24": 1,
-    "Zamin.uz": 1,
-    "AP News": 3,
-    "WSJ": 4,
+    "Zamin.uz": 2,
+    "AP News": 5,
+    "WSJ": 5,
     "BigGo Finance": 1,
     "Mereja": 1,
     "Gulf News": 1,
@@ -44992,16 +44992,16 @@
     "oEnergetice.cz": 1,
     "South China Morning Post": 3,
     "Foreign Policy": 1,
-    "The Washington Post": 1,
+    "The Washington Post": 2,
     "City AM": 1,
     "Islamabad Post": 1,
     "TRT World": 1,
     "Shabelle Media Network": 1,
-    "Arab News PK": 2,
+    "Arab News PK": 3,
     "Moneycontrol.com": 1,
     "وكالة سوا الإخبارية": 1,
     "Firstpost": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "The Paypers": 1,
     "Dawn": 1,
     "Yemen Online": 1,
@@ -45036,12 +45036,16 @@
     "Jewish News": 1,
     "Inside World Football": 1,
     "Ahram Online": 1,
-    "Atlantic Council": 6,
+    "Atlantic Council": 7,
     "Yabiladi.com": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "The Hill": 1,
     "Israel National News": 1,
-    "Geo News": 1
+    "Geo News": 1,
+    "The Economist": 1,
+    "Kun.uz": 1,
+    "Managing Madrid": 1,
+    "DD News": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45051,12 +45055,12 @@
     ],
     "Al-Monitor": [
      0,
-     21,
+     24,
      0
     ],
     "Arab News": [
      0,
-     30,
+     34,
      0
     ],
     "CNN": [
@@ -45066,12 +45070,12 @@
     ],
     "BBC": [
      0,
-     8,
+     11,
      0
     ],
     "The Guardian": [
      0,
-     33,
+     37,
      0
     ],
     "FXStreet": [
@@ -45086,12 +45090,12 @@
     ],
     "Reuters": [
      0,
-     12,
+     16,
      0
     ],
     "The New York Times": [
      0,
-     26,
+     29,
      0
     ],
     "더파마뉴스": [
@@ -45116,12 +45120,12 @@
     ],
     "Saudi Gazette": [
      0,
-     19,
+     22,
      0
     ],
     "Financial Times": [
      0,
-     4,
+     5,
      0
     ],
     "Bloomberg.com": [
@@ -45136,17 +45140,17 @@
     ],
     "Zamin.uz": [
      0,
-     1,
+     2,
      0
     ],
     "AP News": [
      0,
-     3,
+     5,
      0
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "BigGo Finance": [
@@ -45286,7 +45290,7 @@
     ],
     "The Washington Post": [
      0,
-     1,
+     2,
      0
     ],
     "City AM": [
@@ -45311,7 +45315,7 @@
     ],
     "Arab News PK": [
      0,
-     2,
+     3,
      0
     ],
     "Moneycontrol.com": [
@@ -45331,7 +45335,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "The Paypers": [
@@ -45506,7 +45510,7 @@
     ],
     "Atlantic Council": [
      0,
-     6,
+     7,
      0
     ],
     "Yabiladi.com": [
@@ -45516,7 +45520,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "The Hill": [
@@ -45530,6 +45534,26 @@
      0
     ],
     "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Kun.uz": [
+     0,
+     1,
+     0
+    ],
+    "Managing Madrid": [
+     0,
+     1,
+     0
+    ],
+    "DD News": [
      0,
      1,
      0
