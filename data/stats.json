@@ -43944,11 +43944,11 @@
    }
   },
   "2026-12-22": {
-   "total": 709,
-   "news": 701,
+   "total": 710,
+   "news": 702,
    "articles": 8,
    "positive": 0,
-   "neutral": 709,
+   "neutral": 710,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -44119,7 +44119,8 @@
     "Oil & Gas 360": 1,
     "كونا": 1,
     "TradingView": 1,
-    "The New Arab": 1
+    "The New Arab": 1,
+    "The Financial Express": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
@@ -44911,21 +44912,26 @@
      0,
      1,
      0
+    ],
+    "The Financial Express": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-23": {
-   "total": 252,
-   "news": 251,
+   "total": 253,
+   "news": 252,
    "articles": 1,
    "positive": 0,
-   "neutral": 252,
+   "neutral": 253,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "US": 61,
     "SA": 37,
-    "GB": 48,
+    "GB": 49,
     "DE": 1,
     "FR": 3,
     "HK": 1
@@ -44940,7 +44946,7 @@
     "The Guardian": 29,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 9,
+    "Reuters": 10,
     "The New York Times": 20,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -45068,7 +45074,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     10,
      0
     ],
     "The New York Times": [
