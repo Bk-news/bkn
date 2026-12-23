@@ -44897,11 +44897,11 @@
    }
   },
   "2026-12-23": {
-   "total": 12,
-   "news": 12,
+   "total": 13,
+   "news": 13,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 13,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44917,7 +44917,8 @@
     "CNN": 1,
     "BBC": 1,
     "The Guardian": 1,
-    "FXStreet": 1
+    "FXStreet": 1,
+    "The New Indian Express": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44951,6 +44952,11 @@
      0
     ],
     "FXStreet": [
+     0,
+     1,
+     0
+    ],
+    "The New Indian Express": [
      0,
      1,
      0
