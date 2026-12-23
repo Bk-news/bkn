@@ -44927,15 +44927,15 @@
    }
   },
   "2026-12-23": {
-   "total": 395,
-   "news": 385,
+   "total": 397,
+   "news": 387,
    "articles": 10,
    "positive": 0,
-   "neutral": 395,
+   "neutral": 397,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 108,
+    "US": 109,
     "SA": 59,
     "GB": 86,
     "DE": 1,
@@ -44953,7 +44953,7 @@
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 26,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45059,7 +45059,8 @@
     "Middle East Online": 1,
     "Cosmic Book News": 1,
     "New Age BD": 1,
-    "Bolavip US": 1
+    "Bolavip US": 1,
+    "Tech In Africa": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45109,7 +45110,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "더파마뉴스": [
@@ -45638,6 +45639,11 @@
      0
     ],
     "Bolavip US": [
+     0,
+     1,
+     0
+    ],
+    "Tech In Africa": [
      0,
      1,
      0
