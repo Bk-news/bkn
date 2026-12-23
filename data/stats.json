@@ -44897,11 +44897,11 @@
    }
   },
   "2026-12-23": {
-   "total": 18,
-   "news": 18,
+   "total": 19,
+   "news": 19,
    "articles": 0,
    "positive": 0,
-   "neutral": 18,
+   "neutral": 19,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44921,7 +44921,8 @@
     "The New Indian Express": 1,
     "Reuters": 1,
     "The New York Times": 1,
-    "더파마뉴스": 1
+    "더파마뉴스": 1,
+    "BW Auto World": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44975,6 +44976,11 @@
      0
     ],
     "더파마뉴스": [
+     0,
+     1,
+     0
+    ],
+    "BW Auto World": [
      0,
      1,
      0
