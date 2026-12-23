@@ -42997,18 +42997,18 @@
    }
   },
   "2026-12-21": {
-   "total": 926,
-   "news": 918,
+   "total": 928,
+   "news": 920,
    "articles": 8,
    "positive": 0,
-   "neutral": 926,
+   "neutral": 928,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 259,
+    "US": 260,
     "FR": 10,
-    "GB": 346,
+    "GB": 347,
     "SA": 86,
     "DE": 3,
     "HK": 9
@@ -43025,8 +43025,8 @@
     "Nikkei Asia": 2,
     "The New York Times": 108,
     "France 24": 4,
-    "Reuters": 168,
-    "Bloomberg.com": 72,
+    "Reuters": 169,
+    "Bloomberg.com": 73,
     "Arab News": 71,
     "Gulf News": 2,
     "chinadailyhk": 1,
@@ -43223,12 +43223,12 @@
     ],
     "Reuters": [
      0,
-     168,
+     169,
      0
     ],
     "Bloomberg.com": [
      0,
-     72,
+     73,
      0
     ],
     "Arab News": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 650,
-   "news": 642,
+   "total": 652,
+   "news": 644,
    "articles": 8,
    "positive": 0,
-   "neutral": 650,
+   "neutral": 652,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 151,
-    "GB": 206,
+    "GB": 208,
     "SA": 75,
     "FR": 7,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 35,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 91,
+    "Reuters": 92,
     "The Guardian": 34,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43983,7 +43983,7 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 2,
-    "BBC": 72,
+    "BBC": 73,
     "Le Monde.fr": 6,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
@@ -44139,7 +44139,7 @@
     ],
     "Reuters": [
      0,
-     91,
+     92,
      0
     ],
     "The Guardian": [
@@ -44229,7 +44229,7 @@
     ],
     "BBC": [
      0,
-     72,
+     73,
      0
     ],
     "Le Monde.fr": [
@@ -44915,17 +44915,17 @@
    }
   },
   "2026-12-23": {
-   "total": 124,
-   "news": 123,
+   "total": 160,
+   "news": 159,
    "articles": 1,
    "positive": 0,
-   "neutral": 124,
+   "neutral": 160,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 4,
    "countries": {
-    "US": 31,
-    "SA": 18,
-    "GB": 30,
+    "US": 43,
+    "SA": 26,
+    "GB": 38,
     "DE": 1,
     "FR": 3,
     "HK": 1
@@ -44933,26 +44933,26 @@
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 8,
-    "Arab News": 12,
+    "Al-Monitor": 12,
+    "Arab News": 16,
     "CNN": 2,
-    "BBC": 5,
-    "The Guardian": 16,
+    "BBC": 8,
+    "The Guardian": 20,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 6,
-    "The New York Times": 7,
+    "Reuters": 7,
+    "The New York Times": 11,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
-    "Saudi Gazette": 8,
+    "Saudi Gazette": 12,
     "Financial Times": 4,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 11,
     "France 24": 1,
     "Zamin.uz": 1,
     "AP News": 3,
-    "WSJ": 3,
+    "WSJ": 4,
     "BigGo Finance": 1,
     "Mereja": 1,
     "Gulf News": 1,
@@ -44962,14 +44962,14 @@
     "energynews.pro": 1,
     "chinadailyhk": 1,
     "PCMag Middle East": 1,
-    "Türkiye Today": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "Türkiye Today": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "EIN News": 1,
     "Howl.link": 1,
     "Forbes Middle East": 1,
     "fundsforNGOs": 1,
     "Kuwait Times": 1,
-    "TradingView": 1,
+    "TradingView": 2,
     "Egypt Oil & Gas": 1,
     "БНР Новини": 1,
     "Le Monde.fr": 2,
@@ -44983,7 +44983,11 @@
     "The Washington Post": 1,
     "City AM": 1,
     "Islamabad Post": 1,
-    "TRT World": 1
+    "TRT World": 1,
+    "Shabelle Media Network": 1,
+    "Arab News PK": 1,
+    "Moneycontrol.com": 1,
+    "وكالة سوا الإخبارية": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -44993,12 +44997,12 @@
     ],
     "Al-Monitor": [
      0,
-     8,
+     12,
      0
     ],
     "Arab News": [
      0,
-     12,
+     16,
      0
     ],
     "CNN": [
@@ -45008,12 +45012,12 @@
     ],
     "BBC": [
      0,
-     5,
+     8,
      0
     ],
     "The Guardian": [
      0,
-     16,
+     20,
      0
     ],
     "FXStreet": [
@@ -45028,12 +45032,12 @@
     ],
     "Reuters": [
      0,
-     6,
+     7,
      0
     ],
     "The New York Times": [
      0,
-     7,
+     11,
      0
     ],
     "더파마뉴스": [
@@ -45058,7 +45062,7 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     12,
      0
     ],
     "Financial Times": [
@@ -45068,7 +45072,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     11,
      0
     ],
     "France 24": [
@@ -45088,7 +45092,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "BigGo Finance": [
@@ -45138,12 +45142,12 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     3,
      0
     ],
     "EIN News": [
@@ -45173,7 +45177,7 @@
     ],
     "TradingView": [
      0,
-     1,
+     2,
      0
     ],
     "Egypt Oil & Gas": [
@@ -45242,6 +45246,26 @@
      0
     ],
     "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "Shabelle Media Network": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Moneycontrol.com": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
      0,
      1,
      0
