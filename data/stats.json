@@ -44909,11 +44909,11 @@
    }
   },
   "2026-12-23": {
-   "total": 73,
-   "news": 73,
+   "total": 74,
+   "news": 74,
    "articles": 0,
    "positive": 0,
-   "neutral": 73,
+   "neutral": 74,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44962,7 +44962,8 @@
     "Forbes Middle East": 1,
     "fundsforNGOs": 1,
     "Kuwait Times": 1,
-    "TradingView": 1
+    "TradingView": 1,
+    "Egypt Oil & Gas": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45151,6 +45152,11 @@
      0
     ],
     "TradingView": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Oil & Gas": [
      0,
      1,
      0
