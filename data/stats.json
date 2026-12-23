@@ -44915,11 +44915,11 @@
    }
   },
   "2026-12-23": {
-   "total": 83,
-   "news": 83,
+   "total": 84,
+   "news": 84,
    "articles": 0,
    "positive": 0,
-   "neutral": 83,
+   "neutral": 84,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44972,7 +44972,8 @@
     "Egypt Oil & Gas": 1,
     "БНР Новини": 1,
     "Le Monde.fr": 1,
-    "Benzinga": 1
+    "Benzinga": 1,
+    "Zawya": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45181,6 +45182,11 @@
      0
     ],
     "Benzinga": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
      0,
      1,
      0
