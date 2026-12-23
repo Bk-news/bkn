@@ -44915,11 +44915,11 @@
    }
   },
   "2026-12-23": {
-   "total": 85,
-   "news": 85,
+   "total": 86,
+   "news": 86,
    "articles": 0,
    "positive": 0,
-   "neutral": 85,
+   "neutral": 86,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -44973,7 +44973,8 @@
     "БНР Новини": 1,
     "Le Monde.fr": 1,
     "Benzinga": 1,
-    "Zawya": 1
+    "Zawya": 1,
+    "Myanmar International TV": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45187,6 +45188,11 @@
      0
     ],
     "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Myanmar International TV": [
      0,
      1,
      0
