@@ -42997,19 +42997,19 @@
    }
   },
   "2026-12-21": {
-   "total": 893,
-   "news": 885,
+   "total": 907,
+   "news": 899,
    "articles": 8,
    "positive": 0,
-   "neutral": 893,
+   "neutral": 907,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 251,
+    "US": 253,
     "FR": 10,
-    "GB": 328,
-    "SA": 79,
+    "GB": 338,
+    "SA": 81,
     "DE": 3,
     "HK": 9
    },
@@ -43023,11 +43023,11 @@
     "The Express Tribune": 2,
     "The AFC": 1,
     "Nikkei Asia": 2,
-    "The New York Times": 102,
+    "The New York Times": 104,
     "France 24": 4,
     "Reuters": 165,
     "Bloomberg.com": 71,
-    "Arab News": 64,
+    "Arab News": 66,
     "Gulf News": 2,
     "chinadailyhk": 1,
     "Sky News": 1,
@@ -43059,7 +43059,7 @@
     "سانا": 1,
     "TradingView": 1,
     "Daily Voice Of Asia": 1,
-    "BBC": 48,
+    "BBC": 58,
     "アラブニュース": 1,
     "South China Morning Post": 9,
     "Financial Times": 20,
@@ -43213,7 +43213,7 @@
     ],
     "The New York Times": [
      0,
-     102,
+     104,
      0
     ],
     "France 24": [
@@ -43233,7 +43233,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     66,
      0
     ],
     "Gulf News": [
@@ -43393,7 +43393,7 @@
     ],
     "BBC": [
      0,
-     48,
+     58,
      0
     ],
     "アラブニュース": [
@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 589,
-   "news": 581,
+   "total": 605,
+   "news": 597,
    "articles": 8,
    "positive": 0,
-   "neutral": 589,
+   "neutral": 605,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "US": 138,
-    "GB": 176,
+    "US": 146,
+    "GB": 178,
     "SA": 69,
     "FR": 6,
     "HK": 3,
@@ -43962,8 +43962,8 @@
    },
    "topics": {},
    "sources": {
-    "Bloomberg.com": 33,
-    "Anadolu Ajansı": 7,
+    "Bloomberg.com": 34,
+    "Anadolu Ajansı": 8,
     "WSJ": 9,
     "Reuters": 76,
     "The Guardian": 30,
@@ -43983,11 +43983,11 @@
     "Dubai Eye 103.8": 1,
     "The Tribune": 1,
     "Ship & Bunker": 2,
-    "BBC": 65,
+    "BBC": 67,
     "Le Monde.fr": 5,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 60,
+    "The New York Times": 67,
     "Financial Times": 6,
     "Saudi Gazette": 27,
     "AP News": 9,
@@ -44035,7 +44035,7 @@
     "Dealroom": 1,
     "The Arab Weekly": 1,
     "Türkiye Today": 3,
-    "Al Jazeera": 2,
+    "Al Jazeera": 3,
     "وكالة سوا الإخبارية": 1,
     "Finimize": 1,
     "chinadailyhk": 1,
@@ -44113,17 +44113,20 @@
     "Greek City Times": 1,
     "France 24": 1,
     "Fox News": 1,
-    "Jewish Telegraphic Agency": 1
+    "Jewish Telegraphic Agency": 1,
+    "Iran International": 1,
+    "www.marketscreener.com": 2,
+    "Oil & Gas 360": 1
    },
    "sourceTone": {
     "Bloomberg.com": [
      0,
-     33,
+     34,
      0
     ],
     "Anadolu Ajansı": [
      0,
-     7,
+     8,
      0
     ],
     "WSJ": [
@@ -44223,7 +44226,7 @@
     ],
     "BBC": [
      0,
-     65,
+     67,
      0
     ],
     "Le Monde.fr": [
@@ -44243,7 +44246,7 @@
     ],
     "The New York Times": [
      0,
-     60,
+     67,
      0
     ],
     "Financial Times": [
@@ -44483,7 +44486,7 @@
     ],
     "Al Jazeera": [
      0,
-     2,
+     3,
      0
     ],
     "وكالة سوا الإخبارية": [
@@ -44872,6 +44875,21 @@
      0
     ],
     "Jewish Telegraphic Agency": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     2,
+     0
+    ],
+    "Oil & Gas 360": [
      0,
      1,
      0
