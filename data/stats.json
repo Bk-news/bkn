@@ -44897,17 +44897,17 @@
    }
   },
   "2026-12-23": {
-   "total": 19,
-   "news": 19,
+   "total": 20,
+   "news": 20,
    "articles": 0,
    "positive": 0,
-   "neutral": 19,
+   "neutral": 20,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "US": 5,
     "SA": 3,
-    "GB": 5
+    "GB": 6
    },
    "topics": {},
    "sources": {
@@ -44919,7 +44919,7 @@
     "The Guardian": 3,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 1,
+    "Reuters": 2,
     "The New York Times": 1,
     "더파마뉴스": 1,
     "BW Auto World": 1
@@ -44967,7 +44967,7 @@
     ],
     "Reuters": [
      0,
-     1,
+     2,
      0
     ],
     "The New York Times": [
