@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 259,
-   "news": 258,
+   "total": 260,
+   "news": 259,
    "articles": 1,
    "positive": 0,
-   "neutral": 259,
+   "neutral": 260,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -45854,7 +45854,8 @@
     "巴士的報": 1,
     "Global Times": 1,
     "GhanaWeb": 1,
-    "The Daily Signal": 1
+    "The Daily Signal": 1,
+    "Muscat Daily": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46398,6 +46399,11 @@
      0
     ],
     "The Daily Signal": [
+     0,
+     1,
+     0
+    ],
+    "Muscat Daily": [
      0,
      1,
      0
