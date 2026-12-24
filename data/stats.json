@@ -44927,11 +44927,11 @@
    }
   },
   "2026-12-23": {
-   "total": 468,
-   "news": 456,
+   "total": 469,
+   "news": 457,
    "articles": 12,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 469,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -45066,7 +45066,8 @@
     "Knews, Kathimerini": 1,
     "Travel Daily Media": 1,
     "World Soccer Talk": 1,
-    "Army.mil": 1
+    "Army.mil": 1,
+    "US Muslims": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45680,6 +45681,11 @@
      0
     ],
     "Army.mil": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
      0,
      1,
      0
