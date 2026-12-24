@@ -44927,15 +44927,15 @@
    }
   },
   "2026-12-23": {
-   "total": 550,
-   "news": 538,
+   "total": 552,
+   "news": 540,
    "articles": 12,
    "positive": 0,
-   "neutral": 550,
+   "neutral": 552,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 164,
+    "US": 166,
     "SA": 72,
     "GB": 150,
     "DE": 1,
@@ -44953,7 +44953,7 @@
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 72,
-    "The New York Times": 81,
+    "The New York Times": 82,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -44963,7 +44963,7 @@
     "Bloomberg.com": 19,
     "France 24": 1,
     "Zamin.uz": 2,
-    "AP News": 7,
+    "AP News": 8,
     "WSJ": 6,
     "BigGo Finance": 1,
     "Mereja": 1,
@@ -45123,7 +45123,7 @@
     ],
     "The New York Times": [
      0,
-     81,
+     82,
      0
     ],
     "더파마뉴스": [
@@ -45173,7 +45173,7 @@
     ],
     "AP News": [
      0,
-     7,
+     8,
      0
     ],
     "WSJ": [
@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 244,
-   "news": 243,
+   "total": 246,
+   "news": 245,
    "articles": 1,
    "positive": 0,
-   "neutral": 244,
+   "neutral": 246,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 50,
     "US": 44,
     "FR": 1,
-    "SA": 24,
+    "SA": 25,
     "JP": 1,
     "DE": 3
    },
@@ -45758,7 +45758,7 @@
     "France 24": 1,
     "AP News": 5,
     "Financial Times": 3,
-    "Saudi Gazette": 14,
+    "Saudi Gazette": 15,
     "Daryo": 2,
     "Nikkei Asia": 1,
     "Al-Monitor": 7,
@@ -45851,7 +45851,8 @@
     "Il Sole 24 ORE": 1,
     "Zamin.uz": 1,
     "Flashscore.com": 1,
-    "巴士的報": 1
+    "巴士的報": 1,
+    "Global Times": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45916,7 +45917,7 @@
     ],
     "Saudi Gazette": [
      0,
-     14,
+     15,
      0
     ],
     "Daryo": [
@@ -46380,6 +46381,11 @@
      0
     ],
     "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "Global Times": [
      0,
      1,
      0
