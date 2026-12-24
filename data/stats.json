@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 757,
-   "news": 749,
+   "total": 769,
+   "news": 761,
    "articles": 8,
    "positive": 0,
-   "neutral": 757,
+   "neutral": 769,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 174,
-    "GB": 277,
+    "GB": 289,
     "SA": 83,
     "FR": 9,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 107,
+    "Reuters": 119,
     "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     107,
+     119,
      0
     ],
     "The Guardian": [
@@ -44927,11 +44927,11 @@
    }
   },
   "2026-12-23": {
-   "total": 507,
-   "news": 495,
+   "total": 511,
+   "news": 499,
    "articles": 12,
    "positive": 0,
-   "neutral": 507,
+   "neutral": 511,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -45068,7 +45068,11 @@
     "World Soccer Talk": 1,
     "Army.mil": 1,
     "US Muslims": 1,
-    "يمن مونيتور": 1
+    "يمن مونيتور": 1,
+    "The Media Line": 1,
+    "EnterpriseAM": 1,
+    "Chief Investment Officer": 1,
+    "CairoScene": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45695,19 +45699,39 @@
      0,
      1,
      0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "EnterpriseAM": [
+     0,
+     1,
+     0
+    ],
+    "Chief Investment Officer": [
+     0,
+     1,
+     0
+    ],
+    "CairoScene": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-24": {
-   "total": 57,
-   "news": 57,
+   "total": 62,
+   "news": 62,
    "articles": 0,
    "positive": 0,
-   "neutral": 57,
+   "neutral": 62,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 14,
+    "GB": 15,
     "US": 9,
     "FR": 1,
     "SA": 3,
@@ -45718,16 +45742,16 @@
     "Aviation Week": 1,
     "Reuters": 9,
     "Asia-Pacific Golf Confederation": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
     "The New York Times": 7,
     "Inquirer.net": 1,
-    "The Guardian": 2,
+    "The Guardian": 3,
     "Travel & Tourism News Middle East": 1,
     "France 24": 1,
     "AP News": 1,
     "Financial Times": 2,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 4,
     "Daryo": 1,
     "Nikkei Asia": 1,
     "Al-Monitor": 1,
@@ -45751,7 +45775,9 @@
     "Mid-Day": 1,
     "Biz Today": 1,
     "https://houseofsaud.com/": 1,
-    "investingLive": 1
+    "investingLive": 1,
+    "US Muslims": 1,
+    "The Times of Israel": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45771,7 +45797,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "Bioengineer.org": [
@@ -45791,7 +45817,7 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "Travel & Tourism News Middle East": [
@@ -45816,7 +45842,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     4,
      0
     ],
     "Daryo": [
@@ -45935,6 +45961,16 @@
      0
     ],
     "investingLive": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
      0,
      1,
      0
