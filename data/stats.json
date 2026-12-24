@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 243,
-   "news": 242,
+   "total": 244,
+   "news": 243,
    "articles": 1,
    "positive": 0,
-   "neutral": 243,
+   "neutral": 244,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -45850,7 +45850,8 @@
     "Atlantic Council": 1,
     "Il Sole 24 ORE": 1,
     "Zamin.uz": 1,
-    "Flashscore.com": 1
+    "Flashscore.com": 1,
+    "巴士的報": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46374,6 +46375,11 @@
      0
     ],
     "Flashscore.com": [
+     0,
+     1,
+     0
+    ],
+    "巴士的報": [
      0,
      1,
      0
