@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 730,
-   "news": 722,
+   "total": 733,
+   "news": 725,
    "articles": 8,
    "positive": 0,
-   "neutral": 730,
+   "neutral": 733,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 166,
-    "GB": 263,
+    "US": 167,
+    "GB": 265,
     "SA": 79,
     "FR": 8,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 97,
+    "Reuters": 98,
     "The Guardian": 36,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43988,9 +43988,9 @@
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
     "The New York Times": 83,
-    "Financial Times": 11,
+    "Financial Times": 12,
     "Saudi Gazette": 28,
-    "AP News": 10,
+    "AP News": 11,
     "Al-Monitor": 19,
     "سانا": 1,
     "Bol News": 1,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     97,
+     98,
      0
     ],
     "The Guardian": [
@@ -44256,7 +44256,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     12,
      0
     ],
     "Saudi Gazette": [
@@ -44266,7 +44266,7 @@
     ],
     "AP News": [
      0,
-     10,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 426,
-   "news": 415,
-   "articles": 11,
+   "total": 460,
+   "news": 448,
+   "articles": 12,
    "positive": 0,
-   "neutral": 426,
+   "neutral": 460,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 124,
-    "SA": 60,
-    "GB": 93,
+    "US": 139,
+    "SA": 65,
+    "GB": 103,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44945,30 +44945,30 @@
    "topics": {},
    "sources": {
     "Washington Examiner": 1,
-    "Al-Monitor": 29,
-    "Arab News": 44,
+    "Al-Monitor": 34,
+    "Arab News": 49,
     "CNN": 3,
-    "BBC": 12,
-    "The Guardian": 48,
+    "BBC": 13,
+    "The Guardian": 51,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 29,
-    "The New York Times": 52,
+    "Reuters": 33,
+    "The New York Times": 57,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
     "Spiegel": 1,
     "Saudi Gazette": 27,
-    "Financial Times": 5,
-    "Bloomberg.com": 16,
+    "Financial Times": 7,
+    "Bloomberg.com": 18,
     "France 24": 1,
     "Zamin.uz": 2,
-    "AP News": 6,
+    "AP News": 7,
     "WSJ": 6,
     "BigGo Finance": 1,
     "Mereja": 1,
     "Gulf News": 2,
-    "Arabian Business": 1,
+    "Arabian Business": 2,
     "Yeni Safak English": 2,
     "Mena FN": 1,
     "energynews.pro": 1,
@@ -44992,7 +44992,7 @@
     "oEnergetice.cz": 1,
     "South China Morning Post": 3,
     "Foreign Policy": 1,
-    "The Washington Post": 5,
+    "The Washington Post": 6,
     "City AM": 1,
     "Islamabad Post": 1,
     "TRT World": 1,
@@ -45022,7 +45022,7 @@
     "وكالة الأنباء السعودية": 1,
     "The National": 2,
     "Euronews.com": 1,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 4,
     "Diario AS": 1,
     "The Jerusalem Post": 2,
     "Nessma TV": 1,
@@ -45036,7 +45036,7 @@
     "Jewish News": 1,
     "Inside World Football": 1,
     "Ahram Online": 1,
-    "Atlantic Council": 9,
+    "Atlantic Council": 10,
     "Yabiladi.com": 1,
     "Middle East Eye": 2,
     "The Hill": 1,
@@ -45062,7 +45062,9 @@
     "Bolavip US": 1,
     "Tech In Africa": 1,
     "Yakın Doğu Haber": 1,
-    "jawlah.co": 2
+    "jawlah.co": 2,
+    "Knews, Kathimerini": 1,
+    "Travel Daily Media": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45072,12 +45074,12 @@
     ],
     "Al-Monitor": [
      0,
-     29,
+     34,
      0
     ],
     "Arab News": [
      0,
-     44,
+     49,
      0
     ],
     "CNN": [
@@ -45087,12 +45089,12 @@
     ],
     "BBC": [
      0,
-     12,
+     13,
      0
     ],
     "The Guardian": [
      0,
-     48,
+     51,
      0
     ],
     "FXStreet": [
@@ -45107,12 +45109,12 @@
     ],
     "Reuters": [
      0,
-     29,
+     33,
      0
     ],
     "The New York Times": [
      0,
-     52,
+     57,
      0
     ],
     "더파마뉴스": [
@@ -45142,12 +45144,12 @@
     ],
     "Financial Times": [
      0,
-     5,
+     7,
      0
     ],
     "Bloomberg.com": [
      0,
-     16,
+     18,
      0
     ],
     "France 24": [
@@ -45162,7 +45164,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "WSJ": [
@@ -45187,7 +45189,7 @@
     ],
     "Arabian Business": [
      0,
-     1,
+     2,
      0
     ],
     "Yeni Safak English": [
@@ -45307,7 +45309,7 @@
     ],
     "The Washington Post": [
      0,
-     5,
+     6,
      0
     ],
     "City AM": [
@@ -45457,7 +45459,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     4,
      0
     ],
     "Diario AS": [
@@ -45527,7 +45529,7 @@
     ],
     "Atlantic Council": [
      0,
-     9,
+     10,
      0
     ],
     "Yabiladi.com": [
@@ -45658,6 +45660,51 @@
     "jawlah.co": [
      0,
      2,
+     0
+    ],
+    "Knews, Kathimerini": [
+     0,
+     1,
+     0
+    ],
+    "Travel Daily Media": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-24": {
+   "total": 3,
+   "news": 3,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 3,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "GB": 1
+   },
+   "topics": {},
+   "sources": {
+    "Aviation Week": 1,
+    "Reuters": 1,
+    "Asia-Pacific Golf Confederation": 1
+   },
+   "sourceTone": {
+    "Aviation Week": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "Asia-Pacific Golf Confederation": [
+     0,
+     1,
      0
     ]
    }
