@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 555,
-   "news": 543,
+   "total": 557,
+   "news": 545,
    "articles": 12,
    "positive": 0,
-   "neutral": 555,
+   "neutral": 557,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 168,
     "SA": 72,
-    "GB": 151,
+    "GB": 153,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44959,7 +44959,7 @@
     "The Express Tribune": 1,
     "Spiegel": 1,
     "Saudi Gazette": 27,
-    "Financial Times": 13,
+    "Financial Times": 15,
     "Bloomberg.com": 19,
     "France 24": 1,
     "Zamin.uz": 2,
@@ -45153,7 +45153,7 @@
     ],
     "Financial Times": [
      0,
-     13,
+     15,
      0
     ],
     "Bloomberg.com": [
@@ -45729,41 +45729,41 @@
    }
   },
   "2026-12-24": {
-   "total": 261,
-   "news": 259,
-   "articles": 2,
+   "total": 299,
+   "news": 296,
+   "articles": 3,
    "positive": 0,
-   "neutral": 261,
+   "neutral": 299,
    "critical": 0,
-   "mbs": 6,
+   "mbs": 10,
    "countries": {
-    "GB": 53,
-    "US": 48,
-    "FR": 1,
-    "SA": 28,
-    "JP": 1,
+    "GB": 60,
+    "US": 57,
+    "FR": 5,
+    "SA": 36,
+    "JP": 2,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 30,
+    "Reuters": 34,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 24,
+    "The New York Times": 28,
     "Inquirer.net": 1,
     "The Guardian": 14,
     "Travel & Tourism News Middle East": 1,
-    "France 24": 1,
+    "France 24": 4,
     "AP News": 5,
-    "Financial Times": 3,
-    "Saudi Gazette": 16,
+    "Financial Times": 5,
+    "Saudi Gazette": 20,
     "Daryo": 2,
-    "Nikkei Asia": 1,
-    "Al-Monitor": 7,
+    "Nikkei Asia": 2,
+    "Al-Monitor": 9,
     "BBC": 6,
-    "Arab News": 21,
+    "Arab News": 25,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45795,10 +45795,10 @@
     "Arab News PK": 3,
     "Firstpost": 1,
     "Flightradar24": 1,
-    "Breakingthenews.net": 1,
-    "سانا": 2,
+    "Breakingthenews.net": 2,
+    "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 10,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
@@ -45820,10 +45820,10 @@
     "Legit.ng": 1,
     "Telecompaper": 1,
     "Fana News -": 2,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "PocketGamer.biz": 1,
     "Magzter": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "TradingView": 1,
     "Private Banker International": 1,
     "The Spec": 1,
@@ -45849,13 +45849,20 @@
     "TradeArabia": 1,
     "Atlantic Council": 2,
     "Il Sole 24 ORE": 1,
-    "Zamin.uz": 1,
+    "Zamin.uz": 2,
     "Flashscore.com": 1,
     "巴士的報": 1,
     "Global Times": 1,
     "GhanaWeb": 1,
     "The Daily Signal": 1,
-    "Muscat Daily": 1
+    "Muscat Daily": 1,
+    "ClashReport": 1,
+    "شبكة يافا الإخبارية": 1,
+    "Le Monde.fr": 1,
+    "CNN": 1,
+    "The Economist": 1,
+    "The Peninsula Qatar": 1,
+    "Addis Standard": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45865,7 +45872,7 @@
     ],
     "Reuters": [
      0,
-     30,
+     34,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45885,7 +45892,7 @@
     ],
     "The New York Times": [
      0,
-     24,
+     28,
      0
     ],
     "Inquirer.net": [
@@ -45905,7 +45912,7 @@
     ],
     "France 24": [
      0,
-     1,
+     4,
      0
     ],
     "AP News": [
@@ -45915,12 +45922,12 @@
     ],
     "Financial Times": [
      0,
-     3,
+     5,
      0
     ],
     "Saudi Gazette": [
      0,
-     16,
+     20,
      0
     ],
     "Daryo": [
@@ -45930,12 +45937,12 @@
     ],
     "Nikkei Asia": [
      0,
-     1,
+     2,
      0
     ],
     "Al-Monitor": [
      0,
-     7,
+     9,
      0
     ],
     "BBC": [
@@ -45945,7 +45952,7 @@
     ],
     "Arab News": [
      0,
-     21,
+     25,
      0
     ],
     "The Express Tribune": [
@@ -46105,12 +46112,12 @@
     ],
     "Breakingthenews.net": [
      0,
-     1,
+     2,
      0
     ],
     "سانا": [
      0,
-     2,
+     3,
      0
     ],
     "شفق نيوز": [
@@ -46120,7 +46127,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     10,
      0
     ],
     "Sportscape Magazine": [
@@ -46230,7 +46237,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "PocketGamer.biz": [
@@ -46245,7 +46252,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "TradingView": [
@@ -46375,7 +46382,7 @@
     ],
     "Zamin.uz": [
      0,
-     1,
+     2,
      0
     ],
     "Flashscore.com": [
@@ -46404,6 +46411,41 @@
      0
     ],
     "Muscat Daily": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "The Peninsula Qatar": [
+     0,
+     1,
+     0
+    ],
+    "Addis Standard": [
      0,
      1,
      0
