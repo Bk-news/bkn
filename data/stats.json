@@ -45723,16 +45723,16 @@
    }
   },
   "2026-12-24": {
-   "total": 82,
-   "news": 82,
+   "total": 84,
+   "news": 84,
    "articles": 0,
    "positive": 0,
-   "neutral": 82,
+   "neutral": 84,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 25,
-    "US": 11,
+    "US": 13,
     "FR": 1,
     "SA": 4,
     "JP": 1
@@ -45754,7 +45754,7 @@
     "Saudi Gazette": 5,
     "Daryo": 2,
     "Nikkei Asia": 1,
-    "Al-Monitor": 1,
+    "Al-Monitor": 3,
     "BBC": 1,
     "Arab News": 1,
     "The Express Tribune": 1,
@@ -45864,7 +45864,7 @@
     ],
     "Al-Monitor": [
      0,
-     1,
+     3,
      0
     ],
     "BBC": [
