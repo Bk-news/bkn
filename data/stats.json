@@ -45723,16 +45723,16 @@
    }
   },
   "2026-12-24": {
-   "total": 81,
-   "news": 81,
+   "total": 82,
+   "news": 82,
    "articles": 0,
    "positive": 0,
-   "neutral": 81,
+   "neutral": 82,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 25,
-    "US": 10,
+    "US": 11,
     "FR": 1,
     "SA": 4,
     "JP": 1
@@ -45783,7 +45783,8 @@
     "The Independent": 1,
     "Geo News": 1,
     "Türkiye Today": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "WSJ": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46007,6 +46008,11 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "WSJ": [
      0,
      1,
      0
