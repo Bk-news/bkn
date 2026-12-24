@@ -1,32 +1,27 @@
 {
- "run": "2026-12-24T07:15:57.869Z",
+ "run": "2026-12-24T07:16:57.532Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 18,
+ "feedsOk": 23,
  "feedsFailed": [
   "واس الملكية (يوتيوب): HTTP 503",
-  "The Washington Post: HTTP 429",
-  "The Wall Street Journal: HTTP 429",
-  "CNN: HTTP 429",
-  "Der Spiegel: HTTP 429",
-  "Foreign Affairs: HTTP 429",
-  "Saudi Gazette: HTTP 429"
+  "South China Morning Post: HTTP 429"
  ],
- "fetched": 854,
- "fresh": 0,
- "world": 0,
- "analyzed": 0,
- "analyzeErrors": 0,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiL95MUCvZhdNg5EYpkT3\"}",
+ "fetched": 956,
+ "fresh": 2,
+ "world": 2,
+ "analyzed": 1,
+ "analyzeErrors": 1,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiL99jPBNWsPrEcAV6hDq\"}",
  "telegram": 20,
  "royal": 0,
  "mtErrors": 1,
  "mtLastError": "translate 429",
  "keyRejected": true,
- "pending": 800,
+ "pending": 802,
  "added": {
-  "news": 0,
+  "news": 2,
   "articles": 0,
-  "breaking": 0
+  "breaking": 1
  }
 }

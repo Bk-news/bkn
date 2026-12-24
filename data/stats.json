@@ -45723,15 +45723,15 @@
    }
   },
   "2026-12-24": {
-   "total": 77,
-   "news": 77,
+   "total": 79,
+   "news": 79,
    "articles": 0,
    "positive": 0,
-   "neutral": 77,
+   "neutral": 79,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 23,
+    "GB": 24,
     "US": 10,
     "FR": 1,
     "SA": 4,
@@ -45740,7 +45740,7 @@
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 14,
+    "Reuters": 15,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
@@ -45782,7 +45782,8 @@
     "iHeart": 1,
     "The Independent": 1,
     "Geo News": 1,
-    "Türkiye Today": 1
+    "Türkiye Today": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45792,7 +45793,7 @@
     ],
     "Reuters": [
      0,
-     14,
+     15,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -46001,6 +46002,11 @@
      0
     ],
     "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
