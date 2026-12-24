@@ -45687,11 +45687,11 @@
    }
   },
   "2026-12-24": {
-   "total": 4,
-   "news": 4,
+   "total": 5,
+   "news": 5,
    "articles": 0,
    "positive": 0,
-   "neutral": 4,
+   "neutral": 5,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -45702,7 +45702,8 @@
     "Aviation Week": 1,
     "Reuters": 1,
     "Asia-Pacific Golf Confederation": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "Bioengineer.org": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45721,6 +45722,11 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
      0,
      1,
      0
