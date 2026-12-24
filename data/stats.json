@@ -43944,18 +43944,18 @@
    }
   },
   "2026-12-22": {
-   "total": 733,
-   "news": 725,
+   "total": 745,
+   "news": 737,
    "articles": 8,
    "positive": 0,
-   "neutral": 733,
+   "neutral": 745,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 167,
-    "GB": 265,
+    "US": 172,
+    "GB": 271,
     "SA": 79,
-    "FR": 8,
+    "FR": 9,
     "HK": 3,
     "DE": 2,
     "JP": 2
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 98,
+    "Reuters": 104,
     "The Guardian": 36,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43984,10 +43984,10 @@
     "The Tribune": 1,
     "Ship & Bunker": 2,
     "BBC": 120,
-    "Le Monde.fr": 6,
+    "Le Monde.fr": 7,
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
-    "The New York Times": 83,
+    "The New York Times": 88,
     "Financial Times": 12,
     "Saudi Gazette": 28,
     "AP News": 11,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     98,
+     104,
      0
     ],
     "The Guardian": [
@@ -44236,7 +44236,7 @@
     ],
     "Le Monde.fr": [
      0,
-     6,
+     7,
      0
     ],
     "South China Morning Post": [
@@ -44251,7 +44251,7 @@
     ],
     "The New York Times": [
      0,
-     83,
+     88,
      0
     ],
     "Financial Times": [
@@ -44927,16 +44927,16 @@
    }
   },
   "2026-12-23": {
-   "total": 460,
-   "news": 448,
+   "total": 468,
+   "news": 456,
    "articles": 12,
    "positive": 0,
-   "neutral": 460,
+   "neutral": 468,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 139,
-    "SA": 65,
+    "US": 144,
+    "SA": 66,
     "GB": 103,
     "DE": 1,
     "FR": 3,
@@ -44946,14 +44946,14 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 34,
-    "Arab News": 49,
+    "Arab News": 50,
     "CNN": 3,
     "BBC": 13,
     "The Guardian": 51,
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 33,
-    "The New York Times": 57,
+    "The New York Times": 62,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45064,7 +45064,9 @@
     "Yakın Doğu Haber": 1,
     "jawlah.co": 2,
     "Knews, Kathimerini": 1,
-    "Travel Daily Media": 1
+    "Travel Daily Media": 1,
+    "World Soccer Talk": 1,
+    "Army.mil": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45079,7 +45081,7 @@
     ],
     "Arab News": [
      0,
-     49,
+     50,
      0
     ],
     "CNN": [
@@ -45114,7 +45116,7 @@
     ],
     "The New York Times": [
      0,
-     57,
+     62,
      0
     ],
     "더파마뉴스": [
@@ -45668,6 +45670,16 @@
      0
     ],
     "Travel Daily Media": [
+     0,
+     1,
+     0
+    ],
+    "World Soccer Talk": [
+     0,
+     1,
+     0
+    ],
+    "Army.mil": [
      0,
      1,
      0
