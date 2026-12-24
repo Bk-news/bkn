@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 242,
-   "news": 241,
+   "total": 243,
+   "news": 242,
    "articles": 1,
    "positive": 0,
-   "neutral": 242,
+   "neutral": 243,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -45849,7 +45849,8 @@
     "TradeArabia": 1,
     "Atlantic Council": 1,
     "Il Sole 24 ORE": 1,
-    "Zamin.uz": 1
+    "Zamin.uz": 1,
+    "Flashscore.com": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46368,6 +46369,11 @@
      0
     ],
     "Zamin.uz": [
+     0,
+     1,
+     0
+    ],
+    "Flashscore.com": [
      0,
      1,
      0
