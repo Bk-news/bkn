@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 97,
-   "news": 97,
+   "total": 99,
+   "news": 99,
    "articles": 0,
    "positive": 0,
-   "neutral": 97,
+   "neutral": 99,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45782,7 +45782,7 @@
     "iHeart": 1,
     "The Independent": 1,
     "Geo News": 1,
-    "Türkiye Today": 1,
+    "Türkiye Today": 2,
     "صوت الإمارات": 1,
     "WSJ": 1,
     "Arab News PK": 1,
@@ -45792,7 +45792,8 @@
     "سانا": 1,
     "شفق نيوز": 1,
     "Bloomberg.com": 1,
-    "Sportscape Magazine": 1
+    "Sportscape Magazine": 1,
+    "Asian Golf Industry Federation": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46012,7 +46013,7 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "صوت الإمارات": [
@@ -46061,6 +46062,11 @@
      0
     ],
     "Sportscape Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Asian Golf Industry Federation": [
      0,
      1,
      0
