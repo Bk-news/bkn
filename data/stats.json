@@ -45723,15 +45723,15 @@
    }
   },
   "2026-12-24": {
-   "total": 68,
-   "news": 68,
+   "total": 70,
+   "news": 70,
    "articles": 0,
    "positive": 0,
-   "neutral": 68,
+   "neutral": 70,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 19,
+    "GB": 20,
     "US": 9,
     "FR": 1,
     "SA": 3,
@@ -45746,7 +45746,7 @@
     "Bioengineer.org": 1,
     "The New York Times": 7,
     "Inquirer.net": 1,
-    "The Guardian": 3,
+    "The Guardian": 4,
     "Travel & Tourism News Middle East": 1,
     "France 24": 1,
     "AP News": 1,
@@ -45779,7 +45779,8 @@
     "US Muslims": 1,
     "The Times of Israel": 1,
     "Al Arabiya English": 1,
-    "iHeart": 1
+    "iHeart": 1,
+    "The Independent": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45819,7 +45820,7 @@
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "Travel & Tourism News Middle East": [
@@ -45983,6 +45984,11 @@
      0
     ],
     "iHeart": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
      0,
      1,
      0
