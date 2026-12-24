@@ -45729,13 +45729,13 @@
    }
   },
   "2026-12-24": {
-   "total": 256,
-   "news": 255,
+   "total": 257,
+   "news": 256,
    "articles": 1,
    "positive": 0,
-   "neutral": 256,
+   "neutral": 257,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
     "GB": 53,
     "US": 46,
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 1,
     "Al-Monitor": 7,
     "BBC": 6,
-    "Arab News": 20,
+    "Arab News": 21,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45944,7 +45944,7 @@
     ],
     "Arab News": [
      0,
-     20,
+     21,
      0
     ],
     "The Express Tribune": [
