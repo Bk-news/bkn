@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 755,
-   "news": 747,
+   "total": 757,
+   "news": 749,
    "articles": 8,
    "positive": 0,
-   "neutral": 755,
+   "neutral": 757,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 173,
-    "GB": 276,
+    "US": 174,
+    "GB": 277,
     "SA": 83,
     "FR": 9,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 106,
+    "Reuters": 107,
     "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43990,7 +43990,7 @@
     "The New York Times": 89,
     "Financial Times": 13,
     "Saudi Gazette": 28,
-    "AP News": 11,
+    "AP News": 12,
     "Al-Monitor": 19,
     "سانا": 1,
     "Bol News": 1,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     106,
+     107,
      0
     ],
     "The Guardian": [
@@ -44266,7 +44266,7 @@
     ],
     "AP News": [
      0,
-     11,
+     12,
      0
     ],
     "Al-Monitor": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 485,
-   "news": 473,
+   "total": 507,
+   "news": 495,
    "articles": 12,
    "positive": 0,
-   "neutral": 485,
+   "neutral": 507,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 149,
+    "US": 157,
     "SA": 71,
-    "GB": 106,
+    "GB": 120,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44952,8 +44952,8 @@
     "The Guardian": 52,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 34,
-    "The New York Times": 67,
+    "Reuters": 48,
+    "The New York Times": 75,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45113,12 +45113,12 @@
     ],
     "Reuters": [
      0,
-     34,
+     48,
      0
     ],
     "The New York Times": [
      0,
-     67,
+     75,
      0
     ],
     "더파마뉴스": [
@@ -45699,11 +45699,11 @@
    }
   },
   "2026-12-24": {
-   "total": 41,
-   "news": 41,
+   "total": 57,
+   "news": 57,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 57,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45718,7 +45718,7 @@
     "Aviation Week": 1,
     "Reuters": 9,
     "Asia-Pacific Golf Confederation": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "Bioengineer.org": 1,
     "The New York Times": 7,
     "Inquirer.net": 1,
@@ -45736,8 +45736,22 @@
     "The Express Tribune": 1,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
-    "ASHARQ AL-AWSAT English": 1,
-    "Oz Arab Media": 1
+    "ASHARQ AL-AWSAT English": 2,
+    "Oz Arab Media": 1,
+    "The Business Standard": 1,
+    "The National": 1,
+    "Kurdistan24": 1,
+    "8AM Media": 1,
+    "Kuwait Times": 1,
+    "Latin Times": 1,
+    "Al Jazeera": 1,
+    "Goa Chronicle": 1,
+    "Азия-Плюс": 1,
+    "PRESS Insider": 1,
+    "Mid-Day": 1,
+    "Biz Today": 1,
+    "https://houseofsaud.com/": 1,
+    "investingLive": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45757,7 +45771,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -45847,10 +45861,80 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "Oz Arab Media": [
+     0,
+     1,
+     0
+    ],
+    "The Business Standard": [
+     0,
+     1,
+     0
+    ],
+    "The National": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "8AM Media": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Goa Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Азия-Плюс": [
+     0,
+     1,
+     0
+    ],
+    "PRESS Insider": [
+     0,
+     1,
+     0
+    ],
+    "Mid-Day": [
+     0,
+     1,
+     0
+    ],
+    "Biz Today": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "investingLive": [
      0,
      1,
      0
