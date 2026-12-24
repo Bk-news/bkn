@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 522,
-   "news": 510,
+   "total": 523,
+   "news": 511,
    "articles": 12,
    "positive": 0,
-   "neutral": 522,
+   "neutral": 523,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 158,
     "SA": 71,
-    "GB": 130,
+    "GB": 131,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44952,7 +44952,7 @@
     "The Guardian": 52,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 56,
+    "Reuters": 57,
     "The New York Times": 76,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -45117,7 +45117,7 @@
     ],
     "Reuters": [
      0,
-     56,
+     57,
      0
     ],
     "The New York Times": [
@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 76,
-   "news": 76,
+   "total": 77,
+   "news": 77,
    "articles": 0,
    "positive": 0,
-   "neutral": 76,
+   "neutral": 77,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45781,7 +45781,8 @@
     "Al Arabiya English": 1,
     "iHeart": 1,
     "The Independent": 1,
-    "Geo News": 1
+    "Geo News": 1,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45995,6 +45996,11 @@
      0
     ],
     "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
      0,
      1,
      0
