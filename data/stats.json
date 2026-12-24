@@ -44927,11 +44927,11 @@
    }
   },
   "2026-12-23": {
-   "total": 473,
-   "news": 461,
+   "total": 474,
+   "news": 462,
    "articles": 12,
    "positive": 0,
-   "neutral": 473,
+   "neutral": 474,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -45067,7 +45067,8 @@
     "Travel Daily Media": 1,
     "World Soccer Talk": 1,
     "Army.mil": 1,
-    "US Muslims": 1
+    "US Muslims": 1,
+    "يمن مونيتور": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45686,6 +45687,11 @@
      0
     ],
     "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "يمن مونيتور": [
      0,
      1,
      0
