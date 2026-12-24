@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 238,
-   "news": 237,
+   "total": 241,
+   "news": 240,
    "articles": 1,
    "positive": 0,
-   "neutral": 238,
+   "neutral": 241,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 48,
+    "GB": 49,
     "US": 44,
     "FR": 1,
-    "SA": 23,
+    "SA": 24,
     "JP": 1,
     "DE": 3
    },
@@ -45758,11 +45758,11 @@
     "France 24": 1,
     "AP News": 5,
     "Financial Times": 3,
-    "Saudi Gazette": 13,
+    "Saudi Gazette": 14,
     "Daryo": 2,
     "Nikkei Asia": 1,
     "Al-Monitor": 7,
-    "BBC": 5,
+    "BBC": 6,
     "Arab News": 18,
     "The Express Tribune": 2,
     "Zawya": 1,
@@ -45848,7 +45848,8 @@
     "JNS": 1,
     "TradeArabia": 1,
     "Atlantic Council": 1,
-    "Il Sole 24 ORE": 1
+    "Il Sole 24 ORE": 1,
+    "Zamin.uz": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45913,7 +45914,7 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     14,
      0
     ],
     "Daryo": [
@@ -45933,7 +45934,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "Arab News": [
@@ -46362,6 +46363,11 @@
      0
     ],
     "Il Sole 24 ORE": [
+     0,
+     1,
+     0
+    ],
+    "Zamin.uz": [
      0,
      1,
      0
