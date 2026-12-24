@@ -44927,11 +44927,11 @@
    }
   },
   "2026-12-23": {
-   "total": 547,
-   "news": 535,
+   "total": 548,
+   "news": 536,
    "articles": 12,
    "positive": 0,
-   "neutral": 547,
+   "neutral": 548,
    "critical": 0,
    "mbs": 11,
    "countries": {
@@ -45072,7 +45072,8 @@
     "The Media Line": 1,
     "EnterpriseAM": 1,
     "Chief Investment Officer": 1,
-    "CairoScene": 1
+    "CairoScene": 1,
+    "Caspian Post": 1
    },
    "sourceTone": {
     "Washington Examiner": [
@@ -45719,15 +45720,20 @@
      0,
      1,
      0
+    ],
+    "Caspian Post": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-24": {
-   "total": 226,
-   "news": 226,
+   "total": 232,
+   "news": 232,
    "articles": 0,
    "positive": 0,
-   "neutral": 226,
+   "neutral": 232,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -45763,7 +45769,7 @@
     "Condé Nast Traveller Middle East": 1,
     "ASHARQ AL-AWSAT English": 2,
     "Oz Arab Media": 1,
-    "The Business Standard": 1,
+    "The Business Standard": 2,
     "The National": 1,
     "Kurdistan24": 1,
     "8AM Media": 2,
@@ -45813,7 +45819,7 @@
     "Egyptian Gazette": 1,
     "Legit.ng": 1,
     "Telecompaper": 1,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "وكالة الأنباء السعودية": 3,
     "PocketGamer.biz": 1,
     "Magzter": 1,
@@ -45836,7 +45842,11 @@
     "Horseed Media": 1,
     "NewsCord": 1,
     "وكالة سوا الإخبارية": 2,
-    "Modern Diplomacy": 1
+    "Modern Diplomacy": 1,
+    "The AFC": 1,
+    "TodayPress.tv": 1,
+    "JNS": 1,
+    "TradeArabia": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45956,7 +45966,7 @@
     ],
     "The Business Standard": [
      0,
-     1,
+     2,
      0
     ],
     "The National": [
@@ -46206,7 +46216,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -46320,6 +46330,26 @@
      0
     ],
     "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "TodayPress.tv": [
+     0,
+     1,
+     0
+    ],
+    "JNS": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
      0,
      1,
      0
