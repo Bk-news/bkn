@@ -45687,11 +45687,11 @@
    }
   },
   "2026-12-24": {
-   "total": 3,
-   "news": 3,
+   "total": 4,
+   "news": 4,
    "articles": 0,
    "positive": 0,
-   "neutral": 3,
+   "neutral": 4,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -45701,7 +45701,8 @@
    "sources": {
     "Aviation Week": 1,
     "Reuters": 1,
-    "Asia-Pacific Golf Confederation": 1
+    "Asia-Pacific Golf Confederation": 1,
+    "Anadolu Ajansı": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45715,6 +45716,11 @@
      0
     ],
     "Asia-Pacific Golf Confederation": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
      0,
      1,
      0
