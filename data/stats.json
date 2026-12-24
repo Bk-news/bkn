@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 234,
+   "total": 235,
    "news": 234,
-   "articles": 0,
+   "articles": 1,
    "positive": 0,
-   "neutral": 234,
+   "neutral": 235,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 47,
-    "US": 43,
+    "US": 44,
     "FR": 1,
     "SA": 22,
     "JP": 1,
@@ -45846,7 +45846,8 @@
     "The AFC": 1,
     "TodayPress.tv": 1,
     "JNS": 1,
-    "TradeArabia": 1
+    "TradeArabia": 1,
+    "Atlantic Council": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46350,6 +46351,11 @@
      0
     ],
     "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
      0,
      1,
      0
