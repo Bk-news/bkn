@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 247,
-   "news": 246,
+   "total": 248,
+   "news": 247,
    "articles": 1,
    "positive": 0,
-   "neutral": 247,
+   "neutral": 248,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -45852,7 +45852,8 @@
     "Zamin.uz": 1,
     "Flashscore.com": 1,
     "巴士的報": 1,
-    "Global Times": 1
+    "Global Times": 1,
+    "GhanaWeb": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46386,6 +46387,11 @@
      0
     ],
     "Global Times": [
+     0,
+     1,
+     0
+    ],
+    "GhanaWeb": [
      0,
      1,
      0
