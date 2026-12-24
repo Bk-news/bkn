@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 783,
-   "news": 775,
+   "total": 784,
+   "news": 776,
    "articles": 8,
    "positive": 0,
-   "neutral": 783,
+   "neutral": 784,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 175,
-    "GB": 301,
+    "GB": 302,
     "SA": 84,
     "FR": 9,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 9,
-    "Reuters": 130,
+    "Reuters": 131,
     "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     130,
+     131,
      0
     ],
     "The Guardian": [
@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 250,
-   "news": 249,
+   "total": 252,
+   "news": 251,
    "articles": 1,
    "positive": 0,
-   "neutral": 250,
+   "neutral": 252,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 51,
-    "US": 44,
+    "US": 45,
     "FR": 1,
     "SA": 27,
     "JP": 1,
@@ -45751,7 +45751,7 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 21,
+    "The New York Times": 22,
     "Inquirer.net": 1,
     "The Guardian": 13,
     "Travel & Tourism News Middle East": 1,
@@ -45853,7 +45853,8 @@
     "Flashscore.com": 1,
     "巴士的報": 1,
     "Global Times": 1,
-    "GhanaWeb": 1
+    "GhanaWeb": 1,
+    "The Daily Signal": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45883,7 +45884,7 @@
     ],
     "The New York Times": [
      0,
-     21,
+     22,
      0
     ],
     "Inquirer.net": [
@@ -46392,6 +46393,11 @@
      0
     ],
     "GhanaWeb": [
+     0,
+     1,
+     0
+    ],
+    "The Daily Signal": [
      0,
      1,
      0
