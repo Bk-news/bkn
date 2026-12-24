@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 89,
-   "news": 89,
+   "total": 93,
+   "news": 93,
    "articles": 0,
    "positive": 0,
-   "neutral": 89,
+   "neutral": 93,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45765,7 +45765,7 @@
     "The Business Standard": 1,
     "The National": 1,
     "Kurdistan24": 1,
-    "8AM Media": 1,
+    "8AM Media": 2,
     "Kuwait Times": 1,
     "Latin Times": 1,
     "Al Jazeera": 1,
@@ -45787,7 +45787,10 @@
     "WSJ": 1,
     "Arab News PK": 1,
     "Firstpost": 1,
-    "Flightradar24": 1
+    "Flightradar24": 1,
+    "Breakingthenews.net": 1,
+    "سانا": 1,
+    "شفق نيوز": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45922,7 +45925,7 @@
     ],
     "8AM Media": [
      0,
-     1,
+     2,
      0
     ],
     "Kuwait Times": [
@@ -46031,6 +46034,21 @@
      0
     ],
     "Flightradar24": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
      0,
      1,
      0
