@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 84,
-   "news": 84,
+   "total": 85,
+   "news": 85,
    "articles": 0,
    "positive": 0,
-   "neutral": 84,
+   "neutral": 85,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45784,7 +45784,8 @@
     "Geo News": 1,
     "Türkiye Today": 1,
     "صوت الإمارات": 1,
-    "WSJ": 1
+    "WSJ": 1,
+    "Arab News PK": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46013,6 +46014,11 @@
      0
     ],
     "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
      0,
      1,
      0
