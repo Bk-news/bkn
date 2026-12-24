@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 365,
-   "news": 362,
+   "total": 366,
+   "news": 363,
    "articles": 3,
    "positive": 0,
-   "neutral": 365,
+   "neutral": 366,
    "critical": 0,
    "mbs": 17,
    "countries": {
@@ -45876,7 +45876,8 @@
     "Dealroom": 1,
     "IntelliNews": 1,
     "Sada Elbalad English": 1,
-    "San Gabriel Valley Tribune": 1
+    "San Gabriel Valley Tribune": 1,
+    "Yakın Doğu Haber": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46530,6 +46531,11 @@
      0
     ],
     "San Gabriel Valley Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Yakın Doğu Haber": [
      0,
      1,
      0
