@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 371,
-   "news": 368,
+   "total": 372,
+   "news": 369,
    "articles": 3,
    "positive": 0,
-   "neutral": 371,
+   "neutral": 372,
    "critical": 0,
    "mbs": 17,
    "countries": {
@@ -45877,7 +45877,8 @@
     "IntelliNews": 2,
     "Sada Elbalad English": 1,
     "San Gabriel Valley Tribune": 1,
-    "Yakın Doğu Haber": 1
+    "Yakın Doğu Haber": 1,
+    "Baku.ws": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46536,6 +46537,11 @@
      0
     ],
     "Yakın Doğu Haber": [
+     0,
+     1,
+     0
+    ],
+    "Baku.ws": [
      0,
      1,
      0
