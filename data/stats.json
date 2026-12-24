@@ -42997,16 +42997,16 @@
    }
   },
   "2026-12-21": {
-   "total": 943,
-   "news": 935,
+   "total": 944,
+   "news": 936,
    "articles": 8,
    "positive": 0,
-   "neutral": 943,
+   "neutral": 944,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "JP": 2,
-    "US": 264,
+    "US": 265,
     "FR": 10,
     "GB": 354,
     "SA": 89,
@@ -43046,7 +43046,7 @@
     "The Washington Post": 12,
     "Spiegel": 4,
     "The Guardian": 97,
-    "Al-Monitor": 49,
+    "Al-Monitor": 50,
     "The Economist": 3,
     "Foreign Policy": 1,
     "AP News": 11,
@@ -43328,7 +43328,7 @@
     ],
     "Al-Monitor": [
      0,
-     49,
+     50,
      0
     ],
     "The Economist": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 528,
-   "news": 516,
+   "total": 530,
+   "news": 518,
    "articles": 12,
    "positive": 0,
-   "neutral": 528,
+   "neutral": 530,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 159,
+    "US": 160,
     "SA": 71,
-    "GB": 135,
+    "GB": 136,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44949,7 +44949,7 @@
     "Arab News": 55,
     "CNN": 3,
     "BBC": 13,
-    "The Guardian": 52,
+    "The Guardian": 53,
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 59,
@@ -44960,7 +44960,7 @@
     "Spiegel": 1,
     "Saudi Gazette": 27,
     "Financial Times": 12,
-    "Bloomberg.com": 18,
+    "Bloomberg.com": 19,
     "France 24": 1,
     "Zamin.uz": 2,
     "AP News": 7,
@@ -45102,7 +45102,7 @@
     ],
     "The Guardian": [
      0,
-     52,
+     53,
      0
     ],
     "FXStreet": [
@@ -45157,7 +45157,7 @@
     ],
     "Bloomberg.com": [
      0,
-     18,
+     19,
      0
     ],
     "France 24": [
@@ -45723,41 +45723,41 @@
    }
   },
   "2026-12-24": {
-   "total": 137,
-   "news": 137,
+   "total": 174,
+   "news": 174,
    "articles": 0,
    "positive": 0,
-   "neutral": 137,
+   "neutral": 174,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 37,
-    "US": 28,
+    "GB": 45,
+    "US": 38,
     "FR": 1,
-    "SA": 11,
+    "SA": 22,
     "JP": 1,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 18,
+    "Reuters": 24,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
-    "The New York Times": 11,
+    "The New York Times": 17,
     "Inquirer.net": 1,
-    "The Guardian": 11,
+    "The Guardian": 13,
     "Travel & Tourism News Middle East": 1,
     "France 24": 1,
     "AP News": 5,
     "Financial Times": 3,
-    "Saudi Gazette": 8,
+    "Saudi Gazette": 12,
     "Daryo": 2,
     "Nikkei Asia": 1,
     "Al-Monitor": 6,
     "BBC": 5,
-    "Arab News": 6,
+    "Arab News": 14,
     "The Express Tribune": 1,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45786,13 +45786,13 @@
     "Türkiye Today": 2,
     "صوت الإمارات": 1,
     "WSJ": 2,
-    "Arab News PK": 1,
+    "Arab News PK": 2,
     "Firstpost": 1,
     "Flightradar24": 1,
     "Breakingthenews.net": 1,
     "سانا": 1,
     "شفق نيوز": 1,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 8,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 2,
@@ -45801,7 +45801,13 @@
     "Trend News Agency": 1,
     "Trentonian": 1,
     "Britannica": 1,
-    "Business Travel Executive": 1
+    "Business Travel Executive": 1,
+    "The Center Square": 1,
+    "www.thenationalnews.com": 1,
+    "Investing.com": 1,
+    "Investing.com UK": 1,
+    "UkrMedia News": 1,
+    "Finimize": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45811,7 +45817,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     24,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45831,7 +45837,7 @@
     ],
     "The New York Times": [
      0,
-     11,
+     17,
      0
     ],
     "Inquirer.net": [
@@ -45841,7 +45847,7 @@
     ],
     "The Guardian": [
      0,
-     11,
+     13,
      0
     ],
     "Travel & Tourism News Middle East": [
@@ -45866,7 +45872,7 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     12,
      0
     ],
     "Daryo": [
@@ -45891,7 +45897,7 @@
     ],
     "Arab News": [
      0,
-     6,
+     14,
      0
     ],
     "The Express Tribune": [
@@ -46036,7 +46042,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "Firstpost": [
@@ -46066,7 +46072,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     8,
      0
     ],
     "Sportscape Magazine": [
@@ -46110,6 +46116,36 @@
      0
     ],
     "Business Travel Executive": [
+     0,
+     1,
+     0
+    ],
+    "The Center Square": [
+     0,
+     1,
+     0
+    ],
+    "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com UK": [
+     0,
+     1,
+     0
+    ],
+    "UkrMedia News": [
+     0,
+     1,
+     0
+    ],
+    "Finimize": [
      0,
      1,
      0
