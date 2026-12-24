@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 557,
-   "news": 545,
+   "total": 562,
+   "news": 550,
    "articles": 12,
    "positive": 0,
-   "neutral": 557,
+   "neutral": 562,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 168,
     "SA": 72,
-    "GB": 153,
+    "GB": 158,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44952,7 +44952,7 @@
     "The Guardian": 53,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 73,
+    "Reuters": 78,
     "The New York Times": 83,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -45118,7 +45118,7 @@
     ],
     "Reuters": [
      0,
-     73,
+     78,
      0
     ],
     "The New York Times": [
@@ -45729,45 +45729,45 @@
    }
   },
   "2026-12-24": {
-   "total": 299,
-   "news": 296,
+   "total": 334,
+   "news": 331,
    "articles": 3,
    "positive": 0,
-   "neutral": 299,
+   "neutral": 334,
    "critical": 0,
-   "mbs": 10,
+   "mbs": 17,
    "countries": {
-    "GB": 60,
-    "US": 57,
+    "GB": 62,
+    "US": 67,
     "FR": 5,
-    "SA": 36,
+    "SA": 46,
     "JP": 2,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 34,
+    "Reuters": 36,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 28,
+    "The New York Times": 36,
     "Inquirer.net": 1,
     "The Guardian": 14,
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
-    "AP News": 5,
+    "AP News": 6,
     "Financial Times": 5,
-    "Saudi Gazette": 20,
+    "Saudi Gazette": 23,
     "Daryo": 2,
     "Nikkei Asia": 2,
     "Al-Monitor": 9,
     "BBC": 6,
-    "Arab News": 25,
+    "Arab News": 34,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 5,
     "Oz Arab Media": 1,
     "The Business Standard": 2,
     "The National": 1,
@@ -45776,7 +45776,7 @@
     "Kuwait Times": 1,
     "Latin Times": 1,
     "Al Jazeera": 1,
-    "Goa Chronicle": 1,
+    "Goa Chronicle": 2,
     "Азия-Плюс": 1,
     "PRESS Insider": 1,
     "Mid-Day": 1,
@@ -45792,7 +45792,7 @@
     "Türkiye Today": 2,
     "صوت الإمارات": 1,
     "WSJ": 2,
-    "Arab News PK": 3,
+    "Arab News PK": 4,
     "Firstpost": 1,
     "Flightradar24": 1,
     "Breakingthenews.net": 2,
@@ -45859,10 +45859,17 @@
     "ClashReport": 1,
     "شبكة يافا الإخبارية": 1,
     "Le Monde.fr": 1,
-    "CNN": 1,
+    "CNN": 2,
     "The Economist": 1,
     "The Peninsula Qatar": 1,
-    "Addis Standard": 1
+    "Addis Standard": 1,
+    "tbreak.com": 1,
+    "صحيفة سبق الإلكترونية": 1,
+    "Syria Direct": 1,
+    "Herald Bulletin": 1,
+    "Modern Ghana": 1,
+    "وكالة فيديو الإخبارية": 1,
+    "Facebook": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45872,7 +45879,7 @@
     ],
     "Reuters": [
      0,
-     34,
+     36,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45892,7 +45899,7 @@
     ],
     "The New York Times": [
      0,
-     28,
+     36,
      0
     ],
     "Inquirer.net": [
@@ -45917,7 +45924,7 @@
     ],
     "AP News": [
      0,
-     5,
+     6,
      0
     ],
     "Financial Times": [
@@ -45927,7 +45934,7 @@
     ],
     "Saudi Gazette": [
      0,
-     20,
+     23,
      0
     ],
     "Daryo": [
@@ -45952,7 +45959,7 @@
     ],
     "Arab News": [
      0,
-     25,
+     34,
      0
     ],
     "The Express Tribune": [
@@ -45972,7 +45979,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     5,
      0
     ],
     "Oz Arab Media": [
@@ -46017,7 +46024,7 @@
     ],
     "Goa Chronicle": [
      0,
-     1,
+     2,
      0
     ],
     "Азия-Плюс": [
@@ -46097,7 +46104,7 @@
     ],
     "Arab News PK": [
      0,
-     3,
+     4,
      0
     ],
     "Firstpost": [
@@ -46432,7 +46439,7 @@
     ],
     "CNN": [
      0,
-     1,
+     2,
      0
     ],
     "The Economist": [
@@ -46446,6 +46453,41 @@
      0
     ],
     "Addis Standard": [
+     0,
+     1,
+     0
+    ],
+    "tbreak.com": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة سبق الإلكترونية": [
+     0,
+     1,
+     0
+    ],
+    "Syria Direct": [
+     0,
+     1,
+     0
+    ],
+    "Herald Bulletin": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "وكالة فيديو الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
      0,
      1,
      0
