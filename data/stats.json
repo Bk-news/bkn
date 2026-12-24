@@ -45723,16 +45723,16 @@
    }
   },
   "2026-12-24": {
-   "total": 93,
-   "news": 93,
+   "total": 95,
+   "news": 95,
    "articles": 0,
    "positive": 0,
-   "neutral": 93,
+   "neutral": 95,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 26,
-    "US": 13,
+    "US": 14,
     "FR": 1,
     "SA": 5,
     "JP": 1
@@ -45790,7 +45790,9 @@
     "Flightradar24": 1,
     "Breakingthenews.net": 1,
     "سانا": 1,
-    "شفق نيوز": 1
+    "شفق نيوز": 1,
+    "Bloomberg.com": 1,
+    "Sportscape Magazine": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46049,6 +46051,16 @@
      0
     ],
     "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Sportscape Magazine": [
      0,
      1,
      0
