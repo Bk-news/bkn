@@ -45723,24 +45723,24 @@
    }
   },
   "2026-12-24": {
-   "total": 72,
-   "news": 72,
+   "total": 74,
+   "news": 74,
    "articles": 0,
    "positive": 0,
-   "neutral": 72,
+   "neutral": 74,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 21,
+    "GB": 22,
     "US": 10,
     "FR": 1,
-    "SA": 3,
+    "SA": 4,
     "JP": 1
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 13,
+    "Reuters": 14,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
@@ -45751,7 +45751,7 @@
     "France 24": 1,
     "AP News": 2,
     "Financial Times": 2,
-    "Saudi Gazette": 4,
+    "Saudi Gazette": 5,
     "Daryo": 1,
     "Nikkei Asia": 1,
     "Al-Monitor": 1,
@@ -45790,7 +45790,7 @@
     ],
     "Reuters": [
      0,
-     13,
+     14,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45845,7 +45845,7 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     5,
      0
     ],
     "Daryo": [
