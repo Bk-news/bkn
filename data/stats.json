@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 74,
-   "news": 74,
+   "total": 75,
+   "news": 75,
    "articles": 0,
    "positive": 0,
-   "neutral": 74,
+   "neutral": 75,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45780,7 +45780,8 @@
     "The Times of Israel": 1,
     "Al Arabiya English": 1,
     "iHeart": 1,
-    "The Independent": 1
+    "The Independent": 1,
+    "Geo News": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45989,6 +45990,11 @@
      0
     ],
     "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
      0,
      1,
      0
