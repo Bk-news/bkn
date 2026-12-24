@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 786,
-   "news": 778,
+   "total": 790,
+   "news": 782,
    "articles": 8,
    "positive": 0,
-   "neutral": 786,
+   "neutral": 790,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 176,
-    "GB": 303,
-    "SA": 84,
+    "GB": 306,
+    "SA": 85,
     "FR": 9,
     "HK": 3,
     "DE": 2,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 10,
-    "Reuters": 132,
+    "Reuters": 135,
     "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -43977,7 +43977,7 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 66,
+    "Arab News": 67,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     132,
+     135,
      0
     ],
     "The Guardian": [
@@ -44201,7 +44201,7 @@
     ],
     "Arab News": [
      0,
-     66,
+     67,
      0
     ],
     "Macau Business": [
@@ -44927,15 +44927,15 @@
    }
   },
   "2026-12-23": {
-   "total": 562,
-   "news": 550,
+   "total": 569,
+   "news": 557,
    "articles": 12,
    "positive": 0,
-   "neutral": 562,
+   "neutral": 569,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 168,
+    "US": 175,
     "SA": 72,
     "GB": 158,
     "DE": 1,
@@ -44953,7 +44953,7 @@
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 78,
-    "The New York Times": 83,
+    "The New York Times": 90,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45123,7 +45123,7 @@
     ],
     "The New York Times": [
      0,
-     83,
+     90,
      0
     ],
     "더파마뉴스": [
@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 334,
-   "news": 331,
+   "total": 353,
+   "news": 350,
    "articles": 3,
    "positive": 0,
-   "neutral": 334,
+   "neutral": 353,
    "critical": 0,
    "mbs": 17,
    "countries": {
     "GB": 62,
-    "US": 67,
+    "US": 69,
     "FR": 5,
-    "SA": 46,
+    "SA": 48,
     "JP": 2,
     "DE": 3
    },
@@ -45751,19 +45751,19 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 36,
+    "The New York Times": 37,
     "Inquirer.net": 1,
     "The Guardian": 14,
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
     "Financial Times": 5,
-    "Saudi Gazette": 23,
+    "Saudi Gazette": 24,
     "Daryo": 2,
     "Nikkei Asia": 2,
     "Al-Monitor": 9,
     "BBC": 6,
-    "Arab News": 34,
+    "Arab News": 38,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45798,13 +45798,13 @@
     "Breakingthenews.net": 2,
     "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 10,
+    "Bloomberg.com": 11,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
     "UzDaily.uz": 1,
     "The Arab Weekly": 2,
-    "Trend News Agency": 1,
+    "Trend News Agency": 2,
     "Trentonian": 1,
     "Britannica": 1,
     "Business Travel Executive": 1,
@@ -45817,18 +45817,18 @@
     "Xinhua": 2,
     "thecradle.co": 1,
     "Egyptian Gazette": 1,
-    "Legit.ng": 1,
+    "Legit.ng": 2,
     "Telecompaper": 1,
     "Fana News -": 2,
-    "وكالة الأنباء السعودية": 4,
+    "وكالة الأنباء السعودية": 5,
     "PocketGamer.biz": 1,
     "Magzter": 1,
     "Middle East Eye": 2,
-    "TradingView": 1,
+    "TradingView": 2,
     "Private Banker International": 1,
     "The Spec": 1,
     "Mirage News": 1,
-    "صحيفة مال": 1,
+    "صحيفة مال": 2,
     "The Defense Post": 1,
     "Daily Sabah": 1,
     "MiGFlug": 1,
@@ -45869,7 +45869,14 @@
     "Herald Bulletin": 1,
     "Modern Ghana": 1,
     "وكالة فيديو الإخبارية": 1,
-    "Facebook": 1
+    "Facebook": 1,
+    "Tbreak UAE": 1,
+    "Gulf News": 1,
+    "World Soccer Talk": 1,
+    "Dealroom": 1,
+    "IntelliNews": 1,
+    "Sada Elbalad English": 1,
+    "San Gabriel Valley Tribune": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45899,7 +45906,7 @@
     ],
     "The New York Times": [
      0,
-     36,
+     37,
      0
     ],
     "Inquirer.net": [
@@ -45934,7 +45941,7 @@
     ],
     "Saudi Gazette": [
      0,
-     23,
+     24,
      0
     ],
     "Daryo": [
@@ -45959,7 +45966,7 @@
     ],
     "Arab News": [
      0,
-     34,
+     38,
      0
     ],
     "The Express Tribune": [
@@ -46134,7 +46141,7 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     11,
      0
     ],
     "Sportscape Magazine": [
@@ -46164,7 +46171,7 @@
     ],
     "Trend News Agency": [
      0,
-     1,
+     2,
      0
     ],
     "Trentonian": [
@@ -46229,7 +46236,7 @@
     ],
     "Legit.ng": [
      0,
-     1,
+     2,
      0
     ],
     "Telecompaper": [
@@ -46244,7 +46251,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     4,
+     5,
      0
     ],
     "PocketGamer.biz": [
@@ -46264,7 +46271,7 @@
     ],
     "TradingView": [
      0,
-     1,
+     2,
      0
     ],
     "Private Banker International": [
@@ -46284,7 +46291,7 @@
     ],
     "صحيفة مال": [
      0,
-     1,
+     2,
      0
     ],
     "The Defense Post": [
@@ -46488,6 +46495,41 @@
      0
     ],
     "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Tbreak UAE": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "World Soccer Talk": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "San Gabriel Valley Tribune": [
      0,
      1,
      0
