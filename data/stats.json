@@ -43944,17 +43944,17 @@
    }
   },
   "2026-12-22": {
-   "total": 752,
-   "news": 744,
+   "total": 755,
+   "news": 747,
    "articles": 8,
    "positive": 0,
-   "neutral": 752,
+   "neutral": 755,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 173,
-    "GB": 274,
-    "SA": 82,
+    "GB": 276,
+    "SA": 83,
     "FR": 9,
     "HK": 3,
     "DE": 2,
@@ -43966,7 +43966,7 @@
     "Anadolu Ajansı": 8,
     "WSJ": 9,
     "Reuters": 106,
-    "The Guardian": 37,
+    "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
     "The Times of India": 1,
@@ -43977,7 +43977,7 @@
     "India Today": 1,
     "UA.NEWS": 1,
     "People's Daily Online": 1,
-    "Arab News": 64,
+    "Arab News": 65,
     "Macau Business": 1,
     "联合早报": 1,
     "Dubai Eye 103.8": 1,
@@ -43988,7 +43988,7 @@
     "South China Morning Post": 3,
     "Latest news from Azerbaijan": 3,
     "The New York Times": 89,
-    "Financial Times": 12,
+    "Financial Times": 13,
     "Saudi Gazette": 28,
     "AP News": 11,
     "Al-Monitor": 19,
@@ -44146,7 +44146,7 @@
     ],
     "The Guardian": [
      0,
-     37,
+     38,
      0
     ],
     "Palestine Chronicle": [
@@ -44201,7 +44201,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "Macau Business": [
@@ -44256,7 +44256,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     13,
      0
     ],
     "Saudi Gazette": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 479,
-   "news": 467,
+   "total": 485,
+   "news": 473,
    "articles": 12,
    "positive": 0,
-   "neutral": 479,
+   "neutral": 485,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 148,
-    "SA": 67,
-    "GB": 105,
+    "US": 149,
+    "SA": 71,
+    "GB": 106,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44946,14 +44946,14 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 34,
-    "Arab News": 51,
+    "Arab News": 55,
     "CNN": 3,
     "BBC": 13,
-    "The Guardian": 51,
+    "The Guardian": 52,
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 34,
-    "The New York Times": 66,
+    "The New York Times": 67,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45083,7 +45083,7 @@
     ],
     "Arab News": [
      0,
-     51,
+     55,
      0
     ],
     "CNN": [
@@ -45098,7 +45098,7 @@
     ],
     "The Guardian": [
      0,
-     51,
+     52,
      0
     ],
     "FXStreet": [
@@ -45118,7 +45118,7 @@
     ],
     "The New York Times": [
      0,
-     66,
+     67,
      0
     ],
     "더파마뉴스": [
@@ -45699,27 +45699,45 @@
    }
   },
   "2026-12-24": {
-   "total": 10,
-   "news": 10,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 10,
+   "neutral": 41,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
-    "GB": 4,
-    "US": 1
+    "GB": 14,
+    "US": 9,
+    "FR": 1,
+    "SA": 3,
+    "JP": 1
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 3,
+    "Reuters": 9,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 1,
     "Bioengineer.org": 1,
-    "The New York Times": 1,
+    "The New York Times": 7,
     "Inquirer.net": 1,
-    "The Guardian": 1
+    "The Guardian": 2,
+    "Travel & Tourism News Middle East": 1,
+    "France 24": 1,
+    "AP News": 1,
+    "Financial Times": 2,
+    "Saudi Gazette": 3,
+    "Daryo": 1,
+    "Nikkei Asia": 1,
+    "Al-Monitor": 1,
+    "BBC": 1,
+    "Arab News": 1,
+    "The Express Tribune": 1,
+    "Zawya": 1,
+    "Condé Nast Traveller Middle East": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Oz Arab Media": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45729,7 +45747,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     9,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45749,7 +45767,7 @@
     ],
     "The New York Times": [
      0,
-     1,
+     7,
      0
     ],
     "Inquirer.net": [
@@ -45758,6 +45776,81 @@
      0
     ],
     "The Guardian": [
+     0,
+     2,
+     0
+    ],
+    "Travel & Tourism News Middle East": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "Daryo": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Oz Arab Media": [
      0,
      1,
      0
