@@ -45723,11 +45723,11 @@
    }
   },
   "2026-12-24": {
-   "total": 85,
-   "news": 85,
+   "total": 86,
+   "news": 86,
    "articles": 0,
    "positive": 0,
-   "neutral": 85,
+   "neutral": 86,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -45785,7 +45785,8 @@
     "Türkiye Today": 1,
     "صوت الإمارات": 1,
     "WSJ": 1,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "Firstpost": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46019,6 +46020,11 @@
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
      0,
      1,
      0
