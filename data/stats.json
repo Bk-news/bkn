@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 526,
-   "news": 514,
+   "total": 528,
+   "news": 516,
    "articles": 12,
    "positive": 0,
-   "neutral": 526,
+   "neutral": 528,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 159,
     "SA": 71,
-    "GB": 133,
+    "GB": 135,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44959,7 +44959,7 @@
     "The Express Tribune": 1,
     "Spiegel": 1,
     "Saudi Gazette": 27,
-    "Financial Times": 10,
+    "Financial Times": 12,
     "Bloomberg.com": 18,
     "France 24": 1,
     "Zamin.uz": 2,
@@ -45152,7 +45152,7 @@
     ],
     "Financial Times": [
      0,
-     10,
+     12,
      0
     ],
     "Bloomberg.com": [
@@ -45723,40 +45723,41 @@
    }
   },
   "2026-12-24": {
-   "total": 99,
-   "news": 99,
+   "total": 137,
+   "news": 137,
    "articles": 0,
    "positive": 0,
-   "neutral": 99,
+   "neutral": 137,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 5,
    "countries": {
-    "GB": 27,
-    "US": 15,
+    "GB": 37,
+    "US": 28,
     "FR": 1,
-    "SA": 5,
-    "JP": 1
+    "SA": 11,
+    "JP": 1,
+    "DE": 2
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 15,
+    "Reuters": 18,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
-    "The New York Times": 8,
+    "The New York Times": 11,
     "Inquirer.net": 1,
-    "The Guardian": 8,
+    "The Guardian": 11,
     "Travel & Tourism News Middle East": 1,
     "France 24": 1,
-    "AP News": 2,
-    "Financial Times": 2,
-    "Saudi Gazette": 5,
+    "AP News": 5,
+    "Financial Times": 3,
+    "Saudi Gazette": 8,
     "Daryo": 2,
     "Nikkei Asia": 1,
-    "Al-Monitor": 3,
-    "BBC": 2,
-    "Arab News": 2,
+    "Al-Monitor": 6,
+    "BBC": 5,
+    "Arab News": 6,
     "The Express Tribune": 1,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45784,16 +45785,23 @@
     "Geo News": 1,
     "Türkiye Today": 2,
     "صوت الإمارات": 1,
-    "WSJ": 1,
+    "WSJ": 2,
     "Arab News PK": 1,
     "Firstpost": 1,
     "Flightradar24": 1,
     "Breakingthenews.net": 1,
     "سانا": 1,
     "شفق نيوز": 1,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 4,
     "Sportscape Magazine": 1,
-    "Asian Golf Industry Federation": 1
+    "Asian Golf Industry Federation": 1,
+    "Spiegel": 2,
+    "UzDaily.uz": 1,
+    "The Arab Weekly": 1,
+    "Trend News Agency": 1,
+    "Trentonian": 1,
+    "Britannica": 1,
+    "Business Travel Executive": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45803,7 +45811,7 @@
     ],
     "Reuters": [
      0,
-     15,
+     18,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45823,7 +45831,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     11,
      0
     ],
     "Inquirer.net": [
@@ -45833,7 +45841,7 @@
     ],
     "The Guardian": [
      0,
-     8,
+     11,
      0
     ],
     "Travel & Tourism News Middle East": [
@@ -45848,17 +45856,17 @@
     ],
     "AP News": [
      0,
-     2,
+     5,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "Saudi Gazette": [
      0,
-     5,
+     8,
      0
     ],
     "Daryo": [
@@ -45873,17 +45881,17 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     6,
      0
     ],
     "BBC": [
      0,
-     2,
+     5,
      0
     ],
     "Arab News": [
      0,
-     2,
+     6,
      0
     ],
     "The Express Tribune": [
@@ -46023,7 +46031,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News PK": [
@@ -46058,7 +46066,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     4,
      0
     ],
     "Sportscape Magazine": [
@@ -46067,6 +46075,41 @@
      0
     ],
     "Asian Golf Industry Federation": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     2,
+     0
+    ],
+    "UzDaily.uz": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Trend News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Trentonian": [
+     0,
+     1,
+     0
+    ],
+    "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "Business Travel Executive": [
      0,
      1,
      0
