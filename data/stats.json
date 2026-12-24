@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 511,
-   "news": 499,
+   "total": 515,
+   "news": 503,
    "articles": 12,
    "positive": 0,
-   "neutral": 511,
+   "neutral": 515,
    "critical": 0,
    "mbs": 11,
    "countries": {
     "US": 157,
     "SA": 71,
-    "GB": 120,
+    "GB": 124,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44952,7 +44952,7 @@
     "The Guardian": 52,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 48,
+    "Reuters": 52,
     "The New York Times": 75,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -45117,7 +45117,7 @@
     ],
     "Reuters": [
      0,
-     48,
+     52,
      0
     ],
     "The New York Times": [
@@ -45723,15 +45723,15 @@
    }
   },
   "2026-12-24": {
-   "total": 62,
-   "news": 62,
+   "total": 66,
+   "news": 66,
    "articles": 0,
    "positive": 0,
-   "neutral": 62,
+   "neutral": 66,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 15,
+    "GB": 17,
     "US": 9,
     "FR": 1,
     "SA": 3,
@@ -45740,7 +45740,7 @@
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 9,
+    "Reuters": 11,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 3,
     "Bioengineer.org": 1,
@@ -45777,7 +45777,9 @@
     "https://houseofsaud.com/": 1,
     "investingLive": 1,
     "US Muslims": 1,
-    "The Times of Israel": 1
+    "The Times of Israel": 1,
+    "Al Arabiya English": 1,
+    "iHeart": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45787,7 +45789,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     11,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45971,6 +45973,16 @@
      0
     ],
     "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "iHeart": [
      0,
      1,
      0
