@@ -44927,15 +44927,15 @@
    }
   },
   "2026-12-23": {
-   "total": 594,
-   "news": 582,
+   "total": 595,
+   "news": 583,
    "articles": 12,
    "positive": 0,
-   "neutral": 594,
+   "neutral": 595,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 185,
+    "US": 186,
     "SA": 81,
     "GB": 164,
     "DE": 1,
@@ -44964,7 +44964,7 @@
     "France 24": 1,
     "Zamin.uz": 2,
     "AP News": 9,
-    "WSJ": 6,
+    "WSJ": 7,
     "BigGo Finance": 1,
     "Mereja": 1,
     "Gulf News": 2,
@@ -45178,7 +45178,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "BigGo Finance": [
@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 509,
-   "news": 503,
+   "total": 511,
+   "news": 505,
    "articles": 6,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 511,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 125,
-    "US": 108,
+    "GB": 126,
+    "US": 109,
     "FR": 5,
     "SA": 71,
     "JP": 2,
@@ -45753,7 +45753,7 @@
     "Bioengineer.org": 3,
     "The New York Times": 70,
     "Inquirer.net": 1,
-    "The Guardian": 14,
+    "The Guardian": 15,
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
@@ -45798,7 +45798,7 @@
     "Breakingthenews.net": 2,
     "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 13,
+    "Bloomberg.com": 14,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
@@ -45937,7 +45937,7 @@
     ],
     "The Guardian": [
      0,
-     14,
+     15,
      0
     ],
     "Travel & Tourism News Middle East": [
@@ -46162,7 +46162,7 @@
     ],
     "Bloomberg.com": [
      0,
-     13,
+     14,
      0
     ],
     "Sportscape Magazine": [
@@ -46663,50 +46663,50 @@
    }
   },
   "2026-12-25": {
-   "total": 136,
-   "news": 132,
-   "articles": 4,
+   "total": 173,
+   "news": 168,
+   "articles": 5,
    "positive": 0,
-   "neutral": 136,
+   "neutral": 173,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 4,
    "countries": {
-    "SA": 24,
-    "GB": 28,
-    "US": 29,
+    "SA": 34,
+    "GB": 36,
+    "US": 37,
     "JP": 1,
-    "FR": 1
+    "FR": 3
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 11,
-    "Financial Times": 11,
+    "Saudi Gazette": 16,
+    "Financial Times": 15,
     "The Telegraph": 1,
-    "The New York Times": 11,
-    "Arab News": 17,
+    "The New York Times": 16,
+    "Arab News": 22,
     "AP News": 3,
     "WSJ": 2,
     "PBS": 1,
-    "Bloomberg.com": 2,
+    "Bloomberg.com": 3,
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 14,
+    "Reuters": 16,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 1,
     "Zawya": 1,
     "Utilities Middle East": 1,
     "Yahoo": 1,
-    "Al-Monitor": 6,
+    "Al-Monitor": 7,
     "Foreign Policy": 2,
     "Latest news from Azerbaijan": 1,
-    "BBC": 2,
+    "BBC": 3,
     "CNN": 1,
     "Foreign Affairs": 1,
     "Nikkei Asia": 1,
-    "Le Monde.fr": 1,
-    "The Economist": 1,
+    "Le Monde.fr": 2,
+    "The Economist": 2,
     "اسلام تايمز": 1,
     "Oil & Gas Middle East": 1,
     "Mereja": 1,
@@ -46740,17 +46740,26 @@
     "JNS": 1,
     "Morocco World News": 1,
     "Bloomberg": 2,
-    "PressTV": 1
+    "PressTV": 1,
+    "Legit.ng": 3,
+    "France 24": 1,
+    "The Washington Post": 1,
+    "Addis Standard": 1,
+    "dukagjini.com": 1,
+    "A News": 1,
+    "eKathimerini.com": 1,
+    "Kun.uz": 1,
+    "Santa Clarita Valley Signal": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     11,
+     16,
      0
     ],
     "Financial Times": [
      0,
-     11,
+     15,
      0
     ],
     "The Telegraph": [
@@ -46760,12 +46769,12 @@
     ],
     "The New York Times": [
      0,
-     11,
+     16,
      0
     ],
     "Arab News": [
      0,
-     17,
+     22,
      0
     ],
     "AP News": [
@@ -46785,7 +46794,7 @@
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "Global Times": [
@@ -46805,7 +46814,7 @@
     ],
     "Reuters": [
      0,
-     14,
+     16,
      0
     ],
     "TradeArabia": [
@@ -46840,7 +46849,7 @@
     ],
     "Al-Monitor": [
      0,
-     6,
+     7,
      0
     ],
     "Foreign Policy": [
@@ -46855,7 +46864,7 @@
     ],
     "BBC": [
      0,
-     2,
+     3,
      0
     ],
     "CNN": [
@@ -46875,12 +46884,12 @@
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "اسلام تايمز": [
@@ -47049,6 +47058,51 @@
      0
     ],
     "PressTV": [
+     0,
+     1,
+     0
+    ],
+    "Legit.ng": [
+     0,
+     3,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Addis Standard": [
+     0,
+     1,
+     0
+    ],
+    "dukagjini.com": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     1,
+     0
+    ],
+    "eKathimerini.com": [
+     0,
+     1,
+     0
+    ],
+    "Kun.uz": [
+     0,
+     1,
+     0
+    ],
+    "Santa Clarita Valley Signal": [
      0,
      1,
      0
