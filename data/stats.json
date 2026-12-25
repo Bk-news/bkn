@@ -46633,11 +46633,11 @@
    }
   },
   "2026-12-25": {
-   "total": 25,
-   "news": 25,
+   "total": 26,
+   "news": 26,
    "articles": 0,
    "positive": 0,
-   "neutral": 25,
+   "neutral": 26,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -46660,7 +46660,8 @@
     "The Pioneer": 1,
     "EurAsian Times": 1,
     "Reuters": 2,
-    "TradeArabia": 1
+    "TradeArabia": 1,
+    "India Today": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46729,6 +46730,11 @@
      0
     ],
     "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "India Today": [
      0,
      1,
      0
