@@ -45729,15 +45729,15 @@
    }
   },
   "2026-12-24": {
-   "total": 470,
-   "news": 464,
+   "total": 482,
+   "news": 476,
    "articles": 6,
    "positive": 0,
-   "neutral": 470,
+   "neutral": 482,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 100,
+    "GB": 112,
     "US": 104,
     "FR": 5,
     "SA": 66,
@@ -45757,7 +45757,7 @@
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
-    "Financial Times": 19,
+    "Financial Times": 31,
     "Saudi Gazette": 24,
     "Daryo": 2,
     "Nikkei Asia": 2,
@@ -45955,7 +45955,7 @@
     ],
     "Financial Times": [
      0,
-     19,
+     31,
      0
     ],
     "Saudi Gazette": [
@@ -46651,22 +46651,22 @@
    }
   },
   "2026-12-25": {
-   "total": 34,
-   "news": 34,
+   "total": 37,
+   "news": 37,
    "articles": 0,
    "positive": 0,
-   "neutral": 34,
+   "neutral": 37,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 7,
-    "GB": 9,
+    "GB": 12,
     "US": 8
    },
    "topics": {},
    "sources": {
     "Saudi Gazette": 5,
-    "Financial Times": 5,
+    "Financial Times": 8,
     "The Telegraph": 1,
     "The New York Times": 4,
     "Arab News": 2,
@@ -46692,7 +46692,7 @@
     ],
     "Financial Times": [
      0,
-     5,
+     8,
      0
     ],
     "The Telegraph": [
