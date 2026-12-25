@@ -1,25 +1,23 @@
 {
- "run": "2026-12-25T00:15:47.735Z",
+ "run": "2026-12-25T00:16:47.428Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 22,
+ "feedsOk": 24,
  "feedsFailed": [
-  "Bloomberg: HTTP 429",
-  "CNN: HTTP 429"
+  "واس الملكية: HTTP 429"
  ],
- "fetched": 775,
- "fresh": 1,
- "world": 1,
+ "fetched": 852,
+ "fresh": 0,
+ "world": 0,
  "analyzed": 0,
- "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMUquHLSG2T3L4j18qE9\"}",
+ "analyzeErrors": 0,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMUvKJon7WTeCAZdbHSo\"}",
  "telegram": 20,
  "royal": 0,
- "mt": 1,
  "keyRejected": true,
- "pending": 801,
+ "pending": 800,
  "added": {
-  "news": 1,
+  "news": 0,
   "articles": 0,
   "breaking": 0
  }
