@@ -46645,11 +46645,11 @@
    }
   },
   "2026-12-25": {
-   "total": 30,
-   "news": 30,
+   "total": 31,
+   "news": 31,
    "articles": 0,
    "positive": 0,
-   "neutral": 30,
+   "neutral": 31,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -46675,7 +46675,8 @@
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 1,
-    "Zawya": 1
+    "Zawya": 1,
+    "Utilities Middle East": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46759,6 +46760,11 @@
      0
     ],
     "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Utilities Middle East": [
      0,
      1,
      0
