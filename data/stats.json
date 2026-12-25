@@ -46657,15 +46657,15 @@
    }
   },
   "2026-12-25": {
-   "total": 132,
-   "news": 128,
+   "total": 133,
+   "news": 129,
    "articles": 4,
    "positive": 0,
-   "neutral": 132,
+   "neutral": 133,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 23,
+    "SA": 24,
     "GB": 28,
     "US": 27,
     "JP": 1,
@@ -46673,7 +46673,7 @@
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 11,
     "Financial Times": 11,
     "The Telegraph": 1,
     "The New York Times": 10,
@@ -46738,7 +46738,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     10,
+     11,
      0
     ],
     "Financial Times": [
