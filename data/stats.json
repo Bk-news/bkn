@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 303,
-   "news": 297,
+   "total": 308,
+   "news": 302,
    "articles": 6,
    "positive": 0,
-   "neutral": 303,
+   "neutral": 308,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "SA": 68,
-    "GB": 43,
-    "US": 55,
+    "GB": 44,
+    "US": 56,
     "JP": 2,
     "FR": 4
    },
@@ -46699,11 +46699,11 @@
     "AP News": 3,
     "WSJ": 3,
     "PBS": 1,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 5,
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 20,
+    "Reuters": 21,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 5,
@@ -46780,7 +46780,7 @@
     "Türkiye Today": 1,
     "Uza.uz": 1,
     "UA.NEWS": 1,
-    "Goal.com": 3,
+    "Goal.com": 4,
     "Report.az": 1,
     "Middle East Eye": 2,
     "Arab News PK": 1,
@@ -46806,7 +46806,9 @@
     "Oui Speak Fashion": 1,
     "وكالة الأنباء السعودية": 1,
     "The Animal Reader": 1,
-    "Britannica": 1
+    "Britannica": 1,
+    "New Age BD": 1,
+    "SceneNoise": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46851,7 +46853,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "Global Times": [
@@ -46871,7 +46873,7 @@
     ],
     "Reuters": [
      0,
-     20,
+     21,
      0
     ],
     "TradeArabia": [
@@ -47256,7 +47258,7 @@
     ],
     "Goal.com": [
      0,
-     3,
+     4,
      0
     ],
     "Report.az": [
@@ -47385,6 +47387,16 @@
      0
     ],
     "Britannica": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
+     0,
+     1,
+     0
+    ],
+    "SceneNoise": [
      0,
      1,
      0
