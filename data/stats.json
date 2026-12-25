@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 492,
-   "news": 486,
+   "total": 495,
+   "news": 489,
    "articles": 6,
    "positive": 0,
-   "neutral": 492,
+   "neutral": 495,
    "critical": 0,
    "mbs": 19,
    "countries": {
@@ -45874,7 +45874,7 @@
     "Gulf News": 1,
     "World Soccer Talk": 1,
     "Dealroom": 1,
-    "IntelliNews": 4,
+    "IntelliNews": 6,
     "Sada Elbalad English": 1,
     "San Gabriel Valley Tribune": 1,
     "Yakın Doğu Haber": 1,
@@ -45895,7 +45895,8 @@
     "BeSoccer Livescore": 1,
     "GlobalInfo.az": 1,
     "Formula 1": 1,
-    "EnergyNow.com": 1
+    "EnergyNow.com": 1,
+    "Consultancy-me.com": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46540,7 +46541,7 @@
     ],
     "IntelliNews": [
      0,
-     4,
+     6,
      0
     ],
     "Sada Elbalad English": [
@@ -46647,15 +46648,20 @@
      0,
      1,
      0
+    ],
+    "Consultancy-me.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 108,
-   "news": 104,
+   "total": 112,
+   "news": 108,
    "articles": 4,
    "positive": 0,
-   "neutral": 108,
+   "neutral": 112,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -46719,7 +46725,11 @@
     "MEED": 1,
     "Trend News Agency": 1,
     "Tbreak UAE": 1,
-    "Anadolu Ajansı": 1
+    "Anadolu Ajansı": 1,
+    "The Malaysian Reserve": 1,
+    "Madhyamam": 1,
+    "Formula 1": 1,
+    "懂球帝": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46983,6 +46993,26 @@
      0
     ],
     "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "The Malaysian Reserve": [
+     0,
+     1,
+     0
+    ],
+    "Madhyamam": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
      0,
      1,
      0
