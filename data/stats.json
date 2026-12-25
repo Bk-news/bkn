@@ -46657,27 +46657,27 @@
    }
   },
   "2026-12-25": {
-   "total": 126,
-   "news": 122,
+   "total": 131,
+   "news": 127,
    "articles": 4,
    "positive": 0,
-   "neutral": 126,
+   "neutral": 131,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 22,
-    "GB": 26,
-    "US": 25,
+    "SA": 23,
+    "GB": 27,
+    "US": 27,
     "JP": 1,
     "FR": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 9,
+    "Saudi Gazette": 10,
     "Financial Times": 11,
     "The Telegraph": 1,
     "The New York Times": 10,
-    "Arab News": 16,
+    "Arab News": 17,
     "AP News": 3,
     "WSJ": 1,
     "PBS": 1,
@@ -46685,7 +46685,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 12,
+    "Reuters": 13,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 1,
@@ -46732,12 +46732,13 @@
     "懂球帝": 1,
     "Howl.link": 1,
     "JNS": 1,
-    "Morocco World News": 1
+    "Morocco World News": 1,
+    "Bloomberg": 2
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     9,
+     10,
      0
     ],
     "Financial Times": [
@@ -46757,7 +46758,7 @@
     ],
     "Arab News": [
      0,
-     16,
+     17,
      0
     ],
     "AP News": [
@@ -46797,7 +46798,7 @@
     ],
     "Reuters": [
      0,
-     12,
+     13,
      0
     ],
     "TradeArabia": [
@@ -47033,6 +47034,11 @@
     "Morocco World News": [
      0,
      1,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     2,
      0
     ]
    }
