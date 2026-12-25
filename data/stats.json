@@ -45729,13 +45729,13 @@
    }
   },
   "2026-12-24": {
-   "total": 469,
-   "news": 463,
+   "total": 470,
+   "news": 464,
    "articles": 6,
    "positive": 0,
-   "neutral": 469,
+   "neutral": 470,
    "critical": 0,
-   "mbs": 18,
+   "mbs": 19,
    "countries": {
     "GB": 100,
     "US": 104,
@@ -45894,7 +45894,8 @@
     "Quwa": 1,
     "BeSoccer Livescore": 1,
     "GlobalInfo.az": 1,
-    "Formula 1": 1
+    "Formula 1": 1,
+    "EnergyNow.com": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46638,6 +46639,11 @@
      0
     ],
     "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
      0,
      1,
      0
