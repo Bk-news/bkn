@@ -45729,13 +45729,13 @@
    }
   },
   "2026-12-24": {
-   "total": 417,
-   "news": 413,
+   "total": 418,
+   "news": 414,
    "articles": 4,
    "positive": 0,
-   "neutral": 417,
+   "neutral": 418,
    "critical": 0,
-   "mbs": 17,
+   "mbs": 18,
    "countries": {
     "GB": 71,
     "US": 91,
@@ -45887,7 +45887,8 @@
     "eia.media": 1,
     "Rider Magazine": 1,
     "The Manila Times": 1,
-    "ABC News - Breaking News, Latest News and Videos": 1
+    "ABC News - Breaking News, Latest News and Videos": 1,
+    "وكالة الأنباء العمانية (العمانية)": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46596,6 +46597,11 @@
      0
     ],
     "ABC News - Breaking News, Latest News and Videos": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء العمانية (العمانية)": [
      0,
      1,
      0
