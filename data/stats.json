@@ -46657,16 +46657,16 @@
    }
   },
   "2026-12-25": {
-   "total": 117,
-   "news": 113,
+   "total": 119,
+   "news": 115,
    "articles": 4,
    "positive": 0,
-   "neutral": 117,
+   "neutral": 119,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 19,
-    "GB": 22,
+    "GB": 23,
     "US": 25,
     "JP": 1,
     "FR": 1
@@ -46685,7 +46685,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 9,
+    "Reuters": 10,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 1,
@@ -46730,7 +46730,8 @@
     "Madhyamam": 1,
     "Formula 1": 1,
     "懂球帝": 1,
-    "Howl.link": 1
+    "Howl.link": 1,
+    "JNS": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46795,7 +46796,7 @@
     ],
     "Reuters": [
      0,
-     9,
+     10,
      0
     ],
     "TradeArabia": [
@@ -47019,6 +47020,11 @@
      0
     ],
     "Howl.link": [
+     0,
+     1,
+     0
+    ],
+    "JNS": [
      0,
      1,
      0
