@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 313,
-   "news": 307,
+   "total": 314,
+   "news": 308,
    "articles": 6,
    "positive": 0,
-   "neutral": 313,
+   "neutral": 314,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -46809,7 +46809,8 @@
     "Britannica": 1,
     "New Age BD": 2,
     "SceneNoise": 1,
-    "Goa Chronicle": 1
+    "Goa Chronicle": 1,
+    "Travel Trade Journal": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47403,6 +47404,11 @@
      0
     ],
     "Goa Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Travel Trade Journal": [
      0,
      1,
      0
