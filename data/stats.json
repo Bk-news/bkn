@@ -45729,15 +45729,15 @@
    }
   },
   "2026-12-24": {
-   "total": 503,
-   "news": 497,
+   "total": 505,
+   "news": 499,
    "articles": 6,
    "positive": 0,
-   "neutral": 503,
+   "neutral": 505,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 122,
+    "GB": 123,
     "US": 108,
     "FR": 5,
     "SA": 70,
@@ -45747,7 +45747,7 @@
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 61,
+    "Reuters": 62,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
@@ -45896,7 +45896,7 @@
     "GlobalInfo.az": 1,
     "Formula 1": 1,
     "EnergyNow.com": 1,
-    "Consultancy-me.com": 1
+    "Consultancy-me.com": 2
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45906,7 +45906,7 @@
     ],
     "Reuters": [
      0,
-     61,
+     62,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -46651,21 +46651,21 @@
     ],
     "Consultancy-me.com": [
      0,
-     1,
+     2,
      0
     ]
    }
   },
   "2026-12-25": {
-   "total": 119,
-   "news": 115,
+   "total": 120,
+   "news": 116,
    "articles": 4,
    "positive": 0,
-   "neutral": 119,
+   "neutral": 120,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "SA": 19,
+    "SA": 20,
     "GB": 23,
     "US": 25,
     "JP": 1,
@@ -46673,7 +46673,7 @@
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 7,
+    "Saudi Gazette": 8,
     "Financial Times": 10,
     "The Telegraph": 1,
     "The New York Times": 10,
@@ -46736,7 +46736,7 @@
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     7,
+     8,
      0
     ],
     "Financial Times": [
