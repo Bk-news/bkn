@@ -43944,15 +43944,15 @@
    }
   },
   "2026-12-22": {
-   "total": 793,
-   "news": 785,
+   "total": 794,
+   "news": 786,
    "articles": 8,
    "positive": 0,
-   "neutral": 793,
+   "neutral": 794,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "US": 176,
+    "US": 177,
     "GB": 308,
     "SA": 86,
     "FR": 9,
@@ -43991,7 +43991,7 @@
     "Financial Times": 14,
     "Saudi Gazette": 28,
     "AP News": 12,
-    "Al-Monitor": 19,
+    "Al-Monitor": 20,
     "سانا": 1,
     "Bol News": 1,
     "Zawya": 4,
@@ -44271,7 +44271,7 @@
     ],
     "Al-Monitor": [
      0,
-     19,
+     20,
      0
     ],
     "سانا": [
@@ -44927,16 +44927,16 @@
    }
   },
   "2026-12-23": {
-   "total": 590,
-   "news": 578,
+   "total": 593,
+   "news": 581,
    "articles": 12,
    "positive": 0,
-   "neutral": 590,
+   "neutral": 593,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 183,
-    "SA": 80,
+    "US": 185,
+    "SA": 81,
     "GB": 163,
     "DE": 1,
     "FR": 3,
@@ -44946,14 +44946,14 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 34,
-    "Arab News": 64,
+    "Arab News": 65,
     "CNN": 3,
     "BBC": 15,
     "The Guardian": 54,
     "FXStreet": 1,
     "The New Indian Express": 1,
     "Reuters": 80,
-    "The New York Times": 96,
+    "The New York Times": 98,
     "더파마뉴스": 1,
     "BW Auto World": 1,
     "The Express Tribune": 1,
@@ -45088,7 +45088,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "CNN": [
@@ -45123,7 +45123,7 @@
     ],
     "The New York Times": [
      0,
-     96,
+     98,
      0
     ],
     "더파마뉴스": [
@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 487,
-   "news": 481,
+   "total": 492,
+   "news": 486,
    "articles": 6,
    "positive": 0,
-   "neutral": 487,
+   "neutral": 492,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 115,
-    "US": 105,
+    "US": 108,
     "FR": 5,
-    "SA": 67,
+    "SA": 69,
     "JP": 2,
     "DE": 3
    },
@@ -45751,7 +45751,7 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 67,
+    "The New York Times": 70,
     "Inquirer.net": 1,
     "The Guardian": 14,
     "Travel & Tourism News Middle East": 1,
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 2,
     "Al-Monitor": 11,
     "BBC": 7,
-    "Arab News": 57,
+    "Arab News": 59,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45925,7 +45925,7 @@
     ],
     "The New York Times": [
      0,
-     67,
+     70,
      0
     ],
     "Inquirer.net": [
@@ -45985,7 +45985,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     59,
      0
     ],
     "The Express Tribune": [
@@ -46651,15 +46651,15 @@
    }
   },
   "2026-12-25": {
-   "total": 77,
-   "news": 73,
+   "total": 108,
+   "news": 104,
    "articles": 4,
    "positive": 0,
-   "neutral": 77,
+   "neutral": 108,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "SA": 14,
+    "SA": 19,
     "GB": 19,
     "US": 24,
     "JP": 1,
@@ -46671,7 +46671,7 @@
     "Financial Times": 9,
     "The Telegraph": 1,
     "The New York Times": 9,
-    "Arab News": 8,
+    "Arab News": 15,
     "AP News": 3,
     "WSJ": 1,
     "PBS": 1,
@@ -46686,7 +46686,7 @@
     "Zawya": 1,
     "Utilities Middle East": 1,
     "Yahoo": 1,
-    "Al-Monitor": 5,
+    "Al-Monitor": 6,
     "Foreign Policy": 2,
     "Latest news from Azerbaijan": 1,
     "BBC": 2,
@@ -46698,8 +46698,28 @@
     "اسلام تايمز": 1,
     "Oil & Gas Middle East": 1,
     "Mereja": 1,
-    "tbreak.com": 1,
-    "ClashReport": 1
+    "tbreak.com": 2,
+    "ClashReport": 1,
+    "Saudi Gulf Projects": 1,
+    "شفق نيوز": 1,
+    "Yemen Online": 1,
+    "Egyptian Gazette": 1,
+    "Construction Review": 1,
+    "MiGFlug": 1,
+    "СБ. Беларусь сегодня": 1,
+    "lovin.co": 1,
+    "PCMag Middle East": 1,
+    "Al Arabiya English": 3,
+    "AL Circle": 1,
+    "Solarbytes": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "TRT World": 1,
+    "Defence24.com": 1,
+    "Israel National News": 1,
+    "MEED": 1,
+    "Trend News Agency": 1,
+    "Tbreak UAE": 1,
+    "Anadolu Ajansı": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46724,7 +46744,7 @@
     ],
     "Arab News": [
      0,
-     8,
+     15,
      0
     ],
     "AP News": [
@@ -46799,7 +46819,7 @@
     ],
     "Al-Monitor": [
      0,
-     5,
+     6,
      0
     ],
     "Foreign Policy": [
@@ -46859,10 +46879,110 @@
     ],
     "tbreak.com": [
      0,
-     1,
+     2,
      0
     ],
     "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gulf Projects": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Construction Review": [
+     0,
+     1,
+     0
+    ],
+    "MiGFlug": [
+     0,
+     1,
+     0
+    ],
+    "СБ. Беларусь сегодня": [
+     0,
+     1,
+     0
+    ],
+    "lovin.co": [
+     0,
+     1,
+     0
+    ],
+    "PCMag Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     3,
+     0
+    ],
+    "AL Circle": [
+     0,
+     1,
+     0
+    ],
+    "Solarbytes": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "MEED": [
+     0,
+     1,
+     0
+    ],
+    "Trend News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Tbreak UAE": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
      0,
      1,
      0
