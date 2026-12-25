@@ -1,18 +1,18 @@
 {
- "run": "2026-12-25T19:14:53.044Z",
+ "run": "2026-12-25T19:15:52.903Z",
  "key": true,
  "model": "claude-haiku-5-5",
  "feedsOk": 22,
  "feedsFailed": [
-  "Global – Crown Prince: HTTP 429",
-  "Financial Times: HTTP 429"
+  "AP: HTTP 429",
+  "Le Monde: HTTP 429"
  ],
- "fetched": 670,
+ "fetched": 759,
  "fresh": 1,
  "world": 1,
  "analyzed": 0,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNyhwMG2xMMvtRpdSy5w\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNynNZRcy3ytZwuNqQ7K\"}",
  "telegram": 20,
  "royal": 0,
  "mt": 1,
