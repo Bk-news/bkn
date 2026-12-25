@@ -46675,15 +46675,15 @@
    }
   },
   "2026-12-25": {
-   "total": 262,
-   "news": 256,
+   "total": 264,
+   "news": 258,
    "articles": 6,
    "positive": 0,
-   "neutral": 262,
+   "neutral": 264,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 60,
+    "SA": 61,
     "GB": 38,
     "US": 46,
     "JP": 1,
@@ -46695,7 +46695,7 @@
     "Financial Times": 16,
     "The Telegraph": 1,
     "The New York Times": 24,
-    "Arab News": 45,
+    "Arab News": 46,
     "AP News": 3,
     "WSJ": 2,
     "PBS": 1,
@@ -46797,7 +46797,8 @@
     "RideApart.com": 1,
     "WION": 1,
     "EnergyNow.com": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "EnergyNow": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46822,7 +46823,7 @@
     ],
     "Arab News": [
      0,
-     45,
+     46,
      0
     ],
     "AP News": [
@@ -47331,6 +47332,11 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow": [
      0,
      1,
      0
