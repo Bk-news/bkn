@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 458,
-   "news": 452,
+   "total": 459,
+   "news": 453,
    "articles": 6,
    "positive": 0,
-   "neutral": 458,
+   "neutral": 459,
    "critical": 0,
    "mbs": 18,
    "countries": {
@@ -45893,7 +45893,8 @@
     "Qatar Tribune": 1,
     "Quwa": 1,
     "BeSoccer Livescore": 1,
-    "GlobalInfo.az": 1
+    "GlobalInfo.az": 1,
+    "Formula 1": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46632,6 +46633,11 @@
      0
     ],
     "GlobalInfo.az": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
      0,
      1,
      0
