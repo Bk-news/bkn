@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 321,
-   "news": 315,
+   "total": 323,
+   "news": 317,
    "articles": 6,
    "positive": 0,
-   "neutral": 321,
+   "neutral": 323,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "SA": 68,
     "GB": 46,
-    "US": 57,
+    "US": 58,
     "JP": 2,
     "FR": 4
    },
@@ -46694,7 +46694,7 @@
     "Saudi Gazette": 21,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 30,
+    "The New York Times": 31,
     "Arab News": 54,
     "AP News": 3,
     "WSJ": 3,
@@ -46810,7 +46810,8 @@
     "New Age BD": 2,
     "SceneNoise": 1,
     "Goa Chronicle": 1,
-    "Travel Trade Journal": 1
+    "Travel Trade Journal": 1,
+    "Antigua News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46830,7 +46831,7 @@
     ],
     "The New York Times": [
      0,
-     30,
+     31,
      0
     ],
     "Arab News": [
@@ -47409,6 +47410,11 @@
      0
     ],
     "Travel Trade Journal": [
+     0,
+     1,
+     0
+    ],
+    "Antigua News": [
      0,
      1,
      0
