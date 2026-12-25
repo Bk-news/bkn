@@ -45729,15 +45729,15 @@
    }
   },
   "2026-12-24": {
-   "total": 451,
-   "news": 445,
+   "total": 456,
+   "news": 450,
    "articles": 6,
    "positive": 0,
-   "neutral": 451,
+   "neutral": 456,
    "critical": 0,
    "mbs": 18,
    "countries": {
-    "GB": 86,
+    "GB": 90,
     "US": 103,
     "FR": 5,
     "SA": 66,
@@ -45747,7 +45747,7 @@
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 44,
+    "Reuters": 47,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
@@ -45757,7 +45757,7 @@
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
-    "Financial Times": 18,
+    "Financial Times": 19,
     "Saudi Gazette": 24,
     "Daryo": 2,
     "Nikkei Asia": 2,
@@ -45891,7 +45891,8 @@
     "وكالة الأنباء العمانية (العمانية)": 1,
     "Football365": 1,
     "Qatar Tribune": 1,
-    "Quwa": 1
+    "Quwa": 1,
+    "BeSoccer Livescore": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45901,7 +45902,7 @@
     ],
     "Reuters": [
      0,
-     44,
+     47,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45951,7 +45952,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     19,
      0
     ],
     "Saudi Gazette": [
@@ -46623,15 +46624,20 @@
      0,
      1,
      0
+    ],
+    "BeSoccer Livescore": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 21,
-   "news": 21,
+   "total": 22,
+   "news": 22,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 22,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -46653,7 +46659,8 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 1
+    "Reuters": 1,
+    "TradeArabia": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46717,6 +46724,11 @@
      0
     ],
     "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
      0,
      1,
      0
