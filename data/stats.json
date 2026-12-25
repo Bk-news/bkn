@@ -46639,15 +46639,15 @@
    }
   },
   "2026-12-25": {
-   "total": 29,
-   "news": 29,
+   "total": 30,
+   "news": 30,
    "articles": 0,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 30,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 6,
+    "SA": 7,
     "GB": 7,
     "US": 7
    },
@@ -46657,7 +46657,7 @@
     "Financial Times": 5,
     "The Telegraph": 1,
     "The New York Times": 3,
-    "Arab News": 1,
+    "Arab News": 2,
     "AP News": 2,
     "WSJ": 1,
     "PBS": 1,
@@ -46694,7 +46694,7 @@
     ],
     "Arab News": [
      0,
-     1,
+     2,
      0
     ],
     "AP News": [
