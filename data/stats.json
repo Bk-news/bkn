@@ -46633,11 +46633,11 @@
    }
   },
   "2026-12-25": {
-   "total": 26,
-   "news": 26,
+   "total": 27,
+   "news": 27,
    "articles": 0,
    "positive": 0,
-   "neutral": 26,
+   "neutral": 27,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -46661,7 +46661,8 @@
     "EurAsian Times": 1,
     "Reuters": 2,
     "TradeArabia": 1,
-    "India Today": 1
+    "India Today": 1,
+    "DD News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46735,6 +46736,11 @@
      0
     ],
     "India Today": [
+     0,
+     1,
+     0
+    ],
+    "DD News": [
      0,
      1,
      0
