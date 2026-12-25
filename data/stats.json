@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 527,
-   "news": 521,
+   "total": 535,
+   "news": 529,
    "articles": 6,
    "positive": 0,
-   "neutral": 527,
+   "neutral": 535,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 126,
-    "US": 118,
+    "US": 120,
     "FR": 5,
-    "SA": 76,
+    "SA": 82,
     "JP": 2,
     "DE": 3
    },
@@ -45751,7 +45751,7 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 79,
+    "The New York Times": 80,
     "Inquirer.net": 1,
     "The Guardian": 15,
     "Travel & Tourism News Middle East": 1,
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 2,
     "Al-Monitor": 11,
     "BBC": 7,
-    "Arab News": 66,
+    "Arab News": 72,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45798,7 +45798,7 @@
     "Breakingthenews.net": 2,
     "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 14,
+    "Bloomberg.com": 15,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
@@ -45929,7 +45929,7 @@
     ],
     "The New York Times": [
      0,
-     79,
+     80,
      0
     ],
     "Inquirer.net": [
@@ -45989,7 +45989,7 @@
     ],
     "Arab News": [
      0,
-     66,
+     72,
      0
     ],
     "The Express Tribune": [
@@ -46164,7 +46164,7 @@
     ],
     "Bloomberg.com": [
      0,
-     14,
+     15,
      0
     ],
     "Sportscape Magazine": [
@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 301,
-   "news": 295,
+   "total": 303,
+   "news": 297,
    "articles": 6,
    "positive": 0,
-   "neutral": 301,
+   "neutral": 303,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -46799,13 +46799,14 @@
     "EnergyNow.com": 2,
     "Breakingthenews.net": 1,
     "EnergyNow": 1,
-    "DNE Africa": 1,
+    "DNE Africa": 2,
     "شبكة يافا الإخبارية": 1,
     "Al Jazeera": 1,
     "NewsBreak: Local News & Alerts": 1,
     "Oui Speak Fashion": 1,
     "وكالة الأنباء السعودية": 1,
-    "The Animal Reader": 1
+    "The Animal Reader": 1,
+    "Britannica": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47350,7 +47351,7 @@
     ],
     "DNE Africa": [
      0,
-     1,
+     2,
      0
     ],
     "شبكة يافا الإخبارية": [
@@ -47379,6 +47380,11 @@
      0
     ],
     "The Animal Reader": [
+     0,
+     1,
+     0
+    ],
+    "Britannica": [
      0,
      1,
      0
