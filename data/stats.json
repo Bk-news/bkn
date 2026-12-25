@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 508,
-   "news": 502,
+   "total": 509,
+   "news": 503,
    "articles": 6,
    "positive": 0,
-   "neutral": 508,
+   "neutral": 509,
    "critical": 0,
    "mbs": 19,
    "countries": {
@@ -45896,7 +45896,8 @@
     "GlobalInfo.az": 1,
     "Formula 1": 1,
     "EnergyNow.com": 1,
-    "Consultancy-me.com": 2
+    "Consultancy-me.com": 2,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46653,21 +46654,26 @@
      0,
      2,
      0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 133,
-   "news": 129,
+   "total": 136,
+   "news": 132,
    "articles": 4,
    "positive": 0,
-   "neutral": 133,
+   "neutral": 136,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 24,
     "GB": 28,
-    "US": 27,
+    "US": 29,
     "JP": 1,
     "FR": 1
    },
@@ -46676,10 +46682,10 @@
     "Saudi Gazette": 11,
     "Financial Times": 11,
     "The Telegraph": 1,
-    "The New York Times": 10,
+    "The New York Times": 11,
     "Arab News": 17,
     "AP News": 3,
-    "WSJ": 1,
+    "WSJ": 2,
     "PBS": 1,
     "Bloomberg.com": 2,
     "Global Times": 1,
@@ -46733,7 +46739,8 @@
     "Howl.link": 1,
     "JNS": 1,
     "Morocco World News": 1,
-    "Bloomberg": 2
+    "Bloomberg": 2,
+    "PressTV": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46753,7 +46760,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
@@ -46768,7 +46775,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "PBS": [
@@ -47039,6 +47046,11 @@
     "Bloomberg": [
      0,
      2,
+     0
+    ],
+    "PressTV": [
+     0,
+     1,
      0
     ]
    }
