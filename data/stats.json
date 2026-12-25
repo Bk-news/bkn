@@ -43944,16 +43944,16 @@
    }
   },
   "2026-12-22": {
-   "total": 791,
-   "news": 783,
+   "total": 792,
+   "news": 784,
    "articles": 8,
    "positive": 0,
-   "neutral": 791,
+   "neutral": 792,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "US": 176,
-    "GB": 306,
+    "GB": 307,
     "SA": 86,
     "FR": 9,
     "HK": 3,
@@ -43965,7 +43965,7 @@
     "Bloomberg.com": 36,
     "Anadolu Ajansı": 8,
     "WSJ": 10,
-    "Reuters": 135,
+    "Reuters": 136,
     "The Guardian": 38,
     "Palestine Chronicle": 1,
     "CNBC": 2,
@@ -44141,7 +44141,7 @@
     ],
     "Reuters": [
      0,
-     135,
+     136,
      0
     ],
     "The Guardian": [
@@ -44927,17 +44927,17 @@
    }
   },
   "2026-12-23": {
-   "total": 573,
-   "news": 561,
+   "total": 578,
+   "news": 566,
    "articles": 12,
    "positive": 0,
-   "neutral": 573,
+   "neutral": 578,
    "critical": 0,
    "mbs": 11,
    "countries": {
-    "US": 175,
-    "SA": 76,
-    "GB": 158,
+    "US": 176,
+    "SA": 78,
+    "GB": 160,
     "DE": 1,
     "FR": 3,
     "HK": 3
@@ -44946,13 +44946,13 @@
    "sources": {
     "Washington Examiner": 1,
     "Al-Monitor": 34,
-    "Arab News": 60,
+    "Arab News": 62,
     "CNN": 3,
     "BBC": 13,
     "The Guardian": 53,
     "FXStreet": 1,
     "The New Indian Express": 1,
-    "Reuters": 78,
+    "Reuters": 80,
     "The New York Times": 90,
     "더파마뉴스": 1,
     "BW Auto World": 1,
@@ -44992,7 +44992,7 @@
     "oEnergetice.cz": 1,
     "South China Morning Post": 3,
     "Foreign Policy": 1,
-    "The Washington Post": 6,
+    "The Washington Post": 7,
     "City AM": 1,
     "Islamabad Post": 1,
     "TRT World": 1,
@@ -45088,7 +45088,7 @@
     ],
     "Arab News": [
      0,
-     60,
+     62,
      0
     ],
     "CNN": [
@@ -45118,7 +45118,7 @@
     ],
     "Reuters": [
      0,
-     78,
+     80,
      0
     ],
     "The New York Times": [
@@ -45318,7 +45318,7 @@
     ],
     "The Washington Post": [
      0,
-     6,
+     7,
      0
     ],
     "City AM": [
@@ -45729,45 +45729,45 @@
    }
   },
   "2026-12-24": {
-   "total": 377,
-   "news": 374,
-   "articles": 3,
+   "total": 411,
+   "news": 407,
+   "articles": 4,
    "positive": 0,
-   "neutral": 377,
+   "neutral": 411,
    "critical": 0,
    "mbs": 17,
    "countries": {
-    "GB": 64,
-    "US": 76,
+    "GB": 71,
+    "US": 87,
     "FR": 5,
-    "SA": 58,
+    "SA": 63,
     "JP": 2,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 38,
+    "Reuters": 42,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 41,
+    "The New York Times": 50,
     "Inquirer.net": 1,
     "The Guardian": 14,
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
-    "Financial Times": 5,
+    "Financial Times": 7,
     "Saudi Gazette": 24,
     "Daryo": 2,
     "Nikkei Asia": 2,
-    "Al-Monitor": 10,
+    "Al-Monitor": 11,
     "BBC": 6,
-    "Arab News": 48,
+    "Arab News": 53,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
-    "ASHARQ AL-AWSAT English": 5,
+    "ASHARQ AL-AWSAT English": 6,
     "Oz Arab Media": 1,
     "The Business Standard": 2,
     "The National": 1,
@@ -45798,7 +45798,7 @@
     "Breakingthenews.net": 2,
     "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 11,
+    "Bloomberg.com": 12,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
@@ -45834,7 +45834,7 @@
     "MiGFlug": 1,
     "Ammon News": 1,
     "اسلام تايمز": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Middle East Monitor": 1,
     "PressTV": 1,
     "Mehr News Agency": 1,
@@ -45860,7 +45860,7 @@
     "شبكة يافا الإخبارية": 1,
     "Le Monde.fr": 1,
     "CNN": 2,
-    "The Economist": 1,
+    "The Economist": 2,
     "The Peninsula Qatar": 1,
     "Addis Standard": 1,
     "tbreak.com": 1,
@@ -45874,11 +45874,18 @@
     "Gulf News": 1,
     "World Soccer Talk": 1,
     "Dealroom": 1,
-    "IntelliNews": 2,
+    "IntelliNews": 4,
     "Sada Elbalad English": 1,
     "San Gabriel Valley Tribune": 1,
     "Yakın Doğu Haber": 1,
-    "Baku.ws": 1
+    "Baku.ws": 1,
+    "Defence Industry Europe": 1,
+    "ethiopiatoday.net": 1,
+    "NDTV": 1,
+    "وكالة الانباء الاردنية": 1,
+    "The Canberra Times": 1,
+    "eia.media": 1,
+    "Rider Magazine": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -45888,7 +45895,7 @@
     ],
     "Reuters": [
      0,
-     38,
+     42,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45908,7 +45915,7 @@
     ],
     "The New York Times": [
      0,
-     41,
+     50,
      0
     ],
     "Inquirer.net": [
@@ -45938,7 +45945,7 @@
     ],
     "Financial Times": [
      0,
-     5,
+     7,
      0
     ],
     "Saudi Gazette": [
@@ -45958,7 +45965,7 @@
     ],
     "Al-Monitor": [
      0,
-     10,
+     11,
      0
     ],
     "BBC": [
@@ -45968,7 +45975,7 @@
     ],
     "Arab News": [
      0,
-     48,
+     53,
      0
     ],
     "The Express Tribune": [
@@ -45988,7 +45995,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     5,
+     6,
      0
     ],
     "Oz Arab Media": [
@@ -46143,7 +46150,7 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     12,
      0
     ],
     "Sportscape Magazine": [
@@ -46323,7 +46330,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Monitor": [
@@ -46453,7 +46460,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "The Peninsula Qatar": [
@@ -46523,7 +46530,7 @@
     ],
     "IntelliNews": [
      0,
-     2,
+     4,
      0
     ],
     "Sada Elbalad English": [
@@ -46542,6 +46549,41 @@
      0
     ],
     "Baku.ws": [
+     0,
+     1,
+     0
+    ],
+    "Defence Industry Europe": [
+     0,
+     1,
+     0
+    ],
+    "ethiopiatoday.net": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء الاردنية": [
+     0,
+     1,
+     0
+    ],
+    "The Canberra Times": [
+     0,
+     1,
+     0
+    ],
+    "eia.media": [
+     0,
+     1,
+     0
+    ],
+    "Rider Magazine": [
      0,
      1,
      0
