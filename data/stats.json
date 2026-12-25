@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 308,
-   "news": 302,
+   "total": 310,
+   "news": 304,
    "articles": 6,
    "positive": 0,
-   "neutral": 308,
+   "neutral": 310,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -46783,7 +46783,7 @@
     "Goal.com": 4,
     "Report.az": 1,
     "Middle East Eye": 2,
-    "Arab News PK": 1,
+    "Arab News PK": 2,
     "Apa.az": 1,
     "Noticias Ambientales": 1,
     "Daily Observer": 1,
@@ -46808,7 +46808,8 @@
     "The Animal Reader": 1,
     "Britannica": 1,
     "New Age BD": 1,
-    "SceneNoise": 1
+    "SceneNoise": 1,
+    "Goa Chronicle": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47273,7 +47274,7 @@
     ],
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "Apa.az": [
@@ -47397,6 +47398,11 @@
      0
     ],
     "SceneNoise": [
+     0,
+     1,
+     0
+    ],
+    "Goa Chronicle": [
      0,
      1,
      0
