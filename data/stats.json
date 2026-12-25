@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 449,
-   "news": 443,
+   "total": 450,
+   "news": 444,
    "articles": 6,
    "positive": 0,
-   "neutral": 449,
+   "neutral": 450,
    "critical": 0,
    "mbs": 18,
    "countries": {
@@ -45890,7 +45890,8 @@
     "ABC News - Breaking News, Latest News and Videos": 1,
     "وكالة الأنباء العمانية (العمانية)": 1,
     "Football365": 1,
-    "Qatar Tribune": 1
+    "Qatar Tribune": 1,
+    "Quwa": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46617,20 +46618,25 @@
      0,
      1,
      0
+    ],
+    "Quwa": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 20,
-   "news": 20,
+   "total": 21,
+   "news": 21,
    "articles": 0,
    "positive": 0,
-   "neutral": 20,
+   "neutral": 21,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "SA": 4,
-    "GB": 4,
+    "GB": 5,
     "US": 7
    },
    "topics": {},
@@ -46646,7 +46652,8 @@
     "Bloomberg.com": 1,
     "Global Times": 1,
     "The Pioneer": 1,
-    "EurAsian Times": 1
+    "EurAsian Times": 1,
+    "Reuters": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46705,6 +46712,11 @@
      0
     ],
     "EurAsian Times": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
      0,
      1,
      0
