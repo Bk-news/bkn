@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 254,
-   "news": 248,
+   "total": 255,
+   "news": 249,
    "articles": 6,
    "positive": 0,
-   "neutral": 254,
+   "neutral": 255,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -46796,7 +46796,8 @@
     "Fast Company Middle East": 1,
     "RideApart.com": 1,
     "WION": 1,
-    "EnergyNow.com": 1
+    "EnergyNow.com": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47325,6 +47326,11 @@
      0
     ],
     "EnergyNow.com": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
