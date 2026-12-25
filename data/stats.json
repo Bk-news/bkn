@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 457,
-   "news": 451,
+   "total": 458,
+   "news": 452,
    "articles": 6,
    "positive": 0,
-   "neutral": 457,
+   "neutral": 458,
    "critical": 0,
    "mbs": 18,
    "countries": {
@@ -45892,7 +45892,8 @@
     "Football365": 1,
     "Qatar Tribune": 1,
     "Quwa": 1,
-    "BeSoccer Livescore": 1
+    "BeSoccer Livescore": 1,
+    "GlobalInfo.az": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46629,25 +46630,30 @@
      0,
      1,
      0
+    ],
+    "GlobalInfo.az": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 27,
-   "news": 27,
+   "total": 29,
+   "news": 29,
    "articles": 0,
    "positive": 0,
-   "neutral": 27,
+   "neutral": 29,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 5,
+    "SA": 6,
     "GB": 7,
     "US": 7
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 4,
+    "Saudi Gazette": 5,
     "Financial Times": 5,
     "The Telegraph": 1,
     "The New York Times": 3,
@@ -46662,12 +46668,13 @@
     "Reuters": 2,
     "TradeArabia": 1,
     "India Today": 1,
-    "DD News": 1
+    "DD News": 1,
+    "Zawya": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     4,
+     5,
      0
     ],
     "Financial Times": [
@@ -46741,6 +46748,11 @@
      0
     ],
     "DD News": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
      0,
      1,
      0
