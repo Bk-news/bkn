@@ -45729,25 +45729,25 @@
    }
   },
   "2026-12-24": {
-   "total": 500,
-   "news": 494,
+   "total": 503,
+   "news": 497,
    "articles": 6,
    "positive": 0,
-   "neutral": 500,
+   "neutral": 503,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 120,
+    "GB": 122,
     "US": 108,
     "FR": 5,
-    "SA": 69,
+    "SA": 70,
     "JP": 2,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 59,
+    "Reuters": 61,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 2,
     "Al-Monitor": 11,
     "BBC": 7,
-    "Arab News": 59,
+    "Arab News": 60,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45906,7 +45906,7 @@
     ],
     "Reuters": [
      0,
-     59,
+     61,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -45986,7 +45986,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     60,
      0
     ],
     "The Express Tribune": [
@@ -46657,11 +46657,11 @@
    }
   },
   "2026-12-25": {
-   "total": 114,
-   "news": 110,
+   "total": 115,
+   "news": 111,
    "articles": 4,
    "positive": 0,
-   "neutral": 114,
+   "neutral": 115,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -46729,7 +46729,8 @@
     "The Malaysian Reserve": 1,
     "Madhyamam": 1,
     "Formula 1": 1,
-    "懂球帝": 1
+    "懂球帝": 1,
+    "Howl.link": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47013,6 +47014,11 @@
      0
     ],
     "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "Howl.link": [
      0,
      1,
      0
