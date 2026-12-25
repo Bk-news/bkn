@@ -46657,11 +46657,11 @@
    }
   },
   "2026-12-25": {
-   "total": 122,
-   "news": 118,
+   "total": 123,
+   "news": 119,
    "articles": 4,
    "positive": 0,
-   "neutral": 122,
+   "neutral": 123,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -46731,7 +46731,8 @@
     "Formula 1": 1,
     "懂球帝": 1,
     "Howl.link": 1,
-    "JNS": 1
+    "JNS": 1,
+    "Morocco World News": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47025,6 +47026,11 @@
      0
     ],
     "JNS": [
+     0,
+     1,
+     0
+    ],
+    "Morocco World News": [
      0,
      1,
      0
