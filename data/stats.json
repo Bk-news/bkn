@@ -45729,11 +45729,11 @@
    }
   },
   "2026-12-24": {
-   "total": 515,
-   "news": 509,
+   "total": 516,
+   "news": 510,
    "articles": 6,
    "positive": 0,
-   "neutral": 515,
+   "neutral": 516,
    "critical": 0,
    "mbs": 19,
    "countries": {
@@ -45898,7 +45898,8 @@
     "EnergyNow.com": 1,
     "Consultancy-me.com": 2,
     "Yahoo Sports": 1,
-    "يمن مونيتور": 1
+    "يمن مونيتور": 1,
+    "NewsBreak: Local News & Alerts": 1
    },
    "sourceTone": {
     "Aviation Week": [
@@ -46665,17 +46666,22 @@
      0,
      1,
      0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-25": {
-   "total": 248,
-   "news": 243,
+   "total": 249,
+   "news": 244,
    "articles": 5,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 249,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
     "SA": 52,
     "GB": 37,
@@ -46788,7 +46794,8 @@
     "نورنیوز": 1,
     "TOD": 1,
     "Fast Company Middle East": 1,
-    "RideApart.com": 1
+    "RideApart.com": 1,
+    "WION": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47307,6 +47314,11 @@
      0
     ],
     "RideApart.com": [
+     0,
+     1,
+     0
+    ],
+    "WION": [
      0,
      1,
      0
