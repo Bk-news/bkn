@@ -45729,15 +45729,15 @@
    }
   },
   "2026-12-24": {
-   "total": 485,
-   "news": 479,
+   "total": 487,
+   "news": 481,
    "articles": 6,
    "positive": 0,
-   "neutral": 485,
+   "neutral": 487,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 113,
+    "GB": 115,
     "US": 105,
     "FR": 5,
     "SA": 67,
@@ -45757,7 +45757,7 @@
     "Travel & Tourism News Middle East": 1,
     "France 24": 4,
     "AP News": 6,
-    "Financial Times": 31,
+    "Financial Times": 33,
     "Saudi Gazette": 24,
     "Daryo": 2,
     "Nikkei Asia": 2,
@@ -45955,7 +45955,7 @@
     ],
     "Financial Times": [
      0,
-     31,
+     33,
      0
     ],
     "Saudi Gazette": [
@@ -46651,49 +46651,65 @@
    }
   },
   "2026-12-25": {
-   "total": 39,
-   "news": 39,
-   "articles": 0,
+   "total": 77,
+   "news": 73,
+   "articles": 4,
    "positive": 0,
-   "neutral": 39,
+   "neutral": 77,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 7,
-    "GB": 13,
-    "US": 8
+    "SA": 14,
+    "GB": 19,
+    "US": 24,
+    "JP": 1,
+    "FR": 1
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 5,
-    "Financial Times": 8,
+    "Saudi Gazette": 7,
+    "Financial Times": 9,
     "The Telegraph": 1,
-    "The New York Times": 4,
-    "Arab News": 2,
-    "AP News": 2,
+    "The New York Times": 9,
+    "Arab News": 8,
+    "AP News": 3,
     "WSJ": 1,
     "PBS": 1,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 2,
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 5,
+    "Reuters": 7,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 1,
     "Zawya": 1,
     "Utilities Middle East": 1,
-    "Yahoo": 1
+    "Yahoo": 1,
+    "Al-Monitor": 5,
+    "Foreign Policy": 2,
+    "Latest news from Azerbaijan": 1,
+    "BBC": 2,
+    "CNN": 1,
+    "Foreign Affairs": 1,
+    "Nikkei Asia": 1,
+    "Le Monde.fr": 1,
+    "The Economist": 1,
+    "اسلام تايمز": 1,
+    "Oil & Gas Middle East": 1,
+    "Mereja": 1,
+    "tbreak.com": 1,
+    "ClashReport": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     5,
+     7,
      0
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "The Telegraph": [
@@ -46703,17 +46719,17 @@
     ],
     "The New York Times": [
      0,
-     4,
+     9,
      0
     ],
     "Arab News": [
      0,
-     2,
+     8,
      0
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
@@ -46728,7 +46744,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "Global Times": [
@@ -46748,7 +46764,7 @@
     ],
     "Reuters": [
      0,
-     5,
+     7,
      0
     ],
     "TradeArabia": [
@@ -46777,6 +46793,76 @@
      0
     ],
     "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     5,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     2,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     2,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Affairs": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Mereja": [
+     0,
+     1,
+     0
+    ],
+    "tbreak.com": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
      0,
      1,
      0
