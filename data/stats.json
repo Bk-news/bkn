@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 204,
-   "news": 204,
+   "total": 205,
+   "news": 205,
    "articles": 0,
    "positive": 0,
-   "neutral": 204,
+   "neutral": 205,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47586,7 +47586,8 @@
     "Yemen Online": 2,
     "Palestine Chronicle": 1,
     "Audacy": 1,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "جريدة القدس": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47970,6 +47971,11 @@
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "جريدة القدس": [
      0,
      1,
      0
