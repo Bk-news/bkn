@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 235,
-   "news": 235,
+   "total": 236,
+   "news": 236,
    "articles": 0,
    "positive": 0,
-   "neutral": 235,
+   "neutral": 236,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47594,7 +47594,8 @@
     "www.inss.org.il": 1,
     "News4JAX": 1,
     "شبكة يافا الإخبارية": 2,
-    "X": 1
+    "X": 1,
+    "ClashReport": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48018,6 +48019,11 @@
      0
     ],
     "X": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
      0,
      1,
      0
