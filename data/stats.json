@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 359,
-   "news": 352,
+   "total": 360,
+   "news": 353,
    "articles": 7,
    "positive": 0,
-   "neutral": 359,
+   "neutral": 360,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -46822,7 +46822,8 @@
     "عرب هاردوير": 1,
     "The Guardian": 1,
     "Qalampir.uz": 1,
-    "globaloilshock.com": 1
+    "globaloilshock.com": 1,
+    "Norton Rose Fulbright": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47481,6 +47482,11 @@
      0
     ],
     "globaloilshock.com": [
+     0,
+     1,
+     0
+    ],
+    "Norton Rose Fulbright": [
      0,
      1,
      0
