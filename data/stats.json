@@ -46675,13 +46675,13 @@
    }
   },
   "2026-12-25": {
-   "total": 337,
-   "news": 331,
+   "total": 339,
+   "news": 333,
    "articles": 6,
    "positive": 0,
-   "neutral": 337,
+   "neutral": 339,
    "critical": 0,
-   "mbs": 6,
+   "mbs": 7,
    "countries": {
     "SA": 70,
     "GB": 48,
@@ -46816,7 +46816,9 @@
     "The Hans India": 1,
     "NewsCord": 2,
     "Iran International": 1,
-    "Sada Elbalad English": 1
+    "Sada Elbalad English": 1,
+    "The Media Line": 1,
+    "Magzter": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47448,15 +47450,25 @@
      0,
      1,
      0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
+    ],
+    "Magzter": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-26": {
-   "total": 8,
-   "news": 8,
+   "total": 9,
+   "news": 9,
    "articles": 0,
    "positive": 0,
-   "neutral": 8,
+   "neutral": 9,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -47471,7 +47483,8 @@
     "The Times of India": 1,
     "Goal.com": 1,
     "Breakingthenews.net": 1,
-    "CGTN": 1
+    "CGTN": 1,
+    "sanad.uk": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47505,6 +47518,11 @@
      0
     ],
     "CGTN": [
+     0,
+     1,
+     0
+    ],
+    "sanad.uk": [
      0,
      1,
      0
