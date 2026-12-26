@@ -47501,11 +47501,11 @@
    }
   },
   "2026-12-26": {
-   "total": 362,
-   "news": 361,
+   "total": 363,
+   "news": 362,
    "articles": 1,
    "positive": 0,
-   "neutral": 362,
+   "neutral": 363,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47631,7 +47631,8 @@
     "DNE Africa": 1,
     "Haberler.com": 1,
     "roundtable.io": 1,
-    "سانا": 1
+    "سانا": 1,
+    "يمن مونيتور": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48205,6 +48206,11 @@
      0
     ],
     "سانا": [
+     0,
+     1,
+     0
+    ],
+    "يمن مونيتور": [
      0,
      1,
      0
