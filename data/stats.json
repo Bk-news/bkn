@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 302,
-   "news": 301,
+   "total": 303,
+   "news": 302,
    "articles": 1,
    "positive": 0,
-   "neutral": 302,
+   "neutral": 303,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47616,7 +47616,8 @@
     "PUKmedia": 1,
     "Emirates 24|7": 1,
     "jawlah.co": 1,
-    "Kuwait Times": 1
+    "Kuwait Times": 1,
+    "파이낸셜뉴스": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48150,6 +48151,11 @@
      0
     ],
     "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "파이낸셜뉴스": [
      0,
      1,
      0
