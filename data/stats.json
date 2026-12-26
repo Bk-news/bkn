@@ -47494,16 +47494,16 @@
    }
   },
   "2026-12-26": {
-   "total": 220,
-   "news": 220,
+   "total": 222,
+   "news": 222,
    "articles": 0,
    "positive": 0,
-   "neutral": 220,
+   "neutral": 222,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 27,
-    "US": 50,
+    "US": 51,
     "SA": 22,
     "FR": 1,
     "HK": 1
@@ -47527,7 +47527,7 @@
     "Al-Monitor": 8,
     "BBC": 4,
     "Daryo": 1,
-    "Bloomberg.com": 4,
+    "Bloomberg.com": 5,
     "Financial Times": 2,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
@@ -47592,7 +47592,8 @@
     "Türkiye Today": 1,
     "Tehran Times": 1,
     "www.inss.org.il": 1,
-    "News4JAX": 1
+    "News4JAX": 1,
+    "شبكة يافا الإخبارية": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47682,7 +47683,7 @@
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "Financial Times": [
@@ -48006,6 +48007,11 @@
      0
     ],
     "News4JAX": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
      0,
      1,
      0
