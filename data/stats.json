@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 393,
-   "news": 386,
+   "total": 394,
+   "news": 387,
    "articles": 7,
    "positive": 0,
-   "neutral": 393,
+   "neutral": 394,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -46687,7 +46687,8 @@
     "GB": 58,
     "US": 76,
     "JP": 2,
-    "FR": 5
+    "FR": 5,
+    "DE": 1
    },
    "topics": {},
    "sources": {
@@ -46823,7 +46824,8 @@
     "The Guardian": 1,
     "Qalampir.uz": 1,
     "globaloilshock.com": 1,
-    "Norton Rose Fulbright": 1
+    "Norton Rose Fulbright": 1,
+    "Spiegel": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47487,6 +47489,11 @@
      0
     ],
     "Norton Rose Fulbright": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
      0,
      1,
      0
