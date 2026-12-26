@@ -47494,16 +47494,16 @@
    }
   },
   "2026-12-26": {
-   "total": 299,
-   "news": 298,
+   "total": 302,
+   "news": 301,
    "articles": 1,
    "positive": 0,
-   "neutral": 299,
+   "neutral": 302,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 33,
-    "US": 73,
+    "GB": 34,
+    "US": 74,
     "SA": 36,
     "FR": 2,
     "HK": 3
@@ -47524,11 +47524,11 @@
     "Arab News": 33,
     "Mid-Day": 1,
     "Reuters": 24,
-    "Al-Monitor": 10,
+    "Al-Monitor": 11,
     "BBC": 4,
     "Daryo": 1,
     "Bloomberg.com": 6,
-    "Financial Times": 2,
+    "Financial Times": 3,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
     "https://houseofsaud.com/": 13,
@@ -47615,7 +47615,8 @@
     "WSJ": 1,
     "PUKmedia": 1,
     "Emirates 24|7": 1,
-    "jawlah.co": 1
+    "jawlah.co": 1,
+    "Kuwait Times": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47690,7 +47691,7 @@
     ],
     "Al-Monitor": [
      0,
-     10,
+     11,
      0
     ],
     "BBC": [
@@ -47710,7 +47711,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "KarloBag.eu": [
@@ -48144,6 +48145,11 @@
      0
     ],
     "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
      0,
      1,
      0
