@@ -47488,11 +47488,11 @@
    }
   },
   "2026-12-26": {
-   "total": 76,
-   "news": 76,
+   "total": 79,
+   "news": 79,
    "articles": 0,
    "positive": 0,
-   "neutral": 76,
+   "neutral": 79,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -47536,7 +47536,7 @@
     "The AFC": 1,
     "Anadolu Ajansı": 1,
     "https://hrtoday.in/": 2,
-    "ABNA English": 2,
+    "ABNA English": 3,
     "https://www.newsage.in/": 1,
     "ASHARQ AL-AWSAT English": 1,
     "Khaleej Times": 1,
@@ -47544,7 +47544,9 @@
     "The Fintech Times": 1,
     "Hotelier Middle East": 1,
     "DD News": 2,
-    "巴士的報": 1
+    "巴士的報": 1,
+    "Trend News Agency": 1,
+    "A Rich Life": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47719,7 +47721,7 @@
     ],
     "ABNA English": [
      0,
-     2,
+     3,
      0
     ],
     "https://www.newsage.in/": [
@@ -47758,6 +47760,16 @@
      0
     ],
     "巴士的報": [
+     0,
+     1,
+     0
+    ],
+    "Trend News Agency": [
+     0,
+     1,
+     0
+    ],
+    "A Rich Life": [
      0,
      1,
      0
