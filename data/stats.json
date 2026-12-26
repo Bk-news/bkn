@@ -47488,11 +47488,11 @@
    }
   },
   "2026-12-26": {
-   "total": 79,
-   "news": 79,
+   "total": 80,
+   "news": 80,
    "articles": 0,
    "positive": 0,
-   "neutral": 79,
+   "neutral": 80,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -47546,7 +47546,8 @@
     "DD News": 2,
     "巴士的報": 1,
     "Trend News Agency": 1,
-    "A Rich Life": 1
+    "A Rich Life": 1,
+    "International Business Times Australia": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47770,6 +47771,11 @@
      0
     ],
     "A Rich Life": [
+     0,
+     1,
+     0
+    ],
+    "International Business Times Australia": [
      0,
      1,
      0
