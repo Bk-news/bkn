@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 538,
-   "news": 532,
+   "total": 539,
+   "news": 533,
    "articles": 6,
    "positive": 0,
-   "neutral": 538,
+   "neutral": 539,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 127,
     "US": 122,
     "FR": 5,
-    "SA": 82,
+    "SA": 83,
     "JP": 2,
     "DE": 3
    },
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 2,
     "Al-Monitor": 11,
     "BBC": 7,
-    "Arab News": 72,
+    "Arab News": 73,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45989,7 +45989,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "The Express Tribune": [
@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 347,
-   "news": 340,
+   "total": 354,
+   "news": 347,
    "articles": 7,
    "positive": 0,
-   "neutral": 347,
+   "neutral": 354,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 72,
-    "GB": 49,
-    "US": 61,
+    "SA": 74,
+    "GB": 50,
+    "US": 63,
     "JP": 2,
     "FR": 4
    },
@@ -46694,8 +46694,8 @@
     "Saudi Gazette": 22,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 33,
-    "Arab News": 57,
+    "The New York Times": 35,
+    "Arab News": 59,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46802,7 +46802,7 @@
     "DNE Africa": 2,
     "شبكة يافا الإخبارية": 1,
     "Al Jazeera": 1,
-    "NewsBreak: Local News & Alerts": 1,
+    "NewsBreak: Local News & Alerts": 2,
     "Oui Speak Fashion": 1,
     "وكالة الأنباء السعودية": 1,
     "The Animal Reader": 1,
@@ -46819,7 +46819,9 @@
     "Sada Elbalad English": 1,
     "The Media Line": 1,
     "Magzter": 1,
-    "عرب هاردوير": 1
+    "عرب هاردوير": 1,
+    "The Guardian": 1,
+    "Qalampir.uz": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46839,12 +46841,12 @@
     ],
     "The New York Times": [
      0,
-     33,
+     35,
      0
     ],
     "Arab News": [
      0,
-     57,
+     59,
      0
     ],
     "AP News": [
@@ -47379,7 +47381,7 @@
     ],
     "NewsBreak: Local News & Alerts": [
      0,
-     1,
+     2,
      0
     ],
     "Oui Speak Fashion": [
@@ -47466,33 +47468,59 @@
      0,
      1,
      0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "Qalampir.uz": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-26": {
-   "total": 13,
-   "news": 13,
+   "total": 45,
+   "news": 45,
    "articles": 0,
    "positive": 0,
-   "neutral": 13,
+   "neutral": 45,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 1,
-    "US": 3
+    "GB": 4,
+    "US": 14,
+    "SA": 8
    },
    "topics": {},
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 3,
+    "The New York Times": 9,
     "The Times of India": 1,
     "Goal.com": 1,
     "Breakingthenews.net": 1,
     "CGTN": 1,
     "sanad.uk": 1,
     "Borkena": 1,
-    "Gulf News": 2
+    "Gulf News": 2,
+    "Saudi Gazette": 4,
+    "Arab News": 5,
+    "Mid-Day": 1,
+    "Reuters": 1,
+    "Al-Monitor": 3,
+    "BBC": 1,
+    "Daryo": 1,
+    "Bloomberg.com": 2,
+    "Financial Times": 1,
+    "KarloBag.eu": 1,
+    "Oil & Gas Middle East": 1,
+    "https://houseofsaud.com/": 2,
+    "Tomorrow's Affairs": 1,
+    "صحيفة مال": 1,
+    "Il Sole 24 ORE": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47507,7 +47535,7 @@
     ],
     "The New York Times": [
      0,
-     3,
+     9,
      0
     ],
     "The Times of India": [
@@ -47543,6 +47571,81 @@
     "Gulf News": [
      0,
      2,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     4,
+     0
+    ],
+    "Arab News": [
+     0,
+     5,
+     0
+    ],
+    "Mid-Day": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     3,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Daryo": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "KarloBag.eu": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     2,
+     0
+    ],
+    "Tomorrow's Affairs": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "Il Sole 24 ORE": [
+     0,
+     1,
      0
     ]
    }
