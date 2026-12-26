@@ -47494,17 +47494,17 @@
    }
   },
   "2026-12-26": {
-   "total": 304,
-   "news": 303,
+   "total": 307,
+   "news": 306,
    "articles": 1,
    "positive": 0,
-   "neutral": 304,
+   "neutral": 307,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 34,
     "US": 75,
-    "SA": 36,
+    "SA": 38,
     "FR": 2,
     "HK": 3
    },
@@ -47521,7 +47521,7 @@
     "Borkena": 1,
     "Gulf News": 4,
     "Saudi Gazette": 13,
-    "Arab News": 33,
+    "Arab News": 35,
     "Mid-Day": 1,
     "Reuters": 24,
     "Al-Monitor": 11,
@@ -47617,7 +47617,8 @@
     "Emirates 24|7": 1,
     "jawlah.co": 1,
     "Kuwait Times": 1,
-    "파이낸셜뉴스": 1
+    "파이낸셜뉴스": 1,
+    "وكالة سوا الإخبارية": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47677,7 +47678,7 @@
     ],
     "Arab News": [
      0,
-     33,
+     35,
      0
     ],
     "Mid-Day": [
@@ -48156,6 +48157,11 @@
      0
     ],
     "파이낸셜뉴스": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
      0,
      1,
      0
