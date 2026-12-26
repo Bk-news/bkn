@@ -47501,25 +47501,26 @@
    }
   },
   "2026-12-26": {
-   "total": 363,
-   "news": 362,
+   "total": 367,
+   "news": 366,
    "articles": 1,
    "positive": 0,
-   "neutral": 363,
+   "neutral": 367,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 48,
-    "US": 89,
+    "US": 90,
     "SA": 47,
     "FR": 3,
-    "HK": 3
+    "HK": 3,
+    "JP": 1
    },
    "topics": {},
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 3,
-    "The New York Times": 64,
+    "The New York Times": 65,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 2,
@@ -47538,7 +47539,7 @@
     "Financial Times": 3,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
-    "https://houseofsaud.com/": 15,
+    "https://houseofsaud.com/": 16,
     "Tomorrow's Affairs": 1,
     "صحيفة مال": 2,
     "Il Sole 24 ORE": 1,
@@ -47632,7 +47633,9 @@
     "Haberler.com": 1,
     "roundtable.io": 1,
     "سانا": 1,
-    "يمن مونيتور": 1
+    "يمن مونيتور": 1,
+    "TRT World": 1,
+    "Nikkei Asia": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47647,7 +47650,7 @@
     ],
     "The New York Times": [
      0,
-     64,
+     65,
      0
     ],
     "The Times of India": [
@@ -47742,7 +47745,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     15,
+     16,
      0
     ],
     "Tomorrow's Affairs": [
@@ -48211,6 +48214,16 @@
      0
     ],
     "يمن مونيتور": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "Nikkei Asia": [
      0,
      1,
      0
