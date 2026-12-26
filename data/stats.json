@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 211,
-   "news": 211,
+   "total": 212,
+   "news": 212,
    "articles": 0,
    "positive": 0,
-   "neutral": 211,
+   "neutral": 212,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47589,7 +47589,8 @@
     "Arab News PK": 1,
     "جريدة القدس": 1,
     "National Herald": 1,
-    "Türkiye Today": 1
+    "Türkiye Today": 1,
+    "Tehran Times": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47988,6 +47989,11 @@
      0
     ],
     "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Tehran Times": [
      0,
      1,
      0
