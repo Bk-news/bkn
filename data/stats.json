@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 85,
-   "news": 85,
+   "total": 86,
+   "news": 86,
    "articles": 0,
    "positive": 0,
-   "neutral": 85,
+   "neutral": 86,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -47554,7 +47554,8 @@
     "Trend News Agency": 1,
     "A Rich Life": 1,
     "International Business Times Australia": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47788,6 +47789,11 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
