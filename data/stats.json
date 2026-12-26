@@ -46675,19 +46675,19 @@
    }
   },
   "2026-12-25": {
-   "total": 360,
-   "news": 353,
+   "total": 365,
+   "news": 358,
    "articles": 7,
    "positive": 0,
-   "neutral": 360,
+   "neutral": 365,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 74,
-    "GB": 50,
+    "SA": 77,
+    "GB": 51,
     "US": 67,
     "JP": 2,
-    "FR": 4
+    "FR": 5
    },
    "topics": {},
    "sources": {
@@ -46695,7 +46695,7 @@
     "Financial Times": 18,
     "The Telegraph": 1,
     "The New York Times": 39,
-    "Arab News": 59,
+    "Arab News": 62,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46703,7 +46703,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 22,
+    "Reuters": 23,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 5,
@@ -46717,7 +46717,7 @@
     "CNN": 1,
     "Foreign Affairs": 1,
     "Nikkei Asia": 2,
-    "Le Monde.fr": 3,
+    "Le Monde.fr": 4,
     "The Economist": 4,
     "اسلام تايمز": 1,
     "Oil & Gas Middle East": 1,
@@ -46848,7 +46848,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     62,
      0
     ],
     "AP News": [
@@ -46888,7 +46888,7 @@
     ],
     "Reuters": [
      0,
-     22,
+     23,
      0
     ],
     "TradeArabia": [
@@ -46958,7 +46958,7 @@
     ],
     "Le Monde.fr": [
      0,
-     3,
+     4,
      0
     ],
     "The Economist": [
@@ -47494,17 +47494,17 @@
    }
   },
   "2026-12-26": {
-   "total": 126,
-   "news": 126,
+   "total": 161,
+   "news": 161,
    "articles": 0,
    "positive": 0,
-   "neutral": 126,
+   "neutral": 161,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 11,
-    "US": 27,
-    "SA": 17,
+    "GB": 21,
+    "US": 39,
+    "SA": 19,
     "FR": 1,
     "HK": 1
    },
@@ -47512,33 +47512,33 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 17,
+    "The New York Times": 28,
     "The Times of India": 1,
     "Goal.com": 3,
     "Breakingthenews.net": 1,
     "CGTN": 1,
     "sanad.uk": 2,
     "Borkena": 1,
-    "Gulf News": 3,
-    "Saudi Gazette": 6,
-    "Arab News": 13,
+    "Gulf News": 4,
+    "Saudi Gazette": 7,
+    "Arab News": 17,
     "Mid-Day": 1,
-    "Reuters": 7,
-    "Al-Monitor": 7,
+    "Reuters": 17,
+    "Al-Monitor": 8,
     "BBC": 2,
     "Daryo": 1,
     "Bloomberg.com": 3,
     "Financial Times": 1,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
-    "https://houseofsaud.com/": 5,
+    "https://houseofsaud.com/": 6,
     "Tomorrow's Affairs": 1,
     "صحيفة مال": 2,
     "Il Sole 24 ORE": 1,
     "Chosunbiz": 1,
     "The Telegraph": 1,
     "radar.ph": 1,
-    "The Economic Times": 1,
+    "The Economic Times": 2,
     "PressTV": 2,
     "اسلام تايمز": 2,
     "The AFC": 1,
@@ -47567,7 +47567,12 @@
     "A News": 2,
     "Middle East Eye": 1,
     "UA.NEWS": 2,
-    "kare11.com": 1
+    "kare11.com": 1,
+    "The Straits Times": 1,
+    "Energy News Beat": 1,
+    "The Alabama News Wire": 1,
+    "The Jerusalem Post": 1,
+    "Xinhua": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47582,7 +47587,7 @@
     ],
     "The New York Times": [
      0,
-     17,
+     28,
      0
     ],
     "The Times of India": [
@@ -47617,17 +47622,17 @@
     ],
     "Gulf News": [
      0,
-     3,
+     4,
      0
     ],
     "Saudi Gazette": [
      0,
-     6,
+     7,
      0
     ],
     "Arab News": [
      0,
-     13,
+     17,
      0
     ],
     "Mid-Day": [
@@ -47637,12 +47642,12 @@
     ],
     "Reuters": [
      0,
-     7,
+     17,
      0
     ],
     "Al-Monitor": [
      0,
-     7,
+     8,
      0
     ],
     "BBC": [
@@ -47677,7 +47682,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     5,
+     6,
      0
     ],
     "Tomorrow's Affairs": [
@@ -47712,7 +47717,7 @@
     ],
     "The Economic Times": [
      0,
-     1,
+     2,
      0
     ],
     "PressTV": [
@@ -47856,6 +47861,31 @@
      0
     ],
     "kare11.com": [
+     0,
+     1,
+     0
+    ],
+    "The Straits Times": [
+     0,
+     1,
+     0
+    ],
+    "Energy News Beat": [
+     0,
+     1,
+     0
+    ],
+    "The Alabama News Wire": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
      0,
      1,
      0
