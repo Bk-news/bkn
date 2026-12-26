@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 539,
-   "news": 533,
+   "total": 541,
+   "news": 535,
    "articles": 6,
    "positive": 0,
-   "neutral": 539,
+   "neutral": 541,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 127,
-    "US": 122,
+    "US": 124,
     "FR": 5,
     "SA": 83,
     "JP": 2,
@@ -45751,7 +45751,7 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 82,
+    "The New York Times": 84,
     "Inquirer.net": 1,
     "The Guardian": 15,
     "Travel & Tourism News Middle East": 1,
@@ -45929,7 +45929,7 @@
     ],
     "The New York Times": [
      0,
-     82,
+     84,
      0
     ],
     "Inquirer.net": [
@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 354,
-   "news": 347,
+   "total": 359,
+   "news": 352,
    "articles": 7,
    "positive": 0,
-   "neutral": 354,
+   "neutral": 359,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 74,
     "GB": 50,
-    "US": 63,
+    "US": 67,
     "JP": 2,
     "FR": 4
    },
@@ -46694,7 +46694,7 @@
     "Saudi Gazette": 22,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 35,
+    "The New York Times": 39,
     "Arab News": 59,
     "AP News": 4,
     "WSJ": 3,
@@ -46821,7 +46821,8 @@
     "Magzter": 1,
     "عرب هاردوير": 1,
     "The Guardian": 1,
-    "Qalampir.uz": 1
+    "Qalampir.uz": 1,
+    "globaloilshock.com": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -46841,7 +46842,7 @@
     ],
     "The New York Times": [
      0,
-     35,
+     39,
      0
     ],
     "Arab News": [
@@ -47478,17 +47479,22 @@
      0,
      1,
      0
+    ],
+    "globaloilshock.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-26": {
-   "total": 45,
-   "news": 45,
+   "total": 74,
+   "news": 74,
    "articles": 0,
    "positive": 0,
-   "neutral": 45,
+   "neutral": 74,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
     "GB": 4,
     "US": 14,
@@ -47500,27 +47506,45 @@
     "The Guardian": 1,
     "The New York Times": 9,
     "The Times of India": 1,
-    "Goal.com": 1,
+    "Goal.com": 2,
     "Breakingthenews.net": 1,
     "CGTN": 1,
     "sanad.uk": 1,
     "Borkena": 1,
-    "Gulf News": 2,
+    "Gulf News": 3,
     "Saudi Gazette": 4,
     "Arab News": 5,
     "Mid-Day": 1,
     "Reuters": 1,
-    "Al-Monitor": 3,
+    "Al-Monitor": 4,
     "BBC": 1,
     "Daryo": 1,
     "Bloomberg.com": 2,
     "Financial Times": 1,
     "KarloBag.eu": 1,
-    "Oil & Gas Middle East": 1,
-    "https://houseofsaud.com/": 2,
+    "Oil & Gas Middle East": 2,
+    "https://houseofsaud.com/": 5,
     "Tomorrow's Affairs": 1,
-    "صحيفة مال": 1,
-    "Il Sole 24 ORE": 1
+    "صحيفة مال": 2,
+    "Il Sole 24 ORE": 1,
+    "Chosunbiz": 1,
+    "The Telegraph": 1,
+    "radar.ph": 1,
+    "The Economic Times": 1,
+    "PressTV": 1,
+    "اسلام تايمز": 1,
+    "The AFC": 1,
+    "Anadolu Ajansı": 1,
+    "https://hrtoday.in/": 2,
+    "ABNA English": 2,
+    "https://www.newsage.in/": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Khaleej Times": 1,
+    "Sada Elbalad English": 1,
+    "The Fintech Times": 1,
+    "Hotelier Middle East": 1,
+    "DD News": 2,
+    "巴士的報": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47545,7 +47569,7 @@
     ],
     "Goal.com": [
      0,
-     1,
+     2,
      0
     ],
     "Breakingthenews.net": [
@@ -47570,7 +47594,7 @@
     ],
     "Gulf News": [
      0,
-     2,
+     3,
      0
     ],
     "Saudi Gazette": [
@@ -47595,7 +47619,7 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     4,
      0
     ],
     "BBC": [
@@ -47625,12 +47649,12 @@
     ],
     "Oil & Gas Middle East": [
      0,
-     1,
+     2,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     2,
+     5,
      0
     ],
     "Tomorrow's Affairs": [
@@ -47640,10 +47664,100 @@
     ],
     "صحيفة مال": [
      0,
-     1,
+     2,
      0
     ],
     "Il Sole 24 ORE": [
+     0,
+     1,
+     0
+    ],
+    "Chosunbiz": [
+     0,
+     1,
+     0
+    ],
+    "The Telegraph": [
+     0,
+     1,
+     0
+    ],
+    "radar.ph": [
+     0,
+     1,
+     0
+    ],
+    "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "PressTV": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "The AFC": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "https://hrtoday.in/": [
+     0,
+     2,
+     0
+    ],
+    "ABNA English": [
+     0,
+     2,
+     0
+    ],
+    "https://www.newsage.in/": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Khaleej Times": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "The Fintech Times": [
+     0,
+     1,
+     0
+    ],
+    "Hotelier Middle East": [
+     0,
+     1,
+     0
+    ],
+    "DD News": [
+     0,
+     2,
+     0
+    ],
+    "巴士的報": [
      0,
      1,
      0
