@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 387,
-   "news": 380,
+   "total": 393,
+   "news": 386,
    "articles": 7,
    "positive": 0,
-   "neutral": 387,
+   "neutral": 393,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 84,
+    "SA": 88,
     "GB": 58,
-    "US": 74,
+    "US": 76,
     "JP": 2,
     "FR": 5
    },
@@ -46694,8 +46694,8 @@
     "Saudi Gazette": 22,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 45,
-    "Arab News": 69,
+    "The New York Times": 47,
+    "Arab News": 73,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46843,12 +46843,12 @@
     ],
     "The New York Times": [
      0,
-     45,
+     47,
      0
     ],
     "Arab News": [
      0,
-     69,
+     73,
      0
     ],
     "AP News": [
@@ -47494,44 +47494,44 @@
    }
   },
   "2026-12-26": {
-   "total": 322,
-   "news": 321,
+   "total": 356,
+   "news": 355,
    "articles": 1,
    "positive": 0,
-   "neutral": 322,
+   "neutral": 356,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 35,
-    "US": 79,
-    "SA": 43,
-    "FR": 2,
+    "GB": 45,
+    "US": 89,
+    "SA": 46,
+    "FR": 3,
     "HK": 3
    },
    "topics": {},
    "sources": {
     "Mining.com.au": 1,
-    "The Guardian": 2,
-    "The New York Times": 58,
+    "The Guardian": 3,
+    "The New York Times": 63,
     "The Times of India": 1,
-    "Goal.com": 3,
+    "Goal.com": 4,
     "Breakingthenews.net": 2,
     "CGTN": 1,
     "sanad.uk": 2,
     "Borkena": 1,
     "Gulf News": 4,
     "Saudi Gazette": 13,
-    "Arab News": 41,
+    "Arab News": 44,
     "Mid-Day": 1,
-    "Reuters": 24,
-    "Al-Monitor": 12,
+    "Reuters": 33,
+    "Al-Monitor": 15,
     "BBC": 5,
     "Daryo": 1,
     "Bloomberg.com": 6,
     "Financial Times": 3,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
-    "https://houseofsaud.com/": 13,
+    "https://houseofsaud.com/": 15,
     "Tomorrow's Affairs": 1,
     "صحيفة مال": 2,
     "Il Sole 24 ORE": 1,
@@ -47542,7 +47542,7 @@
     "PressTV": 3,
     "اسلام تايمز": 2,
     "The AFC": 1,
-    "Anadolu Ajansı": 5,
+    "Anadolu Ajansı": 6,
     "https://hrtoday.in/": 2,
     "ABNA English": 4,
     "https://www.newsage.in/": 1,
@@ -47561,7 +47561,7 @@
     "Dawan Africa": 2,
     "Le Monde.fr": 2,
     "www.daily-sun.com": 1,
-    "AP News": 2,
+    "AP News": 4,
     "ummid.com": 1,
     "South China Morning Post": 3,
     "A News": 2,
@@ -47579,7 +47579,7 @@
     "Shabelle Media Network": 1,
     "Yahoo": 2,
     "NDTV": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 4,
     "懂球帝": 1,
     "EnergyNow.com": 2,
     "Bioengineer.org": 3,
@@ -47619,8 +47619,12 @@
     "Kuwait Times": 1,
     "파이낸셜뉴스": 1,
     "وكالة سوا الإخبارية": 2,
-    "France 24": 1,
-    "The Hindu": 1
+    "France 24": 2,
+    "The Hindu": 1,
+    "DNE Africa": 1,
+    "Haberler.com": 1,
+    "roundtable.io": 1,
+    "سانا": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47630,12 +47634,12 @@
     ],
     "The Guardian": [
      0,
-     2,
+     3,
      0
     ],
     "The New York Times": [
      0,
-     58,
+     63,
      0
     ],
     "The Times of India": [
@@ -47645,7 +47649,7 @@
     ],
     "Goal.com": [
      0,
-     3,
+     4,
      0
     ],
     "Breakingthenews.net": [
@@ -47680,7 +47684,7 @@
     ],
     "Arab News": [
      0,
-     41,
+     44,
      0
     ],
     "Mid-Day": [
@@ -47690,12 +47694,12 @@
     ],
     "Reuters": [
      0,
-     24,
+     33,
      0
     ],
     "Al-Monitor": [
      0,
-     12,
+     15,
      0
     ],
     "BBC": [
@@ -47730,7 +47734,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     13,
+     15,
      0
     ],
     "Tomorrow's Affairs": [
@@ -47785,7 +47789,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     5,
+     6,
      0
     ],
     "https://hrtoday.in/": [
@@ -47880,7 +47884,7 @@
     ],
     "AP News": [
      0,
-     2,
+     4,
      0
     ],
     "ummid.com": [
@@ -47970,7 +47974,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     4,
      0
     ],
     "懂球帝": [
@@ -48170,10 +48174,30 @@
     ],
     "France 24": [
      0,
-     1,
+     2,
      0
     ],
     "The Hindu": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "roundtable.io": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
      0,
      1,
      0
