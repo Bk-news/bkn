@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 536,
-   "news": 530,
+   "total": 537,
+   "news": 531,
    "articles": 6,
    "positive": 0,
-   "neutral": 536,
+   "neutral": 537,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 126,
-    "US": 121,
+    "US": 122,
     "FR": 5,
     "SA": 82,
     "JP": 2,
@@ -45751,7 +45751,7 @@
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
-    "The New York Times": 81,
+    "The New York Times": 82,
     "Inquirer.net": 1,
     "The Guardian": 15,
     "Travel & Tourism News Middle East": 1,
@@ -45929,7 +45929,7 @@
     ],
     "The New York Times": [
      0,
-     81,
+     82,
      0
     ],
     "Inquirer.net": [
@@ -46675,27 +46675,27 @@
    }
   },
   "2026-12-25": {
-   "total": 328,
-   "news": 322,
+   "total": 337,
+   "news": 331,
    "articles": 6,
    "positive": 0,
-   "neutral": 328,
+   "neutral": 337,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "SA": 68,
-    "GB": 47,
-    "US": 59,
+    "SA": 70,
+    "GB": 48,
+    "US": 60,
     "JP": 2,
     "FR": 4
    },
    "topics": {},
    "sources": {
-    "Saudi Gazette": 21,
+    "Saudi Gazette": 22,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 32,
-    "Arab News": 54,
+    "The New York Times": 33,
+    "Arab News": 55,
     "AP News": 3,
     "WSJ": 3,
     "PBS": 1,
@@ -46713,7 +46713,7 @@
     "Al-Monitor": 10,
     "Foreign Policy": 2,
     "Latest news from Azerbaijan": 3,
-    "BBC": 4,
+    "BBC": 5,
     "CNN": 1,
     "Foreign Affairs": 1,
     "Nikkei Asia": 2,
@@ -46796,7 +46796,7 @@
     "Fast Company Middle East": 1,
     "RideApart.com": 1,
     "WION": 1,
-    "EnergyNow.com": 4,
+    "EnergyNow.com": 5,
     "Breakingthenews.net": 2,
     "EnergyNow": 2,
     "DNE Africa": 2,
@@ -46813,12 +46813,15 @@
     "Travel Trade Journal": 1,
     "Antigua News": 1,
     "Fubo": 1,
-    "The Hans India": 1
+    "The Hans India": 1,
+    "NewsCord": 2,
+    "Iran International": 1,
+    "Sada Elbalad English": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
      0,
-     21,
+     22,
      0
     ],
     "Financial Times": [
@@ -46833,12 +46836,12 @@
     ],
     "The New York Times": [
      0,
-     32,
+     33,
      0
     ],
     "Arab News": [
      0,
-     54,
+     55,
      0
     ],
     "AP News": [
@@ -46928,7 +46931,7 @@
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "CNN": [
@@ -47343,7 +47346,7 @@
     ],
     "EnergyNow.com": [
      0,
-     4,
+     5,
      0
     ],
     "Breakingthenews.net": [
@@ -47430,24 +47433,78 @@
      0,
      1,
      0
+    ],
+    "NewsCord": [
+     0,
+     2,
+     0
+    ],
+    "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-26": {
-   "total": 1,
-   "news": 1,
+   "total": 8,
+   "news": 8,
    "articles": 0,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 8,
    "critical": 0,
    "mbs": 0,
-   "countries": {},
+   "countries": {
+    "GB": 1,
+    "US": 2
+   },
    "topics": {},
    "sources": {
-    "Mining.com.au": 1
+    "Mining.com.au": 1,
+    "The Guardian": 1,
+    "The New York Times": 2,
+    "The Times of India": 1,
+    "Goal.com": 1,
+    "Breakingthenews.net": 1,
+    "CGTN": 1
    },
    "sourceTone": {
     "Mining.com.au": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "CGTN": [
      0,
      1,
      0
