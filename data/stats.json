@@ -45729,16 +45729,16 @@
    }
   },
   "2026-12-24": {
-   "total": 543,
-   "news": 537,
+   "total": 546,
+   "news": 540,
    "articles": 6,
    "positive": 0,
-   "neutral": 543,
+   "neutral": 546,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 127,
-    "US": 126,
+    "US": 129,
     "FR": 5,
     "SA": 83,
     "JP": 2,
@@ -45798,7 +45798,7 @@
     "Breakingthenews.net": 2,
     "سانا": 3,
     "شفق نيوز": 1,
-    "Bloomberg.com": 15,
+    "Bloomberg.com": 18,
     "Sportscape Magazine": 1,
     "Asian Golf Industry Federation": 1,
     "Spiegel": 3,
@@ -46164,7 +46164,7 @@
     ],
     "Bloomberg.com": [
      0,
-     15,
+     18,
      0
     ],
     "Sportscape Magazine": [
@@ -47494,23 +47494,25 @@
    }
   },
   "2026-12-26": {
-   "total": 89,
-   "news": 89,
+   "total": 126,
+   "news": 126,
    "articles": 0,
    "positive": 0,
-   "neutral": 89,
+   "neutral": 126,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 4,
-    "US": 16,
-    "SA": 10
+    "GB": 11,
+    "US": 27,
+    "SA": 17,
+    "FR": 1,
+    "HK": 1
    },
    "topics": {},
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 11,
+    "The New York Times": 17,
     "The Times of India": 1,
     "Goal.com": 3,
     "Breakingthenews.net": 1,
@@ -47518,14 +47520,14 @@
     "sanad.uk": 2,
     "Borkena": 1,
     "Gulf News": 3,
-    "Saudi Gazette": 5,
-    "Arab News": 7,
+    "Saudi Gazette": 6,
+    "Arab News": 13,
     "Mid-Day": 1,
-    "Reuters": 1,
-    "Al-Monitor": 4,
-    "BBC": 1,
+    "Reuters": 7,
+    "Al-Monitor": 7,
+    "BBC": 2,
     "Daryo": 1,
-    "Bloomberg.com": 2,
+    "Bloomberg.com": 3,
     "Financial Times": 1,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
@@ -47538,9 +47540,9 @@
     "radar.ph": 1,
     "The Economic Times": 1,
     "PressTV": 2,
-    "اسلام تايمز": 1,
+    "اسلام تايمز": 2,
     "The AFC": 1,
-    "Anadolu Ajansı": 1,
+    "Anadolu Ajansı": 2,
     "https://hrtoday.in/": 2,
     "ABNA English": 3,
     "https://www.newsage.in/": 1,
@@ -47556,7 +47558,16 @@
     "International Business Times Australia": 1,
     "DW.com": 1,
     "houseofsaud.com": 1,
-    "Dawan Africa": 1
+    "Dawan Africa": 1,
+    "Le Monde.fr": 1,
+    "www.daily-sun.com": 1,
+    "AP News": 1,
+    "ummid.com": 1,
+    "South China Morning Post": 1,
+    "A News": 2,
+    "Middle East Eye": 1,
+    "UA.NEWS": 2,
+    "kare11.com": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47571,7 +47582,7 @@
     ],
     "The New York Times": [
      0,
-     11,
+     17,
      0
     ],
     "The Times of India": [
@@ -47611,12 +47622,12 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     6,
      0
     ],
     "Arab News": [
      0,
-     7,
+     13,
      0
     ],
     "Mid-Day": [
@@ -47626,17 +47637,17 @@
     ],
     "Reuters": [
      0,
-     1,
+     7,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     7,
      0
     ],
     "BBC": [
      0,
-     1,
+     2,
      0
     ],
     "Daryo": [
@@ -47646,7 +47657,7 @@
     ],
     "Bloomberg.com": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
@@ -47711,7 +47722,7 @@
     ],
     "اسلام تايمز": [
      0,
-     1,
+     2,
      0
     ],
     "The AFC": [
@@ -47721,7 +47732,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "https://hrtoday.in/": [
@@ -47800,6 +47811,51 @@
      0
     ],
     "Dawan Africa": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "www.daily-sun.com": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "ummid.com": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "A News": [
+     0,
+     2,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     2,
+     0
+    ],
+    "kare11.com": [
      0,
      1,
      0
