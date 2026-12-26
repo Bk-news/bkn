@@ -47488,17 +47488,17 @@
    }
   },
   "2026-12-26": {
-   "total": 82,
-   "news": 82,
+   "total": 83,
+   "news": 83,
    "articles": 0,
    "positive": 0,
-   "neutral": 82,
+   "neutral": 83,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 4,
     "US": 14,
-    "SA": 9
+    "SA": 10
    },
    "topics": {},
    "sources": {
@@ -47513,7 +47513,7 @@
     "Borkena": 1,
     "Gulf News": 3,
     "Saudi Gazette": 5,
-    "Arab News": 5,
+    "Arab News": 6,
     "Mid-Day": 1,
     "Reuters": 1,
     "Al-Monitor": 4,
@@ -47608,7 +47608,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     6,
      0
     ],
     "Mid-Day": [
