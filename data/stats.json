@@ -47464,13 +47464,13 @@
    }
   },
   "2026-12-26": {
-   "total": 10,
-   "news": 10,
+   "total": 11,
+   "news": 11,
    "articles": 0,
    "positive": 0,
-   "neutral": 10,
+   "neutral": 11,
    "critical": 0,
-   "mbs": 0,
+   "mbs": 1,
    "countries": {
     "GB": 1,
     "US": 3
@@ -47484,7 +47484,8 @@
     "Goal.com": 1,
     "Breakingthenews.net": 1,
     "CGTN": 1,
-    "sanad.uk": 1
+    "sanad.uk": 1,
+    "Borkena": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47523,6 +47524,11 @@
      0
     ],
     "sanad.uk": [
+     0,
+     1,
+     0
+    ],
+    "Borkena": [
      0,
      1,
      0
