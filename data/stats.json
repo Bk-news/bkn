@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 320,
-   "news": 319,
+   "total": 321,
+   "news": 320,
    "articles": 1,
    "positive": 0,
-   "neutral": 320,
+   "neutral": 321,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47619,7 +47619,8 @@
     "Kuwait Times": 1,
     "파이낸셜뉴스": 1,
     "وكالة سوا الإخبارية": 2,
-    "France 24": 1
+    "France 24": 1,
+    "The Hindu": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48168,6 +48169,11 @@
      0
     ],
     "France 24": [
+     0,
+     1,
+     0
+    ],
+    "The Hindu": [
      0,
      1,
      0
