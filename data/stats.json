@@ -46675,16 +46675,16 @@
    }
   },
   "2026-12-25": {
-   "total": 374,
-   "news": 367,
+   "total": 375,
+   "news": 368,
    "articles": 7,
    "positive": 0,
-   "neutral": 374,
+   "neutral": 375,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 77,
-    "GB": 55,
+    "GB": 56,
     "US": 71,
     "JP": 2,
     "FR": 5
@@ -46703,7 +46703,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 26,
+    "Reuters": 27,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 5,
@@ -46888,7 +46888,7 @@
     ],
     "Reuters": [
      0,
-     26,
+     27,
      0
     ],
     "TradeArabia": [
@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 213,
-   "news": 213,
+   "total": 215,
+   "news": 215,
    "articles": 0,
    "positive": 0,
-   "neutral": 213,
+   "neutral": 215,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47542,7 +47542,7 @@
     "PressTV": 2,
     "اسلام تايمز": 2,
     "The AFC": 1,
-    "Anadolu Ajansı": 3,
+    "Anadolu Ajansı": 4,
     "https://hrtoday.in/": 2,
     "ABNA English": 4,
     "https://www.newsage.in/": 1,
@@ -47591,7 +47591,8 @@
     "National Herald": 1,
     "Türkiye Today": 1,
     "Tehran Times": 1,
-    "www.inss.org.il": 1
+    "www.inss.org.il": 1,
+    "News4JAX": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47756,7 +47757,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     3,
+     4,
      0
     ],
     "https://hrtoday.in/": [
@@ -48000,6 +48001,11 @@
      0
     ],
     "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "News4JAX": [
      0,
      1,
      0
