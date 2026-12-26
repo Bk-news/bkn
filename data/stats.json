@@ -47494,16 +47494,16 @@
    }
   },
   "2026-12-26": {
-   "total": 199,
-   "news": 199,
+   "total": 201,
+   "news": 201,
    "articles": 0,
    "positive": 0,
-   "neutral": 199,
+   "neutral": 201,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 23,
-    "US": 46,
+    "US": 47,
     "SA": 19,
     "FR": 1,
     "HK": 1
@@ -47512,10 +47512,10 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 35,
+    "The New York Times": 36,
     "The Times of India": 1,
     "Goal.com": 3,
-    "Breakingthenews.net": 1,
+    "Breakingthenews.net": 2,
     "CGTN": 1,
     "sanad.uk": 2,
     "Borkena": 1,
@@ -47601,7 +47601,7 @@
     ],
     "The New York Times": [
      0,
-     35,
+     36,
      0
     ],
     "The Times of India": [
@@ -47616,7 +47616,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     1,
+     2,
      0
     ],
     "CGTN": [
