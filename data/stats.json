@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 326,
-   "news": 320,
+   "total": 327,
+   "news": 321,
    "articles": 6,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 327,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -46811,7 +46811,8 @@
     "SceneNoise": 1,
     "Goa Chronicle": 1,
     "Travel Trade Journal": 1,
-    "Antigua News": 1
+    "Antigua News": 1,
+    "Fubo": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47415,6 +47416,32 @@
      0
     ],
     "Antigua News": [
+     0,
+     1,
+     0
+    ],
+    "Fubo": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-26": {
+   "total": 1,
+   "news": 1,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 1,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {},
+   "topics": {},
+   "sources": {
+    "Mining.com.au": 1
+   },
+   "sourceTone": {
+    "Mining.com.au": [
      0,
      1,
      0
