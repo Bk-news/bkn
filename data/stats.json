@@ -46675,16 +46675,16 @@
    }
   },
   "2026-12-25": {
-   "total": 373,
-   "news": 366,
+   "total": 374,
+   "news": 367,
    "articles": 7,
    "positive": 0,
-   "neutral": 373,
+   "neutral": 374,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 77,
-    "GB": 54,
+    "GB": 55,
     "US": 71,
     "JP": 2,
     "FR": 5
@@ -46713,7 +46713,7 @@
     "Al-Monitor": 10,
     "Foreign Policy": 2,
     "Latest news from Azerbaijan": 3,
-    "BBC": 5,
+    "BBC": 6,
     "CNN": 1,
     "Foreign Affairs": 1,
     "Nikkei Asia": 2,
@@ -46938,7 +46938,7 @@
     ],
     "BBC": [
      0,
-     5,
+     6,
      0
     ],
     "CNN": [
@@ -47494,11 +47494,11 @@
    }
   },
   "2026-12-26": {
-   "total": 212,
-   "news": 212,
+   "total": 213,
+   "news": 213,
    "articles": 0,
    "positive": 0,
-   "neutral": 212,
+   "neutral": 213,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47590,7 +47590,8 @@
     "جريدة القدس": 1,
     "National Herald": 1,
     "Türkiye Today": 1,
-    "Tehran Times": 1
+    "Tehran Times": 1,
+    "www.inss.org.il": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47994,6 +47995,11 @@
      0
     ],
     "Tehran Times": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
      0,
      1,
      0
