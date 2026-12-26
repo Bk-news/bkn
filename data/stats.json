@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 327,
-   "news": 321,
+   "total": 328,
+   "news": 322,
    "articles": 6,
    "positive": 0,
-   "neutral": 327,
+   "neutral": 328,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -46812,7 +46812,8 @@
     "Goa Chronicle": 1,
     "Travel Trade Journal": 1,
     "Antigua News": 1,
-    "Fubo": 1
+    "Fubo": 1,
+    "The Hans India": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47421,6 +47422,11 @@
      0
     ],
     "Fubo": [
+     0,
+     1,
+     0
+    ],
+    "The Hans India": [
      0,
      1,
      0
