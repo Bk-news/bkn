@@ -47494,16 +47494,16 @@
    }
   },
   "2026-12-26": {
-   "total": 205,
-   "news": 205,
+   "total": 210,
+   "news": 210,
    "articles": 0,
    "positive": 0,
-   "neutral": 205,
+   "neutral": 210,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 24,
-    "US": 47,
+    "GB": 25,
+    "US": 48,
     "SA": 21,
     "FR": 1,
     "HK": 1
@@ -47512,7 +47512,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 36,
+    "The New York Times": 37,
     "The Times of India": 1,
     "Goal.com": 3,
     "Breakingthenews.net": 2,
@@ -47528,7 +47528,7 @@
     "BBC": 3,
     "Daryo": 1,
     "Bloomberg.com": 3,
-    "Financial Times": 1,
+    "Financial Times": 2,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
     "https://houseofsaud.com/": 10,
@@ -47581,13 +47581,15 @@
     "NDTV": 1,
     "وكالة الأنباء السعودية": 1,
     "懂球帝": 1,
-    "EnergyNow.com": 1,
+    "EnergyNow.com": 2,
     "Bioengineer.org": 3,
     "Yemen Online": 2,
     "Palestine Chronicle": 1,
     "Audacy": 1,
     "Arab News PK": 1,
-    "جريدة القدس": 1
+    "جريدة القدس": 1,
+    "National Herald": 1,
+    "Türkiye Today": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47602,7 +47604,7 @@
     ],
     "The New York Times": [
      0,
-     36,
+     37,
      0
     ],
     "The Times of India": [
@@ -47682,7 +47684,7 @@
     ],
     "Financial Times": [
      0,
-     1,
+     2,
      0
     ],
     "KarloBag.eu": [
@@ -47947,7 +47949,7 @@
     ],
     "EnergyNow.com": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -47976,6 +47978,16 @@
      0
     ],
     "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "National Herald": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
      0,
      1,
      0
