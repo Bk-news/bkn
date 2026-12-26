@@ -46675,16 +46675,16 @@
    }
   },
   "2026-12-25": {
-   "total": 341,
-   "news": 335,
-   "articles": 6,
+   "total": 343,
+   "news": 336,
+   "articles": 7,
    "positive": 0,
-   "neutral": 341,
+   "neutral": 343,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 71,
-    "GB": 48,
+    "GB": 49,
     "US": 60,
     "JP": 2,
     "FR": 4
@@ -46718,7 +46718,7 @@
     "Foreign Affairs": 1,
     "Nikkei Asia": 2,
     "Le Monde.fr": 3,
-    "The Economist": 3,
+    "The Economist": 4,
     "اسلام تايمز": 1,
     "Oil & Gas Middle East": 1,
     "Mereja": 1,
@@ -46796,7 +46796,7 @@
     "Fast Company Middle East": 1,
     "RideApart.com": 1,
     "WION": 1,
-    "EnergyNow.com": 5,
+    "EnergyNow.com": 6,
     "Breakingthenews.net": 2,
     "EnergyNow": 2,
     "DNE Africa": 2,
@@ -46959,7 +46959,7 @@
     ],
     "The Economist": [
      0,
-     3,
+     4,
      0
     ],
     "اسلام تايمز": [
@@ -47349,7 +47349,7 @@
     ],
     "EnergyNow.com": [
      0,
-     5,
+     6,
      0
     ],
     "Breakingthenews.net": [
@@ -47470,11 +47470,11 @@
    }
   },
   "2026-12-26": {
-   "total": 12,
-   "news": 12,
+   "total": 13,
+   "news": 13,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 13,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -47492,7 +47492,7 @@
     "CGTN": 1,
     "sanad.uk": 1,
     "Borkena": 1,
-    "Gulf News": 1
+    "Gulf News": 2
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47542,7 +47542,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ]
    }
