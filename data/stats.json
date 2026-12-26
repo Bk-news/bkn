@@ -45729,15 +45729,15 @@
    }
   },
   "2026-12-24": {
-   "total": 546,
-   "news": 540,
+   "total": 549,
+   "news": 543,
    "articles": 6,
    "positive": 0,
-   "neutral": 546,
+   "neutral": 549,
    "critical": 0,
    "mbs": 19,
    "countries": {
-    "GB": 127,
+    "GB": 130,
     "US": 129,
     "FR": 5,
     "SA": 83,
@@ -45747,7 +45747,7 @@
    "topics": {},
    "sources": {
     "Aviation Week": 1,
-    "Reuters": 65,
+    "Reuters": 68,
     "Asia-Pacific Golf Confederation": 1,
     "Anadolu Ajansı": 5,
     "Bioengineer.org": 3,
@@ -45909,7 +45909,7 @@
     ],
     "Reuters": [
      0,
-     65,
+     68,
      0
     ],
     "Asia-Pacific Golf Confederation": [
@@ -46675,17 +46675,17 @@
    }
   },
   "2026-12-25": {
-   "total": 365,
-   "news": 358,
+   "total": 372,
+   "news": 365,
    "articles": 7,
    "positive": 0,
-   "neutral": 365,
+   "neutral": 372,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 77,
-    "GB": 51,
-    "US": 67,
+    "GB": 54,
+    "US": 71,
     "JP": 2,
     "FR": 5
    },
@@ -46694,7 +46694,7 @@
     "Saudi Gazette": 22,
     "Financial Times": 18,
     "The Telegraph": 1,
-    "The New York Times": 39,
+    "The New York Times": 43,
     "Arab News": 62,
     "AP News": 4,
     "WSJ": 3,
@@ -46703,7 +46703,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 23,
+    "Reuters": 26,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 5,
@@ -46843,7 +46843,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     43,
      0
     ],
     "Arab News": [
@@ -46888,7 +46888,7 @@
     ],
     "Reuters": [
      0,
-     23,
+     26,
      0
     ],
     "TradeArabia": [
@@ -47494,16 +47494,16 @@
    }
   },
   "2026-12-26": {
-   "total": 161,
-   "news": 161,
+   "total": 191,
+   "news": 191,
    "articles": 0,
    "positive": 0,
-   "neutral": 161,
+   "neutral": 191,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "GB": 21,
-    "US": 39,
+    "GB": 23,
+    "US": 46,
     "SA": 19,
     "FR": 1,
     "HK": 1
@@ -47512,7 +47512,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 28,
+    "The New York Times": 35,
     "The Times of India": 1,
     "Goal.com": 3,
     "Breakingthenews.net": 1,
@@ -47521,9 +47521,9 @@
     "Borkena": 1,
     "Gulf News": 4,
     "Saudi Gazette": 7,
-    "Arab News": 17,
+    "Arab News": 21,
     "Mid-Day": 1,
-    "Reuters": 17,
+    "Reuters": 19,
     "Al-Monitor": 8,
     "BBC": 2,
     "Daryo": 1,
@@ -47531,7 +47531,7 @@
     "Financial Times": 1,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
-    "https://houseofsaud.com/": 6,
+    "https://houseofsaud.com/": 9,
     "Tomorrow's Affairs": 1,
     "صحيفة مال": 2,
     "Il Sole 24 ORE": 1,
@@ -47542,7 +47542,7 @@
     "PressTV": 2,
     "اسلام تايمز": 2,
     "The AFC": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "https://hrtoday.in/": 2,
     "ABNA English": 3,
     "https://www.newsage.in/": 1,
@@ -47558,21 +47558,32 @@
     "International Business Times Australia": 1,
     "DW.com": 1,
     "houseofsaud.com": 1,
-    "Dawan Africa": 1,
+    "Dawan Africa": 2,
     "Le Monde.fr": 1,
     "www.daily-sun.com": 1,
     "AP News": 1,
     "ummid.com": 1,
     "South China Morning Post": 1,
     "A News": 2,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "UA.NEWS": 2,
     "kare11.com": 1,
     "The Straits Times": 1,
     "Energy News Beat": 1,
     "The Alabama News Wire": 1,
     "The Jerusalem Post": 1,
-    "Xinhua": 1
+    "Xinhua": 1,
+    "MyMMANews": 1,
+    "Mehr News Agency": 1,
+    "The Siasat Daily": 1,
+    "Shabelle Media Network": 1,
+    "Yahoo": 1,
+    "NDTV": 1,
+    "وكالة الأنباء السعودية": 1,
+    "懂球帝": 1,
+    "EnergyNow.com": 1,
+    "Bioengineer.org": 1,
+    "Yemen Online": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47587,7 +47598,7 @@
     ],
     "The New York Times": [
      0,
-     28,
+     35,
      0
     ],
     "The Times of India": [
@@ -47632,7 +47643,7 @@
     ],
     "Arab News": [
      0,
-     17,
+     21,
      0
     ],
     "Mid-Day": [
@@ -47642,7 +47653,7 @@
     ],
     "Reuters": [
      0,
-     17,
+     19,
      0
     ],
     "Al-Monitor": [
@@ -47682,7 +47693,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     6,
+     9,
      0
     ],
     "Tomorrow's Affairs": [
@@ -47737,7 +47748,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "https://hrtoday.in/": [
@@ -47817,7 +47828,7 @@
     ],
     "Dawan Africa": [
      0,
-     1,
+     2,
      0
     ],
     "Le Monde.fr": [
@@ -47852,7 +47863,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "UA.NEWS": [
@@ -47886,6 +47897,61 @@
      0
     ],
     "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "MyMMANews": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "The Siasat Daily": [
+     0,
+     1,
+     0
+    ],
+    "Shabelle Media Network": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "懂球帝": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
      0,
      1,
      0
