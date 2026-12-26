@@ -1,17 +1,18 @@
 {
- "run": "2026-12-26T16:00:46.397Z",
+ "run": "2026-12-26T16:01:46.518Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 23,
+ "feedsOk": 22,
  "feedsFailed": [
-  "The Economist: HTTP 429"
+  "Global – Saudi Arabia: HTTP 429",
+  "Bloomberg: HTTP 429"
  ],
- "fetched": 736,
+ "fetched": 564,
  "fresh": 2,
  "world": 2,
  "analyzed": 1,
  "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQciKnCgXbnk1g6hAqVP\"}",
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQcnnDYGg6m4nfoJHR8d\"}",
  "telegram": 20,
  "royal": 0,
  "mt": 2,
