@@ -47501,11 +47501,11 @@
    }
   },
   "2026-12-26": {
-   "total": 369,
-   "news": 368,
+   "total": 370,
+   "news": 369,
    "articles": 1,
    "positive": 0,
-   "neutral": 369,
+   "neutral": 370,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47635,7 +47635,8 @@
     "سانا": 1,
     "يمن مونيتور": 1,
     "TRT World": 1,
-    "Nikkei Asia": 1
+    "Nikkei Asia": 1,
+    "Geo News": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48224,6 +48225,11 @@
      0
     ],
     "Nikkei Asia": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
      0,
      1,
      0
