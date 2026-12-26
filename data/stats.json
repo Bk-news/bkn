@@ -46675,15 +46675,15 @@
    }
   },
   "2026-12-25": {
-   "total": 395,
-   "news": 388,
+   "total": 396,
+   "news": 389,
    "articles": 7,
    "positive": 0,
-   "neutral": 395,
+   "neutral": 396,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 88,
+    "SA": 89,
     "GB": 58,
     "US": 77,
     "JP": 2,
@@ -46696,7 +46696,7 @@
     "Financial Times": 18,
     "The Telegraph": 1,
     "The New York Times": 48,
-    "Arab News": 73,
+    "Arab News": 74,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46850,7 +46850,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     74,
      0
     ],
     "AP News": [
@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 372,
-   "news": 371,
+   "total": 375,
+   "news": 374,
    "articles": 1,
    "positive": 0,
-   "neutral": 372,
+   "neutral": 375,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 51,
     "US": 90,
-    "SA": 47,
+    "SA": 48,
     "FR": 3,
     "HK": 3,
     "JP": 1
@@ -47523,13 +47523,13 @@
     "The New York Times": 65,
     "The Times of India": 1,
     "Goal.com": 4,
-    "Breakingthenews.net": 2,
+    "Breakingthenews.net": 3,
     "CGTN": 1,
     "sanad.uk": 2,
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 13,
-    "Arab News": 46,
+    "Arab News": 47,
     "Mid-Day": 1,
     "Reuters": 37,
     "Al-Monitor": 15,
@@ -47636,7 +47636,8 @@
     "يمن مونيتور": 1,
     "TRT World": 1,
     "Nikkei Asia": 1,
-    "Geo News": 1
+    "Geo News": 1,
+    "Nacionale": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47666,7 +47667,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     2,
+     3,
      0
     ],
     "CGTN": [
@@ -47696,7 +47697,7 @@
     ],
     "Arab News": [
      0,
-     46,
+     47,
      0
     ],
     "Mid-Day": [
@@ -48230,6 +48231,11 @@
      0
     ],
     "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
      0,
      1,
      0
