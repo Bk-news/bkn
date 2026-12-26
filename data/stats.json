@@ -45729,18 +45729,18 @@
    }
   },
   "2026-12-24": {
-   "total": 551,
-   "news": 545,
+   "total": 552,
+   "news": 546,
    "articles": 6,
    "positive": 0,
-   "neutral": 551,
+   "neutral": 552,
    "critical": 0,
    "mbs": 19,
    "countries": {
     "GB": 131,
     "US": 130,
     "FR": 5,
-    "SA": 83,
+    "SA": 84,
     "JP": 2,
     "DE": 3
    },
@@ -45763,7 +45763,7 @@
     "Nikkei Asia": 2,
     "Al-Monitor": 11,
     "BBC": 7,
-    "Arab News": 73,
+    "Arab News": 74,
     "The Express Tribune": 2,
     "Zawya": 1,
     "Condé Nast Traveller Middle East": 1,
@@ -45989,7 +45989,7 @@
     ],
     "Arab News": [
      0,
-     73,
+     74,
      0
     ],
     "The Express Tribune": [
@@ -46675,15 +46675,15 @@
    }
   },
   "2026-12-25": {
-   "total": 377,
-   "news": 370,
+   "total": 378,
+   "news": 371,
    "articles": 7,
    "positive": 0,
-   "neutral": 377,
+   "neutral": 378,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 77,
+    "SA": 78,
     "GB": 57,
     "US": 72,
     "JP": 2,
@@ -46695,7 +46695,7 @@
     "Financial Times": 18,
     "The Telegraph": 1,
     "The New York Times": 44,
-    "Arab News": 62,
+    "Arab News": 63,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46848,7 +46848,7 @@
     ],
     "Arab News": [
      0,
-     62,
+     63,
      0
     ],
     "AP News": [
@@ -47494,17 +47494,17 @@
    }
   },
   "2026-12-26": {
-   "total": 227,
-   "news": 227,
+   "total": 234,
+   "news": 234,
    "articles": 0,
    "positive": 0,
-   "neutral": 227,
+   "neutral": 234,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 28,
-    "US": 53,
-    "SA": 22,
+    "US": 54,
+    "SA": 27,
     "FR": 1,
     "HK": 1
    },
@@ -47512,7 +47512,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 2,
-    "The New York Times": 39,
+    "The New York Times": 40,
     "The Times of India": 1,
     "Goal.com": 3,
     "Breakingthenews.net": 2,
@@ -47521,7 +47521,7 @@
     "Borkena": 1,
     "Gulf News": 4,
     "Saudi Gazette": 8,
-    "Arab News": 23,
+    "Arab News": 28,
     "Mid-Day": 1,
     "Reuters": 20,
     "Al-Monitor": 8,
@@ -47593,7 +47593,8 @@
     "Tehran Times": 1,
     "www.inss.org.il": 1,
     "News4JAX": 1,
-    "شبكة يافا الإخبارية": 2
+    "شبكة يافا الإخبارية": 2,
+    "X": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47608,7 +47609,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     40,
      0
     ],
     "The Times of India": [
@@ -47653,7 +47654,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     28,
      0
     ],
     "Mid-Day": [
@@ -48014,6 +48015,11 @@
     "شبكة يافا الإخبارية": [
      0,
      2,
+     0
+    ],
+    "X": [
+     0,
+     1,
      0
     ]
    }
