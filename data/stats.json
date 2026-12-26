@@ -46675,11 +46675,11 @@
    }
   },
   "2026-12-25": {
-   "total": 340,
-   "news": 334,
+   "total": 341,
+   "news": 335,
    "articles": 6,
    "positive": 0,
-   "neutral": 340,
+   "neutral": 341,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -46818,7 +46818,8 @@
     "Iran International": 1,
     "Sada Elbalad English": 1,
     "The Media Line": 1,
-    "Magzter": 1
+    "Magzter": 1,
+    "عرب هاردوير": 1
    },
    "sourceTone": {
     "Saudi Gazette": [
@@ -47460,15 +47461,20 @@
      0,
      1,
      0
+    ],
+    "عرب هاردوير": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-26": {
-   "total": 11,
-   "news": 11,
+   "total": 12,
+   "news": 12,
    "articles": 0,
    "positive": 0,
-   "neutral": 11,
+   "neutral": 12,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -47485,7 +47491,8 @@
     "Breakingthenews.net": 1,
     "CGTN": 1,
     "sanad.uk": 1,
-    "Borkena": 1
+    "Borkena": 1,
+    "Gulf News": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47529,6 +47536,11 @@
      0
     ],
     "Borkena": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
      0,
      1,
      0
