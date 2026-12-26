@@ -46675,15 +46675,15 @@
    }
   },
   "2026-12-25": {
-   "total": 339,
-   "news": 333,
+   "total": 340,
+   "news": 334,
    "articles": 6,
    "positive": 0,
-   "neutral": 339,
+   "neutral": 340,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 70,
+    "SA": 71,
     "GB": 48,
     "US": 60,
     "JP": 2,
@@ -46695,7 +46695,7 @@
     "Financial Times": 18,
     "The Telegraph": 1,
     "The New York Times": 33,
-    "Arab News": 55,
+    "Arab News": 56,
     "AP News": 3,
     "WSJ": 3,
     "PBS": 1,
@@ -46843,7 +46843,7 @@
     ],
     "Arab News": [
      0,
-     55,
+     56,
      0
     ],
     "AP News": [
@@ -47464,22 +47464,22 @@
    }
   },
   "2026-12-26": {
-   "total": 9,
-   "news": 9,
+   "total": 10,
+   "news": 10,
    "articles": 0,
    "positive": 0,
-   "neutral": 9,
+   "neutral": 10,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 1,
-    "US": 2
+    "US": 3
    },
    "topics": {},
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 1,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "The Times of India": 1,
     "Goal.com": 1,
     "Breakingthenews.net": 1,
@@ -47499,7 +47499,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "The Times of India": [
