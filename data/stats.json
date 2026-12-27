@@ -46675,16 +46675,16 @@
    }
   },
   "2026-12-25": {
-   "total": 402,
-   "news": 395,
+   "total": 403,
+   "news": 396,
    "articles": 7,
    "positive": 0,
-   "neutral": 402,
+   "neutral": 403,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "SA": 90,
-    "GB": 62,
+    "GB": 63,
     "US": 78,
     "JP": 2,
     "FR": 5,
@@ -46704,7 +46704,7 @@
     "Global Times": 1,
     "The Pioneer": 1,
     "EurAsian Times": 1,
-    "Reuters": 31,
+    "Reuters": 32,
     "TradeArabia": 1,
     "India Today": 1,
     "DD News": 5,
@@ -46890,7 +46890,7 @@
     ],
     "Reuters": [
      0,
-     31,
+     32,
      0
     ],
     "TradeArabia": [
@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 423,
-   "news": 422,
+   "total": 427,
+   "news": 426,
    "articles": 1,
    "positive": 0,
-   "neutral": 423,
+   "neutral": 427,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 62,
-    "US": 108,
-    "SA": 56,
+    "GB": 63,
+    "US": 109,
+    "SA": 57,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47520,7 +47520,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 4,
-    "The New York Times": 79,
+    "The New York Times": 80,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 3,
@@ -47529,9 +47529,9 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 54,
+    "Arab News": 55,
     "Mid-Day": 1,
-    "Reuters": 45,
+    "Reuters": 46,
     "Al-Monitor": 17,
     "BBC": 5,
     "Daryo": 1,
@@ -47586,7 +47586,7 @@
     "The Siasat Daily": 1,
     "Shabelle Media Network": 1,
     "Yahoo": 2,
-    "NDTV": 1,
+    "NDTV": 2,
     "وكالة الأنباء السعودية": 4,
     "懂球帝": 1,
     "EnergyNow.com": 2,
@@ -47658,7 +47658,7 @@
     ],
     "The New York Times": [
      0,
-     79,
+     80,
      0
     ],
     "The Times of India": [
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     55,
      0
     ],
     "Mid-Day": [
@@ -47713,7 +47713,7 @@
     ],
     "Reuters": [
      0,
-     45,
+     46,
      0
     ],
     "Al-Monitor": [
@@ -47988,7 +47988,7 @@
     ],
     "NDTV": [
      0,
-     1,
+     2,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -48279,47 +48279,47 @@
    }
   },
   "2026-12-27": {
-   "total": 182,
-   "news": 182,
+   "total": 215,
+   "news": 215,
    "articles": 0,
    "positive": 0,
-   "neutral": 182,
+   "neutral": 215,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 36,
     "US": 36,
-    "GB": 26,
+    "GB": 28,
     "FR": 1,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 9,
-    "Arab News": 29,
+    "https://houseofsaud.com/": 11,
+    "Arab News": 32,
     "Al-Monitor": 8,
     "The New York Times": 22,
-    "Reuters": 15,
+    "Reuters": 18,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
     "Nacionale": 1,
-    "Anadolu Ajansı": 4,
+    "Anadolu Ajansı": 5,
     "Jordan Times": 1,
-    "thecradle.co": 1,
+    "thecradle.co": 2,
     "اسلام تايمز": 1,
     "WSJ": 2,
     "Bloomberg.com": 2,
     "The Guardian": 5,
-    "BBC": 3,
+    "BBC": 4,
     "Financial Times": 3,
     "New Age BD": 1,
     "صحيفة سبق الإلكترونية": 1,
     "Egypt Today": 1,
     "Gulf Business": 1,
     "Organiser": 1,
-    "صوت الإمارات": 1,
-    "Egypt Independent": 1,
+    "صوت الإمارات": 2,
+    "Egypt Independent": 2,
     "Khaama Press": 1,
     "Breaking Travel News": 1,
     "Middle East Eye": 2,
@@ -48339,7 +48339,7 @@
     "Kuwait Times": 1,
     "Travel & Tourism News Middle East": 1,
     "NDTV": 1,
-    "Howl.link": 1,
+    "Howl.link": 2,
     "Sada Elbalad English": 1,
     "Latest news from Azerbaijan": 1,
     "Mena FN": 1,
@@ -48352,7 +48352,7 @@
     "The Washington Post": 1,
     "Yeni Safak English": 1,
     "Aaj English TV": 1,
-    "Saudi Gazette": 10,
+    "Saudi Gazette": 12,
     "SRN News": 1,
     "Le Monde.fr": 1,
     "Spiegel": 1,
@@ -48366,19 +48366,34 @@
     "Mereja": 1,
     "سانا": 1,
     "The Des Moines Register": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 3,
     "Investing.com India": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "Military.com": 1,
+    "The Independent": 1,
+    "Gulf News": 1,
+    "صحيفة مال": 1,
+    "Times of Oman": 1,
+    "Arageek": 1,
+    "Investing.com": 1,
+    "The Defense Post": 1,
+    "The Peninsula Qatar": 1,
+    "Fana News -": 1,
+    "TodayPress.tv": 1,
+    "Ynetnews": 1,
+    "Al Arabiya English": 1,
+    "www.marketscreener.com": 1,
+    "Informed Comment": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     9,
+     11,
      0
     ],
     "Arab News": [
      0,
-     29,
+     32,
      0
     ],
     "Al-Monitor": [
@@ -48393,7 +48408,7 @@
     ],
     "Reuters": [
      0,
-     15,
+     18,
      0
     ],
     "Geo News": [
@@ -48418,7 +48433,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     4,
+     5,
      0
     ],
     "Jordan Times": [
@@ -48428,7 +48443,7 @@
     ],
     "thecradle.co": [
      0,
-     1,
+     2,
      0
     ],
     "اسلام تايمز": [
@@ -48453,7 +48468,7 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "Financial Times": [
@@ -48488,12 +48503,12 @@
     ],
     "صوت الإمارات": [
      0,
-     1,
+     2,
      0
     ],
     "Egypt Independent": [
      0,
-     1,
+     2,
      0
     ],
     "Khaama Press": [
@@ -48593,7 +48608,7 @@
     ],
     "Howl.link": [
      0,
-     1,
+     2,
      0
     ],
     "Sada Elbalad English": [
@@ -48658,7 +48673,7 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     12,
      0
     ],
     "SRN News": [
@@ -48728,7 +48743,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     3,
      0
     ],
     "Investing.com India": [
@@ -48737,6 +48752,81 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Military.com": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "Times of Oman": [
+     0,
+     1,
+     0
+    ],
+    "Arageek": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "The Peninsula Qatar": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "TodayPress.tv": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Informed Comment": [
      0,
      1,
      0
