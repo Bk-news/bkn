@@ -47501,16 +47501,16 @@
    }
   },
   "2026-12-26": {
-   "total": 428,
-   "news": 427,
+   "total": 430,
+   "news": 429,
    "articles": 1,
    "positive": 0,
-   "neutral": 428,
+   "neutral": 430,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 63,
-    "US": 110,
+    "GB": 64,
+    "US": 111,
     "SA": 57,
     "FR": 4,
     "HK": 3,
@@ -47536,7 +47536,7 @@
     "BBC": 5,
     "Daryo": 1,
     "Bloomberg.com": 6,
-    "Financial Times": 7,
+    "Financial Times": 8,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
     "https://houseofsaud.com/": 16,
@@ -47604,7 +47604,7 @@
     "شبكة يافا الإخبارية": 2,
     "X": 1,
     "ClashReport": 2,
-    "CNN": 4,
+    "CNN": 5,
     "Al Arabiya English": 1,
     "Latest news from Azerbaijan": 1,
     "The Economist": 1,
@@ -47738,7 +47738,7 @@
     ],
     "Financial Times": [
      0,
-     7,
+     8,
      0
     ],
     "KarloBag.eu": [
@@ -48078,7 +48078,7 @@
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "Al Arabiya English": [
@@ -48279,27 +48279,27 @@
    }
   },
   "2026-12-27": {
-   "total": 241,
-   "news": 241,
+   "total": 279,
+   "news": 279,
    "articles": 0,
    "positive": 0,
-   "neutral": 241,
+   "neutral": 279,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 38,
-    "US": 45,
-    "GB": 32,
+    "SA": 48,
+    "US": 56,
+    "GB": 40,
     "FR": 1,
-    "DE": 1
+    "DE": 2
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 11,
-    "Arab News": 36,
-    "Al-Monitor": 9,
-    "The New York Times": 26,
-    "Reuters": 20,
+    "https://houseofsaud.com/": 12,
+    "Arab News": 46,
+    "Al-Monitor": 10,
+    "The New York Times": 34,
+    "Reuters": 28,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48352,21 +48352,21 @@
     "The Washington Post": 1,
     "Yeni Safak English": 1,
     "Aaj English TV": 1,
-    "Saudi Gazette": 13,
+    "Saudi Gazette": 14,
     "SRN News": 1,
     "Le Monde.fr": 1,
-    "Spiegel": 1,
+    "Spiegel": 2,
     "Haberler.com": 1,
     "وكالة الأنباء السعودية": 2,
     "Taipei Times": 1,
     "Raw Story": 1,
     "The Times of Israel": 1,
     "Voice of Nigeria": 1,
-    "Breakingthenews.net": 1,
+    "Breakingthenews.net": 2,
     "Mereja": 1,
     "سانا": 1,
     "The Des Moines Register": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 4,
     "Investing.com India": 1,
     "Yahoo Sports": 1,
     "Military.com": 1,
@@ -48387,32 +48387,37 @@
     "Xinhua": 1,
     "Yemen Online": 1,
     "thenationalnews.com": 1,
-    "Egyptian Gazette": 1
+    "Egyptian Gazette": 1,
+    "Daily News Egypt": 1,
+    "CNN": 2,
+    "The Maritime Executive": 1,
+    "www.unian.info": 1,
+    "WSAU": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     11,
+     12,
      0
     ],
     "Arab News": [
      0,
-     36,
+     46,
      0
     ],
     "Al-Monitor": [
      0,
-     9,
+     10,
      0
     ],
     "The New York Times": [
      0,
-     26,
+     34,
      0
     ],
     "Reuters": [
      0,
-     20,
+     28,
      0
     ],
     "Geo News": [
@@ -48677,7 +48682,7 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     14,
      0
     ],
     "SRN News": [
@@ -48692,7 +48697,7 @@
     ],
     "Spiegel": [
      0,
-     1,
+     2,
      0
     ],
     "Haberler.com": [
@@ -48727,7 +48732,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     1,
+     2,
      0
     ],
     "Mereja": [
@@ -48747,7 +48752,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     4,
      0
     ],
     "Investing.com India": [
@@ -48851,6 +48856,31 @@
      0
     ],
     "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Daily News Egypt": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "The Maritime Executive": [
+     0,
+     1,
+     0
+    ],
+    "www.unian.info": [
+     0,
+     1,
+     0
+    ],
+    "WSAU": [
      0,
      1,
      0
