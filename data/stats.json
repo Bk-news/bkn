@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 334,
-   "news": 334,
+   "total": 336,
+   "news": 336,
    "articles": 0,
    "positive": 0,
-   "neutral": 334,
+   "neutral": 336,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -48404,7 +48404,9 @@
     "Washington Times": 1,
     "SPOTV NOW": 1,
     "Hiiraan Online": 1,
-    "The Eastleigh Voice": 1
+    "The Eastleigh Voice": 1,
+    "Yahoo": 1,
+    "مركز سوث24": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48953,6 +48955,16 @@
      0
     ],
     "The Eastleigh Voice": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "مركز سوث24": [
      0,
      1,
      0
