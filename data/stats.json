@@ -48267,11 +48267,11 @@
    }
   },
   "2026-12-27": {
-   "total": 18,
-   "news": 18,
+   "total": 19,
+   "news": 19,
    "articles": 0,
    "positive": 0,
-   "neutral": 18,
+   "neutral": 19,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -48291,7 +48291,8 @@
     "UA.NEWS": 1,
     "Nacionale": 1,
     "Anadolu Ajansı": 1,
-    "Jordan Times": 1
+    "Jordan Times": 1,
+    "thecradle.co": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48345,6 +48346,11 @@
      0
     ],
     "Jordan Times": [
+     0,
+     1,
+     0
+    ],
+    "thecradle.co": [
      0,
      1,
      0
