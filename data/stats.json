@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 316,
-   "news": 316,
+   "total": 317,
+   "news": 317,
    "articles": 0,
    "positive": 0,
-   "neutral": 316,
+   "neutral": 317,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -48399,7 +48399,8 @@
     "ClashReport": 1,
     "IntelliNews": 1,
     "Formula 1": 1,
-    "The Japan Times": 1
+    "The Japan Times": 1,
+    "Arab News PK": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48923,6 +48924,11 @@
      0
     ],
     "The Japan Times": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
      0,
      1,
      0
