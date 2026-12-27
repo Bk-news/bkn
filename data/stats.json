@@ -47501,15 +47501,15 @@
    }
   },
   "2026-12-26": {
-   "total": 417,
-   "news": 416,
+   "total": 419,
+   "news": 418,
    "articles": 1,
    "positive": 0,
-   "neutral": 417,
+   "neutral": 419,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 60,
+    "GB": 62,
     "US": 107,
     "SA": 56,
     "FR": 3,
@@ -47536,7 +47536,7 @@
     "BBC": 5,
     "Daryo": 1,
     "Bloomberg.com": 6,
-    "Financial Times": 5,
+    "Financial Times": 7,
     "KarloBag.eu": 1,
     "Oil & Gas Middle East": 2,
     "https://houseofsaud.com/": 16,
@@ -47737,7 +47737,7 @@
     ],
     "Financial Times": [
      0,
-     5,
+     7,
      0
     ],
     "KarloBag.eu": [
@@ -48273,11 +48273,11 @@
    }
   },
   "2026-12-27": {
-   "total": 85,
-   "news": 85,
+   "total": 86,
+   "news": 86,
    "articles": 0,
    "positive": 0,
-   "neutral": 85,
+   "neutral": 86,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -48331,7 +48331,8 @@
     "Kuwait Times": 1,
     "Travel & Tourism News Middle East": 1,
     "NDTV": 1,
-    "Howl.link": 1
+    "Howl.link": 1,
+    "Sada Elbalad English": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48555,6 +48556,11 @@
      0
     ],
     "Howl.link": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
      0,
      1,
      0
