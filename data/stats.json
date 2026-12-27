@@ -47501,11 +47501,11 @@
    }
   },
   "2026-12-26": {
-   "total": 399,
-   "news": 398,
+   "total": 400,
+   "news": 399,
    "articles": 1,
    "positive": 0,
-   "neutral": 399,
+   "neutral": 400,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -47640,7 +47640,8 @@
     "Nacionale": 1,
     "Iran International": 2,
     "Fana News -": 1,
-    "www.indiagazette.com": 1
+    "www.indiagazette.com": 1,
+    "The Tribune": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48254,6 +48255,11 @@
      0
     ],
     "www.indiagazette.com": [
+     0,
+     1,
+     0
+    ],
+    "The Tribune": [
      0,
      1,
      0
