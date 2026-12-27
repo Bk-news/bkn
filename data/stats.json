@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 234,
-   "news": 234,
+   "total": 236,
+   "news": 236,
    "articles": 0,
    "positive": 0,
-   "neutral": 234,
+   "neutral": 236,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -48325,7 +48325,7 @@
     "Middle East Eye": 2,
     "Ammon News": 1,
     "Kurdistan24": 1,
-    "ABNA English": 6,
+    "ABNA English": 7,
     "Flightradar24": 1,
     "Türkiye Today": 2,
     "TradeArabia": 1,
@@ -48386,7 +48386,8 @@
     "Informed Comment": 1,
     "Xinhua": 1,
     "Yemen Online": 1,
-    "thenationalnews.com": 1
+    "thenationalnews.com": 1,
+    "Egyptian Gazette": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48541,7 +48542,7 @@
     ],
     "ABNA English": [
      0,
-     6,
+     7,
      0
     ],
     "Flightradar24": [
@@ -48845,6 +48846,11 @@
      0
     ],
     "thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
      0,
      1,
      0
