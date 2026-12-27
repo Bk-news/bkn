@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 433,
-   "news": 432,
+   "total": 434,
+   "news": 433,
    "articles": 1,
    "positive": 0,
-   "neutral": 433,
+   "neutral": 434,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 64,
     "US": 113,
-    "SA": 58,
+    "SA": 59,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 56,
+    "Arab News": 57,
     "Mid-Day": 1,
     "Reuters": 46,
     "Al-Monitor": 17,
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "Mid-Day": [
@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 318,
-   "news": 318,
+   "total": 322,
+   "news": 322,
    "articles": 0,
    "positive": 0,
-   "neutral": 318,
+   "neutral": 322,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 54,
-    "US": 64,
+    "US": 67,
     "GB": 44,
     "FR": 1,
     "DE": 2
@@ -48298,7 +48298,7 @@
     "https://houseofsaud.com/": 15,
     "Arab News": 53,
     "Al-Monitor": 10,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "Reuters": 31,
     "Geo News": 1,
     "The Express Tribune": 2,
@@ -48309,7 +48309,7 @@
     "thecradle.co": 2,
     "اسلام تايمز": 1,
     "WSJ": 6,
-    "Bloomberg.com": 2,
+    "Bloomberg.com": 4,
     "The Guardian": 5,
     "BBC": 6,
     "Financial Times": 4,
@@ -48400,7 +48400,8 @@
     "IntelliNews": 1,
     "Formula 1": 1,
     "The Japan Times": 1,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "Washington Times": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48420,7 +48421,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "Reuters": [
@@ -48475,7 +48476,7 @@
     ],
     "Bloomberg.com": [
      0,
-     2,
+     4,
      0
     ],
     "The Guardian": [
@@ -48929,6 +48930,11 @@
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Washington Times": [
      0,
      1,
      0
