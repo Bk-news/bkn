@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 430,
-   "news": 429,
+   "total": 433,
+   "news": 432,
    "articles": 1,
    "positive": 0,
-   "neutral": 430,
+   "neutral": 433,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 64,
-    "US": 111,
-    "SA": 57,
+    "US": 113,
+    "SA": 58,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47520,7 +47520,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 4,
-    "The New York Times": 81,
+    "The New York Times": 83,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 3,
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 55,
+    "Arab News": 56,
     "Mid-Day": 1,
     "Reuters": 46,
     "Al-Monitor": 17,
@@ -47658,7 +47658,7 @@
     ],
     "The New York Times": [
      0,
-     81,
+     83,
      0
     ],
     "The Times of India": [
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     55,
+     56,
      0
     ],
     "Mid-Day": [
@@ -48279,32 +48279,32 @@
    }
   },
   "2026-12-27": {
-   "total": 279,
-   "news": 279,
+   "total": 316,
+   "news": 316,
    "articles": 0,
    "positive": 0,
-   "neutral": 279,
+   "neutral": 316,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 48,
-    "US": 56,
-    "GB": 40,
+    "SA": 54,
+    "US": 64,
+    "GB": 43,
     "FR": 1,
     "DE": 2
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 12,
-    "Arab News": 46,
+    "https://houseofsaud.com/": 15,
+    "Arab News": 53,
     "Al-Monitor": 10,
-    "The New York Times": 34,
-    "Reuters": 28,
+    "The New York Times": 42,
+    "Reuters": 31,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
     "Nacionale": 1,
-    "Anadolu Ajansı": 5,
+    "Anadolu Ajansı": 6,
     "Jordan Times": 1,
     "thecradle.co": 2,
     "اسلام تايمز": 1,
@@ -48352,12 +48352,12 @@
     "The Washington Post": 1,
     "Yeni Safak English": 1,
     "Aaj English TV": 1,
-    "Saudi Gazette": 14,
+    "Saudi Gazette": 15,
     "SRN News": 1,
     "Le Monde.fr": 1,
     "Spiegel": 2,
     "Haberler.com": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 4,
     "Taipei Times": 1,
     "Raw Story": 1,
     "The Times of Israel": 1,
@@ -48366,15 +48366,15 @@
     "Mereja": 1,
     "سانا": 1,
     "The Des Moines Register": 1,
-    "ASHARQ AL-AWSAT English": 4,
+    "ASHARQ AL-AWSAT English": 5,
     "Investing.com India": 1,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 2,
     "Military.com": 1,
     "The Independent": 1,
-    "Gulf News": 1,
+    "Gulf News": 2,
     "صحيفة مال": 1,
     "Times of Oman": 1,
-    "Arageek": 1,
+    "Arageek": 2,
     "Investing.com": 1,
     "The Defense Post": 1,
     "The Peninsula Qatar": 1,
@@ -48388,21 +48388,28 @@
     "Yemen Online": 1,
     "thenationalnews.com": 1,
     "Egyptian Gazette": 1,
-    "Daily News Egypt": 1,
+    "Daily News Egypt": 2,
     "CNN": 2,
     "The Maritime Executive": 1,
     "www.unian.info": 1,
-    "WSAU": 1
+    "WSAU": 1,
+    "gCaptain": 1,
+    "Madhyamam": 1,
+    "Superpower Daily": 1,
+    "ClashReport": 1,
+    "IntelliNews": 1,
+    "Formula 1": 1,
+    "The Japan Times": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     12,
+     15,
      0
     ],
     "Arab News": [
      0,
-     46,
+     53,
      0
     ],
     "Al-Monitor": [
@@ -48412,12 +48419,12 @@
     ],
     "The New York Times": [
      0,
-     34,
+     42,
      0
     ],
     "Reuters": [
      0,
-     28,
+     31,
      0
     ],
     "Geo News": [
@@ -48442,7 +48449,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     5,
+     6,
      0
     ],
     "Jordan Times": [
@@ -48682,7 +48689,7 @@
     ],
     "Saudi Gazette": [
      0,
-     14,
+     15,
      0
     ],
     "SRN News": [
@@ -48707,7 +48714,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     4,
      0
     ],
     "Taipei Times": [
@@ -48752,7 +48759,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "Investing.com India": [
@@ -48762,7 +48769,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     2,
      0
     ],
     "Military.com": [
@@ -48777,7 +48784,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "صحيفة مال": [
@@ -48792,7 +48799,7 @@
     ],
     "Arageek": [
      0,
-     1,
+     2,
      0
     ],
     "Investing.com": [
@@ -48862,7 +48869,7 @@
     ],
     "Daily News Egypt": [
      0,
-     1,
+     2,
      0
     ],
     "CNN": [
@@ -48881,6 +48888,41 @@
      0
     ],
     "WSAU": [
+     0,
+     1,
+     0
+    ],
+    "gCaptain": [
+     0,
+     1,
+     0
+    ],
+    "Madhyamam": [
+     0,
+     1,
+     0
+    ],
+    "Superpower Daily": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "The Japan Times": [
      0,
      1,
      0
