@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 324,
-   "news": 324,
+   "total": 326,
+   "news": 326,
    "articles": 0,
    "positive": 0,
-   "neutral": 324,
+   "neutral": 326,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -48401,7 +48401,9 @@
     "Formula 1": 1,
     "The Japan Times": 1,
     "Arab News PK": 1,
-    "Washington Times": 1
+    "Washington Times": 1,
+    "SPOTV NOW": 1,
+    "Hiiraan Online": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48935,6 +48937,16 @@
      0
     ],
     "Washington Times": [
+     0,
+     1,
+     0
+    ],
+    "SPOTV NOW": [
+     0,
+     1,
+     0
+    ],
+    "Hiiraan Online": [
      0,
      1,
      0
