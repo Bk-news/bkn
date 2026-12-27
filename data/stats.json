@@ -48273,22 +48273,22 @@
    }
   },
   "2026-12-27": {
-   "total": 97,
-   "news": 97,
+   "total": 100,
+   "news": 100,
    "articles": 0,
    "positive": 0,
-   "neutral": 97,
+   "neutral": 100,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 11,
-    "US": 17,
+    "SA": 12,
+    "US": 18,
     "GB": 8
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 7,
-    "Arab News": 13,
+    "Arab News": 14,
     "Al-Monitor": 4,
     "The New York Times": 10,
     "Reuters": 1,
@@ -48340,7 +48340,9 @@
     "horn review": 1,
     "AzerNews": 1,
     "Hindustan Times": 1,
-    "AP News": 1
+    "AP News": 1,
+    "The Washington Post": 1,
+    "Yeni Safak English": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48350,7 +48352,7 @@
     ],
     "Arab News": [
      0,
-     13,
+     14,
      0
     ],
     "Al-Monitor": [
@@ -48609,6 +48611,16 @@
      0
     ],
     "AP News": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
      0,
      1,
      0
