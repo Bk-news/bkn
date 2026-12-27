@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 411,
-   "news": 410,
+   "total": 417,
+   "news": 416,
    "articles": 1,
    "positive": 0,
-   "neutral": 411,
+   "neutral": 417,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 60,
-    "US": 105,
-    "SA": 52,
+    "US": 107,
+    "SA": 56,
     "FR": 3,
     "HK": 3,
     "JP": 1
@@ -47520,7 +47520,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 4,
-    "The New York Times": 76,
+    "The New York Times": 78,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 3,
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 50,
+    "Arab News": 54,
     "Mid-Day": 1,
     "Reuters": 45,
     "Al-Monitor": 17,
@@ -47657,7 +47657,7 @@
     ],
     "The New York Times": [
      0,
-     76,
+     78,
      0
     ],
     "The Times of India": [
@@ -47702,7 +47702,7 @@
     ],
     "Arab News": [
      0,
-     50,
+     54,
      0
     ],
     "Mid-Day": [
@@ -48273,11 +48273,11 @@
    }
   },
   "2026-12-27": {
-   "total": 53,
-   "news": 53,
+   "total": 84,
+   "news": 84,
    "articles": 0,
    "positive": 0,
-   "neutral": 53,
+   "neutral": 84,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -48287,7 +48287,7 @@
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 5,
+    "https://houseofsaud.com/": 7,
     "Arab News": 11,
     "Al-Monitor": 4,
     "The New York Times": 10,
@@ -48296,7 +48296,7 @@
     "The Express Tribune": 2,
     "UA.NEWS": 1,
     "Nacionale": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 4,
     "Jordan Times": 1,
     "thecradle.co": 1,
     "اسلام تايمز": 1,
@@ -48308,12 +48308,34 @@
     "New Age BD": 1,
     "صحيفة سبق الإلكترونية": 1,
     "Egypt Today": 1,
-    "Gulf Business": 1
+    "Gulf Business": 1,
+    "Organiser": 1,
+    "صوت الإمارات": 1,
+    "Egypt Independent": 1,
+    "Khaama Press": 1,
+    "Breaking Travel News": 1,
+    "Middle East Eye": 1,
+    "Ammon News": 1,
+    "Kurdistan24": 1,
+    "ABNA English": 6,
+    "Flightradar24": 1,
+    "Türkiye Today": 1,
+    "TradeArabia": 1,
+    "Onmanorama": 1,
+    "Zawya": 1,
+    "www.thenationalnews.com": 1,
+    "8AM Media": 1,
+    "Oil & Gas Middle East": 1,
+    "The Voice of Africa": 1,
+    "Facebook": 1,
+    "Kuwait Times": 1,
+    "Travel & Tourism News Middle East": 1,
+    "NDTV": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     5,
+     7,
      0
     ],
     "Arab News": [
@@ -48358,7 +48380,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     4,
      0
     ],
     "Jordan Times": [
@@ -48417,6 +48439,116 @@
      0
     ],
     "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "Organiser": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Independent": [
+     0,
+     1,
+     0
+    ],
+    "Khaama Press": [
+     0,
+     1,
+     0
+    ],
+    "Breaking Travel News": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Ammon News": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     6,
+     0
+    ],
+    "Flightradar24": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "Onmanorama": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "8AM Media": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas Middle East": [
+     0,
+     1,
+     0
+    ],
+    "The Voice of Africa": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "Travel & Tourism News Middle East": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
      0,
      1,
      0
