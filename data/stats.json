@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 341,
-   "news": 341,
+   "total": 342,
+   "news": 342,
    "articles": 0,
    "positive": 0,
-   "neutral": 341,
+   "neutral": 342,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -48291,7 +48291,8 @@
     "US": 73,
     "GB": 47,
     "FR": 1,
-    "DE": 2
+    "DE": 2,
+    "HK": 1
    },
    "topics": {},
    "sources": {
@@ -48407,7 +48408,8 @@
     "The Eastleigh Voice": 1,
     "Yahoo": 1,
     "مركز سوث24": 1,
-    "Business Insider Africa": 1
+    "Business Insider Africa": 1,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48971,6 +48973,11 @@
      0
     ],
     "Business Insider Africa": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
      0,
      1,
      0
