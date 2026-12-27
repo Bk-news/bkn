@@ -46675,15 +46675,15 @@
    }
   },
   "2026-12-25": {
-   "total": 398,
-   "news": 391,
+   "total": 399,
+   "news": 392,
    "articles": 7,
    "positive": 0,
-   "neutral": 398,
+   "neutral": 399,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "SA": 89,
+    "SA": 90,
     "GB": 60,
     "US": 77,
     "JP": 2,
@@ -46696,7 +46696,7 @@
     "Financial Times": 18,
     "The Telegraph": 1,
     "The New York Times": 48,
-    "Arab News": 74,
+    "Arab News": 75,
     "AP News": 4,
     "WSJ": 3,
     "PBS": 1,
@@ -46850,7 +46850,7 @@
     ],
     "Arab News": [
      0,
-     74,
+     75,
      0
     ],
     "AP News": [
@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 382,
-   "news": 381,
+   "total": 399,
+   "news": 398,
    "articles": 1,
    "positive": 0,
-   "neutral": 382,
+   "neutral": 399,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 54,
-    "US": 93,
-    "SA": 49,
+    "GB": 57,
+    "US": 100,
+    "SA": 51,
     "FR": 3,
     "HK": 3,
     "JP": 1
@@ -47520,7 +47520,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 4,
-    "The New York Times": 67,
+    "The New York Times": 74,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 3,
@@ -47528,10 +47528,10 @@
     "sanad.uk": 2,
     "Borkena": 1,
     "Gulf News": 5,
-    "Saudi Gazette": 13,
-    "Arab News": 48,
+    "Saudi Gazette": 14,
+    "Arab News": 49,
     "Mid-Day": 1,
-    "Reuters": 40,
+    "Reuters": 43,
     "Al-Monitor": 16,
     "BBC": 5,
     "Daryo": 1,
@@ -47564,7 +47564,7 @@
     "Trend News Agency": 1,
     "A Rich Life": 1,
     "International Business Times Australia": 1,
-    "DW.com": 2,
+    "DW.com": 3,
     "houseofsaud.com": 2,
     "Dawan Africa": 2,
     "Le Monde.fr": 2,
@@ -47637,7 +47637,10 @@
     "TRT World": 1,
     "Nikkei Asia": 1,
     "Geo News": 1,
-    "Nacionale": 1
+    "Nacionale": 1,
+    "Iran International": 2,
+    "Fana News -": 1,
+    "www.indiagazette.com": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -47652,7 +47655,7 @@
     ],
     "The New York Times": [
      0,
-     67,
+     74,
      0
     ],
     "The Times of India": [
@@ -47692,12 +47695,12 @@
     ],
     "Saudi Gazette": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
      0,
-     48,
+     49,
      0
     ],
     "Mid-Day": [
@@ -47707,7 +47710,7 @@
     ],
     "Reuters": [
      0,
-     40,
+     43,
      0
     ],
     "Al-Monitor": [
@@ -47872,7 +47875,7 @@
     ],
     "DW.com": [
      0,
-     2,
+     3,
      0
     ],
     "houseofsaud.com": [
@@ -48236,6 +48239,106 @@
      0
     ],
     "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
+     0,
+     2,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "www.indiagazette.com": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-27": {
+   "total": 18,
+   "news": 18,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 18,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "SA": 3,
+    "US": 5,
+    "GB": 1
+   },
+   "topics": {},
+   "sources": {
+    "https://houseofsaud.com/": 3,
+    "Arab News": 3,
+    "Al-Monitor": 1,
+    "The New York Times": 4,
+    "Reuters": 1,
+    "Geo News": 1,
+    "The Express Tribune": 1,
+    "UA.NEWS": 1,
+    "Nacionale": 1,
+    "Anadolu Ajansı": 1,
+    "Jordan Times": 1
+   },
+   "sourceTone": {
+    "https://houseofsaud.com/": [
+     0,
+     3,
+     0
+    ],
+    "Arab News": [
+     0,
+     3,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     4,
+     0
+    ],
+    "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Jordan Times": [
      0,
      1,
      0
