@@ -48273,16 +48273,16 @@
    }
   },
   "2026-12-27": {
-   "total": 96,
-   "news": 96,
+   "total": 97,
+   "news": 97,
    "articles": 0,
    "positive": 0,
-   "neutral": 96,
+   "neutral": 97,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "SA": 11,
-    "US": 16,
+    "US": 17,
     "GB": 8
    },
    "topics": {},
@@ -48339,7 +48339,8 @@
     "Al Jazeera": 1,
     "horn review": 1,
     "AzerNews": 1,
-    "Hindustan Times": 1
+    "Hindustan Times": 1,
+    "AP News": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48603,6 +48604,11 @@
      0
     ],
     "Hindustan Times": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
      0,
      1,
      0
