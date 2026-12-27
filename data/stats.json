@@ -48273,11 +48273,11 @@
    }
   },
   "2026-12-27": {
-   "total": 90,
-   "news": 90,
+   "total": 91,
+   "news": 91,
    "articles": 0,
    "positive": 0,
-   "neutral": 90,
+   "neutral": 91,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -48335,7 +48335,8 @@
     "Sada Elbalad English": 1,
     "Latest news from Azerbaijan": 1,
     "Mena FN": 1,
-    "Deccan Chronicle": 1
+    "Deccan Chronicle": 1,
+    "Al Jazeera": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48579,6 +48580,11 @@
      0
     ],
     "Deccan Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
      0,
      1,
      0
