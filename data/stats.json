@@ -47501,11 +47501,11 @@
    }
   },
   "2026-12-26": {
-   "total": 421,
-   "news": 420,
+   "total": 422,
+   "news": 421,
    "articles": 1,
    "positive": 0,
-   "neutral": 421,
+   "neutral": 422,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -47642,7 +47642,8 @@
     "Fana News -": 1,
     "www.indiagazette.com": 1,
     "The Tribune": 1,
-    "The Washington Post": 1
+    "The Washington Post": 1,
+    "The News Pakistan": 1
    },
    "sourceTone": {
     "Mining.com.au": [
@@ -48269,26 +48270,31 @@
      0,
      1,
      0
+    ],
+    "The News Pakistan": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-27": {
-   "total": 101,
-   "news": 101,
+   "total": 103,
+   "news": 103,
    "articles": 0,
    "positive": 0,
-   "neutral": 101,
+   "neutral": 103,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "SA": 12,
+    "SA": 13,
     "US": 18,
     "GB": 8
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 7,
-    "Arab News": 14,
+    "Arab News": 15,
     "Al-Monitor": 4,
     "The New York Times": 10,
     "Reuters": 1,
@@ -48342,7 +48348,8 @@
     "Hindustan Times": 1,
     "AP News": 1,
     "The Washington Post": 1,
-    "Yeni Safak English": 1
+    "Yeni Safak English": 1,
+    "Aaj English TV": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48352,7 +48359,7 @@
     ],
     "Arab News": [
      0,
-     14,
+     15,
      0
     ],
     "Al-Monitor": [
@@ -48621,6 +48628,11 @@
      0
     ],
     "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "Aaj English TV": [
      0,
      1,
      0
