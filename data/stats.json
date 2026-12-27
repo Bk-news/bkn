@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 216,
-   "news": 216,
+   "total": 219,
+   "news": 219,
    "articles": 0,
    "positive": 0,
-   "neutral": 216,
+   "neutral": 219,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 36,
-    "US": 36,
-    "GB": 28,
+    "US": 37,
+    "GB": 29,
     "FR": 1,
     "DE": 1
    },
@@ -48299,7 +48299,7 @@
     "Arab News": 32,
     "Al-Monitor": 8,
     "The New York Times": 22,
-    "Reuters": 18,
+    "Reuters": 19,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48308,7 +48308,7 @@
     "Jordan Times": 1,
     "thecradle.co": 2,
     "اسلام تايمز": 1,
-    "WSJ": 2,
+    "WSJ": 3,
     "Bloomberg.com": 2,
     "The Guardian": 5,
     "BBC": 4,
@@ -48383,7 +48383,8 @@
     "Ynetnews": 1,
     "Al Arabiya English": 1,
     "www.marketscreener.com": 1,
-    "Informed Comment": 1
+    "Informed Comment": 1,
+    "Xinhua": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48408,7 +48409,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     19,
      0
     ],
     "Geo News": [
@@ -48453,7 +48454,7 @@
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "Bloomberg.com": [
@@ -48827,6 +48828,11 @@
      0
     ],
     "Informed Comment": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
      0,
      1,
      0
