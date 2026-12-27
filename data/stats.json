@@ -47501,18 +47501,18 @@
    }
   },
   "2026-12-26": {
-   "total": 422,
-   "news": 421,
+   "total": 423,
+   "news": 422,
    "articles": 1,
    "positive": 0,
-   "neutral": 422,
+   "neutral": 423,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 62,
     "US": 108,
     "SA": 56,
-    "FR": 3,
+    "FR": 4,
     "HK": 3,
     "JP": 1
    },
@@ -47567,7 +47567,7 @@
     "DW.com": 4,
     "houseofsaud.com": 2,
     "Dawan Africa": 2,
-    "Le Monde.fr": 2,
+    "Le Monde.fr": 3,
     "www.daily-sun.com": 1,
     "AP News": 4,
     "ummid.com": 1,
@@ -47893,7 +47893,7 @@
     ],
     "Le Monde.fr": [
      0,
-     2,
+     3,
      0
     ],
     "www.daily-sun.com": [
@@ -48279,25 +48279,27 @@
    }
   },
   "2026-12-27": {
-   "total": 103,
-   "news": 103,
+   "total": 142,
+   "news": 142,
    "articles": 0,
    "positive": 0,
-   "neutral": 103,
+   "neutral": 142,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "SA": 13,
-    "US": 18,
-    "GB": 8
+    "SA": 23,
+    "US": 28,
+    "GB": 16,
+    "FR": 1,
+    "DE": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 7,
-    "Arab News": 15,
-    "Al-Monitor": 4,
-    "The New York Times": 10,
-    "Reuters": 1,
+    "https://houseofsaud.com/": 8,
+    "Arab News": 20,
+    "Al-Monitor": 8,
+    "The New York Times": 14,
+    "Reuters": 6,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48306,11 +48308,11 @@
     "Jordan Times": 1,
     "thecradle.co": 1,
     "اسلام تايمز": 1,
-    "WSJ": 1,
-    "Bloomberg.com": 1,
-    "The Guardian": 3,
-    "BBC": 2,
-    "Financial Times": 2,
+    "WSJ": 2,
+    "Bloomberg.com": 2,
+    "The Guardian": 4,
+    "BBC": 3,
+    "Financial Times": 3,
     "New Age BD": 1,
     "صحيفة سبق الإلكترونية": 1,
     "Egypt Today": 1,
@@ -48349,32 +48351,43 @@
     "AP News": 1,
     "The Washington Post": 1,
     "Yeni Safak English": 1,
-    "Aaj English TV": 1
+    "Aaj English TV": 1,
+    "Saudi Gazette": 5,
+    "SRN News": 1,
+    "Le Monde.fr": 1,
+    "Spiegel": 1,
+    "Haberler.com": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Taipei Times": 1,
+    "Raw Story": 1,
+    "The Times of Israel": 1,
+    "Voice of Nigeria": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     7,
+     8,
      0
     ],
     "Arab News": [
      0,
-     15,
+     20,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     10,
+     14,
      0
     ],
     "Reuters": [
      0,
-     1,
+     6,
      0
     ],
     "Geo News": [
@@ -48419,27 +48432,27 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg.com": [
      0,
-     1,
+     2,
      0
     ],
     "The Guardian": [
      0,
-     3,
+     4,
      0
     ],
     "BBC": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "New Age BD": [
@@ -48633,6 +48646,61 @@
      0
     ],
     "Aaj English TV": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     5,
+     0
+    ],
+    "SRN News": [
+     0,
+     1,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Taipei Times": [
+     0,
+     1,
+     0
+    ],
+    "Raw Story": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Voice of Nigeria": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
