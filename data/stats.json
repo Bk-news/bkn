@@ -48273,11 +48273,11 @@
    }
   },
   "2026-12-27": {
-   "total": 84,
-   "news": 84,
+   "total": 85,
+   "news": 85,
    "articles": 0,
    "positive": 0,
-   "neutral": 84,
+   "neutral": 85,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -48330,7 +48330,8 @@
     "Facebook": 1,
     "Kuwait Times": 1,
     "Travel & Tourism News Middle East": 1,
-    "NDTV": 1
+    "NDTV": 1,
+    "Howl.link": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48549,6 +48550,11 @@
      0
     ],
     "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "Howl.link": [
      0,
      1,
      0
