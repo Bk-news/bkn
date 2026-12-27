@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 330,
-   "news": 330,
+   "total": 333,
+   "news": 333,
    "articles": 0,
    "positive": 0,
-   "neutral": 330,
+   "neutral": 333,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "SA": 56,
-    "US": 68,
-    "GB": 45,
+    "US": 70,
+    "GB": 46,
     "FR": 1,
     "DE": 2
    },
@@ -48299,7 +48299,7 @@
     "Arab News": 55,
     "Al-Monitor": 10,
     "The New York Times": 44,
-    "Reuters": 32,
+    "Reuters": 33,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48389,7 +48389,7 @@
     "thenationalnews.com": 1,
     "Egyptian Gazette": 1,
     "Daily News Egypt": 2,
-    "CNN": 2,
+    "CNN": 4,
     "The Maritime Executive": 1,
     "www.unian.info": 1,
     "WSAU": 1,
@@ -48429,7 +48429,7 @@
     ],
     "Reuters": [
      0,
-     32,
+     33,
      0
     ],
     "Geo News": [
@@ -48879,7 +48879,7 @@
     ],
     "CNN": [
      0,
-     2,
+     4,
      0
     ],
     "The Maritime Executive": [
