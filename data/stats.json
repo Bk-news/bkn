@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 434,
-   "news": 433,
+   "total": 435,
+   "news": 434,
    "articles": 1,
    "positive": 0,
-   "neutral": 434,
+   "neutral": 435,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 64,
     "US": 113,
-    "SA": 59,
+    "SA": 60,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 57,
+    "Arab News": 58,
     "Mid-Day": 1,
     "Reuters": 46,
     "Al-Monitor": 17,
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     57,
+     58,
      0
     ],
     "Mid-Day": [
@@ -48279,27 +48279,27 @@
    }
   },
   "2026-12-27": {
-   "total": 326,
-   "news": 326,
+   "total": 330,
+   "news": 330,
    "articles": 0,
    "positive": 0,
-   "neutral": 326,
+   "neutral": 330,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 54,
+    "SA": 56,
     "US": 68,
-    "GB": 44,
+    "GB": 45,
     "FR": 1,
     "DE": 2
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 15,
-    "Arab News": 53,
+    "Arab News": 55,
     "Al-Monitor": 10,
     "The New York Times": 44,
-    "Reuters": 31,
+    "Reuters": 32,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48403,7 +48403,8 @@
     "Arab News PK": 1,
     "Washington Times": 1,
     "SPOTV NOW": 1,
-    "Hiiraan Online": 1
+    "Hiiraan Online": 1,
+    "The Eastleigh Voice": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48413,7 +48414,7 @@
     ],
     "Arab News": [
      0,
-     53,
+     55,
      0
     ],
     "Al-Monitor": [
@@ -48428,7 +48429,7 @@
     ],
     "Reuters": [
      0,
-     31,
+     32,
      0
     ],
     "Geo News": [
@@ -48947,6 +48948,11 @@
      0
     ],
     "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "The Eastleigh Voice": [
      0,
      1,
      0
