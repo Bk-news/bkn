@@ -48279,27 +48279,27 @@
    }
   },
   "2026-12-27": {
-   "total": 142,
-   "news": 142,
+   "total": 182,
+   "news": 182,
    "articles": 0,
    "positive": 0,
-   "neutral": 142,
+   "neutral": 182,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "SA": 23,
-    "US": 28,
-    "GB": 16,
+    "SA": 36,
+    "US": 36,
+    "GB": 26,
     "FR": 1,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 8,
-    "Arab News": 20,
+    "https://houseofsaud.com/": 9,
+    "Arab News": 29,
     "Al-Monitor": 8,
-    "The New York Times": 14,
-    "Reuters": 6,
+    "The New York Times": 22,
+    "Reuters": 15,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48310,7 +48310,7 @@
     "اسلام تايمز": 1,
     "WSJ": 2,
     "Bloomberg.com": 2,
-    "The Guardian": 4,
+    "The Guardian": 5,
     "BBC": 3,
     "Financial Times": 3,
     "New Age BD": 1,
@@ -48322,7 +48322,7 @@
     "Egypt Independent": 1,
     "Khaama Press": 1,
     "Breaking Travel News": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "Ammon News": 1,
     "Kurdistan24": 1,
     "ABNA English": 6,
@@ -48352,7 +48352,7 @@
     "The Washington Post": 1,
     "Yeni Safak English": 1,
     "Aaj English TV": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 10,
     "SRN News": 1,
     "Le Monde.fr": 1,
     "Spiegel": 1,
@@ -48362,17 +48362,23 @@
     "Raw Story": 1,
     "The Times of Israel": 1,
     "Voice of Nigeria": 1,
-    "Breakingthenews.net": 1
+    "Breakingthenews.net": 1,
+    "Mereja": 1,
+    "سانا": 1,
+    "The Des Moines Register": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Investing.com India": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     8,
+     9,
      0
     ],
     "Arab News": [
      0,
-     20,
+     29,
      0
     ],
     "Al-Monitor": [
@@ -48382,12 +48388,12 @@
     ],
     "The New York Times": [
      0,
-     14,
+     22,
      0
     ],
     "Reuters": [
      0,
-     6,
+     15,
      0
     ],
     "Geo News": [
@@ -48442,7 +48448,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     5,
      0
     ],
     "BBC": [
@@ -48502,7 +48508,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "Ammon News": [
@@ -48652,7 +48658,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     10,
      0
     ],
     "SRN News": [
@@ -48701,6 +48707,36 @@
      0
     ],
     "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Mereja": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "The Des Moines Register": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com India": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
