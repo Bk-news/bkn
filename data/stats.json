@@ -49057,15 +49057,15 @@
    }
   },
   "2026-12-28": {
-   "total": 269,
-   "news": 268,
+   "total": 273,
+   "news": 272,
    "articles": 1,
    "positive": 0,
-   "neutral": 269,
+   "neutral": 273,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 37,
+    "GB": 39,
     "US": 69,
     "SA": 50,
     "HK": 2,
@@ -49077,7 +49077,7 @@
     "Reuters": 26,
     "CASRAI": 1,
     "Bloomberg.com": 12,
-    "Arab News": 36,
+    "Arab News": 37,
     "The New York Times": 37,
     "The Washington Post": 2,
     "Saudi Gazette": 21,
@@ -49087,7 +49087,7 @@
     "WSJ": 3,
     "South China Morning Post": 2,
     "Chosunbiz": 1,
-    "Financial Times": 5,
+    "Financial Times": 7,
     "PressTV": 1,
     "Bioengineer.org": 2,
     "Retail News Asia": 1,
@@ -49156,7 +49156,8 @@
     "TravelWires": 1,
     "Mehr News Agency": 1,
     "Formula 1": 1,
-    "Ednews.net": 1
+    "Ednews.net": 1,
+    "アラブニュース": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49181,7 +49182,7 @@
     ],
     "Arab News": [
      0,
-     36,
+     37,
      0
     ],
     "The New York Times": [
@@ -49231,7 +49232,7 @@
     ],
     "Financial Times": [
      0,
-     5,
+     7,
      0
     ],
     "PressTV": [
@@ -49575,6 +49576,11 @@
      0
     ],
     "Ednews.net": [
+     0,
+     1,
+     0
+    ],
+    "アラブニュース": [
      0,
      1,
      0
