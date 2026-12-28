@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 278,
-   "news": 277,
+   "total": 280,
+   "news": 279,
    "articles": 1,
    "positive": 0,
-   "neutral": 278,
+   "neutral": 280,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 39,
+    "GB": 40,
     "US": 72,
     "SA": 51,
     "HK": 2,
@@ -49080,7 +49080,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 16,
-    "Reuters": 26,
+    "Reuters": 27,
     "CASRAI": 1,
     "Bloomberg.com": 12,
     "Arab News": 37,
@@ -49164,7 +49164,8 @@
     "Formula 1": 1,
     "Ednews.net": 1,
     "アラブニュース": 1,
-    "Yakın Doğu Haber": 1
+    "Yakın Doğu Haber": 1,
+    "Aerospace Global News": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49174,7 +49175,7 @@
     ],
     "Reuters": [
      0,
-     26,
+     27,
      0
     ],
     "CASRAI": [
@@ -49593,6 +49594,11 @@
      0
     ],
     "Yakın Doğu Haber": [
+     0,
+     1,
+     0
+    ],
+    "Aerospace Global News": [
      0,
      1,
      0
