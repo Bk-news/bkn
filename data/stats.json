@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 438,
-   "news": 437,
+   "total": 442,
+   "news": 441,
    "articles": 1,
    "positive": 0,
-   "neutral": 438,
+   "neutral": 442,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 64,
     "US": 115,
-    "SA": 61,
+    "SA": 65,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 59,
+    "Arab News": 63,
     "Mid-Day": 1,
     "Reuters": 46,
     "Al-Monitor": 17,
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     63,
      0
     ],
     "Mid-Day": [
@@ -48279,39 +48279,39 @@
    }
   },
   "2026-12-27": {
-   "total": 343,
-   "news": 343,
+   "total": 377,
+   "news": 377,
    "articles": 0,
    "positive": 0,
-   "neutral": 343,
+   "neutral": 377,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "SA": 56,
-    "US": 73,
-    "GB": 47,
-    "FR": 1,
+    "SA": 59,
+    "US": 87,
+    "GB": 52,
+    "FR": 2,
     "DE": 2,
     "HK": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 16,
-    "Arab News": 55,
-    "Al-Monitor": 10,
-    "The New York Times": 47,
-    "Reuters": 33,
+    "https://houseofsaud.com/": 18,
+    "Arab News": 58,
+    "Al-Monitor": 11,
+    "The New York Times": 58,
+    "Reuters": 37,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
     "Nacionale": 1,
-    "Anadolu Ajansı": 7,
+    "Anadolu Ajansı": 8,
     "Jordan Times": 1,
     "thecradle.co": 2,
     "اسلام تايمز": 1,
-    "WSJ": 6,
-    "Bloomberg.com": 4,
-    "The Guardian": 5,
+    "WSJ": 7,
+    "Bloomberg.com": 5,
+    "The Guardian": 6,
     "BBC": 6,
     "Financial Times": 5,
     "New Age BD": 2,
@@ -48319,11 +48319,11 @@
     "Egypt Today": 1,
     "Gulf Business": 1,
     "Organiser": 1,
-    "صوت الإمارات": 2,
+    "صوت الإمارات": 3,
     "Egypt Independent": 2,
     "Khaama Press": 1,
     "Breaking Travel News": 1,
-    "Middle East Eye": 2,
+    "Middle East Eye": 3,
     "Ammon News": 1,
     "Kurdistan24": 1,
     "ABNA English": 7,
@@ -48340,7 +48340,7 @@
     "Kuwait Times": 1,
     "Travel & Tourism News Middle East": 1,
     "NDTV": 1,
-    "Howl.link": 2,
+    "Howl.link": 3,
     "Sada Elbalad English": 1,
     "Latest news from Azerbaijan": 1,
     "Mena FN": 1,
@@ -48353,7 +48353,7 @@
     "The Washington Post": 1,
     "Yeni Safak English": 1,
     "Aaj English TV": 1,
-    "Saudi Gazette": 15,
+    "Saudi Gazette": 16,
     "SRN News": 1,
     "Le Monde.fr": 1,
     "Spiegel": 2,
@@ -48363,7 +48363,7 @@
     "Raw Story": 1,
     "The Times of Israel": 1,
     "Voice of Nigeria": 1,
-    "Breakingthenews.net": 2,
+    "Breakingthenews.net": 3,
     "Mereja": 1,
     "سانا": 1,
     "The Des Moines Register": 1,
@@ -48409,32 +48409,36 @@
     "Yahoo": 1,
     "مركز سوث24": 1,
     "Business Insider Africa": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "France 24": 1,
+    "WWD": 1,
+    "www.taghribnews.com": 1,
+    "Modern Ghana": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     16,
+     18,
      0
     ],
     "Arab News": [
      0,
-     55,
+     58,
      0
     ],
     "Al-Monitor": [
      0,
-     10,
+     11,
      0
     ],
     "The New York Times": [
      0,
-     47,
+     58,
      0
     ],
     "Reuters": [
      0,
-     33,
+     37,
      0
     ],
     "Geo News": [
@@ -48459,7 +48463,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     7,
+     8,
      0
     ],
     "Jordan Times": [
@@ -48479,17 +48483,17 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Bloomberg.com": [
      0,
-     4,
+     5,
      0
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "BBC": [
@@ -48529,7 +48533,7 @@
     ],
     "صوت الإمارات": [
      0,
-     2,
+     3,
      0
     ],
     "Egypt Independent": [
@@ -48549,7 +48553,7 @@
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "Ammon News": [
@@ -48634,7 +48638,7 @@
     ],
     "Howl.link": [
      0,
-     2,
+     3,
      0
     ],
     "Sada Elbalad English": [
@@ -48699,7 +48703,7 @@
     ],
     "Saudi Gazette": [
      0,
-     15,
+     16,
      0
     ],
     "SRN News": [
@@ -48749,7 +48753,7 @@
     ],
     "Breakingthenews.net": [
      0,
-     2,
+     3,
      0
     ],
     "Mereja": [
@@ -48978,6 +48982,55 @@
      0
     ],
     "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "WWD": [
+     0,
+     1,
+     0
+    ],
+    "www.taghribnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-28": {
+   "total": 2,
+   "news": 2,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 2,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "GB": 1
+   },
+   "topics": {},
+   "sources": {
+    "https://houseofsaud.com/": 1,
+    "Reuters": 1
+   },
+   "sourceTone": {
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
      0,
      1,
      0
