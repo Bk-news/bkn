@@ -47501,16 +47501,16 @@
    }
   },
   "2026-12-26": {
-   "total": 442,
-   "news": 441,
+   "total": 443,
+   "news": 442,
    "articles": 1,
    "positive": 0,
-   "neutral": 442,
+   "neutral": 443,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 64,
-    "US": 115,
+    "US": 116,
     "SA": 65,
     "FR": 4,
     "HK": 3,
@@ -47520,7 +47520,7 @@
    "sources": {
     "Mining.com.au": 1,
     "The Guardian": 4,
-    "The New York Times": 83,
+    "The New York Times": 84,
     "The Times of India": 1,
     "Goal.com": 4,
     "Breakingthenews.net": 3,
@@ -47658,7 +47658,7 @@
     ],
     "The New York Times": [
      0,
-     83,
+     84,
      0
     ],
     "The Times of India": [
@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 377,
-   "news": 377,
+   "total": 382,
+   "news": 382,
    "articles": 0,
    "positive": 0,
-   "neutral": 377,
+   "neutral": 382,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "SA": 59,
-    "US": 87,
+    "US": 88,
     "GB": 52,
     "FR": 2,
     "DE": 2,
@@ -48299,7 +48299,7 @@
     "https://houseofsaud.com/": 18,
     "Arab News": 58,
     "Al-Monitor": 11,
-    "The New York Times": 58,
+    "The New York Times": 59,
     "Reuters": 37,
     "Geo News": 1,
     "The Express Tribune": 2,
@@ -48328,7 +48328,7 @@
     "Kurdistan24": 1,
     "ABNA English": 7,
     "Flightradar24": 1,
-    "Türkiye Today": 2,
+    "Türkiye Today": 3,
     "TradeArabia": 1,
     "Onmanorama": 1,
     "Zawya": 1,
@@ -48361,11 +48361,11 @@
     "وكالة الأنباء السعودية": 5,
     "Taipei Times": 1,
     "Raw Story": 1,
-    "The Times of Israel": 1,
+    "The Times of Israel": 2,
     "Voice of Nigeria": 1,
     "Breakingthenews.net": 3,
     "Mereja": 1,
-    "سانا": 1,
+    "سانا": 2,
     "The Des Moines Register": 1,
     "ASHARQ AL-AWSAT English": 5,
     "Investing.com India": 1,
@@ -48413,7 +48413,8 @@
     "France 24": 1,
     "WWD": 1,
     "www.taghribnews.com": 1,
-    "Modern Ghana": 1
+    "Modern Ghana": 1,
+    "AFR": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48433,7 +48434,7 @@
     ],
     "The New York Times": [
      0,
-     58,
+     59,
      0
     ],
     "Reuters": [
@@ -48578,7 +48579,7 @@
     ],
     "Türkiye Today": [
      0,
-     2,
+     3,
      0
     ],
     "TradeArabia": [
@@ -48743,7 +48744,7 @@
     ],
     "The Times of Israel": [
      0,
-     1,
+     2,
      0
     ],
     "Voice of Nigeria": [
@@ -48763,7 +48764,7 @@
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "The Des Moines Register": [
@@ -49002,6 +49003,11 @@
      0
     ],
     "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "AFR": [
      0,
      1,
      0
