@@ -49021,11 +49021,11 @@
    }
   },
   "2026-12-28": {
-   "total": 9,
-   "news": 9,
+   "total": 10,
+   "news": 10,
    "articles": 0,
    "positive": 0,
-   "neutral": 9,
+   "neutral": 10,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49042,7 +49042,8 @@
     "Arab News": 1,
     "The New York Times": 1,
     "The Washington Post": 1,
-    "Saudi Gazette": 1
+    "Saudi Gazette": 1,
+    "NewsCord": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49081,6 +49082,11 @@
      0
     ],
     "Saudi Gazette": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
      0,
      1,
      0
