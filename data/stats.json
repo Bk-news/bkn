@@ -47501,15 +47501,15 @@
    }
   },
   "2026-12-26": {
-   "total": 444,
-   "news": 443,
+   "total": 445,
+   "news": 444,
    "articles": 1,
    "positive": 0,
-   "neutral": 444,
+   "neutral": 445,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 64,
+    "GB": 65,
     "US": 116,
     "SA": 66,
     "FR": 4,
@@ -47531,7 +47531,7 @@
     "Saudi Gazette": 14,
     "Arab News": 64,
     "Mid-Day": 1,
-    "Reuters": 46,
+    "Reuters": 47,
     "Al-Monitor": 17,
     "BBC": 5,
     "Daryo": 1,
@@ -47713,7 +47713,7 @@
     ],
     "Reuters": [
      0,
-     46,
+     47,
      0
     ],
     "Al-Monitor": [
@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 396,
-   "news": 396,
+   "total": 399,
+   "news": 399,
    "articles": 0,
    "positive": 0,
-   "neutral": 396,
+   "neutral": 399,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "SA": 61,
+    "SA": 63,
     "US": 95,
-    "GB": 55,
+    "GB": 56,
     "FR": 2,
     "DE": 2,
     "HK": 1
@@ -48297,7 +48297,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 18,
-    "Arab News": 59,
+    "Arab News": 61,
     "Al-Monitor": 11,
     "The New York Times": 65,
     "Reuters": 39,
@@ -48312,7 +48312,7 @@
     "WSJ": 7,
     "Bloomberg.com": 5,
     "The Guardian": 6,
-    "BBC": 6,
+    "BBC": 7,
     "Financial Times": 6,
     "New Age BD": 2,
     "صحيفة سبق الإلكترونية": 1,
@@ -48426,7 +48426,7 @@
     ],
     "Arab News": [
      0,
-     59,
+     61,
      0
     ],
     "Al-Monitor": [
@@ -48501,7 +48501,7 @@
     ],
     "BBC": [
      0,
-     6,
+     7,
      0
     ],
     "Financial Times": [
@@ -49027,39 +49027,52 @@
    }
   },
   "2026-12-28": {
-   "total": 10,
-   "news": 10,
+   "total": 46,
+   "news": 46,
    "articles": 0,
    "positive": 0,
-   "neutral": 10,
+   "neutral": 46,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 2,
-    "US": 3,
-    "SA": 2
+    "GB": 4,
+    "US": 17,
+    "SA": 11,
+    "HK": 2
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 1,
-    "Reuters": 2,
+    "https://houseofsaud.com/": 2,
+    "Reuters": 3,
     "CASRAI": 1,
-    "Bloomberg.com": 1,
-    "Arab News": 1,
-    "The New York Times": 1,
+    "Bloomberg.com": 5,
+    "Arab News": 6,
+    "The New York Times": 8,
     "The Washington Post": 1,
-    "Saudi Gazette": 1,
-    "NewsCord": 1
+    "Saudi Gazette": 5,
+    "NewsCord": 1,
+    "Forbes Middle East": 1,
+    "CNN": 2,
+    "WSJ": 1,
+    "South China Morning Post": 2,
+    "Chosunbiz": 1,
+    "Financial Times": 1,
+    "PressTV": 1,
+    "Bioengineer.org": 1,
+    "Retail News Asia": 1,
+    "Türkiye Today": 1,
+    "PCMag Middle East": 1,
+    "Gulf Business": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Reuters": [
      0,
-     2,
+     3,
      0
     ],
     "CASRAI": [
@@ -49069,17 +49082,17 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     5,
      0
     ],
     "Arab News": [
      0,
-     1,
+     6,
      0
     ],
     "The New York Times": [
      0,
-     1,
+     8,
      0
     ],
     "The Washington Post": [
@@ -49089,10 +49102,70 @@
     ],
     "Saudi Gazette": [
      0,
-     1,
+     5,
      0
     ],
     "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     2,
+     0
+    ],
+    "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     2,
+     0
+    ],
+    "Chosunbiz": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "PressTV": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "Retail News Asia": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "PCMag Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
      0,
      1,
      0
