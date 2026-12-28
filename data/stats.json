@@ -49039,23 +49039,23 @@
    }
   },
   "2026-12-28": {
-   "total": 67,
-   "news": 67,
+   "total": 72,
+   "news": 72,
    "articles": 0,
    "positive": 0,
-   "neutral": 67,
+   "neutral": 72,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 5,
-    "US": 19,
+    "GB": 6,
+    "US": 20,
     "SA": 11,
     "HK": 2
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 7,
-    "Reuters": 3,
+    "Reuters": 4,
     "CASRAI": 1,
     "Bloomberg.com": 5,
     "Arab News": 6,
@@ -49064,7 +49064,7 @@
     "Saudi Gazette": 5,
     "NewsCord": 1,
     "Forbes Middle East": 1,
-    "CNN": 2,
+    "CNN": 3,
     "WSJ": 1,
     "South China Morning Post": 2,
     "Chosunbiz": 1,
@@ -49075,7 +49075,7 @@
     "Türkiye Today": 1,
     "PCMag Middle East": 1,
     "Gulf Business": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "IraqiNews": 1,
     "ABNA English": 3,
     "Anadolu Ajansı": 1,
@@ -49086,7 +49086,9 @@
     "New Age BD": 1,
     "X": 1,
     "BBC": 1,
-    "Diari ARA": 1
+    "Diari ARA": 1,
+    "Fast Company Middle East": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49096,7 +49098,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     4,
      0
     ],
     "CASRAI": [
@@ -49141,7 +49143,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "WSJ": [
@@ -49196,7 +49198,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "IraqiNews": [
@@ -49250,6 +49252,16 @@
      0
     ],
     "Diari ARA": [
+     0,
+     1,
+     0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
