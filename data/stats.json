@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 408,
+   "total": 409,
    "news": 408,
-   "articles": 0,
+   "articles": 1,
    "positive": 0,
-   "neutral": 408,
+   "neutral": 409,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 63,
     "US": 98,
-    "GB": 57,
+    "GB": 58,
     "FR": 2,
     "DE": 2,
     "HK": 1
@@ -48418,7 +48418,8 @@
     "Dairynews.today": 1,
     "Israel Hayom": 1,
     "عرب هاردوير": 1,
-    "Medium": 1
+    "Medium": 1,
+    "The Economist": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49032,6 +49033,11 @@
      0
     ],
     "Medium": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
      0,
      1,
      0
