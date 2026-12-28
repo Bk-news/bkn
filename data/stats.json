@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 424,
-   "news": 422,
+   "total": 425,
+   "news": 423,
    "articles": 2,
    "positive": 0,
-   "neutral": 424,
+   "neutral": 425,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 65,
-    "US": 105,
+    "US": 106,
     "GB": 61,
     "FR": 4,
     "DE": 2,
@@ -48390,7 +48390,7 @@
     "thenationalnews.com": 1,
     "Egyptian Gazette": 1,
     "Daily News Egypt": 2,
-    "CNN": 5,
+    "CNN": 6,
     "The Maritime Executive": 1,
     "www.unian.info": 1,
     "WSAU": 1,
@@ -48896,7 +48896,7 @@
     ],
     "CNN": [
      0,
-     5,
+     6,
      0
     ],
     "The Maritime Executive": [
@@ -49057,11 +49057,11 @@
    }
   },
   "2026-12-28": {
-   "total": 268,
-   "news": 267,
+   "total": 269,
+   "news": 268,
    "articles": 1,
    "positive": 0,
-   "neutral": 268,
+   "neutral": 269,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -49155,7 +49155,8 @@
     "chinadailyhk": 1,
     "TravelWires": 1,
     "Mehr News Agency": 1,
-    "Formula 1": 1
+    "Formula 1": 1,
+    "Ednews.net": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49569,6 +49570,11 @@
      0
     ],
     "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "Ednews.net": [
      0,
      1,
      0
