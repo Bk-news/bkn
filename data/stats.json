@@ -49057,30 +49057,30 @@
    }
   },
   "2026-12-28": {
-   "total": 160,
-   "news": 159,
+   "total": 200,
+   "news": 199,
    "articles": 1,
    "positive": 0,
-   "neutral": 160,
+   "neutral": 200,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "GB": 25,
-    "US": 51,
-    "SA": 31,
+    "GB": 35,
+    "US": 61,
+    "SA": 41,
     "HK": 2,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 9,
-    "Reuters": 13,
+    "https://houseofsaud.com/": 10,
+    "Reuters": 23,
     "CASRAI": 1,
     "Bloomberg.com": 10,
-    "Arab News": 16,
-    "The New York Times": 21,
+    "Arab News": 26,
+    "The New York Times": 30,
     "The Washington Post": 2,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 17,
     "NewsCord": 1,
     "Forbes Middle East": 1,
     "CNN": 4,
@@ -49094,7 +49094,7 @@
     "Türkiye Today": 1,
     "PCMag Middle East": 1,
     "Gulf Business": 1,
-    "ASHARQ AL-AWSAT English": 3,
+    "ASHARQ AL-AWSAT English": 5,
     "IraqiNews": 1,
     "ABNA English": 3,
     "Anadolu Ajansı": 1,
@@ -49111,7 +49111,7 @@
     "TradeArabia": 1,
     "매일경제": 1,
     "Spiegel": 1,
-    "Al-Monitor": 5,
+    "Al-Monitor": 6,
     "AP News": 5,
     "The Guardian": 1,
     "Foreign Policy": 1,
@@ -49123,17 +49123,23 @@
     "SpaceNews": 1,
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
-    "The Voice of Africa": 1
+    "The Voice of Africa": 1,
+    "EnergyNow.com": 1,
+    "驻牙买加大使馆": 1,
+    "Arab News PK": 1,
+    "Yahoo Sports": 1,
+    "Goal.com": 1,
+    "Dealroom": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     9,
+     10,
      0
     ],
     "Reuters": [
      0,
-     13,
+     23,
      0
     ],
     "CASRAI": [
@@ -49148,12 +49154,12 @@
     ],
     "Arab News": [
      0,
-     16,
+     26,
      0
     ],
     "The New York Times": [
      0,
-     21,
+     30,
      0
     ],
     "The Washington Post": [
@@ -49163,7 +49169,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     17,
      0
     ],
     "NewsCord": [
@@ -49233,7 +49239,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     3,
+     5,
      0
     ],
     "IraqiNews": [
@@ -49318,7 +49324,7 @@
     ],
     "Al-Monitor": [
      0,
-     5,
+     6,
      0
     ],
     "AP News": [
@@ -49377,6 +49383,36 @@
      0
     ],
     "The Voice of Africa": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
+     0,
+     1,
+     0
+    ],
+    "驻牙买加大使馆": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Dealroom": [
      0,
      1,
      0
