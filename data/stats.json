@@ -49063,13 +49063,13 @@
    }
   },
   "2026-12-28": {
-   "total": 277,
-   "news": 276,
+   "total": 278,
+   "news": 277,
    "articles": 1,
    "positive": 0,
-   "neutral": 277,
+   "neutral": 278,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 4,
    "countries": {
     "GB": 39,
     "US": 72,
@@ -49163,7 +49163,8 @@
     "Mehr News Agency": 1,
     "Formula 1": 1,
     "Ednews.net": 1,
-    "アラブニュース": 1
+    "アラブニュース": 1,
+    "Yakın Doğu Haber": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49587,6 +49588,11 @@
      0
     ],
     "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "Yakın Doğu Haber": [
      0,
      1,
      0
