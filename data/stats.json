@@ -47501,17 +47501,17 @@
    }
   },
   "2026-12-26": {
-   "total": 445,
-   "news": 444,
+   "total": 446,
+   "news": 445,
    "articles": 1,
    "positive": 0,
-   "neutral": 445,
+   "neutral": 446,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 65,
     "US": 116,
-    "SA": 66,
+    "SA": 67,
     "FR": 4,
     "HK": 3,
     "JP": 1
@@ -47529,7 +47529,7 @@
     "Borkena": 1,
     "Gulf News": 5,
     "Saudi Gazette": 14,
-    "Arab News": 64,
+    "Arab News": 65,
     "Mid-Day": 1,
     "Reuters": 47,
     "Al-Monitor": 17,
@@ -47703,7 +47703,7 @@
     ],
     "Arab News": [
      0,
-     64,
+     65,
      0
     ],
     "Mid-Day": [
@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 399,
-   "news": 399,
+   "total": 404,
+   "news": 404,
    "articles": 0,
    "positive": 0,
-   "neutral": 399,
+   "neutral": 404,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 63,
-    "US": 95,
+    "US": 96,
     "GB": 56,
     "FR": 2,
     "DE": 2,
@@ -48299,7 +48299,7 @@
     "https://houseofsaud.com/": 18,
     "Arab News": 61,
     "Al-Monitor": 11,
-    "The New York Times": 65,
+    "The New York Times": 66,
     "Reuters": 39,
     "Geo News": 1,
     "The Express Tribune": 2,
@@ -48345,7 +48345,7 @@
     "Latest news from Azerbaijan": 1,
     "Mena FN": 1,
     "Deccan Chronicle": 1,
-    "Al Jazeera": 1,
+    "Al Jazeera": 2,
     "horn review": 1,
     "AzerNews": 1,
     "Hindustan Times": 1,
@@ -48398,7 +48398,7 @@
     "Madhyamam": 1,
     "Superpower Daily": 1,
     "ClashReport": 1,
-    "IntelliNews": 1,
+    "IntelliNews": 2,
     "Formula 1": 1,
     "The Japan Times": 1,
     "Arab News PK": 1,
@@ -48416,7 +48416,9 @@
     "Modern Ghana": 1,
     "AFR": 1,
     "Dairynews.today": 1,
-    "Israel Hayom": 1
+    "Israel Hayom": 1,
+    "عرب هاردوير": 1,
+    "Medium": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -48436,7 +48438,7 @@
     ],
     "The New York Times": [
      0,
-     65,
+     66,
      0
     ],
     "Reuters": [
@@ -48666,7 +48668,7 @@
     ],
     "Al Jazeera": [
      0,
-     1,
+     2,
      0
     ],
     "horn review": [
@@ -48931,7 +48933,7 @@
     ],
     "IntelliNews": [
      0,
-     1,
+     2,
      0
     ],
     "Formula 1": [
@@ -49023,15 +49025,25 @@
      0,
      1,
      0
+    ],
+    "عرب هاردوير": [
+     0,
+     1,
+     0
+    ],
+    "Medium": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-28": {
-   "total": 46,
-   "news": 46,
+   "total": 61,
+   "news": 61,
    "articles": 0,
    "positive": 0,
-   "neutral": 46,
+   "neutral": 61,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49042,7 +49054,7 @@
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 2,
+    "https://houseofsaud.com/": 7,
     "Reuters": 3,
     "CASRAI": 1,
     "Bloomberg.com": 5,
@@ -49062,12 +49074,20 @@
     "Retail News Asia": 1,
     "Türkiye Today": 1,
     "PCMag Middle East": 1,
-    "Gulf Business": 1
+    "Gulf Business": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "IraqiNews": 1,
+    "ABNA English": 3,
+    "Anadolu Ajansı": 1,
+    "Apa.az": 1,
+    "Zawya": 1,
+    "Gulf News": 1,
+    "ClashReport": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     2,
+     7,
      0
     ],
     "Reuters": [
@@ -49166,6 +49186,46 @@
      0
     ],
     "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     3,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Apa.az": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
      0,
      1,
      0
