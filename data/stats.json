@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 391,
-   "news": 391,
+   "total": 392,
+   "news": 392,
    "articles": 0,
    "positive": 0,
-   "neutral": 391,
+   "neutral": 392,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -48414,7 +48414,8 @@
     "WWD": 1,
     "www.taghribnews.com": 1,
     "Modern Ghana": 1,
-    "AFR": 1
+    "AFR": 1,
+    "Dairynews.today": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49011,27 +49012,34 @@
      0,
      1,
      0
+    ],
+    "Dairynews.today": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-28": {
-   "total": 5,
-   "news": 5,
+   "total": 6,
+   "news": 6,
    "articles": 0,
    "positive": 0,
-   "neutral": 5,
+   "neutral": 6,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 2,
-    "US": 1
+    "US": 1,
+    "SA": 1
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 1,
     "Reuters": 2,
     "CASRAI": 1,
-    "Bloomberg.com": 1
+    "Bloomberg.com": 1,
+    "Arab News": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49050,6 +49058,11 @@
      0
     ],
     "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
      0,
      1,
      0
