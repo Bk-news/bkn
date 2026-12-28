@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 425,
-   "news": 423,
+   "total": 426,
+   "news": 424,
    "articles": 2,
    "positive": 0,
-   "neutral": 425,
+   "neutral": 426,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -48421,7 +48421,8 @@
     "Medium": 1,
     "The Economist": 1,
     "The Current": 1,
-    "Foreign Affairs": 1
+    "Foreign Affairs": 1,
+    "EnergyNow.com": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49053,21 +49054,26 @@
      0,
      1,
      0
+    ],
+    "EnergyNow.com": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-28": {
-   "total": 275,
-   "news": 274,
+   "total": 276,
+   "news": 275,
    "articles": 1,
    "positive": 0,
-   "neutral": 275,
+   "neutral": 276,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 39,
     "US": 71,
-    "SA": 50,
+    "SA": 51,
     "HK": 2,
     "DE": 1
    },
@@ -49080,7 +49086,7 @@
     "Arab News": 37,
     "The New York Times": 37,
     "The Washington Post": 2,
-    "Saudi Gazette": 21,
+    "Saudi Gazette": 22,
     "NewsCord": 1,
     "Forbes Middle East": 1,
     "CNN": 4,
@@ -49197,7 +49203,7 @@
     ],
     "Saudi Gazette": [
      0,
-     21,
+     22,
      0
     ],
     "NewsCord": [
