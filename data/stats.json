@@ -49039,11 +49039,11 @@
    }
   },
   "2026-12-28": {
-   "total": 61,
-   "news": 61,
+   "total": 62,
+   "news": 62,
    "articles": 0,
    "positive": 0,
-   "neutral": 61,
+   "neutral": 62,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49082,7 +49082,8 @@
     "Apa.az": 1,
     "Zawya": 1,
     "Gulf News": 1,
-    "ClashReport": 1
+    "ClashReport": 1,
+    "New Age BD": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49226,6 +49227,11 @@
      0
     ],
     "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
      0,
      1,
      0
