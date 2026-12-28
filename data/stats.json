@@ -48279,11 +48279,11 @@
    }
   },
   "2026-12-27": {
-   "total": 395,
-   "news": 395,
+   "total": 396,
+   "news": 396,
    "articles": 0,
    "positive": 0,
-   "neutral": 395,
+   "neutral": 396,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -48415,7 +48415,8 @@
     "www.taghribnews.com": 1,
     "Modern Ghana": 1,
     "AFR": 1,
-    "Dairynews.today": 1
+    "Dairynews.today": 1,
+    "Israel Hayom": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49014,6 +49015,11 @@
      0
     ],
     "Dairynews.today": [
+     0,
+     1,
+     0
+    ],
+    "Israel Hayom": [
      0,
      1,
      0
