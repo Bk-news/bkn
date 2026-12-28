@@ -49057,28 +49057,28 @@
    }
   },
   "2026-12-28": {
-   "total": 235,
-   "news": 234,
+   "total": 265,
+   "news": 264,
    "articles": 1,
    "positive": 0,
-   "neutral": 235,
+   "neutral": 265,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 37,
-    "US": 66,
+    "US": 67,
     "SA": 49,
     "HK": 2,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 13,
+    "https://houseofsaud.com/": 16,
     "Reuters": 26,
     "CASRAI": 1,
-    "Bloomberg.com": 10,
-    "Arab News": 33,
-    "The New York Times": 35,
+    "Bloomberg.com": 11,
+    "Arab News": 35,
+    "The New York Times": 36,
     "The Washington Post": 2,
     "Saudi Gazette": 21,
     "NewsCord": 1,
@@ -49124,7 +49124,7 @@
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
     "The Voice of Africa": 1,
-    "EnergyNow.com": 1,
+    "EnergyNow.com": 6,
     "驻牙买加大使馆": 1,
     "Arab News PK": 3,
     "Yahoo Sports": 1,
@@ -49138,12 +49138,29 @@
     "Investing.com": 1,
     "Investing.com UK": 1,
     "Travel and Leisure Asia": 1,
-    "Arageek": 1
+    "Arageek": 1,
+    "Middle East Eye": 1,
+    "Facebook": 1,
+    "The Diplomatic Insight": 1,
+    "jadwallive.com": 2,
+    "Mundo Deportivo": 1,
+    "صحيفة مال": 1,
+    "Al Arabiya English": 1,
+    "Manila Standard": 1,
+    "Addis Standard": 1,
+    "Condé Nast Traveller Middle East": 1,
+    "Washington Times Herald": 1,
+    "REFORM.news": 1,
+    "Yemen Online": 1,
+    "chinadailyhk": 1,
+    "TravelWires": 1,
+    "Mehr News Agency": 1,
+    "Formula 1": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     13,
+     16,
      0
     ],
     "Reuters": [
@@ -49158,17 +49175,17 @@
     ],
     "Bloomberg.com": [
      0,
-     10,
+     11,
      0
     ],
     "Arab News": [
      0,
-     33,
+     35,
      0
     ],
     "The New York Times": [
      0,
-     35,
+     36,
      0
     ],
     "The Washington Post": [
@@ -49398,7 +49415,7 @@
     ],
     "EnergyNow.com": [
      0,
-     1,
+     6,
      0
     ],
     "驻牙买加大使馆": [
@@ -49467,6 +49484,91 @@
      0
     ],
     "Arageek": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "The Diplomatic Insight": [
+     0,
+     1,
+     0
+    ],
+    "jadwallive.com": [
+     0,
+     2,
+     0
+    ],
+    "Mundo Deportivo": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Manila Standard": [
+     0,
+     1,
+     0
+    ],
+    "Addis Standard": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Washington Times Herald": [
+     0,
+     1,
+     0
+    ],
+    "REFORM.news": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "TravelWires": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
      0,
      1,
      0
