@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 393,
-   "news": 393,
+   "total": 394,
+   "news": 394,
    "articles": 0,
    "positive": 0,
-   "neutral": 393,
+   "neutral": 394,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 61,
-    "US": 94,
+    "US": 95,
     "GB": 54,
     "FR": 2,
     "DE": 2,
@@ -48299,7 +48299,7 @@
     "https://houseofsaud.com/": 18,
     "Arab News": 59,
     "Al-Monitor": 11,
-    "The New York Times": 64,
+    "The New York Times": 65,
     "Reuters": 39,
     "Geo News": 1,
     "The Express Tribune": 2,
@@ -48435,7 +48435,7 @@
     ],
     "The New York Times": [
      0,
-     64,
+     65,
      0
     ],
     "Reuters": [
@@ -49021,16 +49021,16 @@
    }
   },
   "2026-12-28": {
-   "total": 7,
-   "news": 7,
+   "total": 8,
+   "news": 8,
    "articles": 0,
    "positive": 0,
-   "neutral": 7,
+   "neutral": 8,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 2,
-    "US": 2,
+    "US": 3,
     "SA": 1
    },
    "topics": {},
@@ -49040,7 +49040,8 @@
     "CASRAI": 1,
     "Bloomberg.com": 1,
     "Arab News": 1,
-    "The New York Times": 1
+    "The New York Times": 1,
+    "The Washington Post": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49069,6 +49070,11 @@
      0
     ],
     "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
      0,
      1,
      0
