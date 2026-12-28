@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 296,
-   "news": 295,
+   "total": 299,
+   "news": 298,
    "articles": 1,
    "positive": 0,
-   "neutral": 296,
+   "neutral": 299,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 47,
+    "GB": 49,
     "US": 75,
     "SA": 56,
     "HK": 2,
@@ -49093,7 +49093,7 @@
     "WSJ": 5,
     "South China Morning Post": 2,
     "Chosunbiz": 1,
-    "Financial Times": 7,
+    "Financial Times": 9,
     "PressTV": 1,
     "Bioengineer.org": 2,
     "Retail News Asia": 1,
@@ -49165,7 +49165,8 @@
     "Ednews.net": 1,
     "アラブニュース": 1,
     "Yakın Doğu Haber": 1,
-    "Aerospace Global News": 1
+    "Aerospace Global News": 1,
+    "News.by": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49240,7 +49241,7 @@
     ],
     "Financial Times": [
      0,
-     7,
+     9,
      0
     ],
     "PressTV": [
@@ -49599,6 +49600,11 @@
      0
     ],
     "Aerospace Global News": [
+     0,
+     1,
+     0
+    ],
+    "News.by": [
      0,
      1,
      0
