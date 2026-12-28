@@ -49051,17 +49051,17 @@
    }
   },
   "2026-12-28": {
-   "total": 81,
-   "news": 81,
+   "total": 84,
+   "news": 84,
    "articles": 0,
    "positive": 0,
-   "neutral": 81,
+   "neutral": 84,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 8,
     "US": 22,
-    "SA": 14,
+    "SA": 16,
     "HK": 2
    },
    "topics": {},
@@ -49070,7 +49070,7 @@
     "Reuters": 4,
     "CASRAI": 1,
     "Bloomberg.com": 5,
-    "Arab News": 7,
+    "Arab News": 9,
     "The New York Times": 11,
     "The Washington Post": 1,
     "Saudi Gazette": 7,
@@ -49082,7 +49082,7 @@
     "Chosunbiz": 1,
     "Financial Times": 1,
     "PressTV": 1,
-    "Bioengineer.org": 1,
+    "Bioengineer.org": 2,
     "Retail News Asia": 1,
     "Türkiye Today": 1,
     "PCMag Middle East": 1,
@@ -49127,7 +49127,7 @@
     ],
     "Arab News": [
      0,
-     7,
+     9,
      0
     ],
     "The New York Times": [
@@ -49187,7 +49187,7 @@
     ],
     "Bioengineer.org": [
      0,
-     1,
+     2,
      0
     ],
     "Retail News Asia": [
