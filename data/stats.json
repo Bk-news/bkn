@@ -47501,16 +47501,16 @@
    }
   },
   "2026-12-26": {
-   "total": 446,
-   "news": 445,
+   "total": 447,
+   "news": 446,
    "articles": 1,
    "positive": 0,
-   "neutral": 446,
+   "neutral": 447,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "GB": 65,
-    "US": 116,
+    "US": 117,
     "SA": 67,
     "FR": 4,
     "HK": 3,
@@ -47604,7 +47604,7 @@
     "شبكة يافا الإخبارية": 2,
     "X": 1,
     "ClashReport": 2,
-    "CNN": 6,
+    "CNN": 7,
     "Al Arabiya English": 1,
     "Latest news from Azerbaijan": 1,
     "The Economist": 1,
@@ -48078,7 +48078,7 @@
     ],
     "CNN": [
      0,
-     6,
+     7,
      0
     ],
     "Al Arabiya English": [
@@ -48279,13 +48279,13 @@
    }
   },
   "2026-12-27": {
-   "total": 409,
-   "news": 408,
+   "total": 410,
+   "news": 409,
    "articles": 1,
    "positive": 0,
-   "neutral": 409,
+   "neutral": 410,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
     "SA": 63,
     "US": 98,
@@ -48419,7 +48419,8 @@
     "Israel Hayom": 1,
     "عرب هاردوير": 1,
     "Medium": 1,
-    "The Economist": 1
+    "The Economist": 1,
+    "The Current": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49041,20 +49042,25 @@
      0,
      1,
      0
+    ],
+    "The Current": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-28": {
-   "total": 72,
-   "news": 72,
+   "total": 74,
+   "news": 74,
    "articles": 0,
    "positive": 0,
-   "neutral": 72,
+   "neutral": 74,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 6,
-    "US": 20,
+    "US": 22,
     "SA": 11,
     "HK": 2
    },
@@ -49065,13 +49071,13 @@
     "CASRAI": 1,
     "Bloomberg.com": 5,
     "Arab News": 6,
-    "The New York Times": 10,
+    "The New York Times": 11,
     "The Washington Post": 1,
     "Saudi Gazette": 5,
     "NewsCord": 1,
     "Forbes Middle East": 1,
     "CNN": 3,
-    "WSJ": 1,
+    "WSJ": 2,
     "South China Morning Post": 2,
     "Chosunbiz": 1,
     "Financial Times": 1,
@@ -49124,7 +49130,7 @@
     ],
     "The New York Times": [
      0,
-     10,
+     11,
      0
     ],
     "The Washington Post": [
@@ -49154,7 +49160,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "South China Morning Post": [
