@@ -49051,11 +49051,11 @@
    }
   },
   "2026-12-28": {
-   "total": 80,
-   "news": 80,
+   "total": 81,
+   "news": 81,
    "articles": 0,
    "positive": 0,
-   "neutral": 80,
+   "neutral": 81,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49101,7 +49101,8 @@
     "Diari ARA": 1,
     "Fast Company Middle East": 1,
     "houseofsaud.com": 1,
-    "TradeArabia": 1
+    "TradeArabia": 1,
+    "매일경제": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49280,6 +49281,11 @@
      0
     ],
     "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "매일경제": [
      0,
      1,
      0
