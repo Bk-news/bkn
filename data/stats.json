@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 406,
-   "news": 406,
+   "total": 408,
+   "news": 408,
    "articles": 0,
    "positive": 0,
-   "neutral": 406,
+   "neutral": 408,
    "critical": 0,
    "mbs": 4,
    "countries": {
     "SA": 63,
     "US": 98,
-    "GB": 56,
+    "GB": 57,
     "FR": 2,
     "DE": 2,
     "HK": 1
@@ -48313,7 +48313,7 @@
     "Bloomberg.com": 7,
     "The Guardian": 6,
     "BBC": 7,
-    "Financial Times": 6,
+    "Financial Times": 7,
     "New Age BD": 2,
     "صحيفة سبق الإلكترونية": 1,
     "Egypt Today": 1,
@@ -48358,7 +48358,7 @@
     "Le Monde.fr": 1,
     "Spiegel": 2,
     "Haberler.com": 1,
-    "وكالة الأنباء السعودية": 5,
+    "وكالة الأنباء السعودية": 6,
     "Taipei Times": 1,
     "Raw Story": 1,
     "The Times of Israel": 2,
@@ -48508,7 +48508,7 @@
     ],
     "Financial Times": [
      0,
-     6,
+     7,
      0
     ],
     "New Age BD": [
@@ -48733,7 +48733,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     5,
+     6,
      0
     ],
     "Taipei Times": [
@@ -49039,11 +49039,11 @@
    }
   },
   "2026-12-28": {
-   "total": 66,
-   "news": 66,
+   "total": 67,
+   "news": 67,
    "articles": 0,
    "positive": 0,
-   "neutral": 66,
+   "neutral": 67,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49085,7 +49085,8 @@
     "ClashReport": 1,
     "New Age BD": 1,
     "X": 1,
-    "BBC": 1
+    "BBC": 1,
+    "Diari ARA": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49244,6 +49245,11 @@
      0
     ],
     "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Diari ARA": [
      0,
      1,
      0
