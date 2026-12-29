@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 429,
-   "news": 427,
+   "total": 432,
+   "news": 430,
    "articles": 2,
    "positive": 0,
-   "neutral": 429,
+   "neutral": 432,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 66,
     "US": 108,
-    "GB": 61,
+    "GB": 64,
     "FR": 4,
     "DE": 2,
     "HK": 1
@@ -48300,7 +48300,7 @@
     "Arab News": 64,
     "Al-Monitor": 14,
     "The New York Times": 70,
-    "Reuters": 40,
+    "Reuters": 43,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48447,7 +48447,7 @@
     ],
     "Reuters": [
      0,
-     40,
+     43,
      0
     ],
     "Geo News": [
@@ -49063,37 +49063,37 @@
    }
   },
   "2026-12-28": {
-   "total": 413,
-   "news": 410,
+   "total": 432,
+   "news": 429,
    "articles": 3,
    "positive": 0,
-   "neutral": 413,
+   "neutral": 432,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 83,
-    "US": 112,
-    "SA": 70,
+    "GB": 97,
+    "US": 113,
+    "SA": 71,
     "HK": 5,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 64,
+    "Reuters": 76,
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 53,
-    "The New York Times": 65,
+    "The New York Times": 66,
     "The Washington Post": 2,
-    "Saudi Gazette": 26,
+    "Saudi Gazette": 27,
     "NewsCord": 1,
     "Forbes Middle East": 1,
     "CNN": 4,
     "WSJ": 7,
     "South China Morning Post": 5,
     "Chosunbiz": 1,
-    "Financial Times": 10,
+    "Financial Times": 12,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49182,7 +49182,10 @@
     "IntelliNews": 2,
     "jawlah.co": 1,
     "Net Influencer": 1,
-    "MSN": 1
+    "MSN": 1,
+    "HELLO!": 1,
+    "The Jerusalem Post": 1,
+    "IQAir": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49192,7 +49195,7 @@
     ],
     "Reuters": [
      0,
-     64,
+     76,
      0
     ],
     "CASRAI": [
@@ -49212,7 +49215,7 @@
     ],
     "The New York Times": [
      0,
-     65,
+     66,
      0
     ],
     "The Washington Post": [
@@ -49222,7 +49225,7 @@
     ],
     "Saudi Gazette": [
      0,
-     26,
+     27,
      0
     ],
     "NewsCord": [
@@ -49257,7 +49260,7 @@
     ],
     "Financial Times": [
      0,
-     10,
+     12,
      0
     ],
     "PressTV": [
@@ -49704,25 +49707,40 @@
      0,
      1,
      0
+    ],
+    "HELLO!": [
+     0,
+     1,
+     0
+    ],
+    "The Jerusalem Post": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-29": {
-   "total": 9,
-   "news": 9,
+   "total": 10,
+   "news": 10,
    "articles": 0,
    "positive": 0,
-   "neutral": 9,
+   "neutral": 10,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 4,
+    "GB": 5,
     "US": 3,
     "HK": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 4,
+    "Reuters": 5,
     "The Times of India": 1,
     "WSJ": 2,
     "Bloomberg.com": 1,
@@ -49731,7 +49749,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     4,
+     5,
      0
     ],
     "The Times of India": [
