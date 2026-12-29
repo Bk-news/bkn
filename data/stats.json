@@ -49762,11 +49762,11 @@
    }
   },
   "2026-12-29": {
-   "total": 98,
-   "news": 98,
+   "total": 99,
+   "news": 99,
    "articles": 0,
    "positive": 0,
-   "neutral": 98,
+   "neutral": 99,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49825,7 +49825,8 @@
     "gadget.qoo10.co.id": 1,
     "marketscreener.com": 1,
     "Gulf Business": 1,
-    "Travel and Leisure Asia": 1
+    "Travel and Leisure Asia": 1,
+    "The Standard (HK)": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50064,6 +50065,11 @@
      0
     ],
     "Travel and Leisure Asia": [
+     0,
+     1,
+     0
+    ],
+    "The Standard (HK)": [
      0,
      1,
      0
