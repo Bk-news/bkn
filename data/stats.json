@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 439,
-   "news": 437,
+   "total": 449,
+   "news": 447,
    "articles": 2,
    "positive": 0,
-   "neutral": 439,
+   "neutral": 449,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 71,
     "US": 109,
-    "GB": 65,
+    "GB": 75,
     "FR": 4,
     "DE": 2,
     "HK": 1
@@ -48300,7 +48300,7 @@
     "Arab News": 69,
     "Al-Monitor": 14,
     "The New York Times": 71,
-    "Reuters": 44,
+    "Reuters": 54,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48447,7 +48447,7 @@
     ],
     "Reuters": [
      0,
-     44,
+     54,
      0
     ],
     "Geo News": [
@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 483,
-   "news": 480,
+   "total": 499,
+   "news": 496,
    "articles": 3,
    "positive": 0,
-   "neutral": 483,
+   "neutral": 499,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 119,
+    "GB": 131,
     "US": 129,
     "SA": 76,
     "HK": 5,
@@ -49080,7 +49080,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 93,
+    "Reuters": 105,
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 58,
@@ -49130,7 +49130,7 @@
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
     "The Voice of Africa": 1,
-    "EnergyNow.com": 13,
+    "EnergyNow.com": 14,
     "驻牙买加大使馆": 1,
     "Arab News PK": 3,
     "Yahoo Sports": 1,
@@ -49179,7 +49179,7 @@
     "Daily Sabah": 1,
     "MotorBiscuit": 1,
     "CarbonCredits.com": 1,
-    "IntelliNews": 2,
+    "IntelliNews": 3,
     "jawlah.co": 1,
     "Net Influencer": 1,
     "MSN": 1,
@@ -49189,7 +49189,9 @@
     "Greenville Daily News": 1,
     "Haberler.com": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "EnergyNow": 1
+    "EnergyNow": 1,
+    "Rigzone": 1,
+    "عرب هاردوير": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49199,7 +49201,7 @@
     ],
     "Reuters": [
      0,
-     93,
+     105,
      0
     ],
     "CASRAI": [
@@ -49449,7 +49451,7 @@
     ],
     "EnergyNow.com": [
      0,
-     13,
+     14,
      0
     ],
     "驻牙买加大使馆": [
@@ -49694,7 +49696,7 @@
     ],
     "IntelliNews": [
      0,
-     2,
+     3,
      0
     ],
     "jawlah.co": [
@@ -49746,22 +49748,32 @@
      0,
      1,
      0
+    ],
+    "Rigzone": [
+     0,
+     1,
+     0
+    ],
+    "عرب هاردوير": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-29": {
-   "total": 67,
-   "news": 67,
+   "total": 81,
+   "news": 81,
    "articles": 0,
    "positive": 0,
-   "neutral": 67,
+   "neutral": 81,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 17,
+    "GB": 20,
     "US": 16,
     "HK": 1,
-    "SA": 10,
+    "SA": 11,
     "FR": 1
    },
    "topics": {},
@@ -49775,12 +49787,12 @@
     "NewsBreak: Local News & Alerts": 1,
     "The New York Times": 5,
     "PesaCheck": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 6,
     "Al-Monitor": 2,
     "Arab News": 6,
     "AP News": 2,
     "BBC": 1,
-    "Financial Times": 2,
+    "Financial Times": 5,
     "Le Monde.fr": 1,
     "CNN": 1,
     "IraqiNews": 1,
@@ -49788,7 +49800,7 @@
     "Construction Week Online": 1,
     "Arabian Business": 1,
     "PCMag Middle East": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "TradeArabia": 1,
     "The Washington Post": 1,
     "Sportscape Magazine": 1,
@@ -49797,7 +49809,16 @@
     "Al Majalla": 1,
     "Arageek": 2,
     "dukagjini.com": 1,
-    "ABNA English": 3
+    "ABNA English": 3,
+    "Condé Nast Traveller India": 1,
+    "City AM": 1,
+    "Zawya": 1,
+    "EnergyNow.com": 1,
+    "اسلام تايمز": 1,
+    "The Manila Times": 1,
+    "BASENOR": 1,
+    "Securities.io": 1,
+    "ABC7 Los Angeles": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49847,7 +49868,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     6,
      0
     ],
     "Al-Monitor": [
@@ -49872,7 +49893,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     5,
      0
     ],
     "Le Monde.fr": [
@@ -49912,7 +49933,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "TradeArabia": [
@@ -49958,6 +49979,51 @@
     "ABNA English": [
      0,
      3,
+     0
+    ],
+    "Condé Nast Traveller India": [
+     0,
+     1,
+     0
+    ],
+    "City AM": [
+     0,
+     1,
+     0
+    ],
+    "Zawya": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "The Manila Times": [
+     0,
+     1,
+     0
+    ],
+    "BASENOR": [
+     0,
+     1,
+     0
+    ],
+    "Securities.io": [
+     0,
+     1,
+     0
+    ],
+    "ABC7 Los Angeles": [
+     0,
+     1,
      0
     ]
    }
