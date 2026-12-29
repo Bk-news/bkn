@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 537,
-   "news": 534,
+   "total": 541,
+   "news": 538,
    "articles": 3,
    "positive": 0,
-   "neutral": 537,
+   "neutral": 541,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 143,
-    "US": 142,
+    "US": 146,
     "SA": 79,
     "HK": 6,
     "DE": 3
@@ -49082,9 +49082,9 @@
     "https://houseofsaud.com/": 17,
     "Reuters": 111,
     "CASRAI": 1,
-    "Bloomberg.com": 13,
+    "Bloomberg.com": 14,
     "Arab News": 61,
-    "The New York Times": 91,
+    "The New York Times": 94,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49212,7 +49212,7 @@
     ],
     "Bloomberg.com": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
@@ -49222,7 +49222,7 @@
     ],
     "The New York Times": [
      0,
-     91,
+     94,
      0
     ],
     "The Washington Post": [
@@ -49768,34 +49768,34 @@
    }
   },
   "2026-12-29": {
-   "total": 396,
-   "news": 394,
+   "total": 432,
+   "news": 430,
    "articles": 2,
    "positive": 0,
-   "neutral": 396,
+   "neutral": 432,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 65,
-    "US": 110,
+    "GB": 71,
+    "US": 121,
     "HK": 4,
-    "SA": 70,
+    "SA": 71,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 35,
+    "Reuters": 41,
     "The Times of India": 2,
     "WSJ": 4,
-    "Bloomberg.com": 41,
+    "Bloomberg.com": 42,
     "South China Morning Post": 4,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 39,
+    "The New York Times": 49,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 14,
-    "Arab News": 49,
+    "Arab News": 51,
     "AP News": 4,
     "BBC": 4,
     "Financial Times": 26,
@@ -49804,7 +49804,7 @@
     "IraqiNews": 1,
     "The Siasat Daily": 1,
     "Construction Week Online": 1,
-    "Arabian Business": 2,
+    "Arabian Business": 3,
     "PCMag Middle East": 2,
     "ASHARQ AL-AWSAT English": 5,
     "TradeArabia": 2,
@@ -49849,7 +49849,7 @@
     "Vietnam.vn": 1,
     "Addis Standard": 1,
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
-    "Al Arabiya English": 2,
+    "Al Arabiya English": 3,
     "Forbes Middle East": 1,
     "Middle East Online": 1,
     "sanad.uk": 1,
@@ -49861,7 +49861,7 @@
     "Tu Futbolero": 1,
     "ABS-CBN": 1,
     "Africanews": 1,
-    "Tennishead": 1,
+    "Tennishead": 2,
     "Solarbytes": 1,
     "ClashReport": 1,
     "Goal.com": 1,
@@ -49871,7 +49871,7 @@
     "Daily American Republic": 1,
     "https://hrtoday.in/": 1,
     "The Circuit": 1,
-    "jawlah.co": 1,
+    "jawlah.co": 2,
     "Mirage News": 1,
     "The Defense Post": 1,
     "Modern Diplomacy": 1,
@@ -49904,13 +49904,23 @@
     "roundtable.io": 1,
     "ProPakistani": 1,
     "Atlantic Council": 2,
-    "Anadolu Ajansı": 2,
-    "Middle East Eye": 2
+    "Anadolu Ajansı": 4,
+    "Middle East Eye": 3,
+    "Oncodaily": 1,
+    "شبكة يافا الإخبارية": 1,
+    "Qazinform": 1,
+    "GuruFocus": 1,
+    "Palestine Chronicle": 1,
+    "وكالة الانباء العراقية (واع)": 1,
+    "IntelliNews": 1,
+    "Dairynews.today": 1,
+    "Khaleej Times": 1,
+    "Consultancy-me.com": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     35,
+     41,
      0
     ],
     "The Times of India": [
@@ -49925,7 +49935,7 @@
     ],
     "Bloomberg.com": [
      0,
-     41,
+     42,
      0
     ],
     "South China Morning Post": [
@@ -49945,7 +49955,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     49,
      0
     ],
     "PesaCheck": [
@@ -49965,7 +49975,7 @@
     ],
     "Arab News": [
      0,
-     49,
+     51,
      0
     ],
     "AP News": [
@@ -50010,7 +50020,7 @@
     ],
     "Arabian Business": [
      0,
-     2,
+     3,
      0
     ],
     "PCMag Middle East": [
@@ -50235,7 +50245,7 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     3,
      0
     ],
     "Forbes Middle East": [
@@ -50295,7 +50305,7 @@
     ],
     "Tennishead": [
      0,
-     1,
+     2,
      0
     ],
     "Solarbytes": [
@@ -50345,7 +50355,7 @@
     ],
     "jawlah.co": [
      0,
-     1,
+     2,
      0
     ],
     "Mirage News": [
@@ -50510,12 +50520,62 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     4,
      0
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
+     0
+    ],
+    "Oncodaily": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Qazinform": [
+     0,
+     1,
+     0
+    ],
+    "GuruFocus": [
+     0,
+     1,
+     0
+    ],
+    "Palestine Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الانباء العراقية (واع)": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Dairynews.today": [
+     0,
+     1,
+     0
+    ],
+    "Khaleej Times": [
+     0,
+     1,
+     0
+    ],
+    "Consultancy-me.com": [
+     0,
+     1,
      0
     ]
    }
