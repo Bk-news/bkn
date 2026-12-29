@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 318,
-   "news": 318,
+   "total": 319,
+   "news": 319,
    "articles": 0,
    "positive": 0,
-   "neutral": 318,
+   "neutral": 319,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49900,7 +49900,8 @@
     "Drive Tesla Canada": 1,
     "PRESS Insider": 1,
     "www.inss.org.il": 1,
-    "Transfermarkt": 1
+    "Transfermarkt": 1,
+    "roundtable.io": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50484,6 +50485,11 @@
      0
     ],
     "Transfermarkt": [
+     0,
+     1,
+     0
+    ],
+    "roundtable.io": [
      0,
      1,
      0
