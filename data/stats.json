@@ -49063,11 +49063,11 @@
    }
   },
   "2026-12-28": {
-   "total": 456,
-   "news": 453,
+   "total": 457,
+   "news": 454,
    "articles": 3,
    "positive": 0,
-   "neutral": 456,
+   "neutral": 457,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -49186,7 +49186,8 @@
     "HELLO!": 1,
     "The Jerusalem Post": 1,
     "IQAir": 1,
-    "Greenville Daily News": 1
+    "Greenville Daily News": 1,
+    "Haberler.com": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49725,6 +49726,11 @@
      0
     ],
     "Greenville Daily News": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
      0,
      1,
      0
