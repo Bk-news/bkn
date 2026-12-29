@@ -47501,15 +47501,15 @@
    }
   },
   "2026-12-26": {
-   "total": 448,
-   "news": 447,
+   "total": 449,
+   "news": 448,
    "articles": 1,
    "positive": 0,
-   "neutral": 448,
+   "neutral": 449,
    "critical": 0,
    "mbs": 4,
    "countries": {
-    "GB": 65,
+    "GB": 66,
     "US": 117,
     "SA": 67,
     "FR": 4,
@@ -47531,7 +47531,7 @@
     "Saudi Gazette": 14,
     "Arab News": 65,
     "Mid-Day": 1,
-    "Reuters": 47,
+    "Reuters": 48,
     "Al-Monitor": 17,
     "BBC": 5,
     "Daryo": 1,
@@ -47713,7 +47713,7 @@
     ],
     "Reuters": [
      0,
-     47,
+     48,
      0
     ],
     "Al-Monitor": [
@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 432,
-   "news": 429,
+   "total": 434,
+   "news": 431,
    "articles": 3,
    "positive": 0,
-   "neutral": 432,
+   "neutral": 434,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 97,
-    "US": 113,
+    "GB": 98,
+    "US": 114,
     "SA": 71,
     "HK": 5,
     "DE": 3
@@ -49080,11 +49080,11 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 76,
+    "Reuters": 77,
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 53,
-    "The New York Times": 66,
+    "The New York Times": 67,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49195,7 +49195,7 @@
     ],
     "Reuters": [
      0,
-     76,
+     77,
      0
     ],
     "CASRAI": [
@@ -49215,7 +49215,7 @@
     ],
     "The New York Times": [
      0,
-     66,
+     67,
      0
     ],
     "The Washington Post": [
@@ -49726,11 +49726,11 @@
    }
   },
   "2026-12-29": {
-   "total": 10,
-   "news": 10,
+   "total": 11,
+   "news": 11,
    "articles": 0,
    "positive": 0,
-   "neutral": 10,
+   "neutral": 11,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49744,7 +49744,8 @@
     "The Times of India": 1,
     "WSJ": 2,
     "Bloomberg.com": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "Xinhua": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49768,6 +49769,11 @@
      0
     ],
     "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Xinhua": [
      0,
      1,
      0
