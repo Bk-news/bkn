@@ -49762,16 +49762,16 @@
    }
   },
   "2026-12-29": {
-   "total": 94,
-   "news": 94,
+   "total": 97,
+   "news": 97,
    "articles": 0,
    "positive": 0,
-   "neutral": 94,
+   "neutral": 97,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 26,
-    "US": 17,
+    "US": 19,
     "HK": 1,
     "SA": 12,
     "FR": 1
@@ -49785,7 +49785,7 @@
     "South China Morning Post": 1,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 5,
+    "The New York Times": 7,
     "PesaCheck": 1,
     "Saudi Gazette": 6,
     "Al-Monitor": 2,
@@ -49823,7 +49823,8 @@
     "The Voice of Africa": 1,
     "Peradaban.id": 1,
     "gadget.qoo10.co.id": 1,
-    "marketscreener.com": 1
+    "marketscreener.com": 1,
+    "Gulf Business": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49863,7 +49864,7 @@
     ],
     "The New York Times": [
      0,
-     5,
+     7,
      0
     ],
     "PesaCheck": [
@@ -50052,6 +50053,11 @@
      0
     ],
     "marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
      0,
      1,
      0
