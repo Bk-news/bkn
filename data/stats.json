@@ -48279,15 +48279,15 @@
    }
   },
   "2026-12-27": {
-   "total": 437,
-   "news": 435,
+   "total": 439,
+   "news": 437,
    "articles": 2,
    "positive": 0,
-   "neutral": 437,
+   "neutral": 439,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 69,
+    "SA": 71,
     "US": 109,
     "GB": 65,
     "FR": 4,
@@ -48297,7 +48297,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 18,
-    "Arab News": 67,
+    "Arab News": 69,
     "Al-Monitor": 14,
     "The New York Times": 71,
     "Reuters": 44,
@@ -48432,7 +48432,7 @@
     ],
     "Arab News": [
      0,
-     67,
+     69,
      0
     ],
     "Al-Monitor": [
@@ -49063,28 +49063,28 @@
    }
   },
   "2026-12-28": {
-   "total": 463,
-   "news": 460,
+   "total": 483,
+   "news": 480,
    "articles": 3,
    "positive": 0,
-   "neutral": 463,
+   "neutral": 483,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 111,
-    "US": 120,
-    "SA": 73,
+    "GB": 119,
+    "US": 129,
+    "SA": 76,
     "HK": 5,
     "DE": 3
    },
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 85,
+    "Reuters": 93,
     "CASRAI": 1,
     "Bloomberg.com": 13,
-    "Arab News": 55,
-    "The New York Times": 71,
+    "Arab News": 58,
+    "The New York Times": 80,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49199,7 +49199,7 @@
     ],
     "Reuters": [
      0,
-     85,
+     93,
      0
     ],
     "CASRAI": [
@@ -49214,12 +49214,12 @@
     ],
     "Arab News": [
      0,
-     55,
+     58,
      0
     ],
     "The New York Times": [
      0,
-     71,
+     80,
      0
     ],
     "The Washington Post": [
@@ -49750,23 +49750,23 @@
    }
   },
   "2026-12-29": {
-   "total": 49,
-   "news": 49,
+   "total": 67,
+   "news": 67,
    "articles": 0,
    "positive": 0,
-   "neutral": 49,
+   "neutral": 67,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 13,
-    "US": 15,
+    "GB": 17,
+    "US": 16,
     "HK": 1,
     "SA": 10,
     "FR": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 10,
+    "Reuters": 14,
     "The Times of India": 1,
     "WSJ": 2,
     "Bloomberg.com": 3,
@@ -49777,7 +49777,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 5,
     "Al-Monitor": 2,
-    "Arab News": 5,
+    "Arab News": 6,
     "AP News": 2,
     "BBC": 1,
     "Financial Times": 2,
@@ -49787,12 +49787,22 @@
     "The Siasat Daily": 1,
     "Construction Week Online": 1,
     "Arabian Business": 1,
-    "PCMag Middle East": 1
+    "PCMag Middle East": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "TradeArabia": 1,
+    "The Washington Post": 1,
+    "Sportscape Magazine": 1,
+    "The Times of Israel": 1,
+    "Howl.Link": 1,
+    "Al Majalla": 1,
+    "Arageek": 2,
+    "dukagjini.com": 1,
+    "ABNA English": 3
    },
    "sourceTone": {
     "Reuters": [
      0,
-     10,
+     14,
      0
     ],
     "The Times of India": [
@@ -49847,7 +49857,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     6,
      0
     ],
     "AP News": [
@@ -49898,6 +49908,56 @@
     "PCMag Middle East": [
      0,
      1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Sportscape Magazine": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "Al Majalla": [
+     0,
+     1,
+     0
+    ],
+    "Arageek": [
+     0,
+     2,
+     0
+    ],
+    "dukagjini.com": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     3,
      0
     ]
    }
