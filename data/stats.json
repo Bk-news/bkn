@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 311,
-   "news": 311,
+   "total": 312,
+   "news": 312,
    "articles": 0,
    "positive": 0,
-   "neutral": 311,
+   "neutral": 312,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49898,7 +49898,8 @@
     "WE News English": 1,
     "Washington Examiner": 1,
     "Drive Tesla Canada": 1,
-    "PRESS Insider": 1
+    "PRESS Insider": 1,
+    "www.inss.org.il": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50472,6 +50473,11 @@
      0
     ],
     "PRESS Insider": [
+     0,
+     1,
+     0
+    ],
+    "www.inss.org.il": [
      0,
      1,
      0
