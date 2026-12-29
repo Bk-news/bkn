@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 432,
-   "news": 430,
+   "total": 434,
+   "news": 432,
    "articles": 2,
    "positive": 0,
-   "neutral": 432,
+   "neutral": 434,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49819,7 +49819,7 @@
     "Condé Nast Traveller India": 1,
     "City AM": 1,
     "Zawya": 1,
-    "EnergyNow.com": 1,
+    "EnergyNow.com": 2,
     "اسلام تايمز": 1,
     "The Manila Times": 1,
     "BASENOR": 1,
@@ -49915,7 +49915,8 @@
     "IntelliNews": 1,
     "Dairynews.today": 1,
     "Khaleej Times": 1,
-    "Consultancy-me.com": 1
+    "Consultancy-me.com": 1,
+    "Medium": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50095,7 +50096,7 @@
     ],
     "EnergyNow.com": [
      0,
-     1,
+     2,
      0
     ],
     "اسلام تايمز": [
@@ -50574,6 +50575,11 @@
      0
     ],
     "Consultancy-me.com": [
+     0,
+     1,
+     0
+    ],
+    "Medium": [
      0,
      1,
      0
