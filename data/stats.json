@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 286,
-   "news": 286,
+   "total": 289,
+   "news": 289,
    "articles": 0,
    "positive": 0,
-   "neutral": 286,
+   "neutral": 289,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 45,
-    "US": 67,
+    "US": 68,
     "HK": 2,
     "SA": 49,
     "FR": 3
@@ -49786,7 +49786,7 @@
    "sources": {
     "Reuters": 24,
     "The Times of India": 2,
-    "WSJ": 3,
+    "WSJ": 4,
     "Bloomberg.com": 23,
     "South China Morning Post": 2,
     "Xinhua": 1,
@@ -49893,7 +49893,9 @@
     "Crypto Briefing": 1,
     "EnergyNow": 1,
     "Avi-Go": 1,
-    "Formula 1": 2
+    "Formula 1": 2,
+    "thecradle.co": 1,
+    "WE News English": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49908,7 +49910,7 @@
     ],
     "WSJ": [
      0,
-     3,
+     4,
      0
     ],
     "Bloomberg.com": [
@@ -50444,6 +50446,16 @@
     "Formula 1": [
      0,
      2,
+     0
+    ],
+    "thecradle.co": [
+     0,
+     1,
+     0
+    ],
+    "WE News English": [
+     0,
+     1,
      0
     ]
    }
