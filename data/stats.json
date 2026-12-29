@@ -49732,11 +49732,11 @@
    }
   },
   "2026-12-29": {
-   "total": 11,
-   "news": 11,
+   "total": 12,
+   "news": 12,
    "articles": 0,
    "positive": 0,
-   "neutral": 11,
+   "neutral": 12,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49751,7 +49751,8 @@
     "WSJ": 2,
     "Bloomberg.com": 1,
     "South China Morning Post": 1,
-    "Xinhua": 1
+    "Xinhua": 1,
+    "NewsBreak: Local News & Alerts": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49780,6 +49781,11 @@
      0
     ],
     "Xinhua": [
+     0,
+     1,
+     0
+    ],
+    "NewsBreak: Local News & Alerts": [
      0,
      1,
      0
