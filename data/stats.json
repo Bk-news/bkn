@@ -48279,17 +48279,17 @@
    }
   },
   "2026-12-27": {
-   "total": 449,
-   "news": 447,
+   "total": 455,
+   "news": 453,
    "articles": 2,
    "positive": 0,
-   "neutral": 449,
+   "neutral": 455,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "SA": 71,
-    "US": 109,
-    "GB": 75,
+    "US": 110,
+    "GB": 80,
     "FR": 4,
     "DE": 2,
     "HK": 1
@@ -48299,8 +48299,8 @@
     "https://houseofsaud.com/": 18,
     "Arab News": 69,
     "Al-Monitor": 14,
-    "The New York Times": 71,
-    "Reuters": 54,
+    "The New York Times": 72,
+    "Reuters": 58,
     "Geo News": 1,
     "The Express Tribune": 2,
     "UA.NEWS": 1,
@@ -48311,7 +48311,7 @@
     "اسلام تايمز": 1,
     "WSJ": 7,
     "Bloomberg.com": 7,
-    "The Guardian": 6,
+    "The Guardian": 7,
     "BBC": 7,
     "Financial Times": 9,
     "New Age BD": 2,
@@ -48442,12 +48442,12 @@
     ],
     "The New York Times": [
      0,
-     71,
+     72,
      0
     ],
     "Reuters": [
      0,
-     54,
+     58,
      0
     ],
     "Geo News": [
@@ -48502,7 +48502,7 @@
     ],
     "The Guardian": [
      0,
-     6,
+     7,
      0
     ],
     "BBC": [
@@ -49063,11 +49063,11 @@
    }
   },
   "2026-12-28": {
-   "total": 499,
-   "news": 496,
+   "total": 501,
+   "news": 498,
    "articles": 3,
    "positive": 0,
-   "neutral": 499,
+   "neutral": 501,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -49130,7 +49130,7 @@
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
     "The Voice of Africa": 1,
-    "EnergyNow.com": 14,
+    "EnergyNow.com": 15,
     "驻牙买加大使馆": 1,
     "Arab News PK": 3,
     "Yahoo Sports": 1,
@@ -49162,7 +49162,7 @@
     "TravelWires": 1,
     "Mehr News Agency": 1,
     "Formula 1": 2,
-    "Ednews.net": 1,
+    "Ednews.net": 2,
     "アラブニュース": 1,
     "Yakın Doğu Haber": 1,
     "Aerospace Global News": 1,
@@ -49451,7 +49451,7 @@
     ],
     "EnergyNow.com": [
      0,
-     14,
+     15,
      0
     ],
     "驻牙买加大使馆": [
@@ -49611,7 +49611,7 @@
     ],
     "Ednews.net": [
      0,
-     1,
+     2,
      0
     ],
     "アラブニュース": [
@@ -49762,11 +49762,11 @@
    }
   },
   "2026-12-29": {
-   "total": 81,
-   "news": 81,
+   "total": 82,
+   "news": 82,
    "articles": 0,
    "positive": 0,
-   "neutral": 81,
+   "neutral": 82,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49818,7 +49818,8 @@
     "The Manila Times": 1,
     "BASENOR": 1,
     "Securities.io": 1,
-    "ABC7 Los Angeles": 1
+    "ABC7 Los Angeles": 1,
+    "New Age BD": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50022,6 +50023,11 @@
      0
     ],
     "ABC7 Los Angeles": [
+     0,
+     1,
+     0
+    ],
+    "New Age BD": [
      0,
      1,
      0
