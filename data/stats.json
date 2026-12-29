@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 459,
-   "news": 456,
+   "total": 463,
+   "news": 460,
    "articles": 3,
    "positive": 0,
-   "neutral": 459,
+   "neutral": 463,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "GB": 110,
-    "US": 119,
+    "GB": 111,
+    "US": 120,
     "SA": 73,
     "HK": 5,
     "DE": 3
@@ -49084,7 +49084,7 @@
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 55,
-    "The New York Times": 70,
+    "The New York Times": 71,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49093,7 +49093,7 @@
     "WSJ": 8,
     "South China Morning Post": 5,
     "Chosunbiz": 1,
-    "Financial Times": 16,
+    "Financial Times": 17,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49187,7 +49187,9 @@
     "The Jerusalem Post": 1,
     "IQAir": 1,
     "Greenville Daily News": 1,
-    "Haberler.com": 1
+    "Haberler.com": 1,
+    "NewsBreak: Local News & Alerts": 1,
+    "EnergyNow": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49217,7 +49219,7 @@
     ],
     "The New York Times": [
      0,
-     70,
+     71,
      0
     ],
     "The Washington Post": [
@@ -49262,7 +49264,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     17,
      0
     ],
     "PressTV": [
@@ -49734,37 +49736,63 @@
      0,
      1,
      0
+    ],
+    "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-29": {
-   "total": 13,
-   "news": 13,
+   "total": 49,
+   "news": 49,
    "articles": 0,
    "positive": 0,
-   "neutral": 13,
+   "neutral": 49,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 5,
-    "US": 4,
-    "HK": 1
+    "GB": 13,
+    "US": 15,
+    "HK": 1,
+    "SA": 10,
+    "FR": 1
    },
    "topics": {},
    "sources": {
-    "Reuters": 5,
+    "Reuters": 10,
     "The Times of India": 1,
     "WSJ": 2,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 3,
     "South China Morning Post": 1,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 1
+    "The New York Times": 5,
+    "PesaCheck": 1,
+    "Saudi Gazette": 5,
+    "Al-Monitor": 2,
+    "Arab News": 5,
+    "AP News": 2,
+    "BBC": 1,
+    "Financial Times": 2,
+    "Le Monde.fr": 1,
+    "CNN": 1,
+    "IraqiNews": 1,
+    "The Siasat Daily": 1,
+    "Construction Week Online": 1,
+    "Arabian Business": 1,
+    "PCMag Middle East": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     5,
+     10,
      0
     ],
     "The Times of India": [
@@ -49779,7 +49807,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     3,
      0
     ],
     "South China Morning Post": [
@@ -49798,6 +49826,76 @@
      0
     ],
     "The New York Times": [
+     0,
+     5,
+     0
+    ],
+    "PesaCheck": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     5,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "Arab News": [
+     0,
+     5,
+     0
+    ],
+    "AP News": [
+     0,
+     2,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "CNN": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "The Siasat Daily": [
+     0,
+     1,
+     0
+    ],
+    "Construction Week Online": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "PCMag Middle East": [
      0,
      1,
      0
