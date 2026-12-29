@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 290,
-   "news": 290,
+   "total": 291,
+   "news": 291,
    "articles": 0,
    "positive": 0,
-   "neutral": 290,
+   "neutral": 291,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49895,7 +49895,8 @@
     "Avi-Go": 1,
     "Formula 1": 2,
     "thecradle.co": 1,
-    "WE News English": 1
+    "WE News English": 1,
+    "Washington Examiner": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50454,6 +50455,11 @@
      0
     ],
     "WE News English": [
+     0,
+     1,
+     0
+    ],
+    "Washington Examiner": [
      0,
      1,
      0
