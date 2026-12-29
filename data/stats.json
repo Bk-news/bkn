@@ -48279,16 +48279,16 @@
    }
   },
   "2026-12-27": {
-   "total": 458,
-   "news": 456,
+   "total": 460,
+   "news": 458,
    "articles": 2,
    "positive": 0,
-   "neutral": 458,
+   "neutral": 460,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "SA": 73,
-    "US": 110,
+    "SA": 74,
+    "US": 111,
     "GB": 81,
     "FR": 4,
     "DE": 2,
@@ -48297,9 +48297,9 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 18,
-    "Arab News": 71,
+    "Arab News": 72,
     "Al-Monitor": 14,
-    "The New York Times": 72,
+    "The New York Times": 73,
     "Reuters": 59,
     "Geo News": 1,
     "The Express Tribune": 2,
@@ -48432,7 +48432,7 @@
     ],
     "Arab News": [
      0,
-     71,
+     72,
      0
     ],
     "Al-Monitor": [
@@ -48442,7 +48442,7 @@
     ],
     "The New York Times": [
      0,
-     72,
+     73,
      0
     ],
     "Reuters": [
@@ -49063,17 +49063,17 @@
    }
   },
   "2026-12-28": {
-   "total": 517,
-   "news": 514,
+   "total": 526,
+   "news": 523,
    "articles": 3,
    "positive": 0,
-   "neutral": 517,
+   "neutral": 526,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 139,
-    "US": 131,
-    "SA": 77,
+    "US": 138,
+    "SA": 79,
     "HK": 6,
     "DE": 3
    },
@@ -49083,8 +49083,8 @@
     "Reuters": 110,
     "CASRAI": 1,
     "Bloomberg.com": 13,
-    "Arab News": 59,
-    "The New York Times": 82,
+    "Arab News": 61,
+    "The New York Times": 89,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49217,12 +49217,12 @@
     ],
     "Arab News": [
      0,
-     59,
+     61,
      0
     ],
     "The New York Times": [
      0,
-     82,
+     89,
      0
     ],
     "The Washington Post": [
@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 219,
-   "news": 219,
+   "total": 248,
+   "news": 248,
    "articles": 0,
    "positive": 0,
-   "neutral": 219,
+   "neutral": 248,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 43,
     "US": 66,
     "HK": 2,
-    "SA": 39,
+    "SA": 43,
     "FR": 3
    },
    "topics": {},
@@ -49795,7 +49795,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 19,
     "Al-Monitor": 9,
-    "Arab News": 23,
+    "Arab News": 28,
     "AP News": 3,
     "BBC": 4,
     "Financial Times": 15,
@@ -49806,7 +49806,7 @@
     "Construction Week Online": 1,
     "Arabian Business": 1,
     "PCMag Middle East": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 4,
     "TradeArabia": 2,
     "The Washington Post": 4,
     "Sportscape Magazine": 1,
@@ -49840,7 +49840,7 @@
     "France 24": 1,
     "2oceansvibe News": 1,
     "ET TravelWorld": 1,
-    "وكالة الأنباء السعودية": 2,
+    "وكالة الأنباء السعودية": 4,
     "www.thenationalnews.com": 1,
     "Argaam": 1,
     "The Des Moines Register": 1,
@@ -49851,7 +49851,27 @@
     "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
     "Al Arabiya English": 2,
     "Forbes Middle East": 1,
-    "Middle East Online": 1
+    "Middle East Online": 1,
+    "sanad.uk": 1,
+    "SatNews Publishers": 1,
+    "Democracy Now!": 1,
+    "The News Mill": 1,
+    "Investing.com India": 1,
+    "ANI News": 1,
+    "Tu Futbolero": 1,
+    "ABS-CBN": 1,
+    "Africanews": 1,
+    "Tennishead": 1,
+    "Solarbytes": 1,
+    "ClashReport": 1,
+    "Goal.com": 1,
+    "Fana News -": 1,
+    "Investing.com": 1,
+    "AllSci": 1,
+    "Daily American Republic": 1,
+    "https://hrtoday.in/": 1,
+    "The Circuit": 1,
+    "jawlah.co": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49911,7 +49931,7 @@
     ],
     "Arab News": [
      0,
-     23,
+     28,
      0
     ],
     "AP News": [
@@ -49966,7 +49986,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     4,
      0
     ],
     "TradeArabia": [
@@ -50136,7 +50156,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     4,
      0
     ],
     "www.thenationalnews.com": [
@@ -50190,6 +50210,106 @@
      0
     ],
     "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "sanad.uk": [
+     0,
+     1,
+     0
+    ],
+    "SatNews Publishers": [
+     0,
+     1,
+     0
+    ],
+    "Democracy Now!": [
+     0,
+     1,
+     0
+    ],
+    "The News Mill": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com India": [
+     0,
+     1,
+     0
+    ],
+    "ANI News": [
+     0,
+     1,
+     0
+    ],
+    "Tu Futbolero": [
+     0,
+     1,
+     0
+    ],
+    "ABS-CBN": [
+     0,
+     1,
+     0
+    ],
+    "Africanews": [
+     0,
+     1,
+     0
+    ],
+    "Tennishead": [
+     0,
+     1,
+     0
+    ],
+    "Solarbytes": [
+     0,
+     1,
+     0
+    ],
+    "ClashReport": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "AllSci": [
+     0,
+     1,
+     0
+    ],
+    "Daily American Republic": [
+     0,
+     1,
+     0
+    ],
+    "https://hrtoday.in/": [
+     0,
+     1,
+     0
+    ],
+    "The Circuit": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
      0,
      1,
      0
