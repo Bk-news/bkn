@@ -49063,17 +49063,17 @@
    }
   },
   "2026-12-28": {
-   "total": 453,
-   "news": 450,
+   "total": 454,
+   "news": 451,
    "articles": 3,
    "positive": 0,
-   "neutral": 453,
+   "neutral": 454,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 107,
     "US": 118,
-    "SA": 72,
+    "SA": 73,
     "HK": 5,
     "DE": 3
    },
@@ -49083,7 +49083,7 @@
     "Reuters": 83,
     "CASRAI": 1,
     "Bloomberg.com": 13,
-    "Arab News": 54,
+    "Arab News": 55,
     "The New York Times": 69,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
@@ -49211,7 +49211,7 @@
     ],
     "Arab News": [
      0,
-     54,
+     55,
      0
     ],
     "The New York Times": [
@@ -49732,16 +49732,16 @@
    }
   },
   "2026-12-29": {
-   "total": 12,
-   "news": 12,
+   "total": 13,
+   "news": 13,
    "articles": 0,
    "positive": 0,
-   "neutral": 12,
+   "neutral": 13,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 5,
-    "US": 3,
+    "US": 4,
     "HK": 1
    },
    "topics": {},
@@ -49752,7 +49752,8 @@
     "Bloomberg.com": 1,
     "South China Morning Post": 1,
     "Xinhua": 1,
-    "NewsBreak: Local News & Alerts": 1
+    "NewsBreak: Local News & Alerts": 1,
+    "The New York Times": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49786,6 +49787,11 @@
      0
     ],
     "NewsBreak: Local News & Alerts": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
      0,
      1,
      0
