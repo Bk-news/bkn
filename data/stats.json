@@ -49768,37 +49768,37 @@
    }
   },
   "2026-12-29": {
-   "total": 319,
-   "news": 319,
-   "articles": 0,
+   "total": 359,
+   "news": 357,
+   "articles": 2,
    "positive": 0,
-   "neutral": 319,
+   "neutral": 359,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 49,
-    "US": 80,
-    "HK": 2,
-    "SA": 53,
+    "GB": 57,
+    "US": 97,
+    "HK": 3,
+    "SA": 62,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 25,
+    "Reuters": 29,
     "The Times of India": 2,
     "WSJ": 4,
-    "Bloomberg.com": 30,
-    "South China Morning Post": 2,
+    "Bloomberg.com": 35,
+    "South China Morning Post": 3,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 29,
+    "The New York Times": 33,
     "PesaCheck": 1,
-    "Saudi Gazette": 22,
-    "Al-Monitor": 9,
-    "Arab News": 36,
-    "AP News": 3,
+    "Saudi Gazette": 26,
+    "Al-Monitor": 13,
+    "Arab News": 41,
+    "AP News": 4,
     "BBC": 4,
-    "Financial Times": 20,
+    "Financial Times": 24,
     "Le Monde.fr": 2,
     "CNN": 2,
     "IraqiNews": 1,
@@ -49808,7 +49808,7 @@
     "PCMag Middle East": 2,
     "ASHARQ AL-AWSAT English": 4,
     "TradeArabia": 2,
-    "The Washington Post": 4,
+    "The Washington Post": 5,
     "Sportscape Magazine": 1,
     "The Times of Israel": 1,
     "Howl.Link": 1,
@@ -49833,7 +49833,7 @@
     "Gulf Business": 1,
     "Travel and Leisure Asia": 1,
     "The Standard (HK)": 1,
-    "سانا": 3,
+    "سانا": 4,
     "BVM Sports": 1,
     "アラブニュース": 1,
     "BLiTZ - Fears None But God": 1,
@@ -49888,7 +49888,7 @@
     "Yahoo Finance": 1,
     "صحيفة مال": 1,
     "Sudan Horizon": 1,
-    "Daily Sabah": 1,
+    "Daily Sabah": 2,
     "RideApart.com": 1,
     "Crypto Briefing": 1,
     "EnergyNow": 1,
@@ -49901,12 +49901,16 @@
     "PRESS Insider": 1,
     "www.inss.org.il": 1,
     "Transfermarkt": 1,
-    "roundtable.io": 1
+    "roundtable.io": 1,
+    "ProPakistani": 1,
+    "Atlantic Council": 2,
+    "Anadolu Ajansı": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     25,
+     29,
      0
     ],
     "The Times of India": [
@@ -49921,12 +49925,12 @@
     ],
     "Bloomberg.com": [
      0,
-     30,
+     35,
      0
     ],
     "South China Morning Post": [
      0,
-     2,
+     3,
      0
     ],
     "Xinhua": [
@@ -49941,7 +49945,7 @@
     ],
     "The New York Times": [
      0,
-     29,
+     33,
      0
     ],
     "PesaCheck": [
@@ -49951,22 +49955,22 @@
     ],
     "Saudi Gazette": [
      0,
-     22,
+     26,
      0
     ],
     "Al-Monitor": [
      0,
-     9,
+     13,
      0
     ],
     "Arab News": [
      0,
-     36,
+     41,
      0
     ],
     "AP News": [
      0,
-     3,
+     4,
      0
     ],
     "BBC": [
@@ -49976,7 +49980,7 @@
     ],
     "Financial Times": [
      0,
-     20,
+     24,
      0
     ],
     "Le Monde.fr": [
@@ -50026,7 +50030,7 @@
     ],
     "The Washington Post": [
      0,
-     4,
+     5,
      0
     ],
     "Sportscape Magazine": [
@@ -50151,7 +50155,7 @@
     ],
     "سانا": [
      0,
-     3,
+     4,
      0
     ],
     "BVM Sports": [
@@ -50426,7 +50430,7 @@
     ],
     "Daily Sabah": [
      0,
-     1,
+     2,
      0
     ],
     "RideApart.com": [
@@ -50490,6 +50494,26 @@
      0
     ],
     "roundtable.io": [
+     0,
+     1,
+     0
+    ],
+    "ProPakistani": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
