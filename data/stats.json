@@ -49063,11 +49063,11 @@
    }
   },
   "2026-12-28": {
-   "total": 506,
-   "news": 503,
+   "total": 507,
+   "news": 504,
    "articles": 3,
    "positive": 0,
-   "neutral": 506,
+   "neutral": 507,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -49191,7 +49191,8 @@
     "NewsBreak: Local News & Alerts": 1,
     "EnergyNow": 1,
     "Rigzone": 1,
-    "عرب هاردوير": 1
+    "عرب هاردوير": 1,
+    "Vietnam.vn": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49758,22 +49759,27 @@
      0,
      1,
      0
+    ],
+    "Vietnam.vn": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-29": {
-   "total": 99,
-   "news": 99,
+   "total": 100,
+   "news": 100,
    "articles": 0,
    "positive": 0,
-   "neutral": 99,
+   "neutral": 100,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 26,
     "US": 19,
     "HK": 1,
-    "SA": 12,
+    "SA": 13,
     "FR": 1
    },
    "topics": {},
@@ -49789,7 +49795,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 6,
     "Al-Monitor": 2,
-    "Arab News": 7,
+    "Arab News": 8,
     "AP News": 2,
     "BBC": 2,
     "Financial Times": 9,
@@ -49886,7 +49892,7 @@
     ],
     "Arab News": [
      0,
-     7,
+     8,
      0
     ],
     "AP News": [
