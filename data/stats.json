@@ -49768,19 +49768,19 @@
    }
   },
   "2026-12-29": {
-   "total": 104,
-   "news": 104,
+   "total": 106,
+   "news": 106,
    "articles": 0,
    "positive": 0,
-   "neutral": 104,
+   "neutral": 106,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 27,
+    "GB": 28,
     "US": 20,
     "HK": 1,
     "SA": 13,
-    "FR": 1
+    "FR": 2
    },
    "topics": {},
    "sources": {
@@ -49798,8 +49798,8 @@
     "Arab News": 8,
     "AP News": 2,
     "BBC": 2,
-    "Financial Times": 10,
-    "Le Monde.fr": 1,
+    "Financial Times": 11,
+    "Le Monde.fr": 2,
     "CNN": 1,
     "IraqiNews": 1,
     "The Siasat Daily": 1,
@@ -49907,12 +49907,12 @@
     ],
     "Financial Times": [
      0,
-     10,
+     11,
      0
     ],
     "Le Monde.fr": [
      0,
-     1,
+     2,
      0
     ],
     "CNN": [
