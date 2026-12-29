@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 438,
-   "news": 436,
+   "total": 439,
+   "news": 437,
    "articles": 2,
    "positive": 0,
-   "neutral": 438,
+   "neutral": 439,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49917,7 +49917,8 @@
     "Khaleej Times": 1,
     "Consultancy-me.com": 1,
     "Medium": 1,
-    "DNE Africa": 1
+    "DNE Africa": 1,
+    "GOV.KZ": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50586,6 +50587,11 @@
      0
     ],
     "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "GOV.KZ": [
      0,
      1,
      0
