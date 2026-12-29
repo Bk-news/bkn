@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 534,
-   "news": 531,
+   "total": 537,
+   "news": 534,
    "articles": 3,
    "positive": 0,
-   "neutral": 534,
+   "neutral": 537,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 141,
-    "US": 141,
+    "GB": 143,
+    "US": 142,
     "SA": 79,
     "HK": 6,
     "DE": 3
@@ -49093,7 +49093,7 @@
     "WSJ": 8,
     "South China Morning Post": 6,
     "Chosunbiz": 1,
-    "Financial Times": 20,
+    "Financial Times": 22,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49117,7 +49117,7 @@
     "TradeArabia": 2,
     "매일경제": 1,
     "Spiegel": 3,
-    "Al-Monitor": 14,
+    "Al-Monitor": 15,
     "AP News": 5,
     "The Guardian": 2,
     "Foreign Policy": 1,
@@ -49267,7 +49267,7 @@
     ],
     "Financial Times": [
      0,
-     20,
+     22,
      0
     ],
     "PressTV": [
@@ -49387,7 +49387,7 @@
     ],
     "Al-Monitor": [
      0,
-     14,
+     15,
      0
     ],
     "AP News": [
@@ -49768,45 +49768,45 @@
    }
   },
   "2026-12-29": {
-   "total": 359,
-   "news": 357,
+   "total": 396,
+   "news": 394,
    "articles": 2,
    "positive": 0,
-   "neutral": 359,
+   "neutral": 396,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 57,
-    "US": 97,
-    "HK": 3,
-    "SA": 62,
+    "GB": 65,
+    "US": 110,
+    "HK": 4,
+    "SA": 70,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 29,
+    "Reuters": 35,
     "The Times of India": 2,
     "WSJ": 4,
-    "Bloomberg.com": 35,
-    "South China Morning Post": 3,
+    "Bloomberg.com": 41,
+    "South China Morning Post": 4,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 33,
+    "The New York Times": 39,
     "PesaCheck": 1,
-    "Saudi Gazette": 26,
-    "Al-Monitor": 13,
-    "Arab News": 41,
+    "Saudi Gazette": 27,
+    "Al-Monitor": 14,
+    "Arab News": 49,
     "AP News": 4,
     "BBC": 4,
-    "Financial Times": 24,
+    "Financial Times": 26,
     "Le Monde.fr": 2,
     "CNN": 2,
     "IraqiNews": 1,
     "The Siasat Daily": 1,
     "Construction Week Online": 1,
-    "Arabian Business": 1,
+    "Arabian Business": 2,
     "PCMag Middle East": 2,
-    "ASHARQ AL-AWSAT English": 4,
+    "ASHARQ AL-AWSAT English": 5,
     "TradeArabia": 2,
     "The Washington Post": 5,
     "Sportscape Magazine": 1,
@@ -49815,7 +49815,7 @@
     "Al Majalla": 1,
     "Arageek": 5,
     "dukagjini.com": 1,
-    "ABNA English": 5,
+    "ABNA English": 6,
     "Condé Nast Traveller India": 1,
     "City AM": 1,
     "Zawya": 1,
@@ -49829,7 +49829,7 @@
     "The Voice of Africa": 1,
     "Peradaban.id": 1,
     "gadget.qoo10.co.id": 1,
-    "marketscreener.com": 1,
+    "marketscreener.com": 2,
     "Gulf Business": 1,
     "Travel and Leisure Asia": 1,
     "The Standard (HK)": 1,
@@ -49904,13 +49904,13 @@
     "roundtable.io": 1,
     "ProPakistani": 1,
     "Atlantic Council": 2,
-    "Anadolu Ajansı": 1,
-    "Middle East Eye": 1
+    "Anadolu Ajansı": 2,
+    "Middle East Eye": 2
    },
    "sourceTone": {
     "Reuters": [
      0,
-     29,
+     35,
      0
     ],
     "The Times of India": [
@@ -49925,12 +49925,12 @@
     ],
     "Bloomberg.com": [
      0,
-     35,
+     41,
      0
     ],
     "South China Morning Post": [
      0,
-     3,
+     4,
      0
     ],
     "Xinhua": [
@@ -49945,7 +49945,7 @@
     ],
     "The New York Times": [
      0,
-     33,
+     39,
      0
     ],
     "PesaCheck": [
@@ -49955,17 +49955,17 @@
     ],
     "Saudi Gazette": [
      0,
-     26,
+     27,
      0
     ],
     "Al-Monitor": [
      0,
-     13,
+     14,
      0
     ],
     "Arab News": [
      0,
-     41,
+     49,
      0
     ],
     "AP News": [
@@ -49980,7 +49980,7 @@
     ],
     "Financial Times": [
      0,
-     24,
+     26,
      0
     ],
     "Le Monde.fr": [
@@ -50010,7 +50010,7 @@
     ],
     "Arabian Business": [
      0,
-     1,
+     2,
      0
     ],
     "PCMag Middle East": [
@@ -50020,7 +50020,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "TradeArabia": [
@@ -50065,7 +50065,7 @@
     ],
     "ABNA English": [
      0,
-     5,
+     6,
      0
     ],
     "Condé Nast Traveller India": [
@@ -50135,7 +50135,7 @@
     ],
     "marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "Gulf Business": [
@@ -50510,12 +50510,12 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ]
    }
