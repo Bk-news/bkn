@@ -49762,11 +49762,11 @@
    }
   },
   "2026-12-29": {
-   "total": 93,
-   "news": 93,
+   "total": 94,
+   "news": 94,
    "articles": 0,
    "positive": 0,
-   "neutral": 93,
+   "neutral": 94,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49822,7 +49822,8 @@
     "New Age BD": 1,
     "The Voice of Africa": 1,
     "Peradaban.id": 1,
-    "gadget.qoo10.co.id": 1
+    "gadget.qoo10.co.id": 1,
+    "marketscreener.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50046,6 +50047,11 @@
      0
     ],
     "gadget.qoo10.co.id": [
+     0,
+     1,
+     0
+    ],
+    "marketscreener.com": [
      0,
      1,
      0
