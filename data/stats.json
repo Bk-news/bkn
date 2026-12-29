@@ -49762,11 +49762,11 @@
    }
   },
   "2026-12-29": {
-   "total": 97,
-   "news": 97,
+   "total": 98,
+   "news": 98,
    "articles": 0,
    "positive": 0,
-   "neutral": 97,
+   "neutral": 98,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -49824,7 +49824,8 @@
     "Peradaban.id": 1,
     "gadget.qoo10.co.id": 1,
     "marketscreener.com": 1,
-    "Gulf Business": 1
+    "Gulf Business": 1,
+    "Travel and Leisure Asia": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50058,6 +50059,11 @@
      0
     ],
     "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "Travel and Leisure Asia": [
      0,
      1,
      0
