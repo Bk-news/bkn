@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 531,
-   "news": 528,
+   "total": 532,
+   "news": 529,
    "articles": 3,
    "positive": 0,
-   "neutral": 531,
+   "neutral": 532,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 140,
-    "US": 139,
+    "US": 140,
     "SA": 79,
     "HK": 6,
     "DE": 3
@@ -49084,7 +49084,7 @@
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 61,
-    "The New York Times": 90,
+    "The New York Times": 91,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49222,7 +49222,7 @@
     ],
     "The New York Times": [
      0,
-     90,
+     91,
      0
     ],
     "The Washington Post": [
@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 282,
-   "news": 282,
+   "total": 283,
+   "news": 283,
    "articles": 0,
    "positive": 0,
-   "neutral": 282,
+   "neutral": 283,
    "critical": 0,
    "mbs": 1,
    "countries": {
@@ -49891,7 +49891,8 @@
     "Daily Sabah": 1,
     "RideApart.com": 1,
     "Crypto Briefing": 1,
-    "EnergyNow": 1
+    "EnergyNow": 1,
+    "Avi-Go": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50430,6 +50431,11 @@
      0
     ],
     "EnergyNow": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
      0,
      1,
      0
