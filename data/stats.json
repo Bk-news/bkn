@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 434,
-   "news": 432,
+   "total": 437,
+   "news": 435,
    "articles": 2,
    "positive": 0,
-   "neutral": 434,
+   "neutral": 437,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 71,
-    "US": 121,
+    "US": 122,
     "HK": 4,
-    "SA": 71,
+    "SA": 72,
     "FR": 3
    },
    "topics": {},
@@ -49787,7 +49787,7 @@
     "Reuters": 41,
     "The Times of India": 2,
     "WSJ": 4,
-    "Bloomberg.com": 42,
+    "Bloomberg.com": 43,
     "South China Morning Post": 4,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
@@ -49795,7 +49795,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 14,
-    "Arab News": 51,
+    "Arab News": 52,
     "AP News": 4,
     "BBC": 4,
     "Financial Times": 26,
@@ -49916,7 +49916,8 @@
     "Dairynews.today": 1,
     "Khaleej Times": 1,
     "Consultancy-me.com": 1,
-    "Medium": 1
+    "Medium": 1,
+    "DNE Africa": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49936,7 +49937,7 @@
     ],
     "Bloomberg.com": [
      0,
-     42,
+     43,
      0
     ],
     "South China Morning Post": [
@@ -49976,7 +49977,7 @@
     ],
     "Arab News": [
      0,
-     51,
+     52,
      0
     ],
     "AP News": [
@@ -50580,6 +50581,11 @@
      0
     ],
     "Medium": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
      0,
      1,
      0
