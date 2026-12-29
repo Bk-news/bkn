@@ -49063,17 +49063,17 @@
    }
   },
   "2026-12-28": {
-   "total": 435,
-   "news": 432,
+   "total": 439,
+   "news": 436,
    "articles": 3,
    "positive": 0,
-   "neutral": 435,
+   "neutral": 439,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 98,
+    "GB": 100,
     "US": 114,
-    "SA": 71,
+    "SA": 72,
     "HK": 5,
     "DE": 3
    },
@@ -49083,7 +49083,7 @@
     "Reuters": 77,
     "CASRAI": 1,
     "Bloomberg.com": 13,
-    "Arab News": 53,
+    "Arab News": 54,
     "The New York Times": 67,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
@@ -49093,7 +49093,7 @@
     "WSJ": 7,
     "South China Morning Post": 5,
     "Chosunbiz": 1,
-    "Financial Times": 12,
+    "Financial Times": 14,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49185,7 +49185,8 @@
     "MSN": 1,
     "HELLO!": 1,
     "The Jerusalem Post": 1,
-    "IQAir": 1
+    "IQAir": 1,
+    "Greenville Daily News": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49210,7 +49211,7 @@
     ],
     "Arab News": [
      0,
-     53,
+     54,
      0
     ],
     "The New York Times": [
@@ -49260,7 +49261,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     14,
      0
     ],
     "PressTV": [
@@ -49719,6 +49720,11 @@
      0
     ],
     "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "Greenville Daily News": [
      0,
      1,
      0
