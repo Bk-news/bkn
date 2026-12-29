@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 307,
-   "news": 307,
+   "total": 309,
+   "news": 309,
    "articles": 0,
    "positive": 0,
-   "neutral": 307,
+   "neutral": 309,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 48,
-    "US": 75,
+    "US": 76,
     "HK": 2,
     "SA": 52,
     "FR": 3
@@ -49791,7 +49791,7 @@
     "South China Morning Post": 2,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 26,
+    "The New York Times": 27,
     "PesaCheck": 1,
     "Saudi Gazette": 22,
     "Al-Monitor": 9,
@@ -49897,7 +49897,8 @@
     "thecradle.co": 1,
     "WE News English": 1,
     "Washington Examiner": 1,
-    "Drive Tesla Canada": 1
+    "Drive Tesla Canada": 1,
+    "PRESS Insider": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49937,7 +49938,7 @@
     ],
     "The New York Times": [
      0,
-     26,
+     27,
      0
     ],
     "PesaCheck": [
@@ -50466,6 +50467,11 @@
      0
     ],
     "Drive Tesla Canada": [
+     0,
+     1,
+     0
+    ],
+    "PRESS Insider": [
      0,
      1,
      0
