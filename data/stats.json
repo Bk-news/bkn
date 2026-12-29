@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 314,
-   "news": 314,
+   "total": 317,
+   "news": 317,
    "articles": 0,
    "positive": 0,
-   "neutral": 314,
+   "neutral": 317,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 48,
-    "US": 79,
+    "US": 80,
     "HK": 2,
     "SA": 53,
     "FR": 3
@@ -49791,7 +49791,7 @@
     "South China Morning Post": 2,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 28,
+    "The New York Times": 29,
     "PesaCheck": 1,
     "Saudi Gazette": 22,
     "Al-Monitor": 9,
@@ -49840,7 +49840,7 @@
     "France 24": 1,
     "2oceansvibe News": 1,
     "ET TravelWorld": 1,
-    "وكالة الأنباء السعودية": 4,
+    "وكالة الأنباء السعودية": 5,
     "www.thenationalnews.com": 1,
     "Argaam": 1,
     "The Des Moines Register": 1,
@@ -49899,7 +49899,8 @@
     "Washington Examiner": 1,
     "Drive Tesla Canada": 1,
     "PRESS Insider": 1,
-    "www.inss.org.il": 1
+    "www.inss.org.il": 1,
+    "Transfermarkt": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49939,7 +49940,7 @@
     ],
     "The New York Times": [
      0,
-     28,
+     29,
      0
     ],
     "PesaCheck": [
@@ -50184,7 +50185,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     4,
+     5,
      0
     ],
     "www.thenationalnews.com": [
@@ -50478,6 +50479,11 @@
      0
     ],
     "www.inss.org.il": [
+     0,
+     1,
+     0
+    ],
+    "Transfermarkt": [
      0,
      1,
      0
