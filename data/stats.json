@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 373,
-   "news": 370,
+   "total": 413,
+   "news": 410,
    "articles": 3,
    "positive": 0,
-   "neutral": 373,
+   "neutral": 413,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 64,
-    "US": 101,
+    "GB": 83,
+    "US": 112,
     "SA": 70,
     "HK": 5,
     "DE": 3
@@ -49080,17 +49080,17 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 45,
+    "Reuters": 64,
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 53,
-    "The New York Times": 55,
+    "The New York Times": 65,
     "The Washington Post": 2,
     "Saudi Gazette": 26,
     "NewsCord": 1,
     "Forbes Middle East": 1,
     "CNN": 4,
-    "WSJ": 6,
+    "WSJ": 7,
     "South China Morning Post": 5,
     "Chosunbiz": 1,
     "Financial Times": 10,
@@ -49130,7 +49130,7 @@
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
     "The Voice of Africa": 1,
-    "EnergyNow.com": 6,
+    "EnergyNow.com": 12,
     "驻牙买加大使馆": 1,
     "Arab News PK": 3,
     "Yahoo Sports": 1,
@@ -49179,7 +49179,10 @@
     "Daily Sabah": 1,
     "MotorBiscuit": 1,
     "CarbonCredits.com": 1,
-    "IntelliNews": 1
+    "IntelliNews": 2,
+    "jawlah.co": 1,
+    "Net Influencer": 1,
+    "MSN": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
@@ -49189,7 +49192,7 @@
     ],
     "Reuters": [
      0,
-     45,
+     64,
      0
     ],
     "CASRAI": [
@@ -49209,7 +49212,7 @@
     ],
     "The New York Times": [
      0,
-     55,
+     65,
      0
     ],
     "The Washington Post": [
@@ -49239,7 +49242,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "South China Morning Post": [
@@ -49439,7 +49442,7 @@
     ],
     "EnergyNow.com": [
      0,
-     6,
+     12,
      0
     ],
     "驻牙买加大使馆": [
@@ -49683,6 +49686,21 @@
      0
     ],
     "IntelliNews": [
+     0,
+     2,
+     0
+    ],
+    "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Net Influencer": [
+     0,
+     1,
+     0
+    ],
+    "MSN": [
      0,
      1,
      0
