@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 510,
-   "news": 507,
+   "total": 511,
+   "news": 508,
    "articles": 3,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 132,
+    "GB": 133,
     "US": 131,
     "SA": 77,
     "HK": 6,
@@ -49093,7 +49093,7 @@
     "WSJ": 8,
     "South China Morning Post": 6,
     "Chosunbiz": 1,
-    "Financial Times": 18,
+    "Financial Times": 19,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49267,7 +49267,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     19,
      0
     ],
     "PressTV": [
@@ -49768,37 +49768,37 @@
    }
   },
   "2026-12-29": {
-   "total": 147,
-   "news": 147,
+   "total": 186,
+   "news": 186,
    "articles": 0,
    "positive": 0,
-   "neutral": 147,
+   "neutral": 186,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 36,
-    "US": 36,
+    "GB": 42,
+    "US": 50,
     "HK": 2,
-    "SA": 19,
+    "SA": 29,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 18,
+    "Reuters": 23,
     "The Times of India": 2,
     "WSJ": 3,
-    "Bloomberg.com": 8,
+    "Bloomberg.com": 14,
     "South China Morning Post": 2,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 12,
+    "The New York Times": 17,
     "PesaCheck": 1,
-    "Saudi Gazette": 10,
-    "Al-Monitor": 5,
-    "Arab News": 11,
+    "Saudi Gazette": 15,
+    "Al-Monitor": 8,
+    "Arab News": 16,
     "AP News": 3,
     "BBC": 4,
-    "Financial Times": 14,
+    "Financial Times": 15,
     "Le Monde.fr": 2,
     "CNN": 1,
     "IraqiNews": 1,
@@ -49840,12 +49840,21 @@
     "France 24": 1,
     "2oceansvibe News": 1,
     "ET TravelWorld": 1,
-    "وكالة الأنباء السعودية": 1
+    "وكالة الأنباء السعودية": 1,
+    "www.thenationalnews.com": 1,
+    "Argaam": 1,
+    "The Des Moines Register": 1,
+    "Kun.uz": 1,
+    "Seeking Alpha": 1,
+    "Vietnam.vn": 1,
+    "Addis Standard": 1,
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     18,
+     23,
      0
     ],
     "The Times of India": [
@@ -49860,7 +49869,7 @@
     ],
     "Bloomberg.com": [
      0,
-     8,
+     14,
      0
     ],
     "South China Morning Post": [
@@ -49880,7 +49889,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     17,
      0
     ],
     "PesaCheck": [
@@ -49890,17 +49899,17 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     15,
      0
     ],
     "Al-Monitor": [
      0,
-     5,
+     8,
      0
     ],
     "Arab News": [
      0,
-     11,
+     16,
      0
     ],
     "AP News": [
@@ -49915,7 +49924,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     15,
      0
     ],
     "Le Monde.fr": [
@@ -50124,6 +50133,51 @@
      0
     ],
     "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Argaam": [
+     0,
+     1,
+     0
+    ],
+    "The Des Moines Register": [
+     0,
+     1,
+     0
+    ],
+    "Kun.uz": [
+     0,
+     1,
+     0
+    ],
+    "Seeking Alpha": [
+     0,
+     1,
+     0
+    ],
+    "Vietnam.vn": [
+     0,
+     1,
+     0
+    ],
+    "Addis Standard": [
+     0,
+     1,
+     0
+    ],
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
