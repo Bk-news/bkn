@@ -49063,18 +49063,18 @@
    }
   },
   "2026-12-28": {
-   "total": 509,
-   "news": 506,
+   "total": 510,
+   "news": 507,
    "articles": 3,
    "positive": 0,
-   "neutral": 509,
+   "neutral": 510,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 132,
     "US": 131,
     "SA": 77,
-    "HK": 5,
+    "HK": 6,
     "DE": 3
    },
    "topics": {},
@@ -49091,7 +49091,7 @@
     "Forbes Middle East": 1,
     "CNN": 4,
     "WSJ": 8,
-    "South China Morning Post": 5,
+    "South China Morning Post": 6,
     "Chosunbiz": 1,
     "Financial Times": 18,
     "PressTV": 1,
@@ -49257,7 +49257,7 @@
     ],
     "South China Morning Post": [
      0,
-     5,
+     6,
      0
     ],
     "Chosunbiz": [
@@ -49768,37 +49768,37 @@
    }
   },
   "2026-12-29": {
-   "total": 108,
-   "news": 108,
+   "total": 147,
+   "news": 147,
    "articles": 0,
    "positive": 0,
-   "neutral": 108,
+   "neutral": 147,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 28,
-    "US": 20,
-    "HK": 1,
-    "SA": 13,
-    "FR": 2
+    "GB": 36,
+    "US": 36,
+    "HK": 2,
+    "SA": 19,
+    "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 15,
-    "The Times of India": 1,
-    "WSJ": 2,
-    "Bloomberg.com": 4,
-    "South China Morning Post": 1,
+    "Reuters": 18,
+    "The Times of India": 2,
+    "WSJ": 3,
+    "Bloomberg.com": 8,
+    "South China Morning Post": 2,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 8,
+    "The New York Times": 12,
     "PesaCheck": 1,
-    "Saudi Gazette": 6,
-    "Al-Monitor": 2,
-    "Arab News": 8,
-    "AP News": 2,
-    "BBC": 2,
-    "Financial Times": 11,
+    "Saudi Gazette": 10,
+    "Al-Monitor": 5,
+    "Arab News": 11,
+    "AP News": 3,
+    "BBC": 4,
+    "Financial Times": 14,
     "Le Monde.fr": 2,
     "CNN": 1,
     "IraqiNews": 1,
@@ -49808,7 +49808,7 @@
     "PCMag Middle East": 1,
     "ASHARQ AL-AWSAT English": 2,
     "TradeArabia": 2,
-    "The Washington Post": 1,
+    "The Washington Post": 4,
     "Sportscape Magazine": 1,
     "The Times of Israel": 1,
     "Howl.Link": 1,
@@ -49834,32 +49834,38 @@
     "Travel and Leisure Asia": 1,
     "The Standard (HK)": 1,
     "سانا": 1,
-    "BVM Sports": 1
+    "BVM Sports": 1,
+    "アラブニュース": 1,
+    "BLiTZ - Fears None But God": 1,
+    "France 24": 1,
+    "2oceansvibe News": 1,
+    "ET TravelWorld": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     15,
+     18,
      0
     ],
     "The Times of India": [
      0,
-     1,
+     2,
      0
     ],
     "WSJ": [
      0,
-     2,
+     3,
      0
     ],
     "Bloomberg.com": [
      0,
-     4,
+     8,
      0
     ],
     "South China Morning Post": [
      0,
-     1,
+     2,
      0
     ],
     "Xinhua": [
@@ -49874,7 +49880,7 @@
     ],
     "The New York Times": [
      0,
-     8,
+     12,
      0
     ],
     "PesaCheck": [
@@ -49884,32 +49890,32 @@
     ],
     "Saudi Gazette": [
      0,
-     6,
+     10,
      0
     ],
     "Al-Monitor": [
      0,
-     2,
+     5,
      0
     ],
     "Arab News": [
      0,
-     8,
+     11,
      0
     ],
     "AP News": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
      0,
-     2,
+     4,
      0
     ],
     "Financial Times": [
      0,
-     11,
+     14,
      0
     ],
     "Le Monde.fr": [
@@ -49959,7 +49965,7 @@
     ],
     "The Washington Post": [
      0,
-     1,
+     4,
      0
     ],
     "Sportscape Magazine": [
@@ -50088,6 +50094,36 @@
      0
     ],
     "BVM Sports": [
+     0,
+     1,
+     0
+    ],
+    "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "BLiTZ - Fears None But God": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "2oceansvibe News": [
+     0,
+     1,
+     0
+    ],
+    "ET TravelWorld": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
