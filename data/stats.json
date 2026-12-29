@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 526,
-   "news": 523,
+   "total": 530,
+   "news": 527,
    "articles": 3,
    "positive": 0,
-   "neutral": 526,
+   "neutral": 530,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 139,
+    "GB": 140,
     "US": 138,
     "SA": 79,
     "HK": 6,
@@ -49080,7 +49080,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 110,
+    "Reuters": 111,
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 61,
@@ -49130,7 +49130,7 @@
     "Fact Crescendo Sri Lanka": 1,
     "Binance": 1,
     "The Voice of Africa": 1,
-    "EnergyNow.com": 18,
+    "EnergyNow.com": 21,
     "驻牙买加大使馆": 1,
     "Arab News PK": 3,
     "Yahoo Sports": 1,
@@ -49202,7 +49202,7 @@
     ],
     "Reuters": [
      0,
-     110,
+     111,
      0
     ],
     "CASRAI": [
@@ -49452,7 +49452,7 @@
     ],
     "EnergyNow.com": [
      0,
-     18,
+     21,
      0
     ],
     "驻牙买加大使馆": [
@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 248,
-   "news": 248,
+   "total": 273,
+   "news": 273,
    "articles": 0,
    "positive": 0,
-   "neutral": 248,
+   "neutral": 273,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 43,
+    "GB": 44,
     "US": 66,
     "HK": 2,
-    "SA": 43,
+    "SA": 45,
     "FR": 3
    },
    "topics": {},
@@ -49795,17 +49795,17 @@
     "PesaCheck": 1,
     "Saudi Gazette": 19,
     "Al-Monitor": 9,
-    "Arab News": 28,
+    "Arab News": 30,
     "AP News": 3,
     "BBC": 4,
-    "Financial Times": 15,
+    "Financial Times": 16,
     "Le Monde.fr": 2,
     "CNN": 1,
     "IraqiNews": 1,
     "The Siasat Daily": 1,
     "Construction Week Online": 1,
     "Arabian Business": 1,
-    "PCMag Middle East": 1,
+    "PCMag Middle East": 2,
     "ASHARQ AL-AWSAT English": 4,
     "TradeArabia": 2,
     "The Washington Post": 4,
@@ -49813,9 +49813,9 @@
     "The Times of Israel": 1,
     "Howl.Link": 1,
     "Al Majalla": 1,
-    "Arageek": 3,
+    "Arageek": 4,
     "dukagjini.com": 1,
-    "ABNA English": 4,
+    "ABNA English": 5,
     "Condé Nast Traveller India": 1,
     "City AM": 1,
     "Zawya": 1,
@@ -49833,7 +49833,7 @@
     "Gulf Business": 1,
     "Travel and Leisure Asia": 1,
     "The Standard (HK)": 1,
-    "سانا": 1,
+    "سانا": 2,
     "BVM Sports": 1,
     "アラブニュース": 1,
     "BLiTZ - Fears None But God": 1,
@@ -49871,7 +49871,25 @@
     "Daily American Republic": 1,
     "https://hrtoday.in/": 1,
     "The Circuit": 1,
-    "jawlah.co": 1
+    "jawlah.co": 1,
+    "Mirage News": 1,
+    "The Defense Post": 1,
+    "Modern Diplomacy": 1,
+    "Mehr News Agency": 1,
+    "Electric Vehicles": 1,
+    "shattered.io": 1,
+    "chinadailyhk": 1,
+    "Telecompaper": 1,
+    "IQAir": 1,
+    "NDTV Profit": 1,
+    "Renewables Now": 1,
+    "Yahoo Finance UK": 1,
+    "Türkiye Today": 1,
+    "Yahoo Finance": 1,
+    "صحيفة مال": 1,
+    "Sudan Horizon": 1,
+    "Daily Sabah": 1,
+    "RideApart.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49931,7 +49949,7 @@
     ],
     "Arab News": [
      0,
-     28,
+     30,
      0
     ],
     "AP News": [
@@ -49946,7 +49964,7 @@
     ],
     "Financial Times": [
      0,
-     15,
+     16,
      0
     ],
     "Le Monde.fr": [
@@ -49981,7 +49999,7 @@
     ],
     "PCMag Middle East": [
      0,
-     1,
+     2,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -50021,7 +50039,7 @@
     ],
     "Arageek": [
      0,
-     3,
+     4,
      0
     ],
     "dukagjini.com": [
@@ -50031,7 +50049,7 @@
     ],
     "ABNA English": [
      0,
-     4,
+     5,
      0
     ],
     "Condé Nast Traveller India": [
@@ -50121,7 +50139,7 @@
     ],
     "سانا": [
      0,
-     1,
+     2,
      0
     ],
     "BVM Sports": [
@@ -50310,6 +50328,96 @@
      0
     ],
     "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Mirage News": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Modern Diplomacy": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Electric Vehicles": [
+     0,
+     1,
+     0
+    ],
+    "shattered.io": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "Telecompaper": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "NDTV Profit": [
+     0,
+     1,
+     0
+    ],
+    "Renewables Now": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance UK": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance": [
+     0,
+     1,
+     0
+    ],
+    "صحيفة مال": [
+     0,
+     1,
+     0
+    ],
+    "Sudan Horizon": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "RideApart.com": [
      0,
      1,
      0
