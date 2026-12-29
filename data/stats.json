@@ -49063,28 +49063,28 @@
    }
   },
   "2026-12-28": {
-   "total": 333,
-   "news": 332,
-   "articles": 1,
+   "total": 373,
+   "news": 370,
+   "articles": 3,
    "positive": 0,
-   "neutral": 333,
+   "neutral": 373,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 53,
-    "US": 88,
-    "SA": 64,
+    "GB": 64,
+    "US": 101,
+    "SA": 70,
     "HK": 5,
     "DE": 3
    },
    "topics": {},
    "sources": {
-    "https://houseofsaud.com/": 16,
-    "Reuters": 34,
+    "https://houseofsaud.com/": 17,
+    "Reuters": 45,
     "CASRAI": 1,
     "Bloomberg.com": 13,
-    "Arab News": 46,
-    "The New York Times": 44,
+    "Arab News": 53,
+    "The New York Times": 55,
     "The Washington Post": 2,
     "Saudi Gazette": 26,
     "NewsCord": 1,
@@ -49095,7 +49095,7 @@
     "Chosunbiz": 1,
     "Financial Times": 10,
     "PressTV": 1,
-    "Bioengineer.org": 2,
+    "Bioengineer.org": 3,
     "Retail News Asia": 1,
     "Türkiye Today": 1,
     "PCMag Middle East": 1,
@@ -49171,17 +49171,25 @@
     "Bloomberg": 1,
     "Boxing News 24/7": 1,
     "Futura, le média qui explore le monde": 1,
-    "Tesla North": 1
+    "Tesla North": 1,
+    "PYMNTS.com": 1,
+    "Atlantic Council": 2,
+    "Not a Tesla App": 1,
+    "Legal 500": 1,
+    "Daily Sabah": 1,
+    "MotorBiscuit": 1,
+    "CarbonCredits.com": 1,
+    "IntelliNews": 1
    },
    "sourceTone": {
     "https://houseofsaud.com/": [
      0,
-     16,
+     17,
      0
     ],
     "Reuters": [
      0,
-     34,
+     45,
      0
     ],
     "CASRAI": [
@@ -49196,12 +49204,12 @@
     ],
     "Arab News": [
      0,
-     46,
+     53,
      0
     ],
     "The New York Times": [
      0,
-     44,
+     55,
      0
     ],
     "The Washington Post": [
@@ -49256,7 +49264,7 @@
     ],
     "Bioengineer.org": [
      0,
-     2,
+     3,
      0
     ],
     "Retail News Asia": [
@@ -49635,6 +49643,46 @@
      0
     ],
     "Tesla North": [
+     0,
+     1,
+     0
+    ],
+    "PYMNTS.com": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     2,
+     0
+    ],
+    "Not a Tesla App": [
+     0,
+     1,
+     0
+    ],
+    "Legal 500": [
+     0,
+     1,
+     0
+    ],
+    "Daily Sabah": [
+     0,
+     1,
+     0
+    ],
+    "MotorBiscuit": [
+     0,
+     1,
+     0
+    ],
+    "CarbonCredits.com": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
      0,
      1,
      0
