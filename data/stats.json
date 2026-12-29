@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 530,
-   "news": 527,
+   "total": 531,
+   "news": 528,
    "articles": 3,
    "positive": 0,
-   "neutral": 530,
+   "neutral": 531,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 140,
-    "US": 138,
+    "US": 139,
     "SA": 79,
     "HK": 6,
     "DE": 3
@@ -49084,7 +49084,7 @@
     "CASRAI": 1,
     "Bloomberg.com": 13,
     "Arab News": 61,
-    "The New York Times": 89,
+    "The New York Times": 90,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
     "NewsCord": 1,
@@ -49222,7 +49222,7 @@
     ],
     "The New York Times": [
      0,
-     89,
+     90,
      0
     ],
     "The Washington Post": [
@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 273,
-   "news": 273,
+   "total": 276,
+   "news": 276,
    "articles": 0,
    "positive": 0,
-   "neutral": 273,
+   "neutral": 276,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 44,
+    "GB": 45,
     "US": 66,
     "HK": 2,
     "SA": 45,
@@ -49798,7 +49798,7 @@
     "Arab News": 30,
     "AP News": 3,
     "BBC": 4,
-    "Financial Times": 16,
+    "Financial Times": 17,
     "Le Monde.fr": 2,
     "CNN": 1,
     "IraqiNews": 1,
@@ -49813,7 +49813,7 @@
     "The Times of Israel": 1,
     "Howl.Link": 1,
     "Al Majalla": 1,
-    "Arageek": 4,
+    "Arageek": 5,
     "dukagjini.com": 1,
     "ABNA English": 5,
     "Condé Nast Traveller India": 1,
@@ -49889,7 +49889,8 @@
     "صحيفة مال": 1,
     "Sudan Horizon": 1,
     "Daily Sabah": 1,
-    "RideApart.com": 1
+    "RideApart.com": 1,
+    "Crypto Briefing": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -49964,7 +49965,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     17,
      0
     ],
     "Le Monde.fr": [
@@ -50039,7 +50040,7 @@
     ],
     "Arageek": [
      0,
-     4,
+     5,
      0
     ],
     "dukagjini.com": [
@@ -50418,6 +50419,11 @@
      0
     ],
     "RideApart.com": [
+     0,
+     1,
+     0
+    ],
+    "Crypto Briefing": [
      0,
      1,
      0
