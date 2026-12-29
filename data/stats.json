@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 454,
-   "news": 452,
+   "total": 455,
+   "news": 453,
    "articles": 2,
    "positive": 0,
-   "neutral": 454,
+   "neutral": 455,
    "critical": 0,
    "mbs": 1,
    "countries": {
     "GB": 72,
-    "US": 133,
+    "US": 134,
     "HK": 4,
     "SA": 72,
     "FR": 3
@@ -49921,7 +49921,7 @@
     "GOV.KZ": 1,
     "The Jerusalem Post": 1,
     "CGTN": 1,
-    "Bloomberg": 1
+    "Bloomberg": 2
    },
    "sourceTone": {
     "Reuters": [
@@ -50611,7 +50611,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ]
    }
