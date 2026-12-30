@@ -50695,16 +50695,16 @@
    }
   },
   "2026-12-30": {
-   "total": 198,
-   "news": 198,
+   "total": 201,
+   "news": 201,
    "articles": 0,
    "positive": 0,
-   "neutral": 198,
+   "neutral": 201,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 41,
-    "US": 52,
+    "US": 53,
     "SA": 20,
     "HK": 2
    },
@@ -50784,7 +50784,7 @@
     "The Guardian": 4,
     "The Statesman": 1,
     "jadwallive.com": 1,
-    "The Washington Post": 2,
+    "The Washington Post": 3,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
@@ -50796,7 +50796,9 @@
     "The Defense Post": 1,
     "Roya News English": 1,
     "DNE Africa": 1,
-    "KELO-AM": 1
+    "KELO-AM": 1,
+    "ARYnews.tv": 1,
+    "https://newsalert.com.pk/": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51171,7 +51173,7 @@
     ],
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "Geo News": [
@@ -51230,6 +51232,16 @@
      0
     ],
     "KELO-AM": [
+     0,
+     1,
+     0
+    ],
+    "ARYnews.tv": [
+     0,
+     1,
+     0
+    ],
+    "https://newsalert.com.pk/": [
      0,
      1,
      0
