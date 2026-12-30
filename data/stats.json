@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 623,
-   "news": 620,
+   "total": 624,
+   "news": 621,
    "articles": 3,
    "positive": 0,
-   "neutral": 623,
+   "neutral": 624,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 152,
-    "US": 180,
+    "US": 181,
     "HK": 4,
     "SA": 91,
     "FR": 4
@@ -49786,7 +49786,7 @@
    "sources": {
     "Reuters": 97,
     "The Times of India": 2,
-    "WSJ": 6,
+    "WSJ": 7,
     "Bloomberg.com": 52,
     "South China Morning Post": 4,
     "Xinhua": 2,
@@ -49949,7 +49949,7 @@
     ],
     "WSJ": [
      0,
-     6,
+     7,
      0
     ],
     "Bloomberg.com": [
@@ -50695,28 +50695,28 @@
    }
   },
   "2026-12-30": {
-   "total": 244,
-   "news": 240,
-   "articles": 4,
+   "total": 283,
+   "news": 276,
+   "articles": 7,
    "positive": 0,
-   "neutral": 244,
+   "neutral": 283,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 5,
    "countries": {
-    "GB": 50,
-    "US": 74,
-    "SA": 25,
+    "GB": 61,
+    "US": 87,
+    "SA": 33,
     "HK": 3,
     "FR": 1
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 29,
-    "Bloomberg.com": 38,
-    "Al-Monitor": 9,
-    "The New York Times": 9,
-    "Arab News": 16,
+    "Reuters": 33,
+    "Bloomberg.com": 42,
+    "Al-Monitor": 13,
+    "The New York Times": 13,
+    "Arab News": 20,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50728,17 +50728,17 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
-    "Financial Times": 11,
-    "WSJ": 5,
+    "Financial Times": 14,
+    "WSJ": 6,
     "www.newsage.in": 1,
     "Israel National News": 1,
     "www.thenationalnews.com": 1,
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 12,
-    "BBC": 4,
-    "Middle East Online": 1,
+    "Saudi Gazette": 16,
+    "BBC": 5,
+    "Middle East Online": 2,
     "Arab News PK": 1,
     "CNN": 3,
     "https://www.facilitiesmanagement-now.com/": 1,
@@ -50748,7 +50748,7 @@
     "巴士的報": 1,
     "Dunya News": 1,
     "Campaign Middle East": 1,
-    "Al Arabiya English": 2,
+    "Al Arabiya English": 3,
     "France 24": 2,
     "Dawn": 1,
     "اسلام تايمز": 1,
@@ -50803,10 +50803,15 @@
     "Mena FN": 1,
     "Foreign Policy": 2,
     "The Current": 1,
-    "The Economist": 2,
+    "The Economist": 5,
     "The New Arab": 1,
     "Newsner": 1,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "HinduPost": 1,
+    "وكالة الأنباء السعودية": 1,
+    "Ahram Online": 1,
+    "TRT World": 1,
+    "FourWeekMBA": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50816,27 +50821,27 @@
     ],
     "Reuters": [
      0,
-     29,
+     33,
      0
     ],
     "Bloomberg.com": [
      0,
-     38,
+     42,
      0
     ],
     "Al-Monitor": [
      0,
-     9,
+     13,
      0
     ],
     "The New York Times": [
      0,
-     9,
+     13,
      0
     ],
     "Arab News": [
      0,
-     16,
+     20,
      0
     ],
     "South China Morning Post": [
@@ -50896,12 +50901,12 @@
     ],
     "Financial Times": [
      0,
-     11,
+     14,
      0
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "www.newsage.in": [
@@ -50936,17 +50941,17 @@
     ],
     "Saudi Gazette": [
      0,
-     12,
+     16,
      0
     ],
     "BBC": [
      0,
-     4,
+     5,
      0
     ],
     "Middle East Online": [
      0,
-     1,
+     2,
      0
     ],
     "Arab News PK": [
@@ -50996,7 +51001,7 @@
     ],
     "Al Arabiya English": [
      0,
-     2,
+     3,
      0
     ],
     "France 24": [
@@ -51271,7 +51276,7 @@
     ],
     "The Economist": [
      0,
-     2,
+     5,
      0
     ],
     "The New Arab": [
@@ -51285,6 +51290,31 @@
      0
     ],
     "Middle East Eye": [
+     0,
+     1,
+     0
+    ],
+    "HinduPost": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "Ahram Online": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "FourWeekMBA": [
      0,
      1,
      0
