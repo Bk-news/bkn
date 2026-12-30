@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 559,
-   "news": 556,
+   "total": 560,
+   "news": 557,
    "articles": 3,
    "positive": 0,
-   "neutral": 559,
+   "neutral": 560,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -49930,7 +49930,8 @@
     "Nacionale": 1,
     "PressTV": 1,
     "The Economist": 1,
-    "Bota Sot": 1
+    "Bota Sot": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50664,6 +50665,11 @@
      0
     ],
     "Bota Sot": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
