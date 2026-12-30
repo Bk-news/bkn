@@ -50695,16 +50695,16 @@
    }
   },
   "2026-12-30": {
-   "total": 201,
-   "news": 201,
+   "total": 205,
+   "news": 205,
    "articles": 0,
    "positive": 0,
-   "neutral": 201,
+   "neutral": 205,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 41,
-    "US": 53,
+    "US": 56,
     "SA": 20,
     "HK": 2
    },
@@ -50712,8 +50712,8 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 27,
-    "Bloomberg.com": 34,
-    "Al-Monitor": 4,
+    "Bloomberg.com": 35,
+    "Al-Monitor": 6,
     "The New York Times": 7,
     "Arab News": 13,
     "South China Morning Post": 2,
@@ -50798,7 +50798,8 @@
     "DNE Africa": 1,
     "KELO-AM": 1,
     "ARYnews.tv": 1,
-    "https://newsalert.com.pk/": 1
+    "https://newsalert.com.pk/": 1,
+    "Mena FN": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50813,12 +50814,12 @@
     ],
     "Bloomberg.com": [
      0,
-     34,
+     35,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     6,
      0
     ],
     "The New York Times": [
@@ -51242,6 +51243,11 @@
      0
     ],
     "https://newsalert.com.pk/": [
+     0,
+     1,
+     0
+    ],
+    "Mena FN": [
      0,
      1,
      0
