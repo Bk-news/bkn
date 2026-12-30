@@ -50695,16 +50695,16 @@
    }
   },
   "2026-12-30": {
-   "total": 389,
-   "news": 382,
+   "total": 429,
+   "news": 422,
    "articles": 7,
    "positive": 0,
-   "neutral": 389,
+   "neutral": 429,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "GB": 82,
-    "US": 129,
+    "US": 138,
     "SA": 56,
     "HK": 3,
     "FR": 1
@@ -50713,10 +50713,10 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 51,
-    "Bloomberg.com": 52,
+    "Bloomberg.com": 61,
     "Al-Monitor": 21,
     "The New York Times": 37,
-    "Arab News": 36,
+    "Arab News": 39,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50726,7 +50726,7 @@
     "Latest news from Azerbaijan": 2,
     "Gulf News": 2,
     "CGTN": 1,
-    "Crude Oil Prices Today | OilPrice.com": 1,
+    "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
     "Financial Times": 17,
     "WSJ": 6,
@@ -50739,7 +50739,7 @@
     "Saudi Gazette": 25,
     "BBC": 5,
     "Middle East Online": 2,
-    "Arab News PK": 2,
+    "Arab News PK": 3,
     "CNN": 3,
     "https://www.facilitiesmanagement-now.com/": 1,
     "Daily Times": 1,
@@ -50758,10 +50758,10 @@
     "Gulf Business": 2,
     "People Daily": 1,
     "Anadolu Ajansı": 5,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 3,
     "Yemen Online": 1,
     "Lloyd's List": 1,
-    "صوت الإمارات": 2,
+    "صوت الإمارات": 3,
     "AL Circle": 1,
     "شفق نيوز": 1,
     "Arabian Business": 1,
@@ -50774,9 +50774,9 @@
     "Kurdistan24": 1,
     "Türkiye Today": 1,
     "Mehr News Agency": 1,
-    "Bioengineer.org": 2,
+    "Bioengineer.org": 3,
     "Caspian Post": 1,
-    "Investing.com": 1,
+    "Investing.com": 2,
     "Goa Chronicle": 1,
     "Breakingthenews.net": 1,
     "NewsCord": 1,
@@ -50803,7 +50803,7 @@
     "Mena FN": 1,
     "Foreign Policy": 2,
     "The Current": 1,
-    "The Economist": 5,
+    "The Economist": 6,
     "The New Arab": 1,
     "Newsner": 1,
     "Middle East Eye": 1,
@@ -50811,7 +50811,7 @@
     "وكالة الأنباء السعودية": 2,
     "Ahram Online": 1,
     "TRT World": 1,
-    "FourWeekMBA": 1,
+    "FourWeekMBA": 2,
     "Fana News -": 1,
     "Firstpost": 1,
     "sabahnews.net": 1,
@@ -50821,7 +50821,26 @@
     "GenomeWeb": 1,
     "Abb Takk News": 1,
     "The Times of Israel": 1,
-    "Minute Mirror": 1
+    "Minute Mirror": 1,
+    "The Independent": 1,
+    "The Express Tribune": 1,
+    "Latin Times": 1,
+    "Mundo Deportivo": 1,
+    "The Courier-Journal": 1,
+    "الأمانة العامة لمجلس التعاون لدول الخليج العربية": 1,
+    "sanad.uk": 1,
+    "Decode39": 1,
+    "Naharnet": 1,
+    "https://internationalfinance.com/": 1,
+    "Egypt Oil & Gas": 1,
+    "Defence24.com": 1,
+    "Bulinews": 1,
+    "Ministry of External Affairs": 1,
+    "Instagram": 1,
+    "myRepublica": 1,
+    "circuit.news": 1,
+    "ESPN": 1,
+    "Avi-Go": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50836,7 +50855,7 @@
     ],
     "Bloomberg.com": [
      0,
-     52,
+     61,
      0
     ],
     "Al-Monitor": [
@@ -50851,7 +50870,7 @@
     ],
     "Arab News": [
      0,
-     36,
+     39,
      0
     ],
     "South China Morning Post": [
@@ -50901,7 +50920,7 @@
     ],
     "Crude Oil Prices Today | OilPrice.com": [
      0,
-     1,
+     2,
      0
     ],
     "Hiiraan Online": [
@@ -50966,7 +50985,7 @@
     ],
     "Arab News PK": [
      0,
-     2,
+     3,
      0
     ],
     "CNN": [
@@ -51061,7 +51080,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     3,
      0
     ],
     "Yemen Online": [
@@ -51076,7 +51095,7 @@
     ],
     "صوت الإمارات": [
      0,
-     2,
+     3,
      0
     ],
     "AL Circle": [
@@ -51141,7 +51160,7 @@
     ],
     "Bioengineer.org": [
      0,
-     2,
+     3,
      0
     ],
     "Caspian Post": [
@@ -51151,7 +51170,7 @@
     ],
     "Investing.com": [
      0,
-     1,
+     2,
      0
     ],
     "Goa Chronicle": [
@@ -51286,7 +51305,7 @@
     ],
     "The Economist": [
      0,
-     5,
+     6,
      0
     ],
     "The New Arab": [
@@ -51326,7 +51345,7 @@
     ],
     "FourWeekMBA": [
      0,
-     1,
+     2,
      0
     ],
     "Fana News -": [
@@ -51375,6 +51394,101 @@
      0
     ],
     "Minute Mirror": [
+     0,
+     1,
+     0
+    ],
+    "The Independent": [
+     0,
+     1,
+     0
+    ],
+    "The Express Tribune": [
+     0,
+     1,
+     0
+    ],
+    "Latin Times": [
+     0,
+     1,
+     0
+    ],
+    "Mundo Deportivo": [
+     0,
+     1,
+     0
+    ],
+    "The Courier-Journal": [
+     0,
+     1,
+     0
+    ],
+    "الأمانة العامة لمجلس التعاون لدول الخليج العربية": [
+     0,
+     1,
+     0
+    ],
+    "sanad.uk": [
+     0,
+     1,
+     0
+    ],
+    "Decode39": [
+     0,
+     1,
+     0
+    ],
+    "Naharnet": [
+     0,
+     1,
+     0
+    ],
+    "https://internationalfinance.com/": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Oil & Gas": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "Bulinews": [
+     0,
+     1,
+     0
+    ],
+    "Ministry of External Affairs": [
+     0,
+     1,
+     0
+    ],
+    "Instagram": [
+     0,
+     1,
+     0
+    ],
+    "myRepublica": [
+     0,
+     1,
+     0
+    ],
+    "circuit.news": [
+     0,
+     1,
+     0
+    ],
+    "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
      0,
      1,
      0
