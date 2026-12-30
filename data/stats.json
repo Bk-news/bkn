@@ -50689,16 +50689,16 @@
    }
   },
   "2026-12-30": {
-   "total": 186,
-   "news": 186,
+   "total": 189,
+   "news": 189,
    "articles": 0,
    "positive": 0,
-   "neutral": 186,
+   "neutral": 189,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 39,
-    "US": 47,
+    "US": 49,
     "SA": 19,
     "HK": 2
    },
@@ -50708,7 +50708,7 @@
     "Reuters": 25,
     "Bloomberg.com": 31,
     "Al-Monitor": 4,
-    "The New York Times": 6,
+    "The New York Times": 7,
     "Arab News": 12,
     "South China Morning Post": 2,
     "Al Jazeera": 1,
@@ -50778,7 +50778,7 @@
     "The Guardian": 4,
     "The Statesman": 1,
     "jadwallive.com": 1,
-    "The Washington Post": 1,
+    "The Washington Post": 2,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
@@ -50787,7 +50787,8 @@
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
     "Yicai Global": 1,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "Roya News English": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50812,7 +50813,7 @@
     ],
     "The New York Times": [
      0,
-     6,
+     7,
      0
     ],
     "Arab News": [
@@ -51162,7 +51163,7 @@
     ],
     "The Washington Post": [
      0,
-     1,
+     2,
      0
     ],
     "Geo News": [
@@ -51206,6 +51207,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "Roya News English": [
      0,
      1,
      0
