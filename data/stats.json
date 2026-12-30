@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 635,
-   "news": 632,
+   "total": 636,
+   "news": 633,
    "articles": 3,
    "positive": 0,
-   "neutral": 635,
+   "neutral": 636,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -49934,7 +49934,8 @@
     "DW.com": 1,
     "Yahoo Sports": 1,
     "EnterpriseAM": 2,
-    "Aik News": 1
+    "Aik News": 1,
+    "Cleveland Jewish News": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50691,15 +50692,20 @@
      0,
      1,
      0
+    ],
+    "Cleveland Jewish News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-30": {
-   "total": 429,
-   "news": 422,
+   "total": 434,
+   "news": 427,
    "articles": 7,
    "positive": 0,
-   "neutral": 429,
+   "neutral": 434,
    "critical": 0,
    "mbs": 8,
    "countries": {
@@ -50752,7 +50758,7 @@
     "France 24": 2,
     "Dawn": 1,
     "اسلام تايمز": 1,
-    "Yahoo": 2,
+    "Yahoo": 3,
     "Ship & Bunker": 1,
     "blue News": 1,
     "Gulf Business": 2,
@@ -50840,7 +50846,11 @@
     "myRepublica": 1,
     "circuit.news": 1,
     "ESPN": 1,
-    "Avi-Go": 1
+    "Avi-Go": 1,
+    "Forbes Middle East": 1,
+    "Smart Water Magazine": 1,
+    "Howl.Link": 1,
+    "740 The FAN": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51050,7 +51060,7 @@
     ],
     "Yahoo": [
      0,
-     2,
+     3,
      0
     ],
     "Ship & Bunker": [
@@ -51489,6 +51499,26 @@
      0
     ],
     "Avi-Go": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Smart Water Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "740 The FAN": [
      0,
      1,
      0
