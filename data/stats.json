@@ -49768,30 +49768,30 @@
    }
   },
   "2026-12-29": {
-   "total": 471,
-   "news": 469,
+   "total": 507,
+   "news": 505,
    "articles": 2,
    "positive": 0,
-   "neutral": 471,
+   "neutral": 507,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 73,
-    "US": 147,
+    "GB": 85,
+    "US": 160,
     "HK": 4,
     "SA": 73,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 41,
+    "Reuters": 53,
     "The Times of India": 2,
     "WSJ": 5,
     "Bloomberg.com": 50,
     "South China Morning Post": 4,
-    "Xinhua": 1,
+    "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 58,
+    "The New York Times": 71,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 15,
@@ -49807,7 +49807,7 @@
     "Arabian Business": 3,
     "PCMag Middle East": 2,
     "ASHARQ AL-AWSAT English": 5,
-    "TradeArabia": 2,
+    "TradeArabia": 4,
     "The Washington Post": 5,
     "Sportscape Magazine": 1,
     "The Times of Israel": 1,
@@ -49905,14 +49905,14 @@
     "ProPakistani": 1,
     "Atlantic Council": 2,
     "Anadolu Ajansı": 4,
-    "Middle East Eye": 3,
+    "Middle East Eye": 4,
     "Oncodaily": 1,
     "شبكة يافا الإخبارية": 1,
     "Qazinform": 1,
     "GuruFocus": 1,
     "Palestine Chronicle": 1,
     "وكالة الانباء العراقية (واع)": 1,
-    "IntelliNews": 2,
+    "IntelliNews": 3,
     "Dairynews.today": 1,
     "Khaleej Times": 1,
     "Consultancy-me.com": 1,
@@ -49921,12 +49921,18 @@
     "GOV.KZ": 1,
     "The Jerusalem Post": 1,
     "CGTN": 1,
-    "Bloomberg": 6
+    "Bloomberg": 6,
+    "Geo News": 1,
+    "The Hindu": 1,
+    "ESG News": 1,
+    "The American Bazaar": 1,
+    "Egyptian Gazette": 1,
+    "Nacionale": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     41,
+     53,
      0
     ],
     "The Times of India": [
@@ -49951,7 +49957,7 @@
     ],
     "Xinhua": [
      0,
-     1,
+     2,
      0
     ],
     "NewsBreak: Local News & Alerts": [
@@ -49961,7 +49967,7 @@
     ],
     "The New York Times": [
      0,
-     58,
+     71,
      0
     ],
     "PesaCheck": [
@@ -50041,7 +50047,7 @@
     ],
     "TradeArabia": [
      0,
-     2,
+     4,
      0
     ],
     "The Washington Post": [
@@ -50531,7 +50537,7 @@
     ],
     "Middle East Eye": [
      0,
-     3,
+     4,
      0
     ],
     "Oncodaily": [
@@ -50566,7 +50572,7 @@
     ],
     "IntelliNews": [
      0,
-     2,
+     3,
      0
     ],
     "Dairynews.today": [
@@ -50613,19 +50619,49 @@
      0,
      6,
      0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Hindu": [
+     0,
+     1,
+     0
+    ],
+    "ESG News": [
+     0,
+     1,
+     0
+    ],
+    "The American Bazaar": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-30": {
-   "total": 21,
-   "news": 21,
+   "total": 25,
+   "news": 25,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 25,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 7,
+    "GB": 8,
     "US": 5,
     "SA": 1,
     "HK": 1
@@ -50633,7 +50669,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 7,
+    "Reuters": 8,
     "Bloomberg.com": 2,
     "Al-Monitor": 2,
     "The New York Times": 1,
@@ -50644,7 +50680,10 @@
     "UA.NEWS": 1,
     "WTVB": 1,
     "US Muslims": 1,
-    "Latest news from Azerbaijan": 1
+    "Latest news from Azerbaijan": 1,
+    "Gulf News": 1,
+    "CGTN": 1,
+    "Crude Oil Prices Today | OilPrice.com": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50654,7 +50693,7 @@
     ],
     "Reuters": [
      0,
-     7,
+     8,
      0
     ],
     "Bloomberg.com": [
@@ -50708,6 +50747,21 @@
      0
     ],
     "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "CGTN": [
+     0,
+     1,
+     0
+    ],
+    "Crude Oil Prices Today | OilPrice.com": [
      0,
      1,
      0
