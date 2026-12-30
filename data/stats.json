@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 654,
-   "news": 651,
+   "total": 657,
+   "news": 654,
    "articles": 3,
    "positive": 0,
-   "neutral": 654,
+   "neutral": 657,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 173,
+    "GB": 176,
     "US": 188,
     "HK": 4,
     "SA": 92,
@@ -49936,7 +49936,7 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 11
+    "The Guardian": 14
    },
    "sourceTone": {
     "Reuters": [
@@ -50701,22 +50701,22 @@
     ],
     "The Guardian": [
      0,
-     11,
+     14,
      0
     ]
    }
   },
   "2026-12-30": {
-   "total": 605,
-   "news": 595,
+   "total": 614,
+   "news": 604,
    "articles": 10,
    "positive": 0,
-   "neutral": 605,
+   "neutral": 614,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "GB": 130,
-    "US": 197,
+    "GB": 137,
+    "US": 198,
     "SA": 73,
     "HK": 3,
     "FR": 2,
@@ -50728,7 +50728,7 @@
     "Reuters": 70,
     "Bloomberg.com": 68,
     "Al-Monitor": 27,
-    "The New York Times": 62,
+    "The New York Times": 63,
     "Arab News": 56,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
@@ -50795,7 +50795,7 @@
     "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 21,
+    "The Guardian": 28,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 5,
@@ -50885,7 +50885,8 @@
     "dukagjini.com": 1,
     "Tennishead": 1,
     "Yahoo Sports": 1,
-    "theScore": 1
+    "theScore": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50910,7 +50911,7 @@
     ],
     "The New York Times": [
      0,
-     62,
+     63,
      0
     ],
     "Arab News": [
@@ -51245,7 +51246,7 @@
     ],
     "The Guardian": [
      0,
-     21,
+     28,
      0
     ],
     "The Statesman": [
@@ -51694,6 +51695,11 @@
      0
     ],
     "theScore": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
