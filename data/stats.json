@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 578,
-   "news": 575,
+   "total": 592,
+   "news": 589,
    "articles": 3,
    "positive": 0,
-   "neutral": 578,
+   "neutral": 592,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 132,
-    "US": 168,
+    "GB": 137,
+    "US": 173,
     "HK": 4,
-    "SA": 83,
+    "SA": 87,
     "FR": 3
    },
    "topics": {},
@@ -49791,14 +49791,14 @@
     "South China Morning Post": 4,
     "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 75,
+    "The New York Times": 80,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 15,
-    "Arab News": 63,
+    "Arab News": 67,
     "AP News": 5,
     "BBC": 4,
-    "Financial Times": 39,
+    "Financial Times": 44,
     "Le Monde.fr": 2,
     "CNN": 3,
     "IraqiNews": 1,
@@ -49972,7 +49972,7 @@
     ],
     "The New York Times": [
      0,
-     75,
+     80,
      0
     ],
     "PesaCheck": [
@@ -49992,7 +49992,7 @@
     ],
     "Arab News": [
      0,
-     63,
+     67,
      0
     ],
     "AP News": [
@@ -50007,7 +50007,7 @@
     ],
     "Financial Times": [
      0,
-     39,
+     44,
      0
     ],
     "Le Monde.fr": [
@@ -50683,27 +50683,27 @@
    }
   },
   "2026-12-30": {
-   "total": 78,
-   "news": 78,
+   "total": 104,
+   "news": 104,
    "articles": 0,
    "positive": 0,
-   "neutral": 78,
+   "neutral": 104,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "GB": 16,
-    "US": 23,
-    "SA": 10,
+    "GB": 21,
+    "US": 29,
+    "SA": 17,
     "HK": 2
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 12,
-    "Bloomberg.com": 10,
+    "Reuters": 18,
+    "Bloomberg.com": 16,
     "Al-Monitor": 4,
     "The New York Times": 5,
-    "Arab News": 5,
+    "Arab News": 7,
     "South China Morning Post": 2,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50723,7 +50723,7 @@
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 5,
+    "Saudi Gazette": 10,
     "BBC": 1,
     "Middle East Online": 1,
     "Arab News PK": 1,
@@ -50734,7 +50734,14 @@
     "24 News HD": 1,
     "巴士的報": 1,
     "Dunya News": 1,
-    "Campaign Middle East": 1
+    "Campaign Middle East": 1,
+    "Al Arabiya English": 1,
+    "France 24": 1,
+    "Dawn": 1,
+    "اسلام تايمز": 1,
+    "Yahoo": 1,
+    "Ship & Bunker": 1,
+    "blue News": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50744,12 +50751,12 @@
     ],
     "Reuters": [
      0,
-     12,
+     18,
      0
     ],
     "Bloomberg.com": [
      0,
-     10,
+     16,
      0
     ],
     "Al-Monitor": [
@@ -50764,7 +50771,7 @@
     ],
     "Arab News": [
      0,
-     5,
+     7,
      0
     ],
     "South China Morning Post": [
@@ -50864,7 +50871,7 @@
     ],
     "Saudi Gazette": [
      0,
-     5,
+     10,
      0
     ],
     "BBC": [
@@ -50918,6 +50925,41 @@
      0
     ],
     "Campaign Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "France 24": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo": [
+     0,
+     1,
+     0
+    ],
+    "Ship & Bunker": [
+     0,
+     1,
+     0
+    ],
+    "blue News": [
      0,
      1,
      0
