@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 552,
-   "news": 549,
+   "total": 554,
+   "news": 551,
    "articles": 3,
    "positive": 0,
-   "neutral": 552,
+   "neutral": 554,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 2,
    "countries": {
-    "GB": 124,
+    "GB": 125,
     "US": 164,
     "HK": 4,
     "SA": 73,
@@ -49784,7 +49784,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 85,
+    "Reuters": 86,
     "The Times of India": 2,
     "WSJ": 6,
     "Bloomberg.com": 50,
@@ -49929,12 +49929,13 @@
     "Egyptian Gazette": 1,
     "Nacionale": 1,
     "PressTV": 1,
-    "The Economist": 1
+    "The Economist": 1,
+    "Bota Sot": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     85,
+     86,
      0
     ],
     "The Times of India": [
@@ -50658,6 +50659,11 @@
      0
     ],
     "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Bota Sot": [
      0,
      1,
      0
