@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 613,
-   "news": 610,
+   "total": 614,
+   "news": 611,
    "articles": 3,
    "positive": 0,
-   "neutral": 613,
+   "neutral": 614,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 146,
+    "GB": 147,
     "US": 180,
     "HK": 4,
     "SA": 89,
@@ -49784,7 +49784,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 94,
+    "Reuters": 95,
     "The Times of India": 2,
     "WSJ": 6,
     "Bloomberg.com": 52,
@@ -49938,7 +49938,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     94,
+     95,
      0
     ],
     "The Times of India": [
@@ -50689,11 +50689,11 @@
    }
   },
   "2026-12-30": {
-   "total": 166,
-   "news": 166,
+   "total": 167,
+   "news": 167,
    "articles": 0,
    "positive": 0,
-   "neutral": 166,
+   "neutral": 167,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -50782,7 +50782,8 @@
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
-    "AP News": 1
+    "AP News": 1,
+    "Pakistan Observer": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51176,6 +51177,11 @@
      0
     ],
     "AP News": [
+     0,
+     1,
+     0
+    ],
+    "Pakistan Observer": [
      0,
      1,
      0
