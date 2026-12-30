@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 607,
-   "news": 604,
+   "total": 610,
+   "news": 607,
    "articles": 3,
    "positive": 0,
-   "neutral": 607,
+   "neutral": 610,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 143,
-    "US": 178,
+    "GB": 145,
+    "US": 179,
     "HK": 4,
     "SA": 88,
     "FR": 3
@@ -49794,11 +49794,11 @@
     "The New York Times": 84,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 15,
+    "Al-Monitor": 16,
     "Arab News": 68,
     "AP News": 5,
     "BBC": 4,
-    "Financial Times": 45,
+    "Financial Times": 47,
     "Le Monde.fr": 2,
     "CNN": 3,
     "IraqiNews": 1,
@@ -49988,7 +49988,7 @@
     ],
     "Al-Monitor": [
      0,
-     15,
+     16,
      0
     ],
     "Arab News": [
@@ -50008,7 +50008,7 @@
     ],
     "Financial Times": [
      0,
-     45,
+     47,
      0
     ],
     "Le Monde.fr": [
@@ -50689,16 +50689,16 @@
    }
   },
   "2026-12-30": {
-   "total": 152,
-   "news": 152,
+   "total": 160,
+   "news": 160,
    "articles": 0,
    "positive": 0,
-   "neutral": 152,
+   "neutral": 160,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 27,
-    "US": 35,
+    "GB": 30,
+    "US": 38,
     "SA": 17,
     "HK": 2
    },
@@ -50706,7 +50706,7 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 23,
-    "Bloomberg.com": 22,
+    "Bloomberg.com": 24,
     "Al-Monitor": 4,
     "The New York Times": 5,
     "Arab News": 10,
@@ -50721,7 +50721,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
-    "Financial Times": 3,
+    "Financial Times": 5,
     "WSJ": 3,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50775,9 +50775,12 @@
     "NewsCord": 1,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 1,
+    "The Guardian": 2,
     "The Statesman": 1,
-    "jadwallive.com": 1
+    "jadwallive.com": 1,
+    "The Washington Post": 1,
+    "Geo News": 1,
+    "Vietnam Investment Review - VIR": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50792,7 +50795,7 @@
     ],
     "Bloomberg.com": [
      0,
-     22,
+     24,
      0
     ],
     "Al-Monitor": [
@@ -50867,7 +50870,7 @@
     ],
     "Financial Times": [
      0,
-     3,
+     5,
      0
     ],
     "WSJ": [
@@ -51137,7 +51140,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "The Statesman": [
@@ -51146,6 +51149,21 @@
      0
     ],
     "jadwallive.com": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "Vietnam Investment Review - VIR": [
      0,
      1,
      0
