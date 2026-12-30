@@ -49063,15 +49063,15 @@
    }
   },
   "2026-12-28": {
-   "total": 547,
-   "news": 544,
+   "total": 554,
+   "news": 551,
    "articles": 3,
    "positive": 0,
-   "neutral": 547,
+   "neutral": 554,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 144,
+    "GB": 151,
     "US": 147,
     "SA": 82,
     "HK": 7,
@@ -49080,7 +49080,7 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 112,
+    "Reuters": 119,
     "CASRAI": 1,
     "Bloomberg.com": 14,
     "Arab News": 64,
@@ -49202,7 +49202,7 @@
     ],
     "Reuters": [
      0,
-     112,
+     119,
      0
     ],
     "CASRAI": [
@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 544,
-   "news": 542,
-   "articles": 2,
+   "total": 552,
+   "news": 549,
+   "articles": 3,
    "positive": 0,
-   "neutral": 544,
+   "neutral": 552,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 116,
+    "GB": 124,
     "US": 164,
     "HK": 4,
     "SA": 73,
@@ -49784,7 +49784,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 79,
+    "Reuters": 85,
     "The Times of India": 2,
     "WSJ": 6,
     "Bloomberg.com": 50,
@@ -49798,7 +49798,7 @@
     "Arab News": 53,
     "AP News": 4,
     "BBC": 4,
-    "Financial Times": 33,
+    "Financial Times": 34,
     "Le Monde.fr": 2,
     "CNN": 3,
     "IraqiNews": 1,
@@ -49928,12 +49928,13 @@
     "The American Bazaar": 1,
     "Egyptian Gazette": 1,
     "Nacionale": 1,
-    "PressTV": 1
+    "PressTV": 1,
+    "The Economist": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     79,
+     85,
      0
     ],
     "The Times of India": [
@@ -50003,7 +50004,7 @@
     ],
     "Financial Times": [
      0,
-     33,
+     34,
      0
     ],
     "Le Monde.fr": [
@@ -50655,19 +50656,24 @@
      0,
      1,
      0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-30": {
-   "total": 27,
-   "news": 27,
+   "total": 28,
+   "news": 28,
    "articles": 0,
    "positive": 0,
-   "neutral": 27,
+   "neutral": 28,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 8,
+    "GB": 9,
     "US": 6,
     "SA": 1,
     "HK": 1
@@ -50690,7 +50696,8 @@
     "Gulf News": 1,
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
-    "Hiiraan Online": 1
+    "Hiiraan Online": 1,
+    "Financial Times": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50774,6 +50781,11 @@
      0
     ],
     "Hiiraan Online": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
      0,
      1,
      0
