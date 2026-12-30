@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 643,
-   "news": 640,
+   "total": 644,
+   "news": 641,
    "articles": 3,
    "positive": 0,
-   "neutral": 643,
+   "neutral": 644,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 163,
+    "GB": 164,
     "US": 187,
     "HK": 4,
     "SA": 92,
@@ -49936,7 +49936,7 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 1
+    "The Guardian": 2
    },
    "sourceTone": {
     "Reuters": [
@@ -50701,7 +50701,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ]
    }
