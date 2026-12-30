@@ -50714,11 +50714,11 @@
    }
   },
   "2026-12-30": {
-   "total": 619,
-   "news": 609,
+   "total": 620,
+   "news": 610,
    "articles": 10,
    "positive": 0,
-   "neutral": 619,
+   "neutral": 620,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -50893,7 +50893,8 @@
     "Tennishead": 1,
     "Yahoo Sports": 1,
     "theScore": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "Las Vegas Review-Journal": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51707,6 +51708,11 @@
      0
     ],
     "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Las Vegas Review-Journal": [
      0,
      1,
      0
