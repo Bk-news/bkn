@@ -49768,26 +49768,26 @@
    }
   },
   "2026-12-29": {
-   "total": 555,
-   "news": 552,
+   "total": 559,
+   "news": 556,
    "articles": 3,
    "positive": 0,
-   "neutral": 555,
+   "neutral": 559,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 125,
-    "US": 165,
+    "GB": 128,
+    "US": 166,
     "HK": 4,
     "SA": 73,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 86,
+    "Reuters": 87,
     "The Times of India": 2,
     "WSJ": 6,
-    "Bloomberg.com": 50,
+    "Bloomberg.com": 51,
     "South China Morning Post": 4,
     "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
@@ -49798,7 +49798,7 @@
     "Arab News": 53,
     "AP News": 4,
     "BBC": 4,
-    "Financial Times": 34,
+    "Financial Times": 36,
     "Le Monde.fr": 2,
     "CNN": 3,
     "IraqiNews": 1,
@@ -49935,7 +49935,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     86,
+     87,
      0
     ],
     "The Times of India": [
@@ -49950,7 +49950,7 @@
     ],
     "Bloomberg.com": [
      0,
-     50,
+     51,
      0
     ],
     "South China Morning Post": [
@@ -50005,7 +50005,7 @@
     ],
     "Financial Times": [
      0,
-     34,
+     36,
      0
     ],
     "Le Monde.fr": [
