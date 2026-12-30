@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 653,
-   "news": 650,
+   "total": 654,
+   "news": 651,
    "articles": 3,
    "positive": 0,
-   "neutral": 653,
+   "neutral": 654,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 172,
+    "GB": 173,
     "US": 188,
     "HK": 4,
     "SA": 92,
@@ -49936,7 +49936,7 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 10
+    "The Guardian": 11
    },
    "sourceTone": {
     "Reuters": [
@@ -50701,21 +50701,21 @@
     ],
     "The Guardian": [
      0,
-     10,
+     11,
      0
     ]
    }
   },
   "2026-12-30": {
-   "total": 598,
-   "news": 588,
+   "total": 604,
+   "news": 594,
    "articles": 10,
    "positive": 0,
-   "neutral": 598,
+   "neutral": 604,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "GB": 124,
+    "GB": 130,
     "US": 197,
     "SA": 72,
     "HK": 3,
@@ -50725,7 +50725,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 69,
+    "Reuters": 70,
     "Bloomberg.com": 68,
     "Al-Monitor": 27,
     "The New York Times": 62,
@@ -50795,7 +50795,7 @@
     "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 16,
+    "The Guardian": 21,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 5,
@@ -50895,7 +50895,7 @@
     ],
     "Reuters": [
      0,
-     69,
+     70,
      0
     ],
     "Bloomberg.com": [
@@ -51245,7 +51245,7 @@
     ],
     "The Guardian": [
      0,
-     16,
+     21,
      0
     ],
     "The Statesman": [
