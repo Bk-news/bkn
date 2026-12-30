@@ -50689,11 +50689,11 @@
    }
   },
   "2026-12-30": {
-   "total": 185,
-   "news": 185,
+   "total": 186,
+   "news": 186,
    "articles": 0,
    "positive": 0,
-   "neutral": 185,
+   "neutral": 186,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -50786,7 +50786,8 @@
     "Pakistan Observer": 1,
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
-    "Yicai Global": 1
+    "Yicai Global": 1,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51200,6 +51201,11 @@
      0
     ],
     "Yicai Global": [
+     0,
+     1,
+     0
+    ],
+    "The Defense Post": [
      0,
      1,
      0
