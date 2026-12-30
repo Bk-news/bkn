@@ -50701,11 +50701,11 @@
    }
   },
   "2026-12-30": {
-   "total": 562,
-   "news": 552,
+   "total": 563,
+   "news": 553,
    "articles": 10,
    "positive": 0,
-   "neutral": 562,
+   "neutral": 563,
    "critical": 0,
    "mbs": 13,
    "countries": {
@@ -50874,7 +50874,8 @@
     "EFE - Agencia de noticias": 1,
     "EurekAlert!": 1,
     "Hürriyet Daily News": 1,
-    "The Maritime Executive": 1
+    "The Maritime Executive": 1,
+    "Sky Sports": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51658,6 +51659,11 @@
      0
     ],
     "The Maritime Executive": [
+     0,
+     1,
+     0
+    ],
+    "Sky Sports": [
      0,
      1,
      0
