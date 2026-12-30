@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 624,
-   "news": 621,
+   "total": 625,
+   "news": 622,
    "articles": 3,
    "positive": 0,
-   "neutral": 624,
+   "neutral": 625,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 152,
+    "GB": 153,
     "US": 181,
     "HK": 4,
     "SA": 91,
@@ -49798,7 +49798,7 @@
     "Arab News": 71,
     "AP News": 5,
     "BBC": 4,
-    "Financial Times": 50,
+    "Financial Times": 51,
     "Le Monde.fr": 3,
     "CNN": 3,
     "IraqiNews": 1,
@@ -50009,7 +50009,7 @@
     ],
     "Financial Times": [
      0,
-     50,
+     51,
      0
     ],
     "Le Monde.fr": [
@@ -50695,28 +50695,28 @@
    }
   },
   "2026-12-30": {
-   "total": 283,
-   "news": 276,
+   "total": 322,
+   "news": 315,
    "articles": 7,
    "positive": 0,
-   "neutral": 283,
+   "neutral": 322,
    "critical": 0,
-   "mbs": 5,
+   "mbs": 6,
    "countries": {
-    "GB": 61,
-    "US": 87,
-    "SA": 33,
+    "GB": 68,
+    "US": 101,
+    "SA": 42,
     "HK": 3,
     "FR": 1
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 33,
-    "Bloomberg.com": 42,
-    "Al-Monitor": 13,
-    "The New York Times": 13,
-    "Arab News": 20,
+    "Reuters": 37,
+    "Bloomberg.com": 47,
+    "Al-Monitor": 18,
+    "The New York Times": 17,
+    "Arab News": 25,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50728,7 +50728,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
-    "Financial Times": 14,
+    "Financial Times": 17,
     "WSJ": 6,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50736,7 +50736,7 @@
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 16,
+    "Saudi Gazette": 21,
     "BBC": 5,
     "Middle East Online": 2,
     "Arab News PK": 1,
@@ -50752,12 +50752,12 @@
     "France 24": 2,
     "Dawn": 1,
     "اسلام تايمز": 1,
-    "Yahoo": 1,
+    "Yahoo": 2,
     "Ship & Bunker": 1,
     "blue News": 1,
     "Gulf Business": 1,
     "People Daily": 1,
-    "Anadolu Ajansı": 2,
+    "Anadolu Ajansı": 3,
     "ASHARQ AL-AWSAT English": 1,
     "Yemen Online": 1,
     "Lloyd's List": 1,
@@ -50808,10 +50808,15 @@
     "Newsner": 1,
     "Middle East Eye": 1,
     "HinduPost": 1,
-    "وكالة الأنباء السعودية": 1,
+    "وكالة الأنباء السعودية": 2,
     "Ahram Online": 1,
     "TRT World": 1,
-    "FourWeekMBA": 1
+    "FourWeekMBA": 1,
+    "Fana News -": 1,
+    "Firstpost": 1,
+    "sabahnews.net": 1,
+    "Good News Network": 1,
+    "WE News English": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50821,27 +50826,27 @@
     ],
     "Reuters": [
      0,
-     33,
+     37,
      0
     ],
     "Bloomberg.com": [
      0,
-     42,
+     47,
      0
     ],
     "Al-Monitor": [
      0,
-     13,
+     18,
      0
     ],
     "The New York Times": [
      0,
-     13,
+     17,
      0
     ],
     "Arab News": [
      0,
-     20,
+     25,
      0
     ],
     "South China Morning Post": [
@@ -50901,7 +50906,7 @@
     ],
     "Financial Times": [
      0,
-     14,
+     17,
      0
     ],
     "WSJ": [
@@ -50941,7 +50946,7 @@
     ],
     "Saudi Gazette": [
      0,
-     16,
+     21,
      0
     ],
     "BBC": [
@@ -51021,7 +51026,7 @@
     ],
     "Yahoo": [
      0,
-     1,
+     2,
      0
     ],
     "Ship & Bunker": [
@@ -51046,7 +51051,7 @@
     ],
     "Anadolu Ajansı": [
      0,
-     2,
+     3,
      0
     ],
     "ASHARQ AL-AWSAT English": [
@@ -51301,7 +51306,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     1,
+     2,
      0
     ],
     "Ahram Online": [
@@ -51315,6 +51320,31 @@
      0
     ],
     "FourWeekMBA": [
+     0,
+     1,
+     0
+    ],
+    "Fana News -": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "sabahnews.net": [
+     0,
+     1,
+     0
+    ],
+    "Good News Network": [
+     0,
+     1,
+     0
+    ],
+    "WE News English": [
      0,
      1,
      0
