@@ -50671,11 +50671,11 @@
    }
   },
   "2026-12-30": {
-   "total": 30,
-   "news": 30,
+   "total": 31,
+   "news": 31,
    "articles": 0,
    "positive": 0,
-   "neutral": 30,
+   "neutral": 31,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -50704,7 +50704,8 @@
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
     "Financial Times": 1,
-    "WSJ": 1
+    "WSJ": 1,
+    "www.newsage.in": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50798,6 +50799,11 @@
      0
     ],
     "WSJ": [
+     0,
+     1,
+     0
+    ],
+    "www.newsage.in": [
      0,
      1,
      0
