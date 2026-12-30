@@ -50683,11 +50683,11 @@
    }
   },
   "2026-12-30": {
-   "total": 35,
-   "news": 35,
+   "total": 36,
+   "news": 36,
    "articles": 0,
    "positive": 0,
-   "neutral": 35,
+   "neutral": 36,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -50719,7 +50719,8 @@
     "WSJ": 1,
     "www.newsage.in": 1,
     "Israel National News": 1,
-    "www.thenationalnews.com": 1
+    "www.thenationalnews.com": 1,
+    "MyMMANews": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50828,6 +50829,11 @@
      0
     ],
     "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "MyMMANews": [
      0,
      1,
      0
