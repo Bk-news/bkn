@@ -50683,15 +50683,15 @@
    }
   },
   "2026-12-30": {
-   "total": 40,
-   "news": 40,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 40,
+   "neutral": 41,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 9,
+    "GB": 10,
     "US": 10,
     "SA": 2,
     "HK": 1
@@ -50723,7 +50723,8 @@
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 1
+    "Saudi Gazette": 1,
+    "BBC": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50852,6 +50853,11 @@
      0
     ],
     "Saudi Gazette": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
      0,
      1,
      0
