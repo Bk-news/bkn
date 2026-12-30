@@ -50683,11 +50683,11 @@
    }
   },
   "2026-12-30": {
-   "total": 36,
-   "news": 36,
+   "total": 38,
+   "news": 38,
    "articles": 0,
    "positive": 0,
-   "neutral": 36,
+   "neutral": 38,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -50720,7 +50720,9 @@
     "www.newsage.in": 1,
     "Israel National News": 1,
     "www.thenationalnews.com": 1,
-    "MyMMANews": 1
+    "MyMMANews": 1,
+    "PressTV": 1,
+    "Magzter": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50834,6 +50836,16 @@
      0
     ],
     "MyMMANews": [
+     0,
+     1,
+     0
+    ],
+    "PressTV": [
+     0,
+     1,
+     0
+    ],
+    "Magzter": [
      0,
      1,
      0
