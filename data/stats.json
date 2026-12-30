@@ -50689,11 +50689,11 @@
    }
   },
   "2026-12-30": {
-   "total": 189,
-   "news": 189,
+   "total": 191,
+   "news": 191,
    "articles": 0,
    "positive": 0,
-   "neutral": 189,
+   "neutral": 191,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -50788,7 +50788,9 @@
     "Moneycontrol.com": 1,
     "Yicai Global": 1,
     "The Defense Post": 1,
-    "Roya News English": 1
+    "Roya News English": 1,
+    "DNE Africa": 1,
+    "KELO-AM": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51212,6 +51214,16 @@
      0
     ],
     "Roya News English": [
+     0,
+     1,
+     0
+    ],
+    "DNE Africa": [
+     0,
+     1,
+     0
+    ],
+    "KELO-AM": [
      0,
      1,
      0
