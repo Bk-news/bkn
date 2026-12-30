@@ -49768,23 +49768,23 @@
    }
   },
   "2026-12-29": {
-   "total": 639,
-   "news": 636,
+   "total": 641,
+   "news": 638,
    "articles": 3,
    "positive": 0,
-   "neutral": 639,
+   "neutral": 641,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 161,
-    "US": 185,
+    "GB": 162,
+    "US": 186,
     "HK": 4,
     "SA": 92,
     "FR": 4
    },
    "topics": {},
    "sources": {
-    "Reuters": 101,
+    "Reuters": 102,
     "The Times of India": 2,
     "WSJ": 8,
     "Bloomberg.com": 52,
@@ -49794,7 +49794,7 @@
     "The New York Times": 88,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 16,
+    "Al-Monitor": 17,
     "Arab News": 72,
     "AP News": 5,
     "BBC": 4,
@@ -49940,7 +49940,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     101,
+     102,
      0
     ],
     "The Times of India": [
@@ -49990,7 +49990,7 @@
     ],
     "Al-Monitor": [
      0,
-     16,
+     17,
      0
     ],
     "Arab News": [
@@ -50701,17 +50701,17 @@
    }
   },
   "2026-12-30": {
-   "total": 501,
-   "news": 492,
-   "articles": 9,
+   "total": 539,
+   "news": 529,
+   "articles": 10,
    "positive": 0,
-   "neutral": 501,
+   "neutral": 539,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "GB": 98,
-    "US": 166,
-    "SA": 65,
+    "GB": 102,
+    "US": 182,
+    "SA": 72,
     "HK": 3,
     "FR": 2,
     "DE": 1
@@ -50719,11 +50719,11 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 59,
+    "Reuters": 60,
     "Bloomberg.com": 68,
     "Al-Monitor": 26,
-    "The New York Times": 46,
-    "Arab News": 47,
+    "The New York Times": 57,
+    "Arab News": 55,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50735,7 +50735,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 22,
+    "Financial Times": 25,
     "WSJ": 6,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50765,7 +50765,7 @@
     "Gulf Business": 2,
     "People Daily": 1,
     "Anadolu Ajansı": 5,
-    "ASHARQ AL-AWSAT English": 4,
+    "ASHARQ AL-AWSAT English": 5,
     "Yemen Online": 1,
     "Lloyd's List": 1,
     "صوت الإمارات": 3,
@@ -50786,10 +50786,10 @@
     "Investing.com": 2,
     "Goa Chronicle": 1,
     "Breakingthenews.net": 1,
-    "NewsCord": 1,
+    "NewsCord": 2,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 5,
+    "The Guardian": 6,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 5,
@@ -50801,9 +50801,9 @@
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
     "Yicai Global": 1,
-    "The Defense Post": 1,
+    "The Defense Post": 2,
     "Roya News English": 1,
-    "DNE Africa": 1,
+    "DNE Africa": 2,
     "KELO-AM": 1,
     "ARYnews.tv": 1,
     "https://newsalert.com.pk/": 1,
@@ -50857,11 +50857,15 @@
     "IntelliNews": 1,
     "Times of Islamabad": 1,
     "Spiegel": 1,
-    "Bloomberg": 4,
+    "Bloomberg": 8,
     "Pakistan Today": 1,
     "MenaFN": 1,
     "The Week": 1,
-    "Aik News": 1
+    "Aik News": 1,
+    "Atlantic Council": 1,
+    "https://houseofsaud.com/": 3,
+    "seMissourian": 1,
+    "Ynetnews": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50871,7 +50875,7 @@
     ],
     "Reuters": [
      0,
-     59,
+     60,
      0
     ],
     "Bloomberg.com": [
@@ -50886,12 +50890,12 @@
     ],
     "The New York Times": [
      0,
-     46,
+     57,
      0
     ],
     "Arab News": [
      0,
-     47,
+     55,
      0
     ],
     "South China Morning Post": [
@@ -50951,7 +50955,7 @@
     ],
     "Financial Times": [
      0,
-     22,
+     25,
      0
     ],
     "WSJ": [
@@ -51101,7 +51105,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     4,
+     5,
      0
     ],
     "Yemen Online": [
@@ -51206,7 +51210,7 @@
     ],
     "NewsCord": [
      0,
-     1,
+     2,
      0
     ],
     "i24NEWS": [
@@ -51221,7 +51225,7 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "The Statesman": [
@@ -51281,7 +51285,7 @@
     ],
     "The Defense Post": [
      0,
-     1,
+     2,
      0
     ],
     "Roya News English": [
@@ -51291,7 +51295,7 @@
     ],
     "DNE Africa": [
      0,
-     1,
+     2,
      0
     ],
     "KELO-AM": [
@@ -51561,7 +51565,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     8,
      0
     ],
     "Pakistan Today": [
@@ -51580,6 +51584,26 @@
      0
     ],
     "Aik News": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     3,
+     0
+    ],
+    "seMissourian": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
      0,
      1,
      0
