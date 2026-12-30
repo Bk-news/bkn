@@ -49063,16 +49063,16 @@
    }
   },
   "2026-12-28": {
-   "total": 559,
-   "news": 556,
+   "total": 567,
+   "news": 564,
    "articles": 3,
    "positive": 0,
-   "neutral": 559,
+   "neutral": 567,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 153,
-    "US": 148,
+    "GB": 159,
+    "US": 150,
     "SA": 84,
     "HK": 7,
     "DE": 3
@@ -49080,12 +49080,12 @@
    "topics": {},
    "sources": {
     "https://houseofsaud.com/": 17,
-    "Reuters": 121,
+    "Reuters": 126,
     "CASRAI": 1,
     "Bloomberg.com": 15,
     "Arab News": 66,
-    "The New York Times": 95,
-    "The Washington Post": 2,
+    "The New York Times": 96,
+    "The Washington Post": 3,
     "Saudi Gazette": 27,
     "NewsCord": 1,
     "Forbes Middle East": 1,
@@ -49093,7 +49093,7 @@
     "WSJ": 8,
     "South China Morning Post": 7,
     "Chosunbiz": 1,
-    "Financial Times": 22,
+    "Financial Times": 23,
     "PressTV": 1,
     "Bioengineer.org": 3,
     "Retail News Asia": 1,
@@ -49202,7 +49202,7 @@
     ],
     "Reuters": [
      0,
-     121,
+     126,
      0
     ],
     "CASRAI": [
@@ -49222,12 +49222,12 @@
     ],
     "The New York Times": [
      0,
-     95,
+     96,
      0
     ],
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "Saudi Gazette": [
@@ -49267,7 +49267,7 @@
     ],
     "Financial Times": [
      0,
-     22,
+     23,
      0
     ],
     "PressTV": [
@@ -49768,37 +49768,37 @@
    }
   },
   "2026-12-29": {
-   "total": 593,
-   "news": 590,
+   "total": 607,
+   "news": 604,
    "articles": 3,
    "positive": 0,
-   "neutral": 593,
+   "neutral": 607,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 137,
-    "US": 174,
+    "GB": 143,
+    "US": 178,
     "HK": 4,
-    "SA": 87,
+    "SA": 88,
     "FR": 3
    },
    "topics": {},
    "sources": {
-    "Reuters": 88,
+    "Reuters": 93,
     "The Times of India": 2,
     "WSJ": 6,
     "Bloomberg.com": 52,
     "South China Morning Post": 4,
     "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 80,
+    "The New York Times": 84,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 15,
-    "Arab News": 67,
+    "Arab News": 68,
     "AP News": 5,
     "BBC": 4,
-    "Financial Times": 44,
+    "Financial Times": 45,
     "Le Monde.fr": 2,
     "CNN": 3,
     "IraqiNews": 1,
@@ -49811,7 +49811,7 @@
     "The Washington Post": 5,
     "Sportscape Magazine": 1,
     "The Times of Israel": 1,
-    "Howl.Link": 1,
+    "Howl.Link": 2,
     "Al Majalla": 1,
     "Arageek": 5,
     "dukagjini.com": 1,
@@ -49932,12 +49932,13 @@
     "The Economist": 1,
     "Bota Sot": 2,
     "DW.com": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "EnterpriseAM": 2
    },
    "sourceTone": {
     "Reuters": [
      0,
-     88,
+     93,
      0
     ],
     "The Times of India": [
@@ -49972,7 +49973,7 @@
     ],
     "The New York Times": [
      0,
-     80,
+     84,
      0
     ],
     "PesaCheck": [
@@ -49992,7 +49993,7 @@
     ],
     "Arab News": [
      0,
-     67,
+     68,
      0
     ],
     "AP News": [
@@ -50007,7 +50008,7 @@
     ],
     "Financial Times": [
      0,
-     44,
+     45,
      0
     ],
     "Le Monde.fr": [
@@ -50072,7 +50073,7 @@
     ],
     "Howl.Link": [
      0,
-     1,
+     2,
      0
     ],
     "Al Majalla": [
@@ -50679,19 +50680,24 @@
      0,
      1,
      0
+    ],
+    "EnterpriseAM": [
+     0,
+     2,
+     0
     ]
    }
   },
   "2026-12-30": {
-   "total": 141,
-   "news": 141,
+   "total": 152,
+   "news": 152,
    "articles": 0,
    "positive": 0,
-   "neutral": 141,
+   "neutral": 152,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 21,
+    "GB": 27,
     "US": 35,
     "SA": 17,
     "HK": 2
@@ -50699,7 +50705,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 18,
+    "Reuters": 23,
     "Bloomberg.com": 22,
     "Al-Monitor": 4,
     "The New York Times": 5,
@@ -50710,7 +50716,7 @@
     "UA.NEWS": 1,
     "WTVB": 1,
     "US Muslims": 1,
-    "Latest news from Azerbaijan": 1,
+    "Latest news from Azerbaijan": 2,
     "Gulf News": 2,
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
@@ -50756,7 +50762,7 @@
     "Quantum Commodity Intelligence": 1,
     "Flightradar24": 1,
     "Kurdistan TV": 1,
-    "www.marketscreener.com": 1,
+    "www.marketscreener.com": 2,
     "BroadcastPro ME": 1,
     "Kurdistan24": 1,
     "Türkiye Today": 1,
@@ -50767,7 +50773,11 @@
     "Goa Chronicle": 1,
     "Breakingthenews.net": 1,
     "NewsCord": 1,
-    "i24NEWS": 1
+    "i24NEWS": 1,
+    "Arise News": 1,
+    "The Guardian": 1,
+    "The Statesman": 1,
+    "jadwallive.com": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50777,7 +50787,7 @@
     ],
     "Reuters": [
      0,
-     18,
+     23,
      0
     ],
     "Bloomberg.com": [
@@ -50832,7 +50842,7 @@
     ],
     "Latest news from Azerbaijan": [
      0,
-     1,
+     2,
      0
     ],
     "Gulf News": [
@@ -51062,7 +51072,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "BroadcastPro ME": [
@@ -51116,6 +51126,26 @@
      0
     ],
     "i24NEWS": [
+     0,
+     1,
+     0
+    ],
+    "Arise News": [
+     0,
+     1,
+     0
+    ],
+    "The Guardian": [
+     0,
+     1,
+     0
+    ],
+    "The Statesman": [
+     0,
+     1,
+     0
+    ],
+    "jadwallive.com": [
      0,
      1,
      0
