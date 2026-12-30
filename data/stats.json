@@ -50689,15 +50689,15 @@
    }
   },
   "2026-12-30": {
-   "total": 177,
-   "news": 177,
+   "total": 179,
+   "news": 179,
    "articles": 0,
    "positive": 0,
-   "neutral": 177,
+   "neutral": 179,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 36,
+    "GB": 37,
     "US": 45,
     "SA": 18,
     "HK": 2
@@ -50721,7 +50721,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
-    "Financial Times": 8,
+    "Financial Times": 9,
     "WSJ": 3,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50784,7 +50784,8 @@
     "Tasnim": 1,
     "AP News": 1,
     "Pakistan Observer": 1,
-    "Countercurrents": 1
+    "Countercurrents": 1,
+    "Moneycontrol.com": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50874,7 +50875,7 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "WSJ": [
@@ -51188,6 +51189,11 @@
      0
     ],
     "Countercurrents": [
+     0,
+     1,
+     0
+    ],
+    "Moneycontrol.com": [
      0,
      1,
      0
