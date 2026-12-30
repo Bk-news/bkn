@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 621,
-   "news": 618,
+   "total": 622,
+   "news": 619,
    "articles": 3,
    "positive": 0,
-   "neutral": 621,
+   "neutral": 622,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -49933,7 +49933,8 @@
     "Bota Sot": 2,
     "DW.com": 1,
     "Yahoo Sports": 1,
-    "EnterpriseAM": 2
+    "EnterpriseAM": 2,
+    "Aik News": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50684,6 +50685,11 @@
     "EnterpriseAM": [
      0,
      2,
+     0
+    ],
+    "Aik News": [
+     0,
+     1,
      0
     ]
    }
