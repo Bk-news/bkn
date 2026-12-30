@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 638,
-   "news": 635,
+   "total": 639,
+   "news": 636,
    "articles": 3,
    "positive": 0,
-   "neutral": 638,
+   "neutral": 639,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 161,
-    "US": 184,
+    "US": 185,
     "HK": 4,
     "SA": 92,
     "FR": 4
@@ -49786,7 +49786,7 @@
    "sources": {
     "Reuters": 101,
     "The Times of India": 2,
-    "WSJ": 7,
+    "WSJ": 8,
     "Bloomberg.com": 52,
     "South China Morning Post": 4,
     "Xinhua": 2,
@@ -49950,7 +49950,7 @@
     ],
     "WSJ": [
      0,
-     7,
+     8,
      0
     ],
     "Bloomberg.com": [
@@ -50701,28 +50701,29 @@
    }
   },
   "2026-12-30": {
-   "total": 462,
-   "news": 455,
-   "articles": 7,
+   "total": 501,
+   "news": 492,
+   "articles": 9,
    "positive": 0,
-   "neutral": 462,
+   "neutral": 501,
    "critical": 0,
-   "mbs": 10,
+   "mbs": 13,
    "countries": {
-    "GB": 86,
-    "US": 150,
-    "SA": 60,
+    "GB": 98,
+    "US": 166,
+    "SA": 65,
     "HK": 3,
-    "FR": 1
+    "FR": 2,
+    "DE": 1
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 54,
+    "Reuters": 59,
     "Bloomberg.com": 68,
-    "Al-Monitor": 22,
-    "The New York Times": 41,
-    "Arab News": 43,
+    "Al-Monitor": 26,
+    "The New York Times": 46,
+    "Arab News": 47,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50734,7 +50735,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 18,
+    "Financial Times": 22,
     "WSJ": 6,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50742,8 +50743,8 @@
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 26,
-    "BBC": 5,
+    "Saudi Gazette": 27,
+    "BBC": 7,
     "Middle East Online": 3,
     "Arab News PK": 3,
     "CNN": 3,
@@ -50755,7 +50756,7 @@
     "Dunya News": 1,
     "Campaign Middle East": 1,
     "Al Arabiya English": 3,
-    "France 24": 2,
+    "France 24": 3,
     "Dawn": 1,
     "اسلام تايمز": 1,
     "Yahoo": 3,
@@ -50795,7 +50796,7 @@
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
-    "AP News": 3,
+    "AP News": 5,
     "Pakistan Observer": 1,
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
@@ -50807,9 +50808,9 @@
     "ARYnews.tv": 1,
     "https://newsalert.com.pk/": 1,
     "Mena FN": 1,
-    "Foreign Policy": 2,
+    "Foreign Policy": 3,
     "The Current": 1,
-    "The Economist": 6,
+    "The Economist": 7,
     "The New Arab": 1,
     "Newsner": 1,
     "Middle East Eye": 1,
@@ -50854,7 +50855,13 @@
     "WION": 1,
     "thenationalnews.com": 1,
     "IntelliNews": 1,
-    "Times of Islamabad": 1
+    "Times of Islamabad": 1,
+    "Spiegel": 1,
+    "Bloomberg": 4,
+    "Pakistan Today": 1,
+    "MenaFN": 1,
+    "The Week": 1,
+    "Aik News": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50864,7 +50871,7 @@
     ],
     "Reuters": [
      0,
-     54,
+     59,
      0
     ],
     "Bloomberg.com": [
@@ -50874,17 +50881,17 @@
     ],
     "Al-Monitor": [
      0,
-     22,
+     26,
      0
     ],
     "The New York Times": [
      0,
-     41,
+     46,
      0
     ],
     "Arab News": [
      0,
-     43,
+     47,
      0
     ],
     "South China Morning Post": [
@@ -50944,7 +50951,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     22,
      0
     ],
     "WSJ": [
@@ -50984,12 +50991,12 @@
     ],
     "Saudi Gazette": [
      0,
-     26,
+     27,
      0
     ],
     "BBC": [
      0,
-     5,
+     7,
      0
     ],
     "Middle East Online": [
@@ -51049,7 +51056,7 @@
     ],
     "France 24": [
      0,
-     2,
+     3,
      0
     ],
     "Dawn": [
@@ -51249,7 +51256,7 @@
     ],
     "AP News": [
      0,
-     3,
+     5,
      0
     ],
     "Pakistan Observer": [
@@ -51309,7 +51316,7 @@
     ],
     "Foreign Policy": [
      0,
-     2,
+     3,
      0
     ],
     "The Current": [
@@ -51319,7 +51326,7 @@
     ],
     "The Economist": [
      0,
-     6,
+     7,
      0
     ],
     "The New Arab": [
@@ -51543,6 +51550,36 @@
      0
     ],
     "Times of Islamabad": [
+     0,
+     1,
+     0
+    ],
+    "Spiegel": [
+     0,
+     1,
+     0
+    ],
+    "Bloomberg": [
+     0,
+     4,
+     0
+    ],
+    "Pakistan Today": [
+     0,
+     1,
+     0
+    ],
+    "MenaFN": [
+     0,
+     1,
+     0
+    ],
+    "The Week": [
+     0,
+     1,
+     0
+    ],
+    "Aik News": [
      0,
      1,
      0
