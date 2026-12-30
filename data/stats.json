@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 647,
-   "news": 644,
+   "total": 648,
+   "news": 645,
    "articles": 3,
    "positive": 0,
-   "neutral": 647,
+   "neutral": 648,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 167,
+    "GB": 168,
     "US": 187,
     "HK": 4,
     "SA": 92,
@@ -49936,7 +49936,7 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 5
+    "The Guardian": 6
    },
    "sourceTone": {
     "Reuters": [
@@ -50701,21 +50701,21 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ]
    }
   },
   "2026-12-30": {
-   "total": 587,
-   "news": 577,
+   "total": 589,
+   "news": 579,
    "articles": 10,
    "positive": 0,
-   "neutral": 587,
+   "neutral": 589,
    "critical": 0,
    "mbs": 13,
    "countries": {
-    "GB": 116,
+    "GB": 117,
     "US": 195,
     "SA": 72,
     "HK": 3,
@@ -50725,7 +50725,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 66,
+    "Reuters": 67,
     "Bloomberg.com": 68,
     "Al-Monitor": 27,
     "The New York Times": 61,
@@ -50884,7 +50884,8 @@
     "Sky Sports": 1,
     "dukagjini.com": 1,
     "Tennishead": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "theScore": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50894,7 +50895,7 @@
     ],
     "Reuters": [
      0,
-     66,
+     67,
      0
     ],
     "Bloomberg.com": [
@@ -51688,6 +51689,11 @@
      0
     ],
     "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "theScore": [
      0,
      1,
      0
