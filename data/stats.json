@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 610,
-   "news": 607,
+   "total": 611,
+   "news": 608,
    "articles": 3,
    "positive": 0,
-   "neutral": 610,
+   "neutral": 611,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 145,
+    "GB": 146,
     "US": 179,
     "HK": 4,
     "SA": 88,
@@ -49784,7 +49784,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 93,
+    "Reuters": 94,
     "The Times of India": 2,
     "WSJ": 6,
     "Bloomberg.com": 52,
@@ -49938,7 +49938,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     93,
+     94,
      0
     ],
     "The Times of India": [
@@ -50689,24 +50689,24 @@
    }
   },
   "2026-12-30": {
-   "total": 160,
-   "news": 160,
+   "total": 163,
+   "news": 163,
    "articles": 0,
    "positive": 0,
-   "neutral": 160,
+   "neutral": 163,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 30,
-    "US": 38,
+    "GB": 31,
+    "US": 39,
     "SA": 17,
     "HK": 2
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 23,
-    "Bloomberg.com": 24,
+    "Reuters": 24,
+    "Bloomberg.com": 25,
     "Al-Monitor": 4,
     "The New York Times": 5,
     "Arab News": 10,
@@ -50780,7 +50780,8 @@
     "jadwallive.com": 1,
     "The Washington Post": 1,
     "Geo News": 1,
-    "Vietnam Investment Review - VIR": 1
+    "Vietnam Investment Review - VIR": 1,
+    "Tasnim": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50790,12 +50791,12 @@
     ],
     "Reuters": [
      0,
-     23,
+     24,
      0
     ],
     "Bloomberg.com": [
      0,
-     24,
+     25,
      0
     ],
     "Al-Monitor": [
@@ -51164,6 +51165,11 @@
      0
     ],
     "Vietnam Investment Review - VIR": [
+     0,
+     1,
+     0
+    ],
+    "Tasnim": [
      0,
      1,
      0
