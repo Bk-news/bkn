@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 641,
-   "news": 638,
+   "total": 642,
+   "news": 639,
    "articles": 3,
    "positive": 0,
-   "neutral": 641,
+   "neutral": 642,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 162,
-    "US": 186,
+    "US": 187,
     "HK": 4,
     "SA": 92,
     "FR": 4
@@ -49791,7 +49791,7 @@
     "South China Morning Post": 4,
     "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 88,
+    "The New York Times": 89,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
@@ -49975,7 +49975,7 @@
     ],
     "The New York Times": [
      0,
-     88,
+     89,
      0
     ],
     "PesaCheck": [
@@ -50701,16 +50701,16 @@
    }
   },
   "2026-12-30": {
-   "total": 539,
-   "news": 529,
+   "total": 557,
+   "news": 547,
    "articles": 10,
    "positive": 0,
-   "neutral": 539,
+   "neutral": 557,
    "critical": 0,
    "mbs": 13,
    "countries": {
     "GB": 102,
-    "US": 182,
+    "US": 185,
     "SA": 72,
     "HK": 3,
     "FR": 2,
@@ -50722,7 +50722,7 @@
     "Reuters": 60,
     "Bloomberg.com": 68,
     "Al-Monitor": 26,
-    "The New York Times": 57,
+    "The New York Times": 60,
     "Arab News": 55,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
@@ -50745,7 +50745,7 @@
     "Magzter": 1,
     "Saudi Gazette": 27,
     "BBC": 7,
-    "Middle East Online": 3,
+    "Middle East Online": 4,
     "Arab News PK": 3,
     "CNN": 3,
     "https://www.facilitiesmanagement-now.com/": 1,
@@ -50779,14 +50779,14 @@
     "www.marketscreener.com": 2,
     "BroadcastPro ME": 1,
     "Kurdistan24": 1,
-    "Türkiye Today": 1,
-    "Mehr News Agency": 1,
+    "Türkiye Today": 2,
+    "Mehr News Agency": 2,
     "Bioengineer.org": 3,
     "Caspian Post": 1,
     "Investing.com": 2,
     "Goa Chronicle": 1,
     "Breakingthenews.net": 1,
-    "NewsCord": 2,
+    "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
     "The Guardian": 6,
@@ -50813,13 +50813,13 @@
     "The Economist": 7,
     "The New Arab": 1,
     "Newsner": 1,
-    "Middle East Eye": 1,
+    "Middle East Eye": 2,
     "HinduPost": 1,
     "وكالة الأنباء السعودية": 2,
     "Ahram Online": 1,
     "TRT World": 1,
     "FourWeekMBA": 2,
-    "Fana News -": 1,
+    "Fana News -": 2,
     "Firstpost": 1,
     "sabahnews.net": 1,
     "Good News Network": 1,
@@ -50854,7 +50854,7 @@
     "740 The FAN": 1,
     "WION": 1,
     "thenationalnews.com": 1,
-    "IntelliNews": 1,
+    "IntelliNews": 2,
     "Times of Islamabad": 1,
     "Spiegel": 1,
     "Bloomberg": 8,
@@ -50865,7 +50865,15 @@
     "Atlantic Council": 1,
     "https://houseofsaud.com/": 3,
     "seMissourian": 1,
-    "Ynetnews": 1
+    "Ynetnews": 1,
+    "Not a Tesla App": 1,
+    "Sportico.com": 1,
+    "KFDM": 1,
+    "Modern Ghana": 1,
+    "BAL Immigration Law": 1,
+    "EFE - Agencia de noticias": 1,
+    "EurekAlert!": 1,
+    "Hürriyet Daily News": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50890,7 +50898,7 @@
     ],
     "The New York Times": [
      0,
-     57,
+     60,
      0
     ],
     "Arab News": [
@@ -51005,7 +51013,7 @@
     ],
     "Middle East Online": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News PK": [
@@ -51175,12 +51183,12 @@
     ],
     "Türkiye Today": [
      0,
-     1,
+     2,
      0
     ],
     "Mehr News Agency": [
      0,
-     1,
+     2,
      0
     ],
     "Bioengineer.org": [
@@ -51210,7 +51218,7 @@
     ],
     "NewsCord": [
      0,
-     2,
+     3,
      0
     ],
     "i24NEWS": [
@@ -51345,7 +51353,7 @@
     ],
     "Middle East Eye": [
      0,
-     1,
+     2,
      0
     ],
     "HinduPost": [
@@ -51375,7 +51383,7 @@
     ],
     "Fana News -": [
      0,
-     1,
+     2,
      0
     ],
     "Firstpost": [
@@ -51550,7 +51558,7 @@
     ],
     "IntelliNews": [
      0,
-     1,
+     2,
      0
     ],
     "Times of Islamabad": [
@@ -51604,6 +51612,46 @@
      0
     ],
     "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Not a Tesla App": [
+     0,
+     1,
+     0
+    ],
+    "Sportico.com": [
+     0,
+     1,
+     0
+    ],
+    "KFDM": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "BAL Immigration Law": [
+     0,
+     1,
+     0
+    ],
+    "EFE - Agencia de noticias": [
+     0,
+     1,
+     0
+    ],
+    "EurekAlert!": [
+     0,
+     1,
+     0
+    ],
+    "Hürriyet Daily News": [
      0,
      1,
      0
