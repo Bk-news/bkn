@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 560,
-   "news": 557,
+   "total": 561,
+   "news": 558,
    "articles": 3,
    "positive": 0,
-   "neutral": 560,
+   "neutral": 561,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -49931,7 +49931,8 @@
     "PressTV": 1,
     "The Economist": 1,
     "Bota Sot": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "Yahoo Sports": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -50670,6 +50671,11 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
      0,
      1,
      0
