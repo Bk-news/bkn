@@ -50689,11 +50689,11 @@
    }
   },
   "2026-12-30": {
-   "total": 171,
-   "news": 171,
+   "total": 172,
+   "news": 172,
    "articles": 0,
    "positive": 0,
-   "neutral": 171,
+   "neutral": 172,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -50783,7 +50783,8 @@
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
     "AP News": 1,
-    "Pakistan Observer": 1
+    "Pakistan Observer": 1,
+    "Countercurrents": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51182,6 +51183,11 @@
      0
     ],
     "Pakistan Observer": [
+     0,
+     1,
+     0
+    ],
+    "Countercurrents": [
      0,
      1,
      0
