@@ -50701,16 +50701,16 @@
    }
   },
   "2026-12-30": {
-   "total": 455,
-   "news": 448,
+   "total": 459,
+   "news": 452,
    "articles": 7,
    "positive": 0,
-   "neutral": 455,
+   "neutral": 459,
    "critical": 0,
-   "mbs": 9,
+   "mbs": 10,
    "countries": {
-    "GB": 85,
-    "US": 148,
+    "GB": 86,
+    "US": 149,
     "SA": 59,
     "HK": 3,
     "FR": 1
@@ -50721,7 +50721,7 @@
     "Reuters": 54,
     "Bloomberg.com": 68,
     "Al-Monitor": 22,
-    "The New York Times": 39,
+    "The New York Times": 40,
     "Arab News": 42,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
@@ -50734,7 +50734,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 17,
+    "Financial Times": 18,
     "WSJ": 6,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50852,7 +50852,9 @@
     "Howl.Link": 1,
     "740 The FAN": 1,
     "WION": 1,
-    "thenationalnews.com": 1
+    "thenationalnews.com": 1,
+    "IntelliNews": 1,
+    "Times of Islamabad": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50877,7 +50879,7 @@
     ],
     "The New York Times": [
      0,
-     39,
+     40,
      0
     ],
     "Arab News": [
@@ -50942,7 +50944,7 @@
     ],
     "Financial Times": [
      0,
-     17,
+     18,
      0
     ],
     "WSJ": [
@@ -51531,6 +51533,16 @@
      0
     ],
     "thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Times of Islamabad": [
      0,
      1,
      0
