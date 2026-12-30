@@ -50701,11 +50701,11 @@
    }
   },
   "2026-12-30": {
-   "total": 445,
-   "news": 438,
+   "total": 446,
+   "news": 439,
    "articles": 7,
    "positive": 0,
-   "neutral": 445,
+   "neutral": 446,
    "critical": 0,
    "mbs": 9,
    "countries": {
@@ -50851,7 +50851,8 @@
     "Smart Water Magazine": 1,
     "Howl.Link": 1,
     "740 The FAN": 1,
-    "WION": 1
+    "WION": 1,
+    "thenationalnews.com": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51525,6 +51526,11 @@
      0
     ],
     "WION": [
+     0,
+     1,
+     0
+    ],
+    "thenationalnews.com": [
      0,
      1,
      0
