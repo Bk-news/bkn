@@ -49063,18 +49063,18 @@
    }
   },
   "2026-12-28": {
-   "total": 542,
-   "news": 539,
+   "total": 546,
+   "news": 543,
    "articles": 3,
    "positive": 0,
-   "neutral": 542,
+   "neutral": 546,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 144,
     "US": 146,
-    "SA": 79,
-    "HK": 6,
+    "SA": 82,
+    "HK": 7,
     "DE": 3
    },
    "topics": {},
@@ -49083,7 +49083,7 @@
     "Reuters": 112,
     "CASRAI": 1,
     "Bloomberg.com": 14,
-    "Arab News": 61,
+    "Arab News": 64,
     "The New York Times": 94,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
@@ -49091,7 +49091,7 @@
     "Forbes Middle East": 1,
     "CNN": 5,
     "WSJ": 8,
-    "South China Morning Post": 6,
+    "South China Morning Post": 7,
     "Chosunbiz": 1,
     "Financial Times": 22,
     "PressTV": 1,
@@ -49217,7 +49217,7 @@
     ],
     "Arab News": [
      0,
-     61,
+     64,
      0
     ],
     "The New York Times": [
@@ -49257,7 +49257,7 @@
     ],
     "South China Morning Post": [
      0,
-     6,
+     7,
      0
     ],
     "Chosunbiz": [
@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 456,
-   "news": 454,
+   "total": 471,
+   "news": 469,
    "articles": 2,
    "positive": 0,
-   "neutral": 456,
+   "neutral": 471,
    "critical": 0,
    "mbs": 1,
    "countries": {
-    "GB": 72,
-    "US": 135,
+    "GB": 73,
+    "US": 147,
     "HK": 4,
-    "SA": 72,
+    "SA": 73,
     "FR": 3
    },
    "topics": {},
@@ -49787,20 +49787,20 @@
     "Reuters": 41,
     "The Times of India": 2,
     "WSJ": 5,
-    "Bloomberg.com": 49,
+    "Bloomberg.com": 50,
     "South China Morning Post": 4,
     "Xinhua": 1,
     "NewsBreak: Local News & Alerts": 1,
-    "The New York Times": 52,
+    "The New York Times": 58,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 14,
-    "Arab News": 52,
+    "Al-Monitor": 15,
+    "Arab News": 53,
     "AP News": 4,
     "BBC": 4,
-    "Financial Times": 27,
+    "Financial Times": 28,
     "Le Monde.fr": 2,
-    "CNN": 2,
+    "CNN": 3,
     "IraqiNews": 1,
     "The Siasat Daily": 1,
     "Construction Week Online": 1,
@@ -49840,7 +49840,7 @@
     "France 24": 1,
     "2oceansvibe News": 1,
     "ET TravelWorld": 1,
-    "وكالة الأنباء السعودية": 5,
+    "وكالة الأنباء السعودية": 6,
     "www.thenationalnews.com": 1,
     "Argaam": 1,
     "The Des Moines Register": 1,
@@ -49921,7 +49921,7 @@
     "GOV.KZ": 1,
     "The Jerusalem Post": 1,
     "CGTN": 1,
-    "Bloomberg": 3
+    "Bloomberg": 6
    },
    "sourceTone": {
     "Reuters": [
@@ -49941,7 +49941,7 @@
     ],
     "Bloomberg.com": [
      0,
-     49,
+     50,
      0
     ],
     "South China Morning Post": [
@@ -49961,7 +49961,7 @@
     ],
     "The New York Times": [
      0,
-     52,
+     58,
      0
     ],
     "PesaCheck": [
@@ -49976,12 +49976,12 @@
     ],
     "Al-Monitor": [
      0,
-     14,
+     15,
      0
     ],
     "Arab News": [
      0,
-     52,
+     53,
      0
     ],
     "AP News": [
@@ -49996,7 +49996,7 @@
     ],
     "Financial Times": [
      0,
-     27,
+     28,
      0
     ],
     "Le Monde.fr": [
@@ -50006,7 +50006,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "IraqiNews": [
@@ -50206,7 +50206,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     5,
+     6,
      0
     ],
     "www.thenationalnews.com": [
@@ -50611,7 +50611,105 @@
     ],
     "Bloomberg": [
      0,
-     3,
+     6,
+     0
+    ]
+   }
+  },
+  "2026-12-30": {
+   "total": 21,
+   "news": 21,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 21,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "GB": 7,
+    "US": 5,
+    "SA": 1,
+    "HK": 1
+   },
+   "topics": {},
+   "sources": {
+    "Amwaj.media": 1,
+    "Reuters": 7,
+    "Bloomberg.com": 2,
+    "Al-Monitor": 2,
+    "The New York Times": 1,
+    "Arab News": 1,
+    "South China Morning Post": 1,
+    "Al Jazeera": 1,
+    "جريدة القدس": 1,
+    "UA.NEWS": 1,
+    "WTVB": 1,
+    "US Muslims": 1,
+    "Latest news from Azerbaijan": 1
+   },
+   "sourceTone": {
+    "Amwaj.media": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     7,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     2,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     2,
+     0
+    ],
+    "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "Arab News": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "جريدة القدس": [
+     0,
+     1,
+     0
+    ],
+    "UA.NEWS": [
+     0,
+     1,
+     0
+    ],
+    "WTVB": [
+     0,
+     1,
+     0
+    ],
+    "US Muslims": [
+     0,
+     1,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
      0
     ]
    }
