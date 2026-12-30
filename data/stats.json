@@ -50689,16 +50689,16 @@
    }
   },
   "2026-12-30": {
-   "total": 163,
-   "news": 163,
+   "total": 165,
+   "news": 165,
    "articles": 0,
    "positive": 0,
-   "neutral": 163,
+   "neutral": 165,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 31,
-    "US": 39,
+    "US": 41,
     "SA": 17,
     "HK": 2
    },
@@ -50706,7 +50706,7 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 24,
-    "Bloomberg.com": 25,
+    "Bloomberg.com": 26,
     "Al-Monitor": 4,
     "The New York Times": 5,
     "Arab News": 10,
@@ -50781,7 +50781,8 @@
     "The Washington Post": 1,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
-    "Tasnim": 1
+    "Tasnim": 1,
+    "AP News": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50796,7 +50797,7 @@
     ],
     "Bloomberg.com": [
      0,
-     25,
+     26,
      0
     ],
     "Al-Monitor": [
@@ -51170,6 +51171,11 @@
      0
     ],
     "Tasnim": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
      0,
      1,
      0
