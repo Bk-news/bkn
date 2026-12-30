@@ -49768,11 +49768,11 @@
    }
   },
   "2026-12-29": {
-   "total": 622,
-   "news": 619,
+   "total": 623,
+   "news": 620,
    "articles": 3,
    "positive": 0,
-   "neutral": 622,
+   "neutral": 623,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -49780,7 +49780,7 @@
     "US": 180,
     "HK": 4,
     "SA": 91,
-    "FR": 3
+    "FR": 4
    },
    "topics": {},
    "sources": {
@@ -49799,7 +49799,7 @@
     "AP News": 5,
     "BBC": 4,
     "Financial Times": 50,
-    "Le Monde.fr": 2,
+    "Le Monde.fr": 3,
     "CNN": 3,
     "IraqiNews": 1,
     "The Siasat Daily": 1,
@@ -50014,7 +50014,7 @@
     ],
     "Le Monde.fr": [
      0,
-     2,
+     3,
      0
     ],
     "CNN": [
@@ -50695,28 +50695,29 @@
    }
   },
   "2026-12-30": {
-   "total": 205,
-   "news": 205,
-   "articles": 0,
+   "total": 244,
+   "news": 240,
+   "articles": 4,
    "positive": 0,
-   "neutral": 205,
+   "neutral": 244,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 41,
-    "US": 56,
-    "SA": 20,
-    "HK": 2
+    "GB": 50,
+    "US": 74,
+    "SA": 25,
+    "HK": 3,
+    "FR": 1
    },
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 27,
-    "Bloomberg.com": 35,
-    "Al-Monitor": 6,
-    "The New York Times": 7,
-    "Arab News": 13,
-    "South China Morning Post": 2,
+    "Reuters": 29,
+    "Bloomberg.com": 38,
+    "Al-Monitor": 9,
+    "The New York Times": 9,
+    "Arab News": 16,
+    "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
     "UA.NEWS": 1,
@@ -50727,19 +50728,19 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 1,
     "Hiiraan Online": 1,
-    "Financial Times": 9,
-    "WSJ": 3,
+    "Financial Times": 11,
+    "WSJ": 5,
     "www.newsage.in": 1,
     "Israel National News": 1,
     "www.thenationalnews.com": 1,
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 10,
-    "BBC": 2,
+    "Saudi Gazette": 12,
+    "BBC": 4,
     "Middle East Online": 1,
     "Arab News PK": 1,
-    "CNN": 1,
+    "CNN": 3,
     "https://www.facilitiesmanagement-now.com/": 1,
     "Daily Times": 1,
     "Splash247": 1,
@@ -50748,7 +50749,7 @@
     "Dunya News": 1,
     "Campaign Middle East": 1,
     "Al Arabiya English": 2,
-    "France 24": 1,
+    "France 24": 2,
     "Dawn": 1,
     "اسلام تايمز": 1,
     "Yahoo": 1,
@@ -50760,7 +50761,7 @@
     "ASHARQ AL-AWSAT English": 1,
     "Yemen Online": 1,
     "Lloyd's List": 1,
-    "صوت الإمارات": 1,
+    "صوت الإمارات": 2,
     "AL Circle": 1,
     "شفق نيوز": 1,
     "Arabian Business": 1,
@@ -50781,14 +50782,14 @@
     "NewsCord": 1,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 4,
+    "The Guardian": 5,
     "The Statesman": 1,
     "jadwallive.com": 1,
-    "The Washington Post": 3,
+    "The Washington Post": 5,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
-    "AP News": 1,
+    "AP News": 3,
     "Pakistan Observer": 1,
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
@@ -50799,7 +50800,13 @@
     "KELO-AM": 1,
     "ARYnews.tv": 1,
     "https://newsalert.com.pk/": 1,
-    "Mena FN": 1
+    "Mena FN": 1,
+    "Foreign Policy": 2,
+    "The Current": 1,
+    "The Economist": 2,
+    "The New Arab": 1,
+    "Newsner": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50809,32 +50816,32 @@
     ],
     "Reuters": [
      0,
-     27,
+     29,
      0
     ],
     "Bloomberg.com": [
      0,
-     35,
+     38,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     9,
      0
     ],
     "The New York Times": [
      0,
-     7,
+     9,
      0
     ],
     "Arab News": [
      0,
-     13,
+     16,
      0
     ],
     "South China Morning Post": [
      0,
-     2,
+     3,
      0
     ],
     "Al Jazeera": [
@@ -50889,12 +50896,12 @@
     ],
     "Financial Times": [
      0,
-     9,
+     11,
      0
     ],
     "WSJ": [
      0,
-     3,
+     5,
      0
     ],
     "www.newsage.in": [
@@ -50929,12 +50936,12 @@
     ],
     "Saudi Gazette": [
      0,
-     10,
+     12,
      0
     ],
     "BBC": [
      0,
-     2,
+     4,
      0
     ],
     "Middle East Online": [
@@ -50949,7 +50956,7 @@
     ],
     "CNN": [
      0,
-     1,
+     3,
      0
     ],
     "https://www.facilitiesmanagement-now.com/": [
@@ -50994,7 +51001,7 @@
     ],
     "France 24": [
      0,
-     1,
+     2,
      0
     ],
     "Dawn": [
@@ -51054,7 +51061,7 @@
     ],
     "صوت الإمارات": [
      0,
-     1,
+     2,
      0
     ],
     "AL Circle": [
@@ -51159,7 +51166,7 @@
     ],
     "The Guardian": [
      0,
-     4,
+     5,
      0
     ],
     "The Statesman": [
@@ -51174,7 +51181,7 @@
     ],
     "The Washington Post": [
      0,
-     3,
+     5,
      0
     ],
     "Geo News": [
@@ -51194,7 +51201,7 @@
     ],
     "AP News": [
      0,
-     1,
+     3,
      0
     ],
     "Pakistan Observer": [
@@ -51248,6 +51255,36 @@
      0
     ],
     "Mena FN": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
+     0,
+     2,
+     0
+    ],
+    "The Current": [
+     0,
+     1,
+     0
+    ],
+    "The Economist": [
+     0,
+     2,
+     0
+    ],
+    "The New Arab": [
+     0,
+     1,
+     0
+    ],
+    "Newsner": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
