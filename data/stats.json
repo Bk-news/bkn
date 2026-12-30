@@ -49063,17 +49063,17 @@
    }
   },
   "2026-12-28": {
-   "total": 557,
-   "news": 554,
+   "total": 559,
+   "news": 556,
    "articles": 3,
    "positive": 0,
-   "neutral": 557,
+   "neutral": 559,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 153,
-    "US": 147,
-    "SA": 83,
+    "US": 148,
+    "SA": 84,
     "HK": 7,
     "DE": 3
    },
@@ -49082,8 +49082,8 @@
     "https://houseofsaud.com/": 17,
     "Reuters": 121,
     "CASRAI": 1,
-    "Bloomberg.com": 14,
-    "Arab News": 65,
+    "Bloomberg.com": 15,
+    "Arab News": 66,
     "The New York Times": 95,
     "The Washington Post": 2,
     "Saudi Gazette": 27,
@@ -49212,12 +49212,12 @@
     ],
     "Bloomberg.com": [
      0,
-     14,
+     15,
      0
     ],
     "Arab News": [
      0,
-     65,
+     66,
      0
     ],
     "The New York Times": [
@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 592,
-   "news": 589,
+   "total": 593,
+   "news": 590,
    "articles": 3,
    "positive": 0,
-   "neutral": 592,
+   "neutral": 593,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 137,
-    "US": 173,
+    "US": 174,
     "HK": 4,
     "SA": 87,
     "FR": 3
@@ -49787,7 +49787,7 @@
     "Reuters": 88,
     "The Times of India": 2,
     "WSJ": 6,
-    "Bloomberg.com": 51,
+    "Bloomberg.com": 52,
     "South China Morning Post": 4,
     "Xinhua": 2,
     "NewsBreak: Local News & Alerts": 1,
@@ -49952,7 +49952,7 @@
     ],
     "Bloomberg.com": [
      0,
-     51,
+     52,
      0
     ],
     "South China Morning Post": [
@@ -50683,16 +50683,16 @@
    }
   },
   "2026-12-30": {
-   "total": 104,
-   "news": 104,
+   "total": 141,
+   "news": 141,
    "articles": 0,
    "positive": 0,
-   "neutral": 104,
+   "neutral": 141,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 21,
-    "US": 29,
+    "US": 35,
     "SA": 17,
     "HK": 2
    },
@@ -50700,10 +50700,10 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 18,
-    "Bloomberg.com": 16,
+    "Bloomberg.com": 22,
     "Al-Monitor": 4,
     "The New York Times": 5,
-    "Arab News": 7,
+    "Arab News": 10,
     "South China Morning Post": 2,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50741,7 +50741,33 @@
     "اسلام تايمز": 1,
     "Yahoo": 1,
     "Ship & Bunker": 1,
-    "blue News": 1
+    "blue News": 1,
+    "Gulf Business": 1,
+    "People Daily": 1,
+    "Anadolu Ajansı": 2,
+    "ASHARQ AL-AWSAT English": 1,
+    "Yemen Online": 1,
+    "Lloyd's List": 1,
+    "صوت الإمارات": 1,
+    "AL Circle": 1,
+    "شفق نيوز": 1,
+    "Arabian Business": 1,
+    "Agenzia Nova": 1,
+    "Quantum Commodity Intelligence": 1,
+    "Flightradar24": 1,
+    "Kurdistan TV": 1,
+    "www.marketscreener.com": 1,
+    "BroadcastPro ME": 1,
+    "Kurdistan24": 1,
+    "Türkiye Today": 1,
+    "Mehr News Agency": 1,
+    "Bioengineer.org": 2,
+    "Caspian Post": 1,
+    "Investing.com": 1,
+    "Goa Chronicle": 1,
+    "Breakingthenews.net": 1,
+    "NewsCord": 1,
+    "i24NEWS": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50756,7 +50782,7 @@
     ],
     "Bloomberg.com": [
      0,
-     16,
+     22,
      0
     ],
     "Al-Monitor": [
@@ -50771,7 +50797,7 @@
     ],
     "Arab News": [
      0,
-     7,
+     10,
      0
     ],
     "South China Morning Post": [
@@ -50960,6 +50986,136 @@
      0
     ],
     "blue News": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "People Daily": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     2,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Lloyd's List": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "AL Circle": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Arabian Business": [
+     0,
+     1,
+     0
+    ],
+    "Agenzia Nova": [
+     0,
+     1,
+     0
+    ],
+    "Quantum Commodity Intelligence": [
+     0,
+     1,
+     0
+    ],
+    "Flightradar24": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan TV": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "BroadcastPro ME": [
+     0,
+     1,
+     0
+    ],
+    "Kurdistan24": [
+     0,
+     1,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     2,
+     0
+    ],
+    "Caspian Post": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "Goa Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "i24NEWS": [
      0,
      1,
      0
