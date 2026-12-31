@@ -51768,17 +51768,17 @@
    }
   },
   "2026-12-31": {
-   "total": 162,
-   "news": 160,
+   "total": 164,
+   "news": 162,
    "articles": 2,
    "positive": 0,
-   "neutral": 162,
+   "neutral": 164,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 49,
     "SA": 18,
-    "US": 36,
+    "US": 38,
     "FR": 2
    },
    "topics": {},
@@ -51789,7 +51789,7 @@
     "Arab News": 11,
     "Bloomberg.com": 15,
     "The New York Times": 11,
-    "Al-Monitor": 3,
+    "Al-Monitor": 5,
     "BBC": 4,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
@@ -51878,7 +51878,7 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     5,
      0
     ],
     "BBC": [
