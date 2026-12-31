@@ -50714,19 +50714,19 @@
    }
   },
   "2026-12-30": {
-   "total": 757,
-   "news": 745,
+   "total": 760,
+   "news": 748,
    "articles": 12,
    "positive": 0,
-   "neutral": 757,
+   "neutral": 760,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 233,
-    "US": 225,
+    "GB": 234,
+    "US": 226,
     "SA": 77,
     "HK": 3,
-    "FR": 4,
+    "FR": 5,
     "DE": 1
    },
    "topics": {},
@@ -50748,7 +50748,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 48,
+    "Financial Times": 49,
     "WSJ": 8,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50805,7 +50805,7 @@
     "The Guardian": 70,
     "The Statesman": 1,
     "jadwallive.com": 1,
-    "The Washington Post": 5,
+    "The Washington Post": 6,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
@@ -50902,7 +50902,8 @@
     "Consultancy-me.com": 1,
     "HUM News English": 2,
     "Devdiscourse": 1,
-    "Pittsburgh Post-Gazette": 1
+    "Pittsburgh Post-Gazette": 1,
+    "Le Monde.fr": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50992,7 +50993,7 @@
     ],
     "Financial Times": [
      0,
-     48,
+     49,
      0
     ],
     "WSJ": [
@@ -51277,7 +51278,7 @@
     ],
     "The Washington Post": [
      0,
-     5,
+     6,
      0
     ],
     "Geo News": [
@@ -51764,54 +51765,59 @@
      0,
      1,
      0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-31": {
-   "total": 193,
-   "news": 191,
-   "articles": 2,
+   "total": 230,
+   "news": 227,
+   "articles": 3,
    "positive": 0,
-   "neutral": 193,
+   "neutral": 230,
    "critical": 0,
-   "mbs": 3,
+   "mbs": 5,
    "countries": {
-    "GB": 56,
-    "SA": 21,
-    "US": 46,
-    "FR": 2
+    "GB": 65,
+    "SA": 26,
+    "US": 62,
+    "FR": 3
    },
    "topics": {},
    "sources": {
-    "Arab News PK": 1,
-    "Reuters": 13,
-    "The Guardian": 36,
-    "Arab News": 11,
-    "Bloomberg.com": 18,
-    "The New York Times": 13,
-    "Al-Monitor": 6,
-    "BBC": 4,
+    "Arab News PK": 2,
+    "Reuters": 16,
+    "The Guardian": 38,
+    "Arab News": 14,
+    "Bloomberg.com": 20,
+    "The New York Times": 16,
+    "Al-Monitor": 8,
+    "BBC": 7,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
     "https://houseofsaud.com/": 8,
     "Yahoo! Finance Canada": 1,
-    "WSJ": 4,
+    "WSJ": 7,
     "LinkedIn": 1,
     "ClashReport": 1,
     "Sports Illustrated": 1,
     "Energynews.pro": 1,
     "NDTV": 1,
-    "houseofsaud.com": 2,
+    "houseofsaud.com": 3,
     "PropNewsTime": 1,
     "Crypto Briefing": 1,
     "The Economic Times": 1,
     "Firstpost": 1,
     "Iran International": 1,
-    "AP News": 2,
+    "AP News": 4,
     "اسلام تايمز": 2,
-    "Saudi Gazette": 11,
-    "CNN": 3,
-    "France 24": 1,
+    "Saudi Gazette": 13,
+    "CNN": 4,
+    "France 24": 2,
     "Le Monde.fr": 1,
     "Britannica": 1,
     "The Economist": 2,
@@ -51825,7 +51831,7 @@
     "Yemen Online": 1,
     "Madhyamam": 1,
     "IraqiNews": 1,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "Daily Finland": 1,
     "Legal 500": 1,
     "Middle East Online": 2,
@@ -51846,52 +51852,57 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 1,
-    "Financial Times": 1,
+    "Financial Times": 2,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
     "Turf Diario": 1,
-    "アラブニュース": 1
+    "アラブニュース": 1,
+    "The Washington Post": 2,
+    "News of Bahrain": 1,
+    "Atlantic Council": 1,
+    "شفق نيوز": 1,
+    "Haberler.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
      0,
-     1,
+     2,
      0
     ],
     "Reuters": [
      0,
-     13,
+     16,
      0
     ],
     "The Guardian": [
      0,
-     36,
+     38,
      0
     ],
     "Arab News": [
      0,
-     11,
+     14,
      0
     ],
     "Bloomberg.com": [
      0,
-     18,
+     20,
      0
     ],
     "The New York Times": [
      0,
-     13,
+     16,
      0
     ],
     "Al-Monitor": [
      0,
-     6,
+     8,
      0
     ],
     "BBC": [
      0,
-     4,
+     7,
      0
     ],
     "The Edge Malaysia": [
@@ -51916,7 +51927,7 @@
     ],
     "WSJ": [
      0,
-     4,
+     7,
      0
     ],
     "LinkedIn": [
@@ -51946,7 +51957,7 @@
     ],
     "houseofsaud.com": [
      0,
-     2,
+     3,
      0
     ],
     "PropNewsTime": [
@@ -51976,7 +51987,7 @@
     ],
     "AP News": [
      0,
-     2,
+     4,
      0
     ],
     "اسلام تايمز": [
@@ -51986,17 +51997,17 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     13,
      0
     ],
     "CNN": [
      0,
-     3,
+     4,
      0
     ],
     "France 24": [
      0,
-     1,
+     2,
      0
     ],
     "Le Monde.fr": [
@@ -52066,7 +52077,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "Daily Finland": [
@@ -52171,7 +52182,7 @@
     ],
     "Financial Times": [
      0,
-     1,
+     2,
      0
     ],
     "Outlook India": [
@@ -52195,6 +52206,31 @@
      0
     ],
     "アラブニュース": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
+     0,
+     2,
+     0
+    ],
+    "News of Bahrain": [
+     0,
+     1,
+     0
+    ],
+    "Atlantic Council": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "Haberler.com": [
      0,
      1,
      0
