@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 664,
-   "news": 661,
+   "total": 665,
+   "news": 662,
    "articles": 3,
    "positive": 0,
-   "neutral": 664,
+   "neutral": 665,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 181,
     "US": 189,
     "HK": 4,
-    "SA": 92,
+    "SA": 93,
     "FR": 4,
     "DE": 1
    },
@@ -49796,7 +49796,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 17,
-    "Arab News": 72,
+    "Arab News": 73,
     "AP News": 5,
     "BBC": 4,
     "Financial Times": 55,
@@ -49998,7 +49998,7 @@
     ],
     "Arab News": [
      0,
-     72,
+     73,
      0
     ],
     "AP News": [
@@ -50714,17 +50714,17 @@
    }
   },
   "2026-12-30": {
-   "total": 620,
-   "news": 610,
-   "articles": 10,
+   "total": 641,
+   "news": 630,
+   "articles": 11,
    "positive": 0,
-   "neutral": 620,
+   "neutral": 641,
    "critical": 0,
-   "mbs": 13,
+   "mbs": 14,
    "countries": {
-    "GB": 141,
-    "US": 198,
-    "SA": 73,
+    "GB": 149,
+    "US": 206,
+    "SA": 75,
     "HK": 3,
     "FR": 3,
     "DE": 1
@@ -50732,11 +50732,11 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 71,
-    "Bloomberg.com": 68,
+    "Reuters": 73,
+    "Bloomberg.com": 70,
     "Al-Monitor": 27,
-    "The New York Times": 63,
-    "Arab News": 56,
+    "The New York Times": 66,
+    "Arab News": 57,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50748,7 +50748,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 28,
+    "Financial Times": 32,
     "WSJ": 8,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50756,11 +50756,11 @@
     "MyMMANews": 1,
     "PressTV": 1,
     "Magzter": 1,
-    "Saudi Gazette": 27,
-    "BBC": 7,
+    "Saudi Gazette": 28,
+    "BBC": 9,
     "Middle East Online": 4,
     "Arab News PK": 3,
-    "CNN": 4,
+    "CNN": 5,
     "https://www.facilitiesmanagement-now.com/": 1,
     "Daily Times": 1,
     "Splash247": 1,
@@ -50809,7 +50809,7 @@
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
-    "AP News": 5,
+    "AP News": 6,
     "Pakistan Observer": 1,
     "Countercurrents": 1,
     "Moneycontrol.com": 1,
@@ -50875,7 +50875,7 @@
     "MenaFN": 1,
     "The Week": 1,
     "Aik News": 1,
-    "Atlantic Council": 1,
+    "Atlantic Council": 2,
     "https://houseofsaud.com/": 3,
     "seMissourian": 1,
     "Ynetnews": 1,
@@ -50894,7 +50894,10 @@
     "Yahoo Sports": 1,
     "theScore": 1,
     "houseofsaud.com": 1,
-    "Las Vegas Review-Journal": 1
+    "Las Vegas Review-Journal": 1,
+    "The Pioneer": 1,
+    "Business Recorder": 1,
+    "The News Pakistan": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50904,12 +50907,12 @@
     ],
     "Reuters": [
      0,
-     71,
+     73,
      0
     ],
     "Bloomberg.com": [
      0,
-     68,
+     70,
      0
     ],
     "Al-Monitor": [
@@ -50919,12 +50922,12 @@
     ],
     "The New York Times": [
      0,
-     63,
+     66,
      0
     ],
     "Arab News": [
      0,
-     56,
+     57,
      0
     ],
     "South China Morning Post": [
@@ -50984,7 +50987,7 @@
     ],
     "Financial Times": [
      0,
-     28,
+     32,
      0
     ],
     "WSJ": [
@@ -51024,12 +51027,12 @@
     ],
     "Saudi Gazette": [
      0,
-     27,
+     28,
      0
     ],
     "BBC": [
      0,
-     7,
+     9,
      0
     ],
     "Middle East Online": [
@@ -51044,7 +51047,7 @@
     ],
     "CNN": [
      0,
-     4,
+     5,
      0
     ],
     "https://www.facilitiesmanagement-now.com/": [
@@ -51289,7 +51292,7 @@
     ],
     "AP News": [
      0,
-     5,
+     6,
      0
     ],
     "Pakistan Observer": [
@@ -51619,7 +51622,7 @@
     ],
     "Atlantic Council": [
      0,
-     1,
+     2,
      0
     ],
     "https://houseofsaud.com/": [
@@ -51713,6 +51716,112 @@
      0
     ],
     "Las Vegas Review-Journal": [
+     0,
+     1,
+     0
+    ],
+    "The Pioneer": [
+     0,
+     1,
+     0
+    ],
+    "Business Recorder": [
+     0,
+     1,
+     0
+    ],
+    "The News Pakistan": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-31": {
+   "total": 18,
+   "news": 18,
+   "articles": 0,
+   "positive": 0,
+   "neutral": 18,
+   "critical": 0,
+   "mbs": 0,
+   "countries": {
+    "GB": 8,
+    "SA": 2,
+    "US": 3
+   },
+   "topics": {},
+   "sources": {
+    "Arab News PK": 1,
+    "Reuters": 3,
+    "The Guardian": 4,
+    "Arab News": 2,
+    "Bloomberg.com": 1,
+    "The New York Times": 1,
+    "Al-Monitor": 1,
+    "BBC": 1,
+    "The Edge Malaysia": 1,
+    "Anadolu Ajansı": 1,
+    "https://houseofsaud.com/": 1,
+    "Yahoo! Finance Canada": 1
+   },
+   "sourceTone": {
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     3,
+     0
+    ],
+    "The Guardian": [
+     0,
+     4,
+     0
+    ],
+    "Arab News": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "BBC": [
+     0,
+     1,
+     0
+    ],
+    "The Edge Malaysia": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo! Finance Canada": [
      0,
      1,
      0
