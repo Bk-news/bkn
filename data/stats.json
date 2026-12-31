@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 691,
-   "news": 680,
+   "total": 692,
+   "news": 681,
    "articles": 11,
    "positive": 0,
-   "neutral": 691,
+   "neutral": 692,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 190,
-    "US": 212,
+    "US": 213,
     "SA": 75,
     "HK": 3,
     "FR": 3,
@@ -50733,7 +50733,7 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 90,
-    "Bloomberg.com": 70,
+    "Bloomberg.com": 71,
     "Al-Monitor": 27,
     "The New York Times": 72,
     "Arab News": 57,
@@ -50914,7 +50914,7 @@
     ],
     "Bloomberg.com": [
      0,
-     70,
+     71,
      0
     ],
     "Al-Monitor": [
@@ -51750,11 +51750,11 @@
    }
   },
   "2026-12-31": {
-   "total": 29,
-   "news": 29,
+   "total": 30,
+   "news": 30,
    "articles": 0,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 30,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -51781,7 +51781,8 @@
     "ClashReport": 1,
     "Sports Illustrated": 1,
     "Energynews.pro": 1,
-    "NDTV": 1
+    "NDTV": 1,
+    "houseofsaud.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51870,6 +51871,11 @@
      0
     ],
     "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "houseofsaud.com": [
      0,
      1,
      0
