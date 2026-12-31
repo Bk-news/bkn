@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 794,
-   "news": 782,
+   "total": 795,
+   "news": 783,
    "articles": 12,
    "positive": 0,
-   "neutral": 794,
+   "neutral": 795,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 247,
-    "US": 241,
+    "US": 242,
     "SA": 83,
     "HK": 3,
     "FR": 5,
@@ -50870,7 +50870,7 @@
     "IntelliNews": 2,
     "Times of Islamabad": 1,
     "Spiegel": 1,
-    "Bloomberg": 21,
+    "Bloomberg": 22,
     "Pakistan Today": 1,
     "MenaFN": 1,
     "The Week": 1,
@@ -51603,7 +51603,7 @@
     ],
     "Bloomberg": [
      0,
-     21,
+     22,
      0
     ],
     "Pakistan Today": [
@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 490,
-   "news": 487,
+   "total": 492,
+   "news": 489,
    "articles": 3,
    "positive": 0,
-   "neutral": 490,
+   "neutral": 492,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "GB": 128,
     "SA": 61,
-    "US": 141,
+    "US": 142,
     "FR": 3,
     "DE": 1
    },
@@ -51802,7 +51802,7 @@
     "Anadolu Ajansı": 2,
     "https://houseofsaud.com/": 17,
     "Yahoo! Finance Canada": 1,
-    "WSJ": 10,
+    "WSJ": 11,
     "LinkedIn": 1,
     "ClashReport": 2,
     "Sports Illustrated": 1,
@@ -51907,7 +51907,8 @@
     "Israel National News": 1,
     "Oil & Gas 360": 1,
     "Tomorrow's Affairs": 1,
-    "IntelliNews": 2
+    "IntelliNews": 2,
+    "NewsCord": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51972,7 +51973,7 @@
     ],
     "WSJ": [
      0,
-     10,
+     11,
      0
     ],
     "LinkedIn": [
@@ -52498,6 +52499,11 @@
     "IntelliNews": [
      0,
      2,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
      0
     ]
    }
