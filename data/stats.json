@@ -51768,17 +51768,17 @@
    }
   },
   "2026-12-31": {
-   "total": 178,
-   "news": 176,
+   "total": 180,
+   "news": 178,
    "articles": 2,
    "positive": 0,
-   "neutral": 178,
+   "neutral": 180,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 52,
     "SA": 19,
-    "US": 44,
+    "US": 45,
     "FR": 2
    },
    "topics": {},
@@ -51810,7 +51810,7 @@
     "AP News": 2,
     "اسلام تايمز": 2,
     "Saudi Gazette": 9,
-    "CNN": 2,
+    "CNN": 3,
     "France 24": 1,
     "Le Monde.fr": 1,
     "Britannica": 1,
@@ -51846,7 +51846,8 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 1,
-    "Financial Times": 1
+    "Financial Times": 1,
+    "Outlook India": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51986,7 +51987,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "France 24": [
@@ -52165,6 +52166,11 @@
      0
     ],
     "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "Outlook India": [
      0,
      1,
      0
