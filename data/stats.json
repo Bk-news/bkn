@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 704,
-   "news": 700,
+   "total": 706,
+   "news": 702,
    "articles": 4,
    "positive": 0,
-   "neutral": 704,
+   "neutral": 706,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 212,
     "US": 192,
     "HK": 4,
-    "SA": 98,
+    "SA": 100,
     "FR": 4,
     "DE": 1
    },
@@ -49796,7 +49796,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 18,
-    "Arab News": 78,
+    "Arab News": 80,
     "AP News": 5,
     "BBC": 4,
     "Financial Times": 64,
@@ -49998,7 +49998,7 @@
     ],
     "Arab News": [
      0,
-     78,
+     80,
      0
     ],
     "AP News": [
@@ -50714,17 +50714,17 @@
    }
   },
   "2026-12-30": {
-   "total": 719,
-   "news": 708,
+   "total": 734,
+   "news": 723,
    "articles": 11,
    "positive": 0,
-   "neutral": 719,
+   "neutral": 734,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 209,
-    "US": 217,
-    "SA": 75,
+    "GB": 216,
+    "US": 223,
+    "SA": 77,
     "HK": 3,
     "FR": 4,
     "DE": 1
@@ -50732,11 +50732,11 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 92,
-    "Bloomberg.com": 72,
+    "Reuters": 99,
+    "Bloomberg.com": 75,
     "Al-Monitor": 27,
-    "The New York Times": 74,
-    "Arab News": 57,
+    "The New York Times": 77,
+    "Arab News": 59,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50911,12 +50911,12 @@
     ],
     "Reuters": [
      0,
-     92,
+     99,
      0
     ],
     "Bloomberg.com": [
      0,
-     72,
+     75,
      0
     ],
     "Al-Monitor": [
@@ -50926,12 +50926,12 @@
     ],
     "The New York Times": [
      0,
-     74,
+     77,
      0
     ],
     "Arab News": [
      0,
-     57,
+     59,
      0
     ],
     "South China Morning Post": [
@@ -51762,32 +51762,32 @@
    }
   },
   "2026-12-31": {
-   "total": 115,
-   "news": 113,
+   "total": 138,
+   "news": 136,
    "articles": 2,
    "positive": 0,
-   "neutral": 115,
+   "neutral": 138,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 35,
+    "GB": 43,
     "SA": 18,
-    "US": 28,
+    "US": 35,
     "FR": 2
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Reuters": 11,
-    "The Guardian": 17,
+    "Reuters": 12,
+    "The Guardian": 25,
     "Arab News": 11,
-    "Bloomberg.com": 11,
-    "The New York Times": 8,
+    "Bloomberg.com": 15,
+    "The New York Times": 11,
     "Al-Monitor": 3,
     "BBC": 4,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 4,
     "Yahoo! Finance Canada": 1,
     "WSJ": 3,
     "LinkedIn": 1,
@@ -51820,7 +51820,13 @@
     "Madhyamam": 1,
     "IraqiNews": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "Daily Finland": 1
+    "Daily Finland": 1,
+    "Legal 500": 1,
+    "Middle East Online": 1,
+    "Condé Nast Traveller Middle East": 1,
+    "ABC News - Breaking News, Latest News and Videos": 1,
+    "Yeni Safak English": 1,
+    "The Arab Weekly": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51830,12 +51836,12 @@
     ],
     "Reuters": [
      0,
-     11,
+     12,
      0
     ],
     "The Guardian": [
      0,
-     17,
+     25,
      0
     ],
     "Arab News": [
@@ -51845,12 +51851,12 @@
     ],
     "Bloomberg.com": [
      0,
-     11,
+     15,
      0
     ],
     "The New York Times": [
      0,
-     8,
+     11,
      0
     ],
     "Al-Monitor": [
@@ -51875,7 +51881,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     4,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52039,6 +52045,36 @@
      0
     ],
     "Daily Finland": [
+     0,
+     1,
+     0
+    ],
+    "Legal 500": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "ABC News - Breaking News, Latest News and Videos": [
+     0,
+     1,
+     0
+    ],
+    "Yeni Safak English": [
+     0,
+     1,
+     0
+    ],
+    "The Arab Weekly": [
      0,
      1,
      0
