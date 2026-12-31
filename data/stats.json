@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 688,
-   "news": 685,
+   "total": 689,
+   "news": 686,
    "articles": 3,
    "positive": 0,
-   "neutral": 688,
+   "neutral": 689,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 198,
+    "GB": 199,
     "US": 191,
     "HK": 4,
     "SA": 97,
@@ -49937,7 +49937,7 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 31,
+    "The Guardian": 32,
     "Spiegel": 1
    },
    "sourceTone": {
@@ -50703,7 +50703,7 @@
     ],
     "The Guardian": [
      0,
-     31,
+     32,
      0
     ],
     "Spiegel": [
@@ -51750,15 +51750,15 @@
    }
   },
   "2026-12-31": {
-   "total": 33,
-   "news": 33,
+   "total": 35,
+   "news": 35,
    "articles": 0,
    "positive": 0,
-   "neutral": 33,
+   "neutral": 35,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 12,
+    "GB": 13,
     "SA": 2,
     "US": 6
    },
@@ -51766,7 +51766,7 @@
    "sources": {
     "Arab News PK": 1,
     "Reuters": 3,
-    "The Guardian": 8,
+    "The Guardian": 9,
     "Arab News": 2,
     "Bloomberg.com": 3,
     "The New York Times": 1,
@@ -51782,7 +51782,8 @@
     "Sports Illustrated": 1,
     "Energynews.pro": 1,
     "NDTV": 1,
-    "houseofsaud.com": 1
+    "houseofsaud.com": 1,
+    "PropNewsTime": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51797,7 +51798,7 @@
     ],
     "The Guardian": [
      0,
-     8,
+     9,
      0
     ],
     "Arab News": [
@@ -51876,6 +51877,11 @@
      0
     ],
     "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "PropNewsTime": [
      0,
      1,
      0
