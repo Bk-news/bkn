@@ -1,22 +1,24 @@
 {
- "run": "2026-12-31T10:55:58.232Z",
+ "run": "2026-12-31T10:56:57.853Z",
  "key": true,
  "model": "claude-haiku-5-5",
- "feedsOk": 24,
- "feedsFailed": [],
- "fetched": 971,
- "fresh": 1,
- "world": 1,
+ "feedsOk": 22,
+ "feedsFailed": [
+  "Nikkei Asia: HTTP 429",
+  "Saudi Gazette: HTTP 429"
+ ],
+ "fetched": 907,
+ "fresh": 0,
+ "world": 0,
  "analyzed": 0,
- "analyzeErrors": 1,
- "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZgWoN3Teazv8EihuXZ3\"}",
+ "analyzeErrors": 0,
+ "lastError": "Anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZgbDXhzoQSpiLqS7bv1\"}",
  "telegram": 20,
  "royal": 0,
- "mt": 1,
  "keyRejected": true,
- "pending": 801,
+ "pending": 800,
  "added": {
-  "news": 1,
+  "news": 0,
   "articles": 0,
   "breaking": 0
  }
