@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 748,
+   "total": 749,
    "news": 737,
-   "articles": 11,
+   "articles": 12,
    "positive": 0,
-   "neutral": 748,
+   "neutral": 749,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 227,
+    "GB": 228,
     "US": 223,
     "SA": 77,
     "HK": 3,
@@ -50823,7 +50823,7 @@
     "Mena FN": 1,
     "Foreign Policy": 3,
     "The Current": 1,
-    "The Economist": 7,
+    "The Economist": 8,
     "The New Arab": 1,
     "Newsner": 1,
     "Middle East Eye": 2,
@@ -51367,7 +51367,7 @@
     ],
     "The Economist": [
      0,
-     7,
+     8,
      0
     ],
     "The New Arab": [
@@ -51768,11 +51768,11 @@
    }
   },
   "2026-12-31": {
-   "total": 180,
-   "news": 178,
+   "total": 184,
+   "news": 182,
    "articles": 2,
    "positive": 0,
-   "neutral": 180,
+   "neutral": 184,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -51820,7 +51820,7 @@
     "The Daily Inqilab": 1,
     "صوت الإمارات": 1,
     "The Daily CPEC": 1,
-    "Yahoo Sports": 1,
+    "Yahoo Sports": 2,
     "madhyamamonline.com": 1,
     "Yemen Online": 1,
     "Madhyamam": 1,
@@ -51847,7 +51847,10 @@
     "The Friday Times": 1,
     "Tennishead": 1,
     "Financial Times": 1,
-    "Outlook India": 1
+    "Outlook India": 1,
+    "GuruFocus": 1,
+    "FIBA": 1,
+    "Turf Diario": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52037,7 +52040,7 @@
     ],
     "Yahoo Sports": [
      0,
-     1,
+     2,
      0
     ],
     "madhyamamonline.com": [
@@ -52171,6 +52174,21 @@
      0
     ],
     "Outlook India": [
+     0,
+     1,
+     0
+    ],
+    "GuruFocus": [
+     0,
+     1,
+     0
+    ],
+    "FIBA": [
+     0,
+     1,
+     0
+    ],
+    "Turf Diario": [
      0,
      1,
      0
