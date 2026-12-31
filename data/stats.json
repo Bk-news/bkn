@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 765,
-   "news": 753,
+   "total": 767,
+   "news": 755,
    "articles": 12,
    "positive": 0,
-   "neutral": 765,
+   "neutral": 767,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 237,
+    "GB": 239,
     "US": 228,
     "SA": 77,
     "HK": 3,
@@ -50802,7 +50802,7 @@
     "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 70,
+    "The Guardian": 72,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 6,
@@ -51263,7 +51263,7 @@
     ],
     "The Guardian": [
      0,
-     70,
+     72,
      0
     ],
     "The Statesman": [
@@ -51774,32 +51774,32 @@
    }
   },
   "2026-12-31": {
-   "total": 265,
-   "news": 262,
+   "total": 303,
+   "news": 300,
    "articles": 3,
    "positive": 0,
-   "neutral": 265,
+   "neutral": 303,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 72,
-    "SA": 34,
-    "US": 76,
+    "GB": 81,
+    "SA": 46,
+    "US": 87,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 2,
-    "Reuters": 20,
-    "The Guardian": 41,
-    "Arab News": 18,
-    "Bloomberg.com": 23,
-    "The New York Times": 20,
+    "Reuters": 26,
+    "The Guardian": 44,
+    "Arab News": 24,
+    "Bloomberg.com": 28,
+    "The New York Times": 26,
     "Al-Monitor": 11,
     "BBC": 7,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 8,
+    "https://houseofsaud.com/": 9,
     "Yahoo! Finance Canada": 1,
     "WSJ": 8,
     "LinkedIn": 1,
@@ -51815,7 +51815,7 @@
     "Iran International": 1,
     "AP News": 6,
     "اسلام تايمز": 2,
-    "Saudi Gazette": 17,
+    "Saudi Gazette": 24,
     "CNN": 4,
     "France 24": 2,
     "Le Monde.fr": 1,
@@ -51868,7 +51868,11 @@
     "The Diplomatic Insight": 1,
     "Tesla North": 1,
     "Zoom News": 1,
-    "سانا": 1
+    "سانا": 1,
+    "USA Today": 1,
+    "CNBC": 1,
+    "Ahram Online": 1,
+    "The Manila Times": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51878,27 +51882,27 @@
     ],
     "Reuters": [
      0,
-     20,
+     26,
      0
     ],
     "The Guardian": [
      0,
-     41,
+     44,
      0
     ],
     "Arab News": [
      0,
-     18,
+     24,
      0
     ],
     "Bloomberg.com": [
      0,
-     23,
+     28,
      0
     ],
     "The New York Times": [
      0,
-     20,
+     26,
      0
     ],
     "Al-Monitor": [
@@ -51923,7 +51927,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     8,
+     9,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52003,7 +52007,7 @@
     ],
     "Saudi Gazette": [
      0,
-     17,
+     24,
      0
     ],
     "CNN": [
@@ -52267,6 +52271,26 @@
      0
     ],
     "سانا": [
+     0,
+     1,
+     0
+    ],
+    "USA Today": [
+     0,
+     1,
+     0
+    ],
+    "CNBC": [
+     0,
+     1,
+     0
+    ],
+    "Ahram Online": [
+     0,
+     1,
+     0
+    ],
+    "The Manila Times": [
      0,
      1,
      0
