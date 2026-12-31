@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 778,
-   "news": 766,
+   "total": 781,
+   "news": 769,
    "articles": 12,
    "positive": 0,
-   "neutral": 778,
+   "neutral": 781,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 243,
+    "GB": 246,
     "US": 234,
     "SA": 78,
     "HK": 3,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 102,
+    "Reuters": 104,
     "Bloomberg.com": 76,
     "Al-Monitor": 28,
     "The New York Times": 82,
@@ -50802,7 +50802,7 @@
     "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 72,
+    "The Guardian": 73,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 6,
@@ -50913,7 +50913,7 @@
     ],
     "Reuters": [
      0,
-     102,
+     104,
      0
     ],
     "Bloomberg.com": [
@@ -51263,7 +51263,7 @@
     ],
     "The Guardian": [
      0,
-     72,
+     73,
      0
     ],
     "The Statesman": [
@@ -51774,32 +51774,32 @@
    }
   },
   "2026-12-31": {
-   "total": 368,
-   "news": 365,
+   "total": 384,
+   "news": 381,
    "articles": 3,
    "positive": 0,
-   "neutral": 368,
+   "neutral": 384,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 103,
+    "GB": 107,
     "SA": 49,
-    "US": 105,
+    "US": 106,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 2,
-    "Reuters": 45,
-    "The Guardian": 46,
-    "Arab News": 28,
+    "Reuters": 47,
+    "The Guardian": 47,
+    "Arab News": 30,
     "Bloomberg.com": 30,
-    "The New York Times": 42,
+    "The New York Times": 43,
     "Al-Monitor": 11,
     "BBC": 7,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 12,
+    "https://houseofsaud.com/": 13,
     "Yahoo! Finance Canada": 1,
     "WSJ": 8,
     "LinkedIn": 1,
@@ -51851,8 +51851,8 @@
     "The Times of Israel": 1,
     "Revolution Radio": 1,
     "The Friday Times": 1,
-    "Tennishead": 1,
-    "Financial Times": 3,
+    "Tennishead": 2,
+    "Financial Times": 4,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51882,7 +51882,14 @@
     "Arabisk London": 1,
     "Investing.com": 1,
     "وكالة الأنباء السعودية": 1,
-    "METissue": 1
+    "METissue": 1,
+    "Breakingthenews.net": 1,
+    "Al Arabiya English": 1,
+    "Free Press Kashmir": 1,
+    "Egypt Independent": 1,
+    "Global Finance Magazine": 1,
+    "Avi-Go": 1,
+    "Yahoo Finance Australia": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51892,17 +51899,17 @@
     ],
     "Reuters": [
      0,
-     45,
+     47,
      0
     ],
     "The Guardian": [
      0,
-     46,
+     47,
      0
     ],
     "Arab News": [
      0,
-     28,
+     30,
      0
     ],
     "Bloomberg.com": [
@@ -51912,7 +51919,7 @@
     ],
     "The New York Times": [
      0,
-     42,
+     43,
      0
     ],
     "Al-Monitor": [
@@ -51937,7 +51944,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     12,
+     13,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52197,12 +52204,12 @@
     ],
     "Tennishead": [
      0,
-     1,
+     2,
      0
     ],
     "Financial Times": [
      0,
-     3,
+     4,
      0
     ],
     "Outlook India": [
@@ -52351,6 +52358,41 @@
      0
     ],
     "METissue": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "Free Press Kashmir": [
+     0,
+     1,
+     0
+    ],
+    "Egypt Independent": [
+     0,
+     1,
+     0
+    ],
+    "Global Finance Magazine": [
+     0,
+     1,
+     0
+    ],
+    "Avi-Go": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Finance Australia": [
      0,
      1,
      0
