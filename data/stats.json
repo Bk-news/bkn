@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 503,
-   "news": 500,
+   "total": 504,
+   "news": 501,
    "articles": 3,
    "positive": 0,
-   "neutral": 503,
+   "neutral": 504,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51911,7 +51911,8 @@
     "NewsCord": 1,
     "يمن مونيتور": 1,
     "شبكة يافا الإخبارية": 1,
-    "Consultancy-me.com": 1
+    "Consultancy-me.com": 1,
+    "www.newsage.in": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52520,6 +52521,11 @@
      0
     ],
     "Consultancy-me.com": [
+     0,
+     1,
+     0
+    ],
+    "www.newsage.in": [
      0,
      1,
      0
