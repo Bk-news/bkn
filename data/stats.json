@@ -51768,11 +51768,11 @@
    }
   },
   "2026-12-31": {
-   "total": 192,
-   "news": 190,
+   "total": 193,
+   "news": 191,
    "articles": 2,
    "positive": 0,
-   "neutral": 192,
+   "neutral": 193,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -51850,7 +51850,8 @@
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
-    "Turf Diario": 1
+    "Turf Diario": 1,
+    "アラブニュース": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52189,6 +52190,11 @@
      0
     ],
     "Turf Diario": [
+     0,
+     1,
+     0
+    ],
+    "アラブニュース": [
      0,
      1,
      0
