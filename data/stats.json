@@ -51756,11 +51756,11 @@
    }
   },
   "2026-12-31": {
-   "total": 40,
-   "news": 40,
+   "total": 41,
+   "news": 41,
    "articles": 0,
    "positive": 0,
-   "neutral": 40,
+   "neutral": 41,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -51792,7 +51792,8 @@
     "PropNewsTime": 1,
     "Crypto Briefing": 1,
     "The Economic Times": 1,
-    "Firstpost": 1
+    "Firstpost": 1,
+    "Iran International": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51906,6 +51907,11 @@
      0
     ],
     "Firstpost": [
+     0,
+     1,
+     0
+    ],
+    "Iran International": [
      0,
      1,
      0
