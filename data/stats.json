@@ -51768,11 +51768,11 @@
    }
   },
   "2026-12-31": {
-   "total": 166,
-   "news": 164,
+   "total": 168,
+   "news": 166,
    "articles": 2,
    "positive": 0,
-   "neutral": 166,
+   "neutral": 168,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -51808,7 +51808,7 @@
     "Firstpost": 1,
     "Iran International": 1,
     "AP News": 2,
-    "اسلام تايمز": 1,
+    "اسلام تايمز": 2,
     "Saudi Gazette": 9,
     "CNN": 2,
     "France 24": 1,
@@ -51843,7 +51843,8 @@
     "BASENOR": 1,
     "Event Tickets Center": 1,
     "The Times of Israel": 1,
-    "Revolution Radio": 1
+    "Revolution Radio": 1,
+    "The Friday Times": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51973,7 +51974,7 @@
     ],
     "اسلام تايمز": [
      0,
-     1,
+     2,
      0
     ],
     "Saudi Gazette": [
@@ -52147,6 +52148,11 @@
      0
     ],
     "Revolution Radio": [
+     0,
+     1,
+     0
+    ],
+    "The Friday Times": [
      0,
      1,
      0
