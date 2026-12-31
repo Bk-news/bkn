@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 392,
-   "news": 389,
+   "total": 394,
+   "news": 391,
    "articles": 3,
    "positive": 0,
-   "neutral": 392,
+   "neutral": 394,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -51890,7 +51890,9 @@
     "Global Finance Magazine": 1,
     "Avi-Go": 1,
     "Yahoo Finance Australia": 1,
-    "Egyptian Gazette": 1
+    "Egyptian Gazette": 1,
+    "Wolters Kluwer": 1,
+    "www.marketscreener.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52399,6 +52401,16 @@
      0
     ],
     "Egyptian Gazette": [
+     0,
+     1,
+     0
+    ],
+    "Wolters Kluwer": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
      0,
      1,
      0
