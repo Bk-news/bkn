@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 411,
-   "news": 408,
+   "total": 414,
+   "news": 411,
    "articles": 3,
    "positive": 0,
-   "neutral": 411,
+   "neutral": 414,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 119,
+    "GB": 120,
     "SA": 49,
-    "US": 112,
+    "US": 114,
     "FR": 3
    },
    "topics": {},
@@ -51794,14 +51794,14 @@
     "The Guardian": 54,
     "Arab News": 30,
     "Bloomberg.com": 32,
-    "The New York Times": 47,
+    "The New York Times": 48,
     "Al-Monitor": 11,
     "BBC": 8,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
     "https://houseofsaud.com/": 13,
     "Yahoo! Finance Canada": 1,
-    "WSJ": 8,
+    "WSJ": 9,
     "LinkedIn": 1,
     "ClashReport": 2,
     "Sports Illustrated": 1,
@@ -51852,7 +51852,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 4,
+    "Financial Times": 5,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51924,7 +51924,7 @@
     ],
     "The New York Times": [
      0,
-     47,
+     48,
      0
     ],
     "Al-Monitor": [
@@ -51959,7 +51959,7 @@
     ],
     "WSJ": [
      0,
-     8,
+     9,
      0
     ],
     "LinkedIn": [
@@ -52214,7 +52214,7 @@
     ],
     "Financial Times": [
      0,
-     4,
+     5,
      0
     ],
     "Outlook India": [
