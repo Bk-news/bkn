@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 672,
-   "news": 669,
+   "total": 688,
+   "news": 685,
    "articles": 3,
    "positive": 0,
-   "neutral": 672,
+   "neutral": 688,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 183,
-    "US": 190,
+    "GB": 198,
+    "US": 191,
     "HK": 4,
     "SA": 97,
     "FR": 4,
@@ -49785,7 +49785,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 102,
+    "Reuters": 105,
     "The Times of India": 2,
     "WSJ": 8,
     "Bloomberg.com": 52,
@@ -49795,7 +49795,7 @@
     "The New York Times": 91,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 17,
+    "Al-Monitor": 18,
     "Arab News": 77,
     "AP News": 5,
     "BBC": 4,
@@ -49937,13 +49937,13 @@
     "EnterpriseAM": 2,
     "Aik News": 1,
     "Cleveland Jewish News": 1,
-    "The Guardian": 19,
+    "The Guardian": 31,
     "Spiegel": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     102,
+     105,
      0
     ],
     "The Times of India": [
@@ -49993,7 +49993,7 @@
     ],
     "Al-Monitor": [
      0,
-     17,
+     18,
      0
     ],
     "Arab News": [
@@ -50703,7 +50703,7 @@
     ],
     "The Guardian": [
      0,
-     19,
+     31,
      0
     ],
     "Spiegel": [
@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 665,
-   "news": 654,
+   "total": 689,
+   "news": 678,
    "articles": 11,
    "positive": 0,
-   "neutral": 665,
+   "neutral": 689,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 165,
+    "GB": 189,
     "US": 211,
     "SA": 75,
     "HK": 3,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 82,
+    "Reuters": 90,
     "Bloomberg.com": 70,
     "Al-Monitor": 27,
     "The New York Times": 71,
@@ -50802,7 +50802,7 @@
     "NewsCord": 3,
     "i24NEWS": 1,
     "Arise News": 1,
-    "The Guardian": 38,
+    "The Guardian": 54,
     "The Statesman": 1,
     "jadwallive.com": 1,
     "The Washington Post": 5,
@@ -50909,7 +50909,7 @@
     ],
     "Reuters": [
      0,
-     82,
+     90,
      0
     ],
     "Bloomberg.com": [
@@ -51259,7 +51259,7 @@
     ],
     "The Guardian": [
      0,
-     38,
+     54,
      0
     ],
     "The Statesman": [
