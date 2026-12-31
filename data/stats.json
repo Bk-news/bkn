@@ -50714,11 +50714,11 @@
    }
   },
   "2026-12-30": {
-   "total": 706,
-   "news": 695,
+   "total": 708,
+   "news": 697,
    "articles": 11,
    "positive": 0,
-   "neutral": 706,
+   "neutral": 708,
    "critical": 0,
    "mbs": 14,
    "countries": {
@@ -50899,7 +50899,8 @@
     "Business Recorder": 1,
     "The News Pakistan": 1,
     "The Jerusalem Post": 1,
-    "Consultancy-me.com": 1
+    "Consultancy-me.com": 1,
+    "HUM News English": 2
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -51745,6 +51746,11 @@
     "Consultancy-me.com": [
      0,
      1,
+     0
+    ],
+    "HUM News English": [
+     0,
+     2,
      0
     ]
    }
