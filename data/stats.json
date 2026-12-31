@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 773,
-   "news": 761,
+   "total": 778,
+   "news": 766,
    "articles": 12,
    "positive": 0,
-   "neutral": 773,
+   "neutral": 778,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 241,
-    "US": 231,
+    "GB": 243,
+    "US": 234,
     "SA": 78,
     "HK": 3,
     "FR": 5,
@@ -50732,10 +50732,10 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 100,
+    "Reuters": 102,
     "Bloomberg.com": 76,
     "Al-Monitor": 28,
-    "The New York Times": 79,
+    "The New York Times": 82,
     "Arab News": 60,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
@@ -50913,7 +50913,7 @@
     ],
     "Reuters": [
      0,
-     100,
+     102,
      0
     ],
     "Bloomberg.com": [
@@ -50928,7 +50928,7 @@
     ],
     "The New York Times": [
      0,
-     79,
+     82,
      0
     ],
     "Arab News": [
@@ -51774,32 +51774,32 @@
    }
   },
   "2026-12-31": {
-   "total": 333,
-   "news": 330,
+   "total": 368,
+   "news": 365,
    "articles": 3,
    "positive": 0,
-   "neutral": 333,
+   "neutral": 368,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 91,
+    "GB": 103,
     "SA": 49,
-    "US": 96,
+    "US": 105,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 2,
-    "Reuters": 33,
+    "Reuters": 45,
     "The Guardian": 46,
-    "Arab News": 26,
+    "Arab News": 28,
     "Bloomberg.com": 30,
-    "The New York Times": 33,
+    "The New York Times": 42,
     "Al-Monitor": 11,
     "BBC": 7,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 10,
+    "https://houseofsaud.com/": 12,
     "Yahoo! Finance Canada": 1,
     "WSJ": 8,
     "LinkedIn": 1,
@@ -51815,7 +51815,7 @@
     "Iran International": 1,
     "AP News": 6,
     "اسلام تايمز": 2,
-    "Saudi Gazette": 25,
+    "Saudi Gazette": 26,
     "CNN": 4,
     "France 24": 2,
     "Le Monde.fr": 1,
@@ -51824,11 +51824,11 @@
     "The Defense Post": 1,
     "BBC Shop": 1,
     "The Daily Inqilab": 1,
-    "صوت الإمارات": 1,
+    "صوت الإمارات": 2,
     "The Daily CPEC": 1,
     "Yahoo Sports": 2,
     "madhyamamonline.com": 1,
-    "Yemen Online": 1,
+    "Yemen Online": 2,
     "Madhyamam": 1,
     "IraqiNews": 1,
     "ASHARQ AL-AWSAT English": 4,
@@ -51857,13 +51857,13 @@
     "GuruFocus": 1,
     "FIBA": 1,
     "Turf Diario": 1,
-    "アラブニュース": 1,
+    "アラブニュース": 2,
     "The Washington Post": 2,
     "News of Bahrain": 1,
     "Atlantic Council": 1,
     "شفق نيوز": 1,
     "Haberler.com": 1,
-    "MEMRI | Middle East Media Research Institute": 1,
+    "MEMRI | Middle East Media Research Institute": 2,
     "Bloomberg": 1,
     "The Diplomatic Insight": 1,
     "Tesla North": 1,
@@ -51877,7 +51877,12 @@
     "Mereja": 1,
     "www.thenationalnews.com": 1,
     "energynews.pro": 1,
-    "Arageek": 1
+    "Arageek": 1,
+    "jawlah.co": 1,
+    "Arabisk London": 1,
+    "Investing.com": 1,
+    "وكالة الأنباء السعودية": 1,
+    "METissue": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51887,7 +51892,7 @@
     ],
     "Reuters": [
      0,
-     33,
+     45,
      0
     ],
     "The Guardian": [
@@ -51897,7 +51902,7 @@
     ],
     "Arab News": [
      0,
-     26,
+     28,
      0
     ],
     "Bloomberg.com": [
@@ -51907,7 +51912,7 @@
     ],
     "The New York Times": [
      0,
-     33,
+     42,
      0
     ],
     "Al-Monitor": [
@@ -51932,7 +51937,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     10,
+     12,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52012,7 +52017,7 @@
     ],
     "Saudi Gazette": [
      0,
-     25,
+     26,
      0
     ],
     "CNN": [
@@ -52057,7 +52062,7 @@
     ],
     "صوت الإمارات": [
      0,
-     1,
+     2,
      0
     ],
     "The Daily CPEC": [
@@ -52077,7 +52082,7 @@
     ],
     "Yemen Online": [
      0,
-     1,
+     2,
      0
     ],
     "Madhyamam": [
@@ -52222,7 +52227,7 @@
     ],
     "アラブニュース": [
      0,
-     1,
+     2,
      0
     ],
     "The Washington Post": [
@@ -52252,7 +52257,7 @@
     ],
     "MEMRI | Middle East Media Research Institute": [
      0,
-     1,
+     2,
      0
     ],
     "Bloomberg": [
@@ -52321,6 +52326,31 @@
      0
     ],
     "Arageek": [
+     0,
+     1,
+     0
+    ],
+    "jawlah.co": [
+     0,
+     1,
+     0
+    ],
+    "Arabisk London": [
+     0,
+     1,
+     0
+    ],
+    "Investing.com": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
+     0,
+     1,
+     0
+    ],
+    "METissue": [
      0,
      1,
      0
