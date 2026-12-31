@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 727,
-   "news": 723,
+   "total": 729,
+   "news": 725,
    "articles": 4,
    "positive": 0,
-   "neutral": 727,
+   "neutral": 729,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 229,
-    "US": 192,
+    "US": 194,
     "HK": 4,
     "SA": 104,
     "FR": 4,
@@ -49795,7 +49795,7 @@
     "The New York Times": 91,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 18,
+    "Al-Monitor": 19,
     "Arab News": 84,
     "AP News": 5,
     "BBC": 4,
@@ -49809,7 +49809,7 @@
     "PCMag Middle East": 2,
     "ASHARQ AL-AWSAT English": 5,
     "TradeArabia": 4,
-    "The Washington Post": 5,
+    "The Washington Post": 6,
     "Sportscape Magazine": 1,
     "The Times of Israel": 1,
     "Howl.Link": 2,
@@ -49993,7 +49993,7 @@
     ],
     "Al-Monitor": [
      0,
-     18,
+     19,
      0
     ],
     "Arab News": [
@@ -50063,7 +50063,7 @@
     ],
     "The Washington Post": [
      0,
-     5,
+     6,
      0
     ],
     "Sportscape Magazine": [
@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 790,
-   "news": 778,
+   "total": 794,
+   "news": 782,
    "articles": 12,
    "positive": 0,
-   "neutral": 790,
+   "neutral": 794,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 246,
-    "US": 238,
+    "GB": 247,
+    "US": 241,
     "SA": 83,
     "HK": 3,
     "FR": 5,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 104,
+    "Reuters": 105,
     "Bloomberg.com": 77,
     "Al-Monitor": 28,
     "The New York Times": 82,
@@ -50805,7 +50805,7 @@
     "The Guardian": 73,
     "The Statesman": 1,
     "jadwallive.com": 1,
-    "The Washington Post": 6,
+    "The Washington Post": 7,
     "Geo News": 1,
     "Vietnam Investment Review - VIR": 1,
     "Tasnim": 1,
@@ -50870,7 +50870,7 @@
     "IntelliNews": 2,
     "Times of Islamabad": 1,
     "Spiegel": 1,
-    "Bloomberg": 19,
+    "Bloomberg": 21,
     "Pakistan Today": 1,
     "MenaFN": 1,
     "The Week": 1,
@@ -50913,7 +50913,7 @@
     ],
     "Reuters": [
      0,
-     104,
+     105,
      0
     ],
     "Bloomberg.com": [
@@ -51278,7 +51278,7 @@
     ],
     "The Washington Post": [
      0,
-     6,
+     7,
      0
     ],
     "Geo News": [
@@ -51603,7 +51603,7 @@
     ],
     "Bloomberg": [
      0,
-     19,
+     21,
      0
     ],
     "Pakistan Today": [
@@ -51774,33 +51774,33 @@
    }
   },
   "2026-12-31": {
-   "total": 468,
-   "news": 465,
+   "total": 490,
+   "news": 487,
    "articles": 3,
    "positive": 0,
-   "neutral": 468,
+   "neutral": 490,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 127,
+    "GB": 128,
     "SA": 61,
-    "US": 136,
+    "US": 141,
     "FR": 3,
     "DE": 1
    },
    "topics": {},
    "sources": {
-    "Arab News PK": 3,
+    "Arab News PK": 5,
     "Reuters": 55,
     "The Guardian": 57,
     "Arab News": 39,
     "Bloomberg.com": 36,
-    "The New York Times": 59,
+    "The New York Times": 64,
     "Al-Monitor": 13,
-    "BBC": 8,
+    "BBC": 9,
     "The Edge Malaysia": 1,
-    "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 14,
+    "Anadolu Ajansı": 2,
+    "https://houseofsaud.com/": 17,
     "Yahoo! Finance Canada": 1,
     "WSJ": 10,
     "LinkedIn": 1,
@@ -51835,7 +51835,7 @@
     "ASHARQ AL-AWSAT English": 4,
     "Daily Finland": 1,
     "Legal 500": 1,
-    "Middle East Online": 3,
+    "Middle East Online": 4,
     "Condé Nast Traveller Middle East": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "Yeni Safak English": 1,
@@ -51900,12 +51900,19 @@
     "Gazeta Express": 1,
     "Spiegel": 1,
     "EnergyNow.com": 1,
-    "roundtable.io": 1
+    "roundtable.io": 1,
+    "ESG News": 2,
+    "eletric-vehicles.com": 1,
+    "The New Region": 1,
+    "Israel National News": 1,
+    "Oil & Gas 360": 1,
+    "Tomorrow's Affairs": 1,
+    "IntelliNews": 2
    },
    "sourceTone": {
     "Arab News PK": [
      0,
-     3,
+     5,
      0
     ],
     "Reuters": [
@@ -51930,7 +51937,7 @@
     ],
     "The New York Times": [
      0,
-     59,
+     64,
      0
     ],
     "Al-Monitor": [
@@ -51940,7 +51947,7 @@
     ],
     "BBC": [
      0,
-     8,
+     9,
      0
     ],
     "The Edge Malaysia": [
@@ -51950,12 +51957,12 @@
     ],
     "Anadolu Ajansı": [
      0,
-     1,
+     2,
      0
     ],
     "https://houseofsaud.com/": [
      0,
-     14,
+     17,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52130,7 +52137,7 @@
     ],
     "Middle East Online": [
      0,
-     3,
+     4,
      0
     ],
     "Condé Nast Traveller Middle East": [
@@ -52456,6 +52463,41 @@
     "roundtable.io": [
      0,
      1,
+     0
+    ],
+    "ESG News": [
+     0,
+     2,
+     0
+    ],
+    "eletric-vehicles.com": [
+     0,
+     1,
+     0
+    ],
+    "The New Region": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "Oil & Gas 360": [
+     0,
+     1,
+     0
+    ],
+    "Tomorrow's Affairs": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     2,
      0
     ]
    }
