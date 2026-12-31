@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 420,
-   "news": 417,
+   "total": 422,
+   "news": 419,
    "articles": 3,
    "positive": 0,
-   "neutral": 420,
+   "neutral": 422,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "GB": 121,
     "SA": 53,
-    "US": 115,
+    "US": 116,
     "FR": 3
    },
    "topics": {},
@@ -51793,7 +51793,7 @@
     "Reuters": 52,
     "The Guardian": 54,
     "Arab News": 34,
-    "Bloomberg.com": 33,
+    "Bloomberg.com": 34,
     "The New York Times": 48,
     "Al-Monitor": 11,
     "BBC": 8,
@@ -51894,7 +51894,8 @@
     "Wolters Kluwer": 1,
     "www.marketscreener.com": 2,
     "Formula 1": 1,
-    "Yahoo Finance UK": 1
+    "Yahoo Finance UK": 1,
+    "Algemeiner.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51919,7 +51920,7 @@
     ],
     "Bloomberg.com": [
      0,
-     33,
+     34,
      0
     ],
     "The New York Times": [
@@ -52423,6 +52424,11 @@
      0
     ],
     "Yahoo Finance UK": [
+     0,
+     1,
+     0
+    ],
+    "Algemeiner.com": [
      0,
      1,
      0
