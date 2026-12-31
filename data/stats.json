@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 702,
-   "news": 699,
-   "articles": 3,
+   "total": 704,
+   "news": 700,
+   "articles": 4,
    "positive": 0,
-   "neutral": 702,
+   "neutral": 704,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 211,
-    "US": 191,
+    "GB": 212,
+    "US": 192,
     "HK": 4,
     "SA": 98,
     "FR": 4,
@@ -49787,7 +49787,7 @@
    "sources": {
     "Reuters": 107,
     "The Times of India": 2,
-    "WSJ": 8,
+    "WSJ": 9,
     "Bloomberg.com": 52,
     "South China Morning Post": 4,
     "Xinhua": 2,
@@ -49930,7 +49930,7 @@
     "Egyptian Gazette": 1,
     "Nacionale": 1,
     "PressTV": 1,
-    "The Economist": 1,
+    "The Economist": 2,
     "Bota Sot": 2,
     "DW.com": 1,
     "Yahoo Sports": 1,
@@ -49953,7 +49953,7 @@
     ],
     "WSJ": [
      0,
-     8,
+     9,
      0
     ],
     "Bloomberg.com": [
@@ -50668,7 +50668,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "Bota Sot": [
@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 717,
-   "news": 706,
+   "total": 719,
+   "news": 708,
    "articles": 11,
    "positive": 0,
-   "neutral": 717,
+   "neutral": 719,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 207,
+    "GB": 209,
     "US": 217,
     "SA": 75,
     "HK": 3,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 91,
+    "Reuters": 92,
     "Bloomberg.com": 72,
     "Al-Monitor": 27,
     "The New York Times": 74,
@@ -50757,7 +50757,7 @@
     "PressTV": 1,
     "Magzter": 1,
     "Saudi Gazette": 28,
-    "BBC": 9,
+    "BBC": 10,
     "Middle East Online": 4,
     "Arab News PK": 3,
     "CNN": 5,
@@ -50911,7 +50911,7 @@
     ],
     "Reuters": [
      0,
-     91,
+     92,
      0
     ],
     "Bloomberg.com": [
@@ -51036,7 +51036,7 @@
     ],
     "BBC": [
      0,
-     9,
+     10,
      0
     ],
     "Middle East Online": [
@@ -51762,29 +51762,29 @@
    }
   },
   "2026-12-31": {
-   "total": 79,
-   "news": 77,
+   "total": 115,
+   "news": 113,
    "articles": 2,
    "positive": 0,
-   "neutral": 79,
+   "neutral": 115,
    "critical": 0,
-   "mbs": 1,
+   "mbs": 3,
    "countries": {
-    "GB": 25,
-    "SA": 8,
-    "US": 19,
+    "GB": 35,
+    "SA": 18,
+    "US": 28,
     "FR": 2
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
-    "Reuters": 7,
-    "The Guardian": 12,
-    "Arab News": 6,
-    "Bloomberg.com": 7,
-    "The New York Times": 3,
+    "Reuters": 11,
+    "The Guardian": 17,
+    "Arab News": 11,
+    "Bloomberg.com": 11,
+    "The New York Times": 8,
     "Al-Monitor": 3,
-    "BBC": 3,
+    "BBC": 4,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
     "https://houseofsaud.com/": 3,
@@ -51803,7 +51803,7 @@
     "Iran International": 1,
     "AP News": 1,
     "اسلام تايمز": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 8,
     "CNN": 2,
     "France 24": 1,
     "Le Monde.fr": 1,
@@ -51813,7 +51813,14 @@
     "BBC Shop": 1,
     "The Daily Inqilab": 1,
     "صوت الإمارات": 1,
-    "The Daily CPEC": 1
+    "The Daily CPEC": 1,
+    "Yahoo Sports": 1,
+    "madhyamamonline.com": 1,
+    "Yemen Online": 1,
+    "Madhyamam": 1,
+    "IraqiNews": 1,
+    "ASHARQ AL-AWSAT English": 1,
+    "Daily Finland": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51823,27 +51830,27 @@
     ],
     "Reuters": [
      0,
-     7,
+     11,
      0
     ],
     "The Guardian": [
      0,
-     12,
+     17,
      0
     ],
     "Arab News": [
      0,
-     6,
+     11,
      0
     ],
     "Bloomberg.com": [
      0,
-     7,
+     11,
      0
     ],
     "The New York Times": [
      0,
-     3,
+     8,
      0
     ],
     "Al-Monitor": [
@@ -51853,7 +51860,7 @@
     ],
     "BBC": [
      0,
-     3,
+     4,
      0
     ],
     "The Edge Malaysia": [
@@ -51948,7 +51955,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     8,
      0
     ],
     "CNN": [
@@ -51997,6 +52004,41 @@
      0
     ],
     "The Daily CPEC": [
+     0,
+     1,
+     0
+    ],
+    "Yahoo Sports": [
+     0,
+     1,
+     0
+    ],
+    "madhyamamonline.com": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "Madhyamam": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
+     0,
+     1,
+     0
+    ],
+    "Daily Finland": [
      0,
      1,
      0
