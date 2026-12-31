@@ -49768,18 +49768,18 @@
    }
   },
   "2026-12-29": {
-   "total": 717,
-   "news": 713,
+   "total": 718,
+   "news": 714,
    "articles": 4,
    "positive": 0,
-   "neutral": 717,
+   "neutral": 718,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 223,
     "US": 192,
     "HK": 4,
-    "SA": 100,
+    "SA": 101,
     "FR": 4,
     "DE": 1
    },
@@ -49796,7 +49796,7 @@
     "PesaCheck": 1,
     "Saudi Gazette": 27,
     "Al-Monitor": 18,
-    "Arab News": 80,
+    "Arab News": 81,
     "AP News": 5,
     "BBC": 4,
     "Financial Times": 64,
@@ -49998,7 +49998,7 @@
     ],
     "Arab News": [
      0,
-     80,
+     81,
      0
     ],
     "AP News": [
@@ -51768,24 +51768,24 @@
    }
   },
   "2026-12-31": {
-   "total": 158,
-   "news": 156,
+   "total": 162,
+   "news": 160,
    "articles": 2,
    "positive": 0,
-   "neutral": 158,
+   "neutral": 162,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 48,
+    "GB": 49,
     "SA": 18,
-    "US": 35,
+    "US": 36,
     "FR": 2
    },
    "topics": {},
    "sources": {
     "Arab News PK": 1,
     "Reuters": 12,
-    "The Guardian": 30,
+    "The Guardian": 31,
     "Arab News": 11,
     "Bloomberg.com": 15,
     "The New York Times": 11,
@@ -51807,7 +51807,7 @@
     "The Economic Times": 1,
     "Firstpost": 1,
     "Iran International": 1,
-    "AP News": 1,
+    "AP News": 2,
     "اسلام تايمز": 1,
     "Saudi Gazette": 8,
     "CNN": 2,
@@ -51839,10 +51839,11 @@
     "Goal.com": 1,
     "TradeArabia": 1,
     "FXStreet": 1,
-    "Bioengineer.org": 1,
+    "Bioengineer.org": 2,
     "BASENOR": 1,
     "Event Tickets Center": 1,
-    "The Times of Israel": 1
+    "The Times of Israel": 1,
+    "Revolution Radio": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51857,7 +51858,7 @@
     ],
     "The Guardian": [
      0,
-     30,
+     31,
      0
     ],
     "Arab News": [
@@ -51967,7 +51968,7 @@
     ],
     "AP News": [
      0,
-     1,
+     2,
      0
     ],
     "اسلام تايمز": [
@@ -52127,7 +52128,7 @@
     ],
     "Bioengineer.org": [
      0,
-     1,
+     2,
      0
     ],
     "BASENOR": [
@@ -52141,6 +52142,11 @@
      0
     ],
     "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Revolution Radio": [
      0,
      1,
      0
