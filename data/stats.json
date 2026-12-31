@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 699,
-   "news": 696,
+   "total": 701,
+   "news": 698,
    "articles": 3,
    "positive": 0,
-   "neutral": 699,
+   "neutral": 701,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 208,
+    "GB": 210,
     "US": 191,
     "HK": 4,
     "SA": 98,
@@ -49785,7 +49785,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 105,
+    "Reuters": 106,
     "The Times of India": 2,
     "WSJ": 8,
     "Bloomberg.com": 52,
@@ -49799,7 +49799,7 @@
     "Arab News": 78,
     "AP News": 5,
     "BBC": 4,
-    "Financial Times": 63,
+    "Financial Times": 64,
     "Le Monde.fr": 3,
     "CNN": 4,
     "IraqiNews": 1,
@@ -49943,7 +49943,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     105,
+     106,
      0
     ],
     "The Times of India": [
@@ -50013,7 +50013,7 @@
     ],
     "Financial Times": [
      0,
-     63,
+     64,
      0
     ],
     "Le Monde.fr": [
@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 710,
-   "news": 699,
+   "total": 713,
+   "news": 702,
    "articles": 11,
    "positive": 0,
-   "neutral": 710,
+   "neutral": 713,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 202,
+    "GB": 204,
     "US": 216,
     "SA": 75,
     "HK": 3,
@@ -50748,7 +50748,7 @@
     "CGTN": 1,
     "Crude Oil Prices Today | OilPrice.com": 2,
     "Hiiraan Online": 1,
-    "Financial Times": 41,
+    "Financial Times": 43,
     "WSJ": 8,
     "www.newsage.in": 1,
     "Israel National News": 1,
@@ -50900,7 +50900,8 @@
     "The News Pakistan": 1,
     "The Jerusalem Post": 1,
     "Consultancy-me.com": 1,
-    "HUM News English": 2
+    "HUM News English": 2,
+    "Devdiscourse": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50990,7 +50991,7 @@
     ],
     "Financial Times": [
      0,
-     41,
+     43,
      0
     ],
     "WSJ": [
@@ -51752,21 +51753,26 @@
      0,
      2,
      0
+    ],
+    "Devdiscourse": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-31": {
-   "total": 41,
-   "news": 41,
+   "total": 43,
+   "news": 43,
    "articles": 0,
    "positive": 0,
-   "neutral": 41,
+   "neutral": 43,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 14,
     "SA": 2,
-    "US": 7
+    "US": 8
    },
    "topics": {},
    "sources": {
@@ -51793,7 +51799,9 @@
     "Crypto Briefing": 1,
     "The Economic Times": 1,
     "Firstpost": 1,
-    "Iran International": 1
+    "Iran International": 1,
+    "AP News": 1,
+    "اسلام تايمز": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51912,6 +51920,16 @@
      0
     ],
     "Iran International": [
+     0,
+     1,
+     0
+    ],
+    "AP News": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
      0,
      1,
      0
