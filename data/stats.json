@@ -49768,15 +49768,15 @@
    }
   },
   "2026-12-29": {
-   "total": 706,
-   "news": 702,
+   "total": 711,
+   "news": 707,
    "articles": 4,
    "positive": 0,
-   "neutral": 706,
+   "neutral": 711,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 212,
+    "GB": 217,
     "US": 192,
     "HK": 4,
     "SA": 100,
@@ -49785,7 +49785,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 107,
+    "Reuters": 112,
     "The Times of India": 2,
     "WSJ": 9,
     "Bloomberg.com": 52,
@@ -49943,7 +49943,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     107,
+     112,
      0
     ],
     "The Times of India": [
@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 734,
-   "news": 723,
+   "total": 738,
+   "news": 727,
    "articles": 11,
    "positive": 0,
-   "neutral": 734,
+   "neutral": 738,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 216,
+    "GB": 217,
     "US": 223,
     "SA": 77,
     "HK": 3,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 99,
+    "Reuters": 100,
     "Bloomberg.com": 75,
     "Al-Monitor": 27,
     "The New York Times": 77,
@@ -50742,7 +50742,7 @@
     "جريدة القدس": 1,
     "UA.NEWS": 1,
     "WTVB": 1,
-    "US Muslims": 1,
+    "US Muslims": 2,
     "Latest news from Azerbaijan": 2,
     "Gulf News": 3,
     "CGTN": 1,
@@ -50860,7 +50860,7 @@
     "myRepublica": 1,
     "circuit.news": 1,
     "ESPN": 1,
-    "Avi-Go": 1,
+    "Avi-Go": 2,
     "Forbes Middle East": 1,
     "Smart Water Magazine": 1,
     "Howl.Link": 1,
@@ -50901,7 +50901,8 @@
     "The Jerusalem Post": 1,
     "Consultancy-me.com": 1,
     "HUM News English": 2,
-    "Devdiscourse": 1
+    "Devdiscourse": 1,
+    "Pittsburgh Post-Gazette": 1
    },
    "sourceTone": {
     "Amwaj.media": [
@@ -50911,7 +50912,7 @@
     ],
     "Reuters": [
      0,
-     99,
+     100,
      0
     ],
     "Bloomberg.com": [
@@ -50961,7 +50962,7 @@
     ],
     "US Muslims": [
      0,
-     1,
+     2,
      0
     ],
     "Latest news from Azerbaijan": [
@@ -51551,7 +51552,7 @@
     ],
     "Avi-Go": [
      0,
-     1,
+     2,
      0
     ],
     "Forbes Middle East": [
@@ -51758,15 +51759,20 @@
      0,
      1,
      0
+    ],
+    "Pittsburgh Post-Gazette": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2026-12-31": {
-   "total": 138,
-   "news": 136,
+   "total": 153,
+   "news": 151,
    "articles": 2,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 153,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -51787,7 +51793,7 @@
     "BBC": 4,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 1,
-    "https://houseofsaud.com/": 4,
+    "https://houseofsaud.com/": 8,
     "Yahoo! Finance Canada": 1,
     "WSJ": 3,
     "LinkedIn": 1,
@@ -51819,14 +51825,24 @@
     "Yemen Online": 1,
     "Madhyamam": 1,
     "IraqiNews": 1,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "Daily Finland": 1,
     "Legal 500": 1,
     "Middle East Online": 1,
     "Condé Nast Traveller Middle East": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "Yeni Safak English": 1,
-    "The Arab Weekly": 1
+    "The Arab Weekly": 1,
+    "Fast Company Middle East": 1,
+    "Howl.Link": 1,
+    "IGN": 1,
+    "Goal.com": 1,
+    "TradeArabia": 1,
+    "FXStreet": 1,
+    "Bioengineer.org": 1,
+    "BASENOR": 1,
+    "Event Tickets Center": 1,
+    "The Times of Israel": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51881,7 +51897,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     4,
+     8,
      0
     ],
     "Yahoo! Finance Canada": [
@@ -52041,7 +52057,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "Daily Finland": [
@@ -52075,6 +52091,56 @@
      0
     ],
     "The Arab Weekly": [
+     0,
+     1,
+     0
+    ],
+    "Fast Company Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
+     0,
+     1,
+     0
+    ],
+    "IGN": [
+     0,
+     1,
+     0
+    ],
+    "Goal.com": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "FXStreet": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "BASENOR": [
+     0,
+     1,
+     0
+    ],
+    "Event Tickets Center": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
      0,
      1,
      0
