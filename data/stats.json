@@ -51774,27 +51774,27 @@
    }
   },
   "2026-12-31": {
-   "total": 385,
-   "news": 382,
+   "total": 390,
+   "news": 387,
    "articles": 3,
    "positive": 0,
-   "neutral": 385,
+   "neutral": 390,
    "critical": 0,
    "mbs": 6,
    "countries": {
-    "GB": 107,
+    "GB": 108,
     "SA": 49,
-    "US": 107,
+    "US": 108,
     "FR": 3
    },
    "topics": {},
    "sources": {
     "Arab News PK": 2,
     "Reuters": 47,
-    "The Guardian": 47,
+    "The Guardian": 48,
     "Arab News": 30,
     "Bloomberg.com": 31,
-    "The New York Times": 43,
+    "The New York Times": 44,
     "Al-Monitor": 11,
     "BBC": 7,
     "The Edge Malaysia": 1,
@@ -51834,7 +51834,7 @@
     "ASHARQ AL-AWSAT English": 4,
     "Daily Finland": 1,
     "Legal 500": 1,
-    "Middle East Online": 2,
+    "Middle East Online": 3,
     "Condé Nast Traveller Middle East": 1,
     "ABC News - Breaking News, Latest News and Videos": 1,
     "Yeni Safak English": 1,
@@ -51843,7 +51843,7 @@
     "Howl.Link": 1,
     "IGN": 1,
     "Goal.com": 1,
-    "TradeArabia": 1,
+    "TradeArabia": 2,
     "FXStreet": 1,
     "Bioengineer.org": 2,
     "BASENOR": 1,
@@ -51889,7 +51889,8 @@
     "Egypt Independent": 1,
     "Global Finance Magazine": 1,
     "Avi-Go": 1,
-    "Yahoo Finance Australia": 1
+    "Yahoo Finance Australia": 1,
+    "Egyptian Gazette": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51904,7 +51905,7 @@
     ],
     "The Guardian": [
      0,
-     47,
+     48,
      0
     ],
     "Arab News": [
@@ -51919,7 +51920,7 @@
     ],
     "The New York Times": [
      0,
-     43,
+     44,
      0
     ],
     "Al-Monitor": [
@@ -52119,7 +52120,7 @@
     ],
     "Middle East Online": [
      0,
-     2,
+     3,
      0
     ],
     "Condé Nast Traveller Middle East": [
@@ -52164,7 +52165,7 @@
     ],
     "TradeArabia": [
      0,
-     1,
+     2,
      0
     ],
     "FXStreet": [
@@ -52393,6 +52394,11 @@
      0
     ],
     "Yahoo Finance Australia": [
+     0,
+     1,
+     0
+    ],
+    "Egyptian Gazette": [
      0,
      1,
      0
