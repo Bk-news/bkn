@@ -51774,16 +51774,16 @@
    }
   },
   "2026-12-31": {
-   "total": 496,
-   "news": 493,
+   "total": 501,
+   "news": 498,
    "articles": 3,
    "positive": 0,
-   "neutral": 496,
+   "neutral": 501,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 131,
-    "SA": 62,
+    "GB": 132,
+    "SA": 63,
     "US": 142,
     "FR": 3,
     "DE": 1
@@ -51793,7 +51793,7 @@
     "Arab News PK": 5,
     "Reuters": 55,
     "The Guardian": 57,
-    "Arab News": 40,
+    "Arab News": 41,
     "Bloomberg.com": 36,
     "The New York Times": 64,
     "Al-Monitor": 13,
@@ -51853,7 +51853,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 8,
+    "Financial Times": 9,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51908,7 +51908,10 @@
     "Oil & Gas 360": 1,
     "Tomorrow's Affairs": 1,
     "IntelliNews": 2,
-    "NewsCord": 1
+    "NewsCord": 1,
+    "يمن مونيتور": 1,
+    "شبكة يافا الإخبارية": 1,
+    "Consultancy-me.com": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51928,7 +51931,7 @@
     ],
     "Arab News": [
      0,
-     40,
+     41,
      0
     ],
     "Bloomberg.com": [
@@ -52228,7 +52231,7 @@
     ],
     "Financial Times": [
      0,
-     8,
+     9,
      0
     ],
     "Outlook India": [
@@ -52502,6 +52505,21 @@
      0
     ],
     "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "يمن مونيتور": [
+     0,
+     1,
+     0
+    ],
+    "شبكة يافا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Consultancy-me.com": [
      0,
      1,
      0
