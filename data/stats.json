@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 505,
-   "news": 502,
+   "total": 507,
+   "news": 504,
    "articles": 3,
    "positive": 0,
-   "neutral": 505,
+   "neutral": 507,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "GB": 134,
     "SA": 64,
-    "US": 142,
+    "US": 143,
     "FR": 3,
     "DE": 1
    },
@@ -51795,7 +51795,7 @@
     "The Guardian": 57,
     "Arab News": 42,
     "Bloomberg.com": 36,
-    "The New York Times": 64,
+    "The New York Times": 65,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51912,7 +51912,8 @@
     "يمن مونيتور": 1,
     "شبكة يافا الإخبارية": 1,
     "Consultancy-me.com": 1,
-    "www.newsage.in": 1
+    "www.newsage.in": 1,
+    "Middle East Eye": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51942,7 +51943,7 @@
     ],
     "The New York Times": [
      0,
-     64,
+     65,
      0
     ],
     "Al-Monitor": [
@@ -52526,6 +52527,11 @@
      0
     ],
     "www.newsage.in": [
+     0,
+     1,
+     0
+    ],
+    "Middle East Eye": [
      0,
      1,
      0
