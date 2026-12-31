@@ -51750,15 +51750,15 @@
    }
   },
   "2026-12-31": {
-   "total": 30,
-   "news": 30,
+   "total": 31,
+   "news": 31,
    "articles": 0,
    "positive": 0,
-   "neutral": 30,
+   "neutral": 31,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 11,
+    "GB": 12,
     "SA": 2,
     "US": 4
    },
@@ -51766,7 +51766,7 @@
    "sources": {
     "Arab News PK": 1,
     "Reuters": 3,
-    "The Guardian": 7,
+    "The Guardian": 8,
     "Arab News": 2,
     "Bloomberg.com": 1,
     "The New York Times": 1,
@@ -51797,7 +51797,7 @@
     ],
     "The Guardian": [
      0,
-     7,
+     8,
      0
     ],
     "Arab News": [
