@@ -51768,15 +51768,15 @@
    }
   },
   "2026-12-31": {
-   "total": 169,
-   "news": 167,
+   "total": 171,
+   "news": 169,
    "articles": 2,
    "positive": 0,
-   "neutral": 169,
+   "neutral": 171,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 49,
+    "GB": 50,
     "SA": 19,
     "US": 40,
     "FR": 2
@@ -51844,7 +51844,9 @@
     "Event Tickets Center": 1,
     "The Times of Israel": 1,
     "Revolution Radio": 1,
-    "The Friday Times": 1
+    "The Friday Times": 1,
+    "Tennishead": 1,
+    "Financial Times": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52153,6 +52155,16 @@
      0
     ],
     "The Friday Times": [
+     0,
+     1,
+     0
+    ],
+    "Tennishead": [
+     0,
+     1,
+     0
+    ],
+    "Financial Times": [
      0,
      1,
      0
