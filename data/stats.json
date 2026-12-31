@@ -51750,11 +51750,11 @@
    }
   },
   "2026-12-31": {
-   "total": 39,
-   "news": 39,
+   "total": 40,
+   "news": 40,
    "articles": 0,
    "positive": 0,
-   "neutral": 39,
+   "neutral": 40,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -51785,7 +51785,8 @@
     "houseofsaud.com": 1,
     "PropNewsTime": 1,
     "Crypto Briefing": 1,
-    "The Economic Times": 1
+    "The Economic Times": 1,
+    "Firstpost": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51894,6 +51895,11 @@
      0
     ],
     "The Economic Times": [
+     0,
+     1,
+     0
+    ],
+    "Firstpost": [
      0,
      1,
      0
