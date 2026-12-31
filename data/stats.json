@@ -51750,17 +51750,17 @@
    }
   },
   "2026-12-31": {
-   "total": 31,
-   "news": 31,
+   "total": 33,
+   "news": 33,
    "articles": 0,
    "positive": 0,
-   "neutral": 31,
+   "neutral": 33,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 12,
     "SA": 2,
-    "US": 4
+    "US": 6
    },
    "topics": {},
    "sources": {
@@ -51768,7 +51768,7 @@
     "Reuters": 3,
     "The Guardian": 8,
     "Arab News": 2,
-    "Bloomberg.com": 1,
+    "Bloomberg.com": 3,
     "The New York Times": 1,
     "Al-Monitor": 1,
     "BBC": 1,
@@ -51807,7 +51807,7 @@
     ],
     "Bloomberg.com": [
      0,
-     1,
+     3,
      0
     ],
     "The New York Times": [
