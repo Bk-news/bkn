@@ -52563,11 +52563,11 @@
    }
   },
   "2027-01-01": {
-   "total": 124,
-   "news": 122,
+   "total": 126,
+   "news": 124,
    "articles": 2,
    "positive": 0,
-   "neutral": 124,
+   "neutral": 126,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -52575,7 +52575,7 @@
     "US": 30,
     "HK": 2,
     "FR": 2,
-    "SA": 16
+    "SA": 18
    },
    "topics": {},
    "sources": {
@@ -52602,9 +52602,9 @@
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 7,
+    "Saudi Gazette": 8,
     "وكالة الأنباء السعودية": 3,
-    "Arab News": 12,
+    "Arab News": 13,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
@@ -52755,7 +52755,7 @@
     ],
     "Saudi Gazette": [
      0,
-     7,
+     8,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -52765,7 +52765,7 @@
     ],
     "Arab News": [
      0,
-     12,
+     13,
      0
     ],
     "Bloomberg": [
