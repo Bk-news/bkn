@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 570,
-   "news": 567,
+   "total": 572,
+   "news": 569,
    "articles": 3,
    "positive": 0,
-   "neutral": 570,
+   "neutral": 572,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 146,
+    "GB": 148,
     "SA": 71,
     "US": 162,
     "FR": 3,
@@ -51853,7 +51853,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 18,
+    "Financial Times": 20,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -52237,7 +52237,7 @@
     ],
     "Financial Times": [
      0,
-     18,
+     20,
      0
     ],
     "Outlook India": [
@@ -52563,15 +52563,15 @@
    }
   },
   "2027-01-01": {
-   "total": 131,
-   "news": 128,
+   "total": 138,
+   "news": 135,
    "articles": 3,
    "positive": 0,
-   "neutral": 131,
+   "neutral": 138,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 16,
+    "GB": 22,
     "US": 32,
     "HK": 2,
     "FR": 2,
@@ -52586,7 +52586,7 @@
     "houseofsaud.com": 4,
     "Al-Monitor": 8,
     "The New York Times": 13,
-    "Financial Times": 6,
+    "Financial Times": 12,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 2,
@@ -52637,7 +52637,8 @@
     "HELLO!": 1,
     "TRT World": 1,
     "bloomingbit": 1,
-    "Foreign Policy": 1
+    "Foreign Policy": 1,
+    "Al Arabiya English": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52677,7 +52678,7 @@
     ],
     "Financial Times": [
      0,
-     6,
+     12,
      0
     ],
     "Pakistan Observer": [
@@ -52931,6 +52932,11 @@
      0
     ],
     "Foreign Policy": [
+     0,
+     1,
+     0
+    ],
+    "Al Arabiya English": [
      0,
      1,
      0
