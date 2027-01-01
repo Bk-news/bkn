@@ -49768,16 +49768,16 @@
    }
   },
   "2026-12-29": {
-   "total": 730,
-   "news": 726,
+   "total": 731,
+   "news": 727,
    "articles": 4,
    "positive": 0,
-   "neutral": 730,
+   "neutral": 731,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 230,
-    "US": 194,
+    "US": 195,
     "HK": 4,
     "SA": 104,
     "FR": 4,
@@ -49795,7 +49795,7 @@
     "The New York Times": 91,
     "PesaCheck": 1,
     "Saudi Gazette": 27,
-    "Al-Monitor": 19,
+    "Al-Monitor": 20,
     "Arab News": 84,
     "AP News": 5,
     "BBC": 4,
@@ -49993,7 +49993,7 @@
     ],
     "Al-Monitor": [
      0,
-     19,
+     20,
      0
     ],
     "Arab News": [
@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 803,
-   "news": 791,
+   "total": 804,
+   "news": 792,
    "articles": 12,
    "positive": 0,
-   "neutral": 803,
+   "neutral": 804,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 248,
-    "US": 247,
+    "US": 248,
     "SA": 85,
     "HK": 3,
     "FR": 5,
@@ -50733,7 +50733,7 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 105,
-    "Bloomberg.com": 79,
+    "Bloomberg.com": 80,
     "Al-Monitor": 28,
     "The New York Times": 83,
     "Arab News": 67,
@@ -50918,7 +50918,7 @@
     ],
     "Bloomberg.com": [
      0,
-     79,
+     80,
      0
     ],
     "Al-Monitor": [
@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 567,
-   "news": 564,
+   "total": 569,
+   "news": 566,
    "articles": 3,
    "positive": 0,
-   "neutral": 567,
+   "neutral": 569,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51899,7 +51899,7 @@
     "Algemeiner.com": 1,
     "Gazeta Express": 1,
     "Spiegel": 1,
-    "EnergyNow.com": 13,
+    "EnergyNow.com": 15,
     "roundtable.io": 1,
     "ESG News": 2,
     "eletric-vehicles.com": 1,
@@ -52467,7 +52467,7 @@
     ],
     "EnergyNow.com": [
      0,
-     13,
+     15,
      0
     ],
     "roundtable.io": [
@@ -52563,17 +52563,17 @@
    }
   },
   "2027-01-01": {
-   "total": 92,
-   "news": 90,
+   "total": 118,
+   "news": 116,
    "articles": 2,
    "positive": 0,
-   "neutral": 92,
+   "neutral": 118,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 15,
     "US": 30,
-    "HK": 1,
+    "HK": 2,
     "FR": 2,
     "SA": 15
    },
@@ -52581,30 +52581,30 @@
    "sources": {
     "Reuters": 4,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 3,
+    "https://houseofsaud.com/": 5,
     "Bloomberg.com": 4,
-    "houseofsaud.com": 2,
+    "houseofsaud.com": 4,
     "Al-Monitor": 8,
     "The New York Times": 12,
     "Financial Times": 6,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
-    "Bioengineer.org": 1,
+    "Bioengineer.org": 2,
     "Geo News": 1,
     "The Maritime Executive": 1,
     "TMZ": 1,
     "The Washington Post": 1,
     "CNN": 2,
-    "ASHARQ AL-AWSAT English": 1,
+    "ASHARQ AL-AWSAT English": 2,
     "BBC": 3,
     "The Defense Post": 1,
-    "South China Morning Post": 1,
+    "South China Morning Post": 2,
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
     "Saudi Gazette": 7,
     "وكالة الأنباء السعودية": 3,
-    "Arab News": 9,
+    "Arab News": 10,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
@@ -52615,7 +52615,24 @@
     "Daily Observer": 2,
     "Free Malaysia Today": 1,
     "The Times of Israel": 1,
-    "Formula 1": 1
+    "Formula 1": 1,
+    "AFP.com": 1,
+    "سانا": 1,
+    "اسلام تايمز": 1,
+    "Gulf Business": 1,
+    "Arab News PK": 1,
+    "chinadailyhk": 1,
+    "Yemen Online": 1,
+    "The Times of India": 1,
+    "Deccan Herald": 2,
+    "Türkiye Today": 1,
+    "WANA News Agency": 1,
+    "Mehr News Agency": 1,
+    "NewsCord": 1,
+    "www.marketscreener.com": 1,
+    "Israel National News": 1,
+    "Manila Standard": 1,
+    "vatcalc.com": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52630,7 +52647,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     3,
+     5,
      0
     ],
     "Bloomberg.com": [
@@ -52640,7 +52657,7 @@
     ],
     "houseofsaud.com": [
      0,
-     2,
+     4,
      0
     ],
     "Al-Monitor": [
@@ -52670,7 +52687,7 @@
     ],
     "Bioengineer.org": [
      0,
-     1,
+     2,
      0
     ],
     "Geo News": [
@@ -52700,7 +52717,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     1,
+     2,
      0
     ],
     "BBC": [
@@ -52715,7 +52732,7 @@
     ],
     "South China Morning Post": [
      0,
-     1,
+     2,
      0
     ],
     "Gujarat Samachar": [
@@ -52745,7 +52762,7 @@
     ],
     "Arab News": [
      0,
-     9,
+     10,
      0
     ],
     "Bloomberg": [
@@ -52799,6 +52816,91 @@
      0
     ],
     "Formula 1": [
+     0,
+     1,
+     0
+    ],
+    "AFP.com": [
+     0,
+     1,
+     0
+    ],
+    "سانا": [
+     0,
+     1,
+     0
+    ],
+    "اسلام تايمز": [
+     0,
+     1,
+     0
+    ],
+    "Gulf Business": [
+     0,
+     1,
+     0
+    ],
+    "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "chinadailyhk": [
+     0,
+     1,
+     0
+    ],
+    "Yemen Online": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Deccan Herald": [
+     0,
+     2,
+     0
+    ],
+    "Türkiye Today": [
+     0,
+     1,
+     0
+    ],
+    "WANA News Agency": [
+     0,
+     1,
+     0
+    ],
+    "Mehr News Agency": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "www.marketscreener.com": [
+     0,
+     1,
+     0
+    ],
+    "Israel National News": [
+     0,
+     1,
+     0
+    ],
+    "Manila Standard": [
+     0,
+     1,
+     0
+    ],
+    "vatcalc.com": [
      0,
      1,
      0
