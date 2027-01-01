@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 318,
-   "news": 314,
+   "total": 319,
+   "news": 315,
    "articles": 4,
    "positive": 0,
-   "neutral": 318,
+   "neutral": 319,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -52687,7 +52687,7 @@
     "The Indian Panorama": 1,
     "Modern Ghana": 1,
     "Latest news from Azerbaijan": 2,
-    "Howl.Link": 1
+    "Howl.Link": 2
    },
    "sourceTone": {
     "Reuters": [
@@ -53167,7 +53167,7 @@
     ],
     "Howl.Link": [
      0,
-     1,
+     2,
      0
     ]
    }
