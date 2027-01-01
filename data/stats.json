@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 543,
-   "news": 540,
+   "total": 544,
+   "news": 541,
    "articles": 3,
    "positive": 0,
-   "neutral": 543,
+   "neutral": 544,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51899,7 +51899,7 @@
     "Algemeiner.com": 1,
     "Gazeta Express": 1,
     "Spiegel": 1,
-    "EnergyNow.com": 11,
+    "EnergyNow.com": 12,
     "roundtable.io": 1,
     "ESG News": 2,
     "eletric-vehicles.com": 1,
@@ -52467,7 +52467,7 @@
     ],
     "EnergyNow.com": [
      0,
-     11,
+     12,
      0
     ],
     "roundtable.io": [
@@ -52563,11 +52563,11 @@
    }
   },
   "2027-01-01": {
-   "total": 21,
-   "news": 21,
+   "total": 22,
+   "news": 22,
    "articles": 0,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 22,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -52591,7 +52591,8 @@
     "The Maritime Executive": 1,
     "TMZ": 1,
     "The Washington Post": 1,
-    "CNN": 1
+    "CNN": 1,
+    "ASHARQ AL-AWSAT English": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52670,6 +52671,11 @@
      0
     ],
     "CNN": [
+     0,
+     1,
+     0
+    ],
+    "ASHARQ AL-AWSAT English": [
      0,
      1,
      0
