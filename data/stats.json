@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 538,
-   "news": 535,
+   "total": 542,
+   "news": 539,
    "articles": 3,
    "positive": 0,
-   "neutral": 538,
+   "neutral": 542,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 135,
+    "GB": 138,
     "SA": 69,
     "US": 151,
     "FR": 3,
@@ -51791,7 +51791,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 56,
+    "Reuters": 57,
     "The Guardian": 57,
     "Arab News": 47,
     "Bloomberg.com": 37,
@@ -51853,7 +51853,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 11,
+    "Financial Times": 13,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51899,7 +51899,7 @@
     "Algemeiner.com": 1,
     "Gazeta Express": 1,
     "Spiegel": 1,
-    "EnergyNow.com": 10,
+    "EnergyNow.com": 11,
     "roundtable.io": 1,
     "ESG News": 2,
     "eletric-vehicles.com": 1,
@@ -51927,7 +51927,7 @@
     ],
     "Reuters": [
      0,
-     56,
+     57,
      0
     ],
     "The Guardian": [
@@ -52237,7 +52237,7 @@
     ],
     "Financial Times": [
      0,
-     11,
+     13,
      0
     ],
     "Outlook India": [
@@ -52467,7 +52467,7 @@
     ],
     "EnergyNow.com": [
      0,
-     10,
+     11,
      0
     ],
     "roundtable.io": [
@@ -52563,16 +52563,16 @@
    }
   },
   "2027-01-01": {
-   "total": 18,
-   "news": 18,
+   "total": 20,
+   "news": 20,
    "articles": 0,
    "positive": 0,
-   "neutral": 18,
+   "neutral": 20,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 3,
-    "US": 5
+    "US": 7
    },
    "topics": {},
    "sources": {
@@ -52582,14 +52582,15 @@
     "Bloomberg.com": 2,
     "houseofsaud.com": 1,
     "Al-Monitor": 1,
-    "The New York Times": 2,
+    "The New York Times": 3,
     "Financial Times": 1,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 1,
     "Geo News": 1,
     "The Maritime Executive": 1,
-    "TMZ": 1
+    "TMZ": 1,
+    "The Washington Post": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52624,7 +52625,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     3,
      0
     ],
     "Financial Times": [
@@ -52658,6 +52659,11 @@
      0
     ],
     "TMZ": [
+     0,
+     1,
+     0
+    ],
+    "The Washington Post": [
      0,
      1,
      0
