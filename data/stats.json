@@ -51774,28 +51774,28 @@
    }
   },
   "2026-12-31": {
-   "total": 550,
-   "news": 547,
+   "total": 552,
+   "news": 549,
    "articles": 3,
    "positive": 0,
-   "neutral": 550,
+   "neutral": 552,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 141,
+    "GB": 142,
     "SA": 70,
-    "US": 151,
+    "US": 152,
     "FR": 3,
     "DE": 1
    },
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 57,
+    "Reuters": 58,
     "The Guardian": 57,
     "Arab News": 48,
     "Bloomberg.com": 37,
-    "The New York Times": 72,
+    "The New York Times": 73,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51927,7 +51927,7 @@
     ],
     "Reuters": [
      0,
-     57,
+     58,
      0
     ],
     "The Guardian": [
@@ -51947,7 +51947,7 @@
     ],
     "The New York Times": [
      0,
-     72,
+     73,
      0
     ],
     "Al-Monitor": [
@@ -52563,11 +52563,11 @@
    }
   },
   "2027-01-01": {
-   "total": 24,
-   "news": 24,
+   "total": 25,
+   "news": 25,
    "articles": 0,
    "positive": 0,
-   "neutral": 24,
+   "neutral": 25,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -52593,7 +52593,8 @@
     "The Washington Post": 1,
     "CNN": 1,
     "ASHARQ AL-AWSAT English": 1,
-    "BBC": 2
+    "BBC": 2,
+    "The Defense Post": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52684,6 +52685,11 @@
     "BBC": [
      0,
      2,
+     0
+    ],
+    "The Defense Post": [
+     0,
+     1,
      0
     ]
    }
