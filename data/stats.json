@@ -52569,19 +52569,19 @@
    }
   },
   "2027-01-01": {
-   "total": 147,
-   "news": 144,
+   "total": 150,
+   "news": 147,
    "articles": 3,
    "positive": 0,
-   "neutral": 147,
+   "neutral": 150,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 23,
+    "GB": 25,
     "US": 33,
     "HK": 2,
     "FR": 2,
-    "SA": 21
+    "SA": 22
    },
    "topics": {},
    "sources": {
@@ -52592,7 +52592,7 @@
     "houseofsaud.com": 5,
     "Al-Monitor": 9,
     "The New York Times": 13,
-    "Financial Times": 12,
+    "Financial Times": 14,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 2,
@@ -52610,7 +52610,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 11,
     "وكالة الأنباء السعودية": 4,
-    "Arab News": 14,
+    "Arab News": 15,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
@@ -52685,7 +52685,7 @@
     ],
     "Financial Times": [
      0,
-     12,
+     14,
      0
     ],
     "Pakistan Observer": [
@@ -52775,7 +52775,7 @@
     ],
     "Arab News": [
      0,
-     14,
+     15,
      0
     ],
     "Bloomberg": [
