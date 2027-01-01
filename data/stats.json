@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 611,
-   "news": 608,
+   "total": 612,
+   "news": 609,
    "articles": 3,
    "positive": 0,
-   "neutral": 611,
+   "neutral": 612,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 174,
+    "GB": 175,
     "SA": 71,
     "US": 172,
     "FR": 3,
@@ -51792,7 +51792,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 86,
+    "Reuters": 87,
     "The Guardian": 57,
     "Arab News": 49,
     "Bloomberg.com": 38,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     86,
+     87,
      0
     ],
     "The Guardian": [
@@ -52576,16 +52576,16 @@
    }
   },
   "2027-01-01": {
-   "total": 300,
-   "news": 296,
+   "total": 303,
+   "news": 299,
    "articles": 4,
    "positive": 0,
-   "neutral": 300,
+   "neutral": 303,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 69,
-    "US": 59,
+    "US": 60,
     "HK": 2,
     "FR": 4,
     "SA": 43
@@ -52594,7 +52594,7 @@
    "sources": {
     "Reuters": 31,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 11,
+    "https://houseofsaud.com/": 12,
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
@@ -52655,7 +52655,7 @@
     "The Siasat Daily": 2,
     "IndexBox": 1,
     "Le Monde.fr": 2,
-    "WSJ": 1,
+    "WSJ": 2,
     "ClashReport": 2,
     "Tehran Times": 1,
     "Middle East Online": 1,
@@ -52685,7 +52685,8 @@
     "WFMZ.com": 1,
     "Sada Elbalad English": 1,
     "The Indian Panorama": 1,
-    "Modern Ghana": 1
+    "Modern Ghana": 1,
+    "Latest news from Azerbaijan": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52700,7 +52701,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     11,
+     12,
      0
     ],
     "Bloomberg.com": [
@@ -53005,7 +53006,7 @@
     ],
     "WSJ": [
      0,
-     1,
+     2,
      0
     ],
     "ClashReport": [
@@ -53154,6 +53155,11 @@
      0
     ],
     "Modern Ghana": [
+     0,
+     1,
+     0
+    ],
+    "Latest news from Azerbaijan": [
      0,
      1,
      0
