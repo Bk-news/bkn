@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 586,
-   "news": 583,
+   "total": 605,
+   "news": 602,
    "articles": 3,
    "positive": 0,
-   "neutral": 586,
+   "neutral": 605,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 149,
+    "GB": 168,
     "SA": 71,
     "US": 172,
     "FR": 3,
@@ -51792,7 +51792,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 61,
+    "Reuters": 80,
     "The Guardian": 57,
     "Arab News": 49,
     "Bloomberg.com": 38,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     61,
+     80,
      0
     ],
     "The Guardian": [
@@ -52576,15 +52576,15 @@
    }
   },
   "2027-01-01": {
-   "total": 261,
-   "news": 258,
-   "articles": 3,
+   "total": 282,
+   "news": 278,
+   "articles": 4,
    "positive": 0,
-   "neutral": 261,
+   "neutral": 282,
    "critical": 0,
-   "mbs": 2,
+   "mbs": 3,
    "countries": {
-    "GB": 64,
+    "GB": 65,
     "US": 59,
     "HK": 2,
     "FR": 4,
@@ -52594,7 +52594,7 @@
    "sources": {
     "Reuters": 28,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 8,
+    "https://houseofsaud.com/": 10,
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
@@ -52615,16 +52615,16 @@
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 18,
-    "وكالة الأنباء السعودية": 4,
+    "Saudi Gazette": 19,
+    "وكالة الأنباء السعودية": 5,
     "Arab News": 29,
     "Bloomberg": 2,
     "AP News": 2,
     "Foreign Affairs": 1,
     "The Guardian": 3,
-    "The Economist": 1,
+    "The Economist": 2,
     "The Peninsula Qatar": 2,
-    "www.taghribnews.com": 1,
+    "www.taghribnews.com": 2,
     "Daily Observer": 2,
     "Free Malaysia Today": 1,
     "The Times of Israel": 1,
@@ -52639,20 +52639,20 @@
     "The Times of India": 1,
     "Deccan Herald": 2,
     "Türkiye Today": 1,
-    "WANA News Agency": 1,
+    "WANA News Agency": 2,
     "Mehr News Agency": 1,
     "NewsCord": 1,
-    "www.marketscreener.com": 1,
+    "www.marketscreener.com": 2,
     "Israel National News": 1,
     "Manila Standard": 1,
     "vatcalc.com": 1,
-    "jadwallive.com": 2,
+    "jadwallive.com": 3,
     "HELLO!": 1,
     "TRT World": 1,
     "bloomingbit": 1,
     "Foreign Policy": 1,
     "Al Arabiya English": 1,
-    "The Siasat Daily": 1,
+    "The Siasat Daily": 2,
     "IndexBox": 1,
     "Le Monde.fr": 2,
     "WSJ": 1,
@@ -52669,7 +52669,15 @@
     "IntelliNews": 1,
     "Defence24.com": 1,
     "Forbes Middle East": 1,
-    "TradeArabia": 1
+    "TradeArabia": 1,
+    "EnergyNow.com": 4,
+    "International Business Times": 1,
+    "Cityairnews": 1,
+    "Al Jazeera": 1,
+    "Turf Diario": 1,
+    "b-c-e.us": 1,
+    "IQAir": 1,
+    "Flightradar24": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52684,7 +52692,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     8,
+     10,
      0
     ],
     "Bloomberg.com": [
@@ -52789,12 +52797,12 @@
     ],
     "Saudi Gazette": [
      0,
-     18,
+     19,
      0
     ],
     "وكالة الأنباء السعودية": [
      0,
-     4,
+     5,
      0
     ],
     "Arab News": [
@@ -52824,7 +52832,7 @@
     ],
     "The Economist": [
      0,
-     1,
+     2,
      0
     ],
     "The Peninsula Qatar": [
@@ -52834,7 +52842,7 @@
     ],
     "www.taghribnews.com": [
      0,
-     1,
+     2,
      0
     ],
     "Daily Observer": [
@@ -52909,7 +52917,7 @@
     ],
     "WANA News Agency": [
      0,
-     1,
+     2,
      0
     ],
     "Mehr News Agency": [
@@ -52924,7 +52932,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "Israel National News": [
@@ -52944,7 +52952,7 @@
     ],
     "jadwallive.com": [
      0,
-     2,
+     3,
      0
     ],
     "HELLO!": [
@@ -52974,7 +52982,7 @@
     ],
     "The Siasat Daily": [
      0,
-     1,
+     2,
      0
     ],
     "IndexBox": [
@@ -53058,6 +53066,46 @@
      0
     ],
     "TradeArabia": [
+     0,
+     1,
+     0
+    ],
+    "EnergyNow.com": [
+     0,
+     4,
+     0
+    ],
+    "International Business Times": [
+     0,
+     1,
+     0
+    ],
+    "Cityairnews": [
+     0,
+     1,
+     0
+    ],
+    "Al Jazeera": [
+     0,
+     1,
+     0
+    ],
+    "Turf Diario": [
+     0,
+     1,
+     0
+    ],
+    "b-c-e.us": [
+     0,
+     1,
+     0
+    ],
+    "IQAir": [
+     0,
+     1,
+     0
+    ],
+    "Flightradar24": [
      0,
      1,
      0
