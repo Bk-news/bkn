@@ -52576,16 +52576,16 @@
    }
   },
   "2027-01-01": {
-   "total": 307,
-   "news": 303,
+   "total": 309,
+   "news": 305,
    "articles": 4,
    "positive": 0,
-   "neutral": 307,
+   "neutral": 309,
    "critical": 0,
    "mbs": 3,
    "countries": {
     "GB": 70,
-    "US": 61,
+    "US": 63,
     "HK": 2,
     "FR": 4,
     "SA": 44
@@ -52598,7 +52598,7 @@
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
-    "The New York Times": 34,
+    "The New York Times": 35,
     "Financial Times": 27,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
@@ -52607,7 +52607,7 @@
     "The Maritime Executive": 1,
     "TMZ": 1,
     "The Washington Post": 1,
-    "CNN": 2,
+    "CNN": 3,
     "ASHARQ AL-AWSAT English": 3,
     "BBC": 8,
     "The Defense Post": 2,
@@ -52721,7 +52721,7 @@
     ],
     "The New York Times": [
      0,
-     34,
+     35,
      0
     ],
     "Financial Times": [
@@ -52766,7 +52766,7 @@
     ],
     "CNN": [
      0,
-     2,
+     3,
      0
     ],
     "ASHARQ AL-AWSAT English": [
