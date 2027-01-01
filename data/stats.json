@@ -50714,17 +50714,17 @@
    }
   },
   "2026-12-30": {
-   "total": 796,
-   "news": 784,
+   "total": 799,
+   "news": 787,
    "articles": 12,
    "positive": 0,
-   "neutral": 796,
+   "neutral": 799,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 247,
-    "US": 243,
-    "SA": 83,
+    "US": 245,
+    "SA": 84,
     "HK": 3,
     "FR": 5,
     "DE": 1
@@ -50733,10 +50733,10 @@
    "sources": {
     "Amwaj.media": 1,
     "Reuters": 105,
-    "Bloomberg.com": 77,
+    "Bloomberg.com": 79,
     "Al-Monitor": 28,
     "The New York Times": 83,
-    "Arab News": 65,
+    "Arab News": 66,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50918,7 +50918,7 @@
     ],
     "Bloomberg.com": [
      0,
-     77,
+     79,
      0
     ],
     "Al-Monitor": [
@@ -50933,7 +50933,7 @@
     ],
     "Arab News": [
      0,
-     65,
+     66,
      0
     ],
     "South China Morning Post": [
@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 512,
-   "news": 509,
+   "total": 534,
+   "news": 531,
    "articles": 3,
    "positive": 0,
-   "neutral": 512,
+   "neutral": 534,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 134,
-    "SA": 64,
-    "US": 145,
+    "GB": 135,
+    "SA": 69,
+    "US": 151,
     "FR": 3,
     "DE": 1
    },
@@ -51793,9 +51793,9 @@
     "Arab News PK": 5,
     "Reuters": 56,
     "The Guardian": 57,
-    "Arab News": 42,
-    "Bloomberg.com": 36,
-    "The New York Times": 67,
+    "Arab News": 47,
+    "Bloomberg.com": 37,
+    "The New York Times": 72,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51853,7 +51853,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 10,
+    "Financial Times": 11,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51899,7 +51899,7 @@
     "Algemeiner.com": 1,
     "Gazeta Express": 1,
     "Spiegel": 1,
-    "EnergyNow.com": 1,
+    "EnergyNow.com": 8,
     "roundtable.io": 1,
     "ESG News": 2,
     "eletric-vehicles.com": 1,
@@ -51907,14 +51907,15 @@
     "Israel National News": 1,
     "Oil & Gas 360": 1,
     "Tomorrow's Affairs": 1,
-    "IntelliNews": 3,
+    "IntelliNews": 4,
     "NewsCord": 1,
     "يمن مونيتور": 2,
     "شبكة يافا الإخبارية": 1,
     "Consultancy-me.com": 1,
     "www.newsage.in": 1,
     "Middle East Eye": 1,
-    "Hiiraan Online": 1
+    "Hiiraan Online": 1,
+    "Times of Islamabad": 2
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51934,17 +51935,17 @@
     ],
     "Arab News": [
      0,
-     42,
+     47,
      0
     ],
     "Bloomberg.com": [
      0,
-     36,
+     37,
      0
     ],
     "The New York Times": [
      0,
-     67,
+     72,
      0
     ],
     "Al-Monitor": [
@@ -52234,7 +52235,7 @@
     ],
     "Financial Times": [
      0,
-     10,
+     11,
      0
     ],
     "Outlook India": [
@@ -52464,7 +52465,7 @@
     ],
     "EnergyNow.com": [
      0,
-     1,
+     8,
      0
     ],
     "roundtable.io": [
@@ -52504,7 +52505,7 @@
     ],
     "IntelliNews": [
      0,
-     3,
+     4,
      0
     ],
     "NewsCord": [
@@ -52541,30 +52542,47 @@
      0,
      1,
      0
+    ],
+    "Times of Islamabad": [
+     0,
+     2,
+     0
     ]
    }
   },
   "2027-01-01": {
-   "total": 3,
-   "news": 3,
+   "total": 18,
+   "news": 18,
    "articles": 0,
    "positive": 0,
-   "neutral": 3,
+   "neutral": 18,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 1
+    "GB": 3,
+    "US": 5
    },
    "topics": {},
    "sources": {
-    "Reuters": 1,
+    "Reuters": 2,
     "Gulf News": 1,
-    "https://houseofsaud.com/": 1
+    "https://houseofsaud.com/": 2,
+    "Bloomberg.com": 2,
+    "houseofsaud.com": 1,
+    "Al-Monitor": 1,
+    "The New York Times": 2,
+    "Financial Times": 1,
+    "Pakistan Observer": 1,
+    "Ynetnews": 1,
+    "Bioengineer.org": 1,
+    "Geo News": 1,
+    "The Maritime Executive": 1,
+    "TMZ": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     1,
+     2,
      0
     ],
     "Gulf News": [
@@ -52573,6 +52591,61 @@
      0
     ],
     "https://houseofsaud.com/": [
+     0,
+     2,
+     0
+    ],
+    "Bloomberg.com": [
+     0,
+     2,
+     0
+    ],
+    "houseofsaud.com": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "Financial Times": [
+     0,
+     1,
+     0
+    ],
+    "Pakistan Observer": [
+     0,
+     1,
+     0
+    ],
+    "Ynetnews": [
+     0,
+     1,
+     0
+    ],
+    "Bioengineer.org": [
+     0,
+     1,
+     0
+    ],
+    "Geo News": [
+     0,
+     1,
+     0
+    ],
+    "The Maritime Executive": [
+     0,
+     1,
+     0
+    ],
+    "TMZ": [
      0,
      1,
      0
