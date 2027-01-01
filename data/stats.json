@@ -51774,28 +51774,29 @@
    }
   },
   "2026-12-31": {
-   "total": 579,
-   "news": 576,
+   "total": 586,
+   "news": 583,
    "articles": 3,
    "positive": 0,
-   "neutral": 579,
+   "neutral": 586,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 148,
+    "GB": 149,
     "SA": 71,
-    "US": 167,
+    "US": 172,
     "FR": 3,
-    "DE": 1
+    "DE": 1,
+    "HK": 1
    },
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 60,
+    "Reuters": 61,
     "The Guardian": 57,
     "Arab News": 49,
     "Bloomberg.com": 38,
-    "The New York Times": 85,
+    "The New York Times": 89,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51817,7 +51818,7 @@
     "AP News": 6,
     "اسلام تايمز": 2,
     "Saudi Gazette": 30,
-    "CNN": 5,
+    "CNN": 6,
     "France 24": 2,
     "Le Monde.fr": 1,
     "Britannica": 2,
@@ -51918,7 +51919,8 @@
     "Times of Islamabad": 2,
     "EnergyNow": 2,
     "Baird Maritime": 1,
-    "DD News": 1
+    "DD News": 1,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -51928,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     60,
+     61,
      0
     ],
     "The Guardian": [
@@ -51948,7 +51950,7 @@
     ],
     "The New York Times": [
      0,
-     85,
+     89,
      0
     ],
     "Al-Monitor": [
@@ -52058,7 +52060,7 @@
     ],
     "CNN": [
      0,
-     5,
+     6,
      0
     ],
     "France 24": [
@@ -52565,34 +52567,39 @@
      0,
      1,
      0
+    ],
+    "South China Morning Post": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-01": {
-   "total": 228,
-   "news": 225,
+   "total": 261,
+   "news": 258,
    "articles": 3,
    "positive": 0,
-   "neutral": 228,
+   "neutral": 261,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 53,
-    "US": 54,
+    "GB": 64,
+    "US": 59,
     "HK": 2,
     "FR": 4,
-    "SA": 33
+    "SA": 41
    },
    "topics": {},
    "sources": {
-    "Reuters": 20,
+    "Reuters": 28,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 7,
+    "https://houseofsaud.com/": 8,
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
-    "The New York Times": 29,
-    "Financial Times": 22,
+    "The New York Times": 34,
+    "Financial Times": 25,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 2,
@@ -52603,14 +52610,14 @@
     "CNN": 2,
     "ASHARQ AL-AWSAT English": 3,
     "BBC": 8,
-    "The Defense Post": 1,
+    "The Defense Post": 2,
     "South China Morning Post": 2,
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 17,
+    "Saudi Gazette": 18,
     "وكالة الأنباء السعودية": 4,
-    "Arab News": 20,
+    "Arab News": 29,
     "Bloomberg": 2,
     "AP News": 2,
     "Foreign Affairs": 1,
@@ -52657,12 +52664,17 @@
     "Amwaj.media": 1,
     "Goa Chronicle": 1,
     "PressReader": 1,
-    "وكالة سوا الإخبارية": 1
+    "وكالة سوا الإخبارية": 1,
+    "www.thenationalnews.com": 1,
+    "IntelliNews": 1,
+    "Defence24.com": 1,
+    "Forbes Middle East": 1,
+    "TradeArabia": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     20,
+     28,
      0
     ],
     "Gulf News": [
@@ -52672,7 +52684,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     7,
+     8,
      0
     ],
     "Bloomberg.com": [
@@ -52692,12 +52704,12 @@
     ],
     "The New York Times": [
      0,
-     29,
+     34,
      0
     ],
     "Financial Times": [
      0,
-     22,
+     25,
      0
     ],
     "Pakistan Observer": [
@@ -52752,7 +52764,7 @@
     ],
     "The Defense Post": [
      0,
-     1,
+     2,
      0
     ],
     "South China Morning Post": [
@@ -52777,7 +52789,7 @@
     ],
     "Saudi Gazette": [
      0,
-     17,
+     18,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -52787,7 +52799,7 @@
     ],
     "Arab News": [
      0,
-     20,
+     29,
      0
     ],
     "Bloomberg": [
@@ -53021,6 +53033,31 @@
      0
     ],
     "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "www.thenationalnews.com": [
+     0,
+     1,
+     0
+    ],
+    "IntelliNews": [
+     0,
+     1,
+     0
+    ],
+    "Defence24.com": [
+     0,
+     1,
+     0
+    ],
+    "Forbes Middle East": [
+     0,
+     1,
+     0
+    ],
+    "TradeArabia": [
      0,
      1,
      0
