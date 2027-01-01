@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 511,
-   "news": 508,
+   "total": 512,
+   "news": 509,
    "articles": 3,
    "positive": 0,
-   "neutral": 511,
+   "neutral": 512,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51913,7 +51913,8 @@
     "شبكة يافا الإخبارية": 1,
     "Consultancy-me.com": 1,
     "www.newsage.in": 1,
-    "Middle East Eye": 1
+    "Middle East Eye": 1,
+    "Hiiraan Online": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52535,15 +52536,20 @@
      0,
      1,
      0
+    ],
+    "Hiiraan Online": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-01": {
-   "total": 2,
-   "news": 2,
+   "total": 3,
+   "news": 3,
    "articles": 0,
    "positive": 0,
-   "neutral": 2,
+   "neutral": 3,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -52552,7 +52558,8 @@
    "topics": {},
    "sources": {
     "Reuters": 1,
-    "Gulf News": 1
+    "Gulf News": 1,
+    "https://houseofsaud.com/": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52561,6 +52568,11 @@
      0
     ],
     "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "https://houseofsaud.com/": [
      0,
      1,
      0
