@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 291,
-   "news": 287,
+   "total": 295,
+   "news": 291,
    "articles": 4,
    "positive": 0,
-   "neutral": 291,
+   "neutral": 295,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -52670,7 +52670,7 @@
     "Defence24.com": 1,
     "Forbes Middle East": 1,
     "TradeArabia": 1,
-    "EnergyNow.com": 4,
+    "EnergyNow.com": 5,
     "International Business Times": 1,
     "Cityairnews": 1,
     "Al Jazeera": 1,
@@ -52681,7 +52681,10 @@
     "Khaleej Times": 1,
     "Anadolu Ajansı": 1,
     "Stocktwits": 1,
-    "DW.com": 1
+    "DW.com": 1,
+    "WFMZ.com": 1,
+    "Sada Elbalad English": 1,
+    "The Indian Panorama": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -53076,7 +53079,7 @@
     ],
     "EnergyNow.com": [
      0,
-     4,
+     5,
      0
     ],
     "International Business Times": [
@@ -53130,6 +53133,21 @@
      0
     ],
     "DW.com": [
+     0,
+     1,
+     0
+    ],
+    "WFMZ.com": [
+     0,
+     1,
+     0
+    ],
+    "Sada Elbalad English": [
+     0,
+     1,
+     0
+    ],
+    "The Indian Panorama": [
      0,
      1,
      0
