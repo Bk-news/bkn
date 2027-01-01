@@ -52563,11 +52563,11 @@
    }
   },
   "2027-01-01": {
-   "total": 119,
-   "news": 117,
+   "total": 124,
+   "news": 122,
    "articles": 2,
    "positive": 0,
-   "neutral": 119,
+   "neutral": 124,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -52575,7 +52575,7 @@
     "US": 30,
     "HK": 2,
     "FR": 2,
-    "SA": 15
+    "SA": 16
    },
    "topics": {},
    "sources": {
@@ -52604,7 +52604,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 7,
     "وكالة الأنباء السعودية": 3,
-    "Arab News": 10,
+    "Arab News": 12,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
@@ -52632,7 +52632,10 @@
     "www.marketscreener.com": 1,
     "Israel National News": 1,
     "Manila Standard": 1,
-    "vatcalc.com": 1
+    "vatcalc.com": 1,
+    "jadwallive.com": 1,
+    "HELLO!": 1,
+    "TRT World": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52762,7 +52765,7 @@
     ],
     "Arab News": [
      0,
-     10,
+     12,
      0
     ],
     "Bloomberg": [
@@ -52901,6 +52904,21 @@
      0
     ],
     "vatcalc.com": [
+     0,
+     1,
+     0
+    ],
+    "jadwallive.com": [
+     0,
+     1,
+     0
+    ],
+    "HELLO!": [
+     0,
+     1,
+     0
+    ],
+    "TRT World": [
      0,
      1,
      0
