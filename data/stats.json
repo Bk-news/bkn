@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 297,
-   "news": 293,
+   "total": 300,
+   "news": 296,
    "articles": 4,
    "positive": 0,
-   "neutral": 297,
+   "neutral": 300,
    "critical": 0,
    "mbs": 3,
    "countries": {
@@ -52588,7 +52588,7 @@
     "US": 59,
     "HK": 2,
     "FR": 4,
-    "SA": 42
+    "SA": 43
    },
    "topics": {},
    "sources": {
@@ -52617,7 +52617,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 19,
     "وكالة الأنباء السعودية": 5,
-    "Arab News": 30,
+    "Arab News": 31,
     "Bloomberg": 2,
     "AP News": 2,
     "Foreign Affairs": 1,
@@ -52659,7 +52659,7 @@
     "ClashReport": 2,
     "Tehran Times": 1,
     "Middle East Online": 1,
-    "Fubo": 1,
+    "Fubo": 2,
     "ESPN": 1,
     "Amwaj.media": 1,
     "Goa Chronicle": 1,
@@ -52684,7 +52684,8 @@
     "DW.com": 1,
     "WFMZ.com": 1,
     "Sada Elbalad English": 1,
-    "The Indian Panorama": 1
+    "The Indian Panorama": 1,
+    "Modern Ghana": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52814,7 +52815,7 @@
     ],
     "Arab News": [
      0,
-     30,
+     31,
      0
     ],
     "Bloomberg": [
@@ -53024,7 +53025,7 @@
     ],
     "Fubo": [
      0,
-     1,
+     2,
      0
     ],
     "ESPN": [
@@ -53148,6 +53149,11 @@
      0
     ],
     "The Indian Panorama": [
+     0,
+     1,
+     0
+    ],
+    "Modern Ghana": [
      0,
      1,
      0
