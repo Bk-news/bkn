@@ -51774,13 +51774,13 @@
    }
   },
   "2026-12-31": {
-   "total": 572,
-   "news": 569,
+   "total": 573,
+   "news": 570,
    "articles": 3,
    "positive": 0,
-   "neutral": 572,
+   "neutral": 573,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
     "GB": 148,
     "SA": 71,
@@ -51917,7 +51917,8 @@
     "Hiiraan Online": 1,
     "Times of Islamabad": 2,
     "EnergyNow": 2,
-    "Baird Maritime": 1
+    "Baird Maritime": 1,
+    "DD News": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52559,15 +52560,20 @@
      0,
      1,
      0
+    ],
+    "DD News": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-01": {
-   "total": 138,
-   "news": 135,
+   "total": 140,
+   "news": 137,
    "articles": 3,
    "positive": 0,
-   "neutral": 138,
+   "neutral": 140,
    "critical": 0,
    "mbs": 2,
    "countries": {
@@ -52575,7 +52581,7 @@
     "US": 32,
     "HK": 2,
     "FR": 2,
-    "SA": 18
+    "SA": 19
    },
    "topics": {},
    "sources": {
@@ -52602,9 +52608,9 @@
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 8,
+    "Saudi Gazette": 9,
     "وكالة الأنباء السعودية": 4,
-    "Arab News": 13,
+    "Arab News": 14,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
@@ -52758,7 +52764,7 @@
     ],
     "Saudi Gazette": [
      0,
-     8,
+     9,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -52768,7 +52774,7 @@
     ],
     "Arab News": [
      0,
-     13,
+     14,
      0
     ],
     "Bloomberg": [
