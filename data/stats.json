@@ -52563,15 +52563,15 @@
    }
   },
   "2027-01-01": {
-   "total": 22,
-   "news": 22,
+   "total": 24,
+   "news": 24,
    "articles": 0,
    "positive": 0,
-   "neutral": 22,
+   "neutral": 24,
    "critical": 0,
    "mbs": 0,
    "countries": {
-    "GB": 3,
+    "GB": 5,
     "US": 8
    },
    "topics": {},
@@ -52592,7 +52592,8 @@
     "TMZ": 1,
     "The Washington Post": 1,
     "CNN": 1,
-    "ASHARQ AL-AWSAT English": 1
+    "ASHARQ AL-AWSAT English": 1,
+    "BBC": 2
    },
    "sourceTone": {
     "Reuters": [
@@ -52678,6 +52679,11 @@
     "ASHARQ AL-AWSAT English": [
      0,
      1,
+     0
+    ],
+    "BBC": [
+     0,
+     2,
      0
     ]
    }
