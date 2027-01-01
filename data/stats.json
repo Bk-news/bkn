@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 616,
-   "news": 613,
+   "total": 617,
+   "news": 614,
    "articles": 3,
    "positive": 0,
-   "neutral": 616,
+   "neutral": 617,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 177,
+    "GB": 178,
     "SA": 73,
     "US": 172,
     "FR": 3,
@@ -51792,7 +51792,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 89,
+    "Reuters": 90,
     "The Guardian": 57,
     "Arab News": 51,
     "Bloomberg.com": 38,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     89,
+     90,
      0
     ],
     "The Guardian": [
@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 313,
-   "news": 309,
+   "total": 315,
+   "news": 311,
    "articles": 4,
    "positive": 0,
-   "neutral": 313,
+   "neutral": 315,
    "critical": 0,
    "mbs": 4,
    "countries": {
@@ -52588,7 +52588,7 @@
     "US": 64,
     "HK": 2,
     "FR": 4,
-    "SA": 46
+    "SA": 47
    },
    "topics": {},
    "sources": {
@@ -52617,7 +52617,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 19,
     "وكالة الأنباء السعودية": 6,
-    "Arab News": 34,
+    "Arab News": 35,
     "Bloomberg": 2,
     "AP News": 2,
     "Foreign Affairs": 1,
@@ -52686,7 +52686,8 @@
     "Sada Elbalad English": 1,
     "The Indian Panorama": 1,
     "Modern Ghana": 1,
-    "Latest news from Azerbaijan": 1
+    "Latest news from Azerbaijan": 1,
+    "Howl.Link": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52816,7 +52817,7 @@
     ],
     "Arab News": [
      0,
-     34,
+     35,
      0
     ],
     "Bloomberg": [
@@ -53160,6 +53161,11 @@
      0
     ],
     "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "Howl.Link": [
      0,
      1,
      0
