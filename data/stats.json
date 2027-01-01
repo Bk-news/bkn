@@ -50714,17 +50714,17 @@
    }
   },
   "2026-12-30": {
-   "total": 801,
-   "news": 789,
+   "total": 803,
+   "news": 791,
    "articles": 12,
    "positive": 0,
-   "neutral": 801,
+   "neutral": 803,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 248,
-    "US": 246,
-    "SA": 84,
+    "US": 247,
+    "SA": 85,
     "HK": 3,
     "FR": 5,
     "DE": 1
@@ -50736,7 +50736,7 @@
     "Bloomberg.com": 79,
     "Al-Monitor": 28,
     "The New York Times": 83,
-    "Arab News": 66,
+    "Arab News": 67,
     "South China Morning Post": 3,
     "Al Jazeera": 1,
     "جريدة القدس": 1,
@@ -50870,7 +50870,7 @@
     "IntelliNews": 2,
     "Times of Islamabad": 1,
     "Spiegel": 1,
-    "Bloomberg": 22,
+    "Bloomberg": 23,
     "Pakistan Today": 1,
     "MenaFN": 1,
     "The Week": 1,
@@ -50933,7 +50933,7 @@
     ],
     "Arab News": [
      0,
-     66,
+     67,
      0
     ],
     "South China Morning Post": [
@@ -51603,7 +51603,7 @@
     ],
     "Bloomberg": [
      0,
-     22,
+     23,
      0
     ],
     "Pakistan Today": [
@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 557,
-   "news": 554,
+   "total": 567,
+   "news": 564,
    "articles": 3,
    "positive": 0,
-   "neutral": 557,
+   "neutral": 567,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 143,
-    "SA": 70,
-    "US": 155,
+    "GB": 145,
+    "SA": 71,
+    "US": 162,
     "FR": 3,
     "DE": 1
    },
@@ -51793,9 +51793,9 @@
     "Arab News PK": 5,
     "Reuters": 59,
     "The Guardian": 57,
-    "Arab News": 48,
-    "Bloomberg.com": 37,
-    "The New York Times": 76,
+    "Arab News": 49,
+    "Bloomberg.com": 38,
+    "The New York Times": 80,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51853,7 +51853,7 @@
     "Revolution Radio": 1,
     "The Friday Times": 1,
     "Tennishead": 2,
-    "Financial Times": 16,
+    "Financial Times": 18,
     "Outlook India": 1,
     "GuruFocus": 1,
     "FIBA": 1,
@@ -51865,7 +51865,7 @@
     "شفق نيوز": 1,
     "Haberler.com": 1,
     "MEMRI | Middle East Media Research Institute": 2,
-    "Bloomberg": 4,
+    "Bloomberg": 6,
     "The Diplomatic Insight": 1,
     "Tesla North": 1,
     "Zoom News": 1,
@@ -51937,17 +51937,17 @@
     ],
     "Arab News": [
      0,
-     48,
+     49,
      0
     ],
     "Bloomberg.com": [
      0,
-     37,
+     38,
      0
     ],
     "The New York Times": [
      0,
-     76,
+     80,
      0
     ],
     "Al-Monitor": [
@@ -52237,7 +52237,7 @@
     ],
     "Financial Times": [
      0,
-     16,
+     18,
      0
     ],
     "Outlook India": [
@@ -52297,7 +52297,7 @@
     ],
     "Bloomberg": [
      0,
-     4,
+     6,
      0
     ],
     "The Diplomatic Insight": [
@@ -52563,30 +52563,30 @@
    }
   },
   "2027-01-01": {
-   "total": 64,
-   "news": 62,
+   "total": 92,
+   "news": 90,
    "articles": 2,
    "positive": 0,
-   "neutral": 64,
+   "neutral": 92,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 13,
-    "US": 20,
+    "GB": 15,
+    "US": 30,
     "HK": 1,
     "FR": 2,
-    "SA": 8
+    "SA": 15
    },
    "topics": {},
    "sources": {
     "Reuters": 4,
-    "Gulf News": 1,
+    "Gulf News": 2,
     "https://houseofsaud.com/": 3,
-    "Bloomberg.com": 3,
-    "houseofsaud.com": 1,
-    "Al-Monitor": 4,
-    "The New York Times": 6,
-    "Financial Times": 4,
+    "Bloomberg.com": 4,
+    "houseofsaud.com": 2,
+    "Al-Monitor": 8,
+    "The New York Times": 12,
+    "Financial Times": 6,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 1,
@@ -52602,16 +52602,20 @@
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 4,
-    "وكالة الأنباء السعودية": 2,
-    "Arab News": 5,
+    "Saudi Gazette": 7,
+    "وكالة الأنباء السعودية": 3,
+    "Arab News": 9,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
     "The Guardian": 1,
     "The Economist": 1,
     "The Peninsula Qatar": 1,
-    "www.taghribnews.com": 1
+    "www.taghribnews.com": 1,
+    "Daily Observer": 2,
+    "Free Malaysia Today": 1,
+    "The Times of Israel": 1,
+    "Formula 1": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52621,7 +52625,7 @@
     ],
     "Gulf News": [
      0,
-     1,
+     2,
      0
     ],
     "https://houseofsaud.com/": [
@@ -52631,27 +52635,27 @@
     ],
     "Bloomberg.com": [
      0,
-     3,
+     4,
      0
     ],
     "houseofsaud.com": [
      0,
-     1,
+     2,
      0
     ],
     "Al-Monitor": [
      0,
-     4,
+     8,
      0
     ],
     "The New York Times": [
      0,
-     6,
+     12,
      0
     ],
     "Financial Times": [
      0,
-     4,
+     6,
      0
     ],
     "Pakistan Observer": [
@@ -52731,17 +52735,17 @@
     ],
     "Saudi Gazette": [
      0,
-     4,
+     7,
      0
     ],
     "وكالة الأنباء السعودية": [
      0,
-     2,
+     3,
      0
     ],
     "Arab News": [
      0,
-     5,
+     9,
      0
     ],
     "Bloomberg": [
@@ -52775,6 +52779,26 @@
      0
     ],
     "www.taghribnews.com": [
+     0,
+     1,
+     0
+    ],
+    "Daily Observer": [
+     0,
+     2,
+     0
+    ],
+    "Free Malaysia Today": [
+     0,
+     1,
+     0
+    ],
+    "The Times of Israel": [
+     0,
+     1,
+     0
+    ],
+    "Formula 1": [
      0,
      1,
      0
