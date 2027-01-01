@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 569,
-   "news": 566,
+   "total": 570,
+   "news": 567,
    "articles": 3,
    "positive": 0,
-   "neutral": 569,
+   "neutral": 570,
    "critical": 0,
    "mbs": 7,
    "countries": {
-    "GB": 145,
+    "GB": 146,
     "SA": 71,
     "US": 162,
     "FR": 3,
@@ -51791,7 +51791,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 59,
+    "Reuters": 60,
     "The Guardian": 57,
     "Arab News": 49,
     "Bloomberg.com": 38,
@@ -51927,7 +51927,7 @@
     ],
     "Reuters": [
      0,
-     59,
+     60,
      0
     ],
     "The Guardian": [
@@ -52563,16 +52563,16 @@
    }
   },
   "2027-01-01": {
-   "total": 126,
-   "news": 124,
-   "articles": 2,
+   "total": 131,
+   "news": 128,
+   "articles": 3,
    "positive": 0,
-   "neutral": 126,
+   "neutral": 131,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 15,
-    "US": 30,
+    "GB": 16,
+    "US": 32,
     "HK": 2,
     "FR": 2,
     "SA": 18
@@ -52585,7 +52585,7 @@
     "Bloomberg.com": 4,
     "houseofsaud.com": 4,
     "Al-Monitor": 8,
-    "The New York Times": 12,
+    "The New York Times": 13,
     "Financial Times": 6,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
@@ -52603,12 +52603,12 @@
     "France 24": 2,
     "New Age BD": 1,
     "Saudi Gazette": 8,
-    "وكالة الأنباء السعودية": 3,
+    "وكالة الأنباء السعودية": 4,
     "Arab News": 13,
     "Bloomberg": 2,
     "AP News": 1,
     "Foreign Affairs": 1,
-    "The Guardian": 1,
+    "The Guardian": 2,
     "The Economist": 1,
     "The Peninsula Qatar": 2,
     "www.taghribnews.com": 1,
@@ -52635,7 +52635,9 @@
     "vatcalc.com": 1,
     "jadwallive.com": 1,
     "HELLO!": 1,
-    "TRT World": 1
+    "TRT World": 1,
+    "bloomingbit": 1,
+    "Foreign Policy": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52670,7 +52672,7 @@
     ],
     "The New York Times": [
      0,
-     12,
+     13,
      0
     ],
     "Financial Times": [
@@ -52760,7 +52762,7 @@
     ],
     "وكالة الأنباء السعودية": [
      0,
-     3,
+     4,
      0
     ],
     "Arab News": [
@@ -52785,7 +52787,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "The Economist": [
@@ -52919,6 +52921,16 @@
      0
     ],
     "TRT World": [
+     0,
+     1,
+     0
+    ],
+    "bloomingbit": [
+     0,
+     1,
+     0
+    ],
+    "Foreign Policy": [
      0,
      1,
      0
