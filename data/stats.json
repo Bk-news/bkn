@@ -50714,16 +50714,16 @@
    }
   },
   "2026-12-30": {
-   "total": 805,
-   "news": 793,
+   "total": 807,
+   "news": 795,
    "articles": 12,
    "positive": 0,
-   "neutral": 805,
+   "neutral": 807,
    "critical": 0,
    "mbs": 14,
    "countries": {
     "GB": 248,
-    "US": 249,
+    "US": 251,
     "SA": 85,
     "HK": 3,
     "FR": 5,
@@ -50734,7 +50734,7 @@
     "Amwaj.media": 1,
     "Reuters": 105,
     "Bloomberg.com": 80,
-    "Al-Monitor": 28,
+    "Al-Monitor": 29,
     "The New York Times": 84,
     "Arab News": 67,
     "South China Morning Post": 3,
@@ -50870,7 +50870,7 @@
     "IntelliNews": 2,
     "Times of Islamabad": 1,
     "Spiegel": 1,
-    "Bloomberg": 23,
+    "Bloomberg": 24,
     "Pakistan Today": 1,
     "MenaFN": 1,
     "The Week": 1,
@@ -50923,7 +50923,7 @@
     ],
     "Al-Monitor": [
      0,
-     28,
+     29,
      0
     ],
     "The New York Times": [
@@ -51603,7 +51603,7 @@
     ],
     "Bloomberg": [
      0,
-     23,
+     24,
      0
     ],
     "Pakistan Today": [
@@ -52569,30 +52569,30 @@
    }
   },
   "2027-01-01": {
-   "total": 190,
-   "news": 187,
+   "total": 228,
+   "news": 225,
    "articles": 3,
    "positive": 0,
-   "neutral": 190,
+   "neutral": 228,
    "critical": 0,
    "mbs": 2,
    "countries": {
-    "GB": 41,
-    "US": 44,
+    "GB": 53,
+    "US": 54,
     "HK": 2,
     "FR": 4,
-    "SA": 27
+    "SA": 33
    },
    "topics": {},
    "sources": {
-    "Reuters": 10,
+    "Reuters": 20,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 5,
+    "https://houseofsaud.com/": 7,
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
-    "The New York Times": 19,
-    "Financial Times": 19,
+    "The New York Times": 29,
+    "Financial Times": 22,
     "Pakistan Observer": 1,
     "Ynetnews": 1,
     "Bioengineer.org": 2,
@@ -52601,14 +52601,14 @@
     "TMZ": 1,
     "The Washington Post": 1,
     "CNN": 2,
-    "ASHARQ AL-AWSAT English": 2,
+    "ASHARQ AL-AWSAT English": 3,
     "BBC": 8,
     "The Defense Post": 1,
     "South China Morning Post": 2,
     "Gujarat Samachar": 1,
     "France 24": 2,
     "New Age BD": 1,
-    "Saudi Gazette": 11,
+    "Saudi Gazette": 17,
     "وكالة الأنباء السعودية": 4,
     "Arab News": 20,
     "Bloomberg": 2,
@@ -52651,12 +52651,18 @@
     "WSJ": 1,
     "ClashReport": 2,
     "Tehran Times": 1,
-    "Middle East Online": 1
+    "Middle East Online": 1,
+    "Fubo": 1,
+    "ESPN": 1,
+    "Amwaj.media": 1,
+    "Goa Chronicle": 1,
+    "PressReader": 1,
+    "وكالة سوا الإخبارية": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     10,
+     20,
      0
     ],
     "Gulf News": [
@@ -52666,7 +52672,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     5,
+     7,
      0
     ],
     "Bloomberg.com": [
@@ -52686,12 +52692,12 @@
     ],
     "The New York Times": [
      0,
-     19,
+     29,
      0
     ],
     "Financial Times": [
      0,
-     19,
+     22,
      0
     ],
     "Pakistan Observer": [
@@ -52736,7 +52742,7 @@
     ],
     "ASHARQ AL-AWSAT English": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
@@ -52771,7 +52777,7 @@
     ],
     "Saudi Gazette": [
      0,
-     11,
+     17,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -52985,6 +52991,36 @@
      0
     ],
     "Middle East Online": [
+     0,
+     1,
+     0
+    ],
+    "Fubo": [
+     0,
+     1,
+     0
+    ],
+    "ESPN": [
+     0,
+     1,
+     0
+    ],
+    "Amwaj.media": [
+     0,
+     1,
+     0
+    ],
+    "Goa Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "PressReader": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
      0,
      1,
      0
