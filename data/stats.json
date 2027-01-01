@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 534,
-   "news": 531,
+   "total": 538,
+   "news": 535,
    "articles": 3,
    "positive": 0,
-   "neutral": 534,
+   "neutral": 538,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51899,7 +51899,7 @@
     "Algemeiner.com": 1,
     "Gazeta Express": 1,
     "Spiegel": 1,
-    "EnergyNow.com": 8,
+    "EnergyNow.com": 10,
     "roundtable.io": 1,
     "ESG News": 2,
     "eletric-vehicles.com": 1,
@@ -51915,7 +51915,9 @@
     "www.newsage.in": 1,
     "Middle East Eye": 1,
     "Hiiraan Online": 1,
-    "Times of Islamabad": 2
+    "Times of Islamabad": 2,
+    "EnergyNow": 1,
+    "Baird Maritime": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52465,7 +52467,7 @@
     ],
     "EnergyNow.com": [
      0,
-     8,
+     10,
      0
     ],
     "roundtable.io": [
@@ -52546,6 +52548,16 @@
     "Times of Islamabad": [
      0,
      2,
+     0
+    ],
+    "EnergyNow": [
+     0,
+     1,
+     0
+    ],
+    "Baird Maritime": [
+     0,
+     1,
      0
     ]
    }
