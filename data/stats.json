@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 552,
-   "news": 549,
+   "total": 553,
+   "news": 550,
    "articles": 3,
    "positive": 0,
-   "neutral": 552,
+   "neutral": 553,
    "critical": 0,
    "mbs": 7,
    "countries": {
     "GB": 142,
     "SA": 70,
-    "US": 152,
+    "US": 153,
     "FR": 3,
     "DE": 1
    },
@@ -51795,7 +51795,7 @@
     "The Guardian": 57,
     "Arab News": 48,
     "Bloomberg.com": 37,
-    "The New York Times": 73,
+    "The New York Times": 74,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51947,7 +51947,7 @@
     ],
     "The New York Times": [
      0,
-     73,
+     74,
      0
     ],
     "Al-Monitor": [
@@ -52563,16 +52563,17 @@
    }
   },
   "2027-01-01": {
-   "total": 25,
-   "news": 25,
+   "total": 26,
+   "news": 26,
    "articles": 0,
    "positive": 0,
-   "neutral": 25,
+   "neutral": 26,
    "critical": 0,
    "mbs": 0,
    "countries": {
     "GB": 5,
-    "US": 8
+    "US": 8,
+    "HK": 1
    },
    "topics": {},
    "sources": {
@@ -52594,7 +52595,8 @@
     "CNN": 1,
     "ASHARQ AL-AWSAT English": 1,
     "BBC": 2,
-    "The Defense Post": 1
+    "The Defense Post": 1,
+    "South China Morning Post": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52688,6 +52690,11 @@
      0
     ],
     "The Defense Post": [
+     0,
+     1,
+     0
+    ],
+    "South China Morning Post": [
      0,
      1,
      0
