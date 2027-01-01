@@ -52563,11 +52563,11 @@
    }
   },
   "2027-01-01": {
-   "total": 26,
-   "news": 26,
+   "total": 27,
+   "news": 27,
    "articles": 0,
    "positive": 0,
-   "neutral": 26,
+   "neutral": 27,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -52596,7 +52596,8 @@
     "ASHARQ AL-AWSAT English": 1,
     "BBC": 2,
     "The Defense Post": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "Gujarat Samachar": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52695,6 +52696,11 @@
      0
     ],
     "South China Morning Post": [
+     0,
+     1,
+     0
+    ],
+    "Gujarat Samachar": [
      0,
      1,
      0
