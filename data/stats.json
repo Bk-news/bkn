@@ -51774,11 +51774,11 @@
    }
   },
   "2026-12-31": {
-   "total": 510,
-   "news": 507,
+   "total": 511,
+   "news": 508,
    "articles": 3,
    "positive": 0,
-   "neutral": 510,
+   "neutral": 511,
    "critical": 0,
    "mbs": 7,
    "countries": {
@@ -51907,7 +51907,7 @@
     "Israel National News": 1,
     "Oil & Gas 360": 1,
     "Tomorrow's Affairs": 1,
-    "IntelliNews": 2,
+    "IntelliNews": 3,
     "NewsCord": 1,
     "يمن مونيتور": 2,
     "شبكة يافا الإخبارية": 1,
@@ -52503,7 +52503,7 @@
     ],
     "IntelliNews": [
      0,
-     2,
+     3,
      0
     ],
     "NewsCord": [
@@ -52539,11 +52539,11 @@
    }
   },
   "2027-01-01": {
-   "total": 1,
-   "news": 1,
+   "total": 2,
+   "news": 2,
    "articles": 0,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 2,
    "critical": 0,
    "mbs": 0,
    "countries": {
@@ -52551,10 +52551,16 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 1
+    "Reuters": 1,
+    "Gulf News": 1
    },
    "sourceTone": {
     "Reuters": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
      0,
      1,
      0
