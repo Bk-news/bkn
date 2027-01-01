@@ -52569,16 +52569,16 @@
    }
   },
   "2027-01-01": {
-   "total": 143,
-   "news": 140,
+   "total": 145,
+   "news": 142,
    "articles": 3,
    "positive": 0,
-   "neutral": 143,
+   "neutral": 145,
    "critical": 0,
    "mbs": 2,
    "countries": {
     "GB": 23,
-    "US": 32,
+    "US": 33,
     "HK": 2,
     "FR": 2,
     "SA": 20
@@ -52590,7 +52590,7 @@
     "https://houseofsaud.com/": 5,
     "Bloomberg.com": 4,
     "houseofsaud.com": 5,
-    "Al-Monitor": 8,
+    "Al-Monitor": 9,
     "The New York Times": 13,
     "Financial Times": 12,
     "Pakistan Observer": 1,
@@ -52644,7 +52644,8 @@
     "TRT World": 1,
     "bloomingbit": 1,
     "Foreign Policy": 1,
-    "Al Arabiya English": 1
+    "Al Arabiya English": 1,
+    "The Siasat Daily": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52674,7 +52675,7 @@
     ],
     "Al-Monitor": [
      0,
-     8,
+     9,
      0
     ],
     "The New York Times": [
@@ -52943,6 +52944,11 @@
      0
     ],
     "Al Arabiya English": [
+     0,
+     1,
+     0
+    ],
+    "The Siasat Daily": [
      0,
      1,
      0
