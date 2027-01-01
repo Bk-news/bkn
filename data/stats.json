@@ -50714,15 +50714,15 @@
    }
   },
   "2026-12-30": {
-   "total": 807,
-   "news": 795,
+   "total": 814,
+   "news": 802,
    "articles": 12,
    "positive": 0,
-   "neutral": 807,
+   "neutral": 814,
    "critical": 0,
    "mbs": 14,
    "countries": {
-    "GB": 248,
+    "GB": 255,
     "US": 251,
     "SA": 85,
     "HK": 3,
@@ -50732,7 +50732,7 @@
    "topics": {},
    "sources": {
     "Amwaj.media": 1,
-    "Reuters": 105,
+    "Reuters": 112,
     "Bloomberg.com": 80,
     "Al-Monitor": 29,
     "The New York Times": 84,
@@ -50913,7 +50913,7 @@
     ],
     "Reuters": [
      0,
-     105,
+     112,
      0
     ],
     "Bloomberg.com": [
@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 605,
-   "news": 602,
+   "total": 608,
+   "news": 605,
    "articles": 3,
    "positive": 0,
-   "neutral": 605,
+   "neutral": 608,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 168,
+    "GB": 171,
     "SA": 71,
     "US": 172,
     "FR": 3,
@@ -51792,7 +51792,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 80,
+    "Reuters": 83,
     "The Guardian": 57,
     "Arab News": 49,
     "Bloomberg.com": 38,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     80,
+     83,
      0
     ],
     "The Guardian": [
@@ -52576,25 +52576,25 @@
    }
   },
   "2027-01-01": {
-   "total": 282,
-   "news": 278,
+   "total": 291,
+   "news": 287,
    "articles": 4,
    "positive": 0,
-   "neutral": 282,
+   "neutral": 291,
    "critical": 0,
    "mbs": 3,
    "countries": {
-    "GB": 65,
+    "GB": 67,
     "US": 59,
     "HK": 2,
     "FR": 4,
-    "SA": 41
+    "SA": 42
    },
    "topics": {},
    "sources": {
-    "Reuters": 28,
+    "Reuters": 30,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 10,
+    "https://houseofsaud.com/": 11,
     "Bloomberg.com": 5,
     "houseofsaud.com": 6,
     "Al-Monitor": 11,
@@ -52617,7 +52617,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 19,
     "وكالة الأنباء السعودية": 5,
-    "Arab News": 29,
+    "Arab News": 30,
     "Bloomberg": 2,
     "AP News": 2,
     "Foreign Affairs": 1,
@@ -52642,7 +52642,7 @@
     "WANA News Agency": 2,
     "Mehr News Agency": 1,
     "NewsCord": 1,
-    "www.marketscreener.com": 2,
+    "www.marketscreener.com": 3,
     "Israel National News": 1,
     "Manila Standard": 1,
     "vatcalc.com": 1,
@@ -52677,12 +52677,16 @@
     "Turf Diario": 1,
     "b-c-e.us": 1,
     "IQAir": 1,
-    "Flightradar24": 1
+    "Flightradar24": 1,
+    "Khaleej Times": 1,
+    "Anadolu Ajansı": 1,
+    "Stocktwits": 1,
+    "DW.com": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     28,
+     30,
      0
     ],
     "Gulf News": [
@@ -52692,7 +52696,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     10,
+     11,
      0
     ],
     "Bloomberg.com": [
@@ -52807,7 +52811,7 @@
     ],
     "Arab News": [
      0,
-     29,
+     30,
      0
     ],
     "Bloomberg": [
@@ -52932,7 +52936,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     2,
+     3,
      0
     ],
     "Israel National News": [
@@ -53106,6 +53110,26 @@
      0
     ],
     "Flightradar24": [
+     0,
+     1,
+     0
+    ],
+    "Khaleej Times": [
+     0,
+     1,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Stocktwits": [
+     0,
+     1,
+     0
+    ],
+    "DW.com": [
      0,
      1,
      0
