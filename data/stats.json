@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 387,
-   "news": 383,
+   "total": 388,
+   "news": 384,
    "articles": 4,
    "positive": 0,
-   "neutral": 387,
+   "neutral": 388,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -52588,7 +52588,7 @@
     "US": 88,
     "HK": 2,
     "FR": 5,
-    "SA": 60
+    "SA": 61
    },
    "topics": {},
    "sources": {
@@ -52617,7 +52617,7 @@
     "New Age BD": 1,
     "Saudi Gazette": 19,
     "وكالة الأنباء السعودية": 6,
-    "Arab News": 49,
+    "Arab News": 50,
     "Bloomberg": 2,
     "AP News": 5,
     "Foreign Affairs": 1,
@@ -52822,7 +52822,7 @@
     ],
     "Arab News": [
      0,
-     49,
+     50,
      0
     ],
     "Bloomberg": [
@@ -53203,18 +53203,18 @@
    }
   },
   "2027-01-02": {
-   "total": 29,
-   "news": 28,
+   "total": 30,
+   "news": 29,
    "articles": 1,
    "positive": 0,
-   "neutral": 29,
+   "neutral": 30,
    "critical": 0,
    "mbs": 6,
    "countries": {
     "US": 10,
     "JP": 2,
     "GB": 1,
-    "SA": 1
+    "SA": 2
    },
    "topics": {},
    "sources": {
@@ -53225,7 +53225,7 @@
     "AP News": 7,
     "Nikkei Asia": 2,
     "BBC": 1,
-    "Arab News": 2,
+    "Arab News": 3,
     "NewsBytes": 1,
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 2,
@@ -53273,7 +53273,7 @@
     ],
     "Arab News": [
      0,
-     2,
+     3,
      0
     ],
     "NewsBytes": [
