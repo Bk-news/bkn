@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 167,
-   "news": 165,
+   "total": 170,
+   "news": 168,
    "articles": 2,
    "positive": 0,
-   "neutral": 167,
+   "neutral": 170,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53245,7 +53245,7 @@
    "topics": {},
    "sources": {
     "The Washington Post": 3,
-    "ClashReport": 2,
+    "ClashReport": 3,
     "www.marketscreener.com": 2,
     "Atlantic Council": 1,
     "AP News": 12,
@@ -53314,7 +53314,9 @@
     "شفق نيوز": 1,
     "매일경제": 1,
     "Diario AS": 1,
-    "1News.az": 1
+    "1News.az": 1,
+    "Khaleej Times": 1,
+    "Dawn": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53324,7 +53326,7 @@
     ],
     "ClashReport": [
      0,
-     2,
+     3,
      0
     ],
     "www.marketscreener.com": [
@@ -53668,6 +53670,16 @@
      0
     ],
     "1News.az": [
+     0,
+     1,
+     0
+    ],
+    "Khaleej Times": [
+     0,
+     1,
+     0
+    ],
+    "Dawn": [
      0,
      1,
      0
