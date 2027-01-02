@@ -52582,15 +52582,15 @@
    }
   },
   "2027-01-01": {
-   "total": 418,
-   "news": 413,
+   "total": 419,
+   "news": 414,
    "articles": 5,
    "positive": 0,
-   "neutral": 418,
+   "neutral": 419,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 94,
+    "GB": 95,
     "US": 102,
     "HK": 3,
     "FR": 5,
@@ -52605,7 +52605,7 @@
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
     "The New York Times": 62,
-    "Financial Times": 35,
+    "Financial Times": 36,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
     "Bioengineer.org": 2,
@@ -52741,7 +52741,7 @@
     ],
     "Financial Times": [
      0,
-     35,
+     36,
      0
     ],
     "Pakistan Observer": [
@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 160,
-   "news": 158,
+   "total": 162,
+   "news": 160,
    "articles": 2,
    "positive": 0,
-   "neutral": 160,
+   "neutral": 162,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53254,7 +53254,7 @@
     "Arab News": 16,
     "NewsBytes": 1,
     "Hindustan Times": 1,
-    "https://houseofsaud.com/": 7,
+    "https://houseofsaud.com/": 8,
     "Fox News": 1,
     "Condé Nast Traveller Middle East": 2,
     "Gulf News": 4,
@@ -53312,7 +53312,8 @@
     "Industry Odisha": 1,
     "X": 1,
     "شفق نيوز": 1,
-    "매일경제": 1
+    "매일경제": 1,
+    "Diario AS": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53367,7 +53368,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     7,
+     8,
      0
     ],
     "Fox News": [
@@ -53656,6 +53657,11 @@
      0
     ],
     "매일경제": [
+     0,
+     1,
+     0
+    ],
+    "Diario AS": [
      0,
      1,
      0
