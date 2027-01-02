@@ -52576,11 +52576,11 @@
    }
   },
   "2027-01-01": {
-   "total": 386,
-   "news": 382,
+   "total": 387,
+   "news": 383,
    "articles": 4,
    "positive": 0,
-   "neutral": 386,
+   "neutral": 387,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -52691,7 +52691,8 @@
     "WHEC.com": 1,
     "Mining.com.au": 1,
     "ABNA English": 1,
-    "Yahoo Sports": 1
+    "Yahoo Sports": 1,
+    "WFSB": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -53193,15 +53194,20 @@
      0,
      1,
      0
+    ],
+    "WFSB": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-02": {
-   "total": 28,
-   "news": 27,
+   "total": 29,
+   "news": 28,
    "articles": 1,
    "positive": 0,
-   "neutral": 28,
+   "neutral": 29,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -53222,7 +53228,7 @@
     "Arab News": 2,
     "NewsBytes": 1,
     "Hindustan Times": 1,
-    "https://houseofsaud.com/": 1,
+    "https://houseofsaud.com/": 2,
     "Fox News": 1,
     "Condé Nast Traveller Middle East": 1,
     "Gulf News": 3,
@@ -53282,7 +53288,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     1,
+     2,
      0
     ],
     "Fox News": [
