@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 642,
-   "news": 639,
+   "total": 643,
+   "news": 640,
    "articles": 3,
    "positive": 0,
-   "neutral": 642,
+   "neutral": 643,
    "critical": 0,
    "mbs": 8,
    "countries": {
     "GB": 190,
     "SA": 80,
-    "US": 178,
+    "US": 179,
     "FR": 3,
     "DE": 1,
     "HK": 1
@@ -51920,7 +51920,8 @@
     "EnergyNow": 2,
     "Baird Maritime": 1,
     "DD News": 1,
-    "South China Morning Post": 1
+    "South China Morning Post": 1,
+    "WSJ Leadership Institute": 1
    },
    "sourceTone": {
     "Arab News PK": [
@@ -52572,21 +52573,26 @@
      0,
      1,
      0
+    ],
+    "WSJ Leadership Institute": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-01": {
-   "total": 390,
-   "news": 386,
+   "total": 394,
+   "news": 390,
    "articles": 4,
    "positive": 0,
-   "neutral": 390,
+   "neutral": 394,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 86,
-    "US": 89,
-    "HK": 2,
+    "GB": 88,
+    "US": 90,
+    "HK": 3,
     "FR": 5,
     "SA": 61
    },
@@ -52599,7 +52605,7 @@
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
     "The New York Times": 53,
-    "Financial Times": 31,
+    "Financial Times": 32,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
     "Bioengineer.org": 2,
@@ -52611,7 +52617,7 @@
     "ASHARQ AL-AWSAT English": 3,
     "BBC": 9,
     "The Defense Post": 2,
-    "South China Morning Post": 2,
+    "South China Morning Post": 3,
     "Gujarat Samachar": 1,
     "France 24": 3,
     "New Age BD": 1,
@@ -52621,7 +52627,7 @@
     "Bloomberg": 2,
     "AP News": 5,
     "Foreign Affairs": 1,
-    "The Guardian": 5,
+    "The Guardian": 6,
     "The Economist": 2,
     "The Peninsula Qatar": 2,
     "www.taghribnews.com": 2,
@@ -52655,7 +52661,7 @@
     "The Siasat Daily": 2,
     "IndexBox": 1,
     "Le Monde.fr": 2,
-    "WSJ": 4,
+    "WSJ": 5,
     "ClashReport": 2,
     "Tehran Times": 1,
     "Middle East Online": 1,
@@ -52732,7 +52738,7 @@
     ],
     "Financial Times": [
      0,
-     31,
+     32,
      0
     ],
     "Pakistan Observer": [
@@ -52792,7 +52798,7 @@
     ],
     "South China Morning Post": [
      0,
-     2,
+     3,
      0
     ],
     "Gujarat Samachar": [
@@ -52842,7 +52848,7 @@
     ],
     "The Guardian": [
      0,
-     5,
+     6,
      0
     ],
     "The Economist": [
@@ -53012,7 +53018,7 @@
     ],
     "WSJ": [
      0,
-     4,
+     5,
      0
     ],
     "ClashReport": [
@@ -53203,29 +53209,31 @@
    }
   },
   "2027-01-02": {
-   "total": 35,
-   "news": 34,
-   "articles": 1,
+   "total": 70,
+   "news": 68,
+   "articles": 2,
    "positive": 0,
-   "neutral": 35,
+   "neutral": 70,
    "critical": 0,
-   "mbs": 7,
+   "mbs": 8,
    "countries": {
-    "US": 11,
-    "JP": 2,
-    "GB": 2,
-    "SA": 2
+    "US": 19,
+    "JP": 3,
+    "GB": 12,
+    "SA": 7,
+    "FR": 4,
+    "HK": 2
    },
    "topics": {},
    "sources": {
-    "The Washington Post": 2,
+    "The Washington Post": 3,
     "ClashReport": 2,
     "www.marketscreener.com": 1,
     "Atlantic Council": 1,
-    "AP News": 7,
-    "Nikkei Asia": 2,
-    "BBC": 1,
-    "Arab News": 3,
+    "AP News": 9,
+    "Nikkei Asia": 3,
+    "BBC": 4,
+    "Arab News": 5,
     "NewsBytes": 1,
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 2,
@@ -53235,15 +53243,29 @@
     "وكالة الأنباء السعودية": 1,
     "صحيفة سبق الإلكترونية": 1,
     "Demócrata": 1,
-    "The Guardian": 1,
+    "The Guardian": 2,
     "Mediaite": 1,
     "Bloomberg": 1,
-    "The Hindu": 1
+    "The Hindu": 1,
+    "Saudi Gazette": 3,
+    "Anadolu Ajansı": 1,
+    "Al-Monitor": 3,
+    "France 24": 3,
+    "Financial Times": 2,
+    "South China Morning Post": 2,
+    "Le Monde.fr": 1,
+    "Reuters": 3,
+    "Business Recorder": 1,
+    "The New York Times": 2,
+    "The Economist": 1,
+    "Facebook": 1,
+    "MEAWW News": 1,
+    "Nacionale": 1
    },
    "sourceTone": {
     "The Washington Post": [
      0,
-     2,
+     3,
      0
     ],
     "ClashReport": [
@@ -53263,22 +53285,22 @@
     ],
     "AP News": [
      0,
-     7,
+     9,
      0
     ],
     "Nikkei Asia": [
      0,
-     2,
+     3,
      0
     ],
     "BBC": [
      0,
-     1,
+     4,
      0
     ],
     "Arab News": [
      0,
-     3,
+     5,
      0
     ],
     "NewsBytes": [
@@ -53328,7 +53350,7 @@
     ],
     "The Guardian": [
      0,
-     1,
+     2,
      0
     ],
     "Mediaite": [
@@ -53342,6 +53364,76 @@
      0
     ],
     "The Hindu": [
+     0,
+     1,
+     0
+    ],
+    "Saudi Gazette": [
+     0,
+     3,
+     0
+    ],
+    "Anadolu Ajansı": [
+     0,
+     1,
+     0
+    ],
+    "Al-Monitor": [
+     0,
+     3,
+     0
+    ],
+    "France 24": [
+     0,
+     3,
+     0
+    ],
+    "Financial Times": [
+     0,
+     2,
+     0
+    ],
+    "South China Morning Post": [
+     0,
+     2,
+     0
+    ],
+    "Le Monde.fr": [
+     0,
+     1,
+     0
+    ],
+    "Reuters": [
+     0,
+     3,
+     0
+    ],
+    "Business Recorder": [
+     0,
+     1,
+     0
+    ],
+    "The New York Times": [
+     0,
+     2,
+     0
+    ],
+    "The Economist": [
+     0,
+     1,
+     0
+    ],
+    "Facebook": [
+     0,
+     1,
+     0
+    ],
+    "MEAWW News": [
+     0,
+     1,
+     0
+    ],
+    "Nacionale": [
      0,
      1,
      0
