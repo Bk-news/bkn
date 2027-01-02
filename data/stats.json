@@ -53203,11 +53203,11 @@
    }
   },
   "2027-01-02": {
-   "total": 30,
-   "news": 29,
+   "total": 31,
+   "news": 30,
    "articles": 1,
    "positive": 0,
-   "neutral": 30,
+   "neutral": 31,
    "critical": 0,
    "mbs": 6,
    "countries": {
@@ -53233,7 +53233,8 @@
     "Condé Nast Traveller Middle East": 1,
     "Gulf News": 3,
     "وكالة الأنباء السعودية": 1,
-    "صحيفة سبق الإلكترونية": 1
+    "صحيفة سبق الإلكترونية": 1,
+    "Demócrata": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53312,6 +53313,11 @@
      0
     ],
     "صحيفة سبق الإلكترونية": [
+     0,
+     1,
+     0
+    ],
+    "Demócrata": [
      0,
      1,
      0
