@@ -53227,15 +53227,15 @@
    }
   },
   "2027-01-02": {
-   "total": 172,
-   "news": 170,
+   "total": 174,
+   "news": 172,
    "articles": 2,
    "positive": 0,
-   "neutral": 172,
+   "neutral": 174,
    "critical": 0,
    "mbs": 10,
    "countries": {
-    "US": 36,
+    "US": 38,
     "JP": 3,
     "GB": 21,
     "SA": 22,
@@ -53263,7 +53263,7 @@
     "Demócrata": 1,
     "The Guardian": 2,
     "Mediaite": 1,
-    "Bloomberg": 1,
+    "Bloomberg": 2,
     "The Hindu": 1,
     "Saudi Gazette": 9,
     "Anadolu Ajansı": 2,
@@ -53274,7 +53274,7 @@
     "Le Monde.fr": 1,
     "Reuters": 9,
     "Business Recorder": 1,
-    "The New York Times": 7,
+    "The New York Times": 8,
     "The Economist": 1,
     "Facebook": 2,
     "MEAWW News": 1,
@@ -53417,7 +53417,7 @@
     ],
     "Bloomberg": [
      0,
-     1,
+     2,
      0
     ],
     "The Hindu": [
@@ -53472,7 +53472,7 @@
     ],
     "The New York Times": [
      0,
-     7,
+     8,
      0
     ],
     "The Economist": [
