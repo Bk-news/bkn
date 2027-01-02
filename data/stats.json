@@ -52582,16 +52582,16 @@
    }
   },
   "2027-01-01": {
-   "total": 420,
-   "news": 415,
+   "total": 421,
+   "news": 416,
    "articles": 5,
    "positive": 0,
-   "neutral": 420,
+   "neutral": 421,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 95,
-    "US": 103,
+    "US": 104,
     "HK": 3,
     "FR": 5,
     "SA": 62
@@ -52604,7 +52604,7 @@
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 62,
+    "The New York Times": 63,
     "Financial Times": 36,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52736,7 +52736,7 @@
     ],
     "The New York Times": [
      0,
-     62,
+     63,
      0
     ],
     "Financial Times": [
@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 175,
-   "news": 173,
+   "total": 176,
+   "news": 174,
    "articles": 2,
    "positive": 0,
-   "neutral": 175,
+   "neutral": 176,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53317,7 +53317,8 @@
     "1News.az": 1,
     "Khaleej Times": 1,
     "Dawn": 1,
-    "Eastern Riverina Chronicle": 1
+    "Eastern Riverina Chronicle": 1,
+    "صوت الإمارات": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53686,6 +53687,11 @@
      0
     ],
     "Eastern Riverina Chronicle": [
+     0,
+     1,
+     0
+    ],
+    "صوت الإمارات": [
      0,
      1,
      0
