@@ -53227,18 +53227,18 @@
    }
   },
   "2027-01-02": {
-   "total": 171,
-   "news": 169,
+   "total": 172,
+   "news": 170,
    "articles": 2,
    "positive": 0,
-   "neutral": 171,
+   "neutral": 172,
    "critical": 0,
    "mbs": 10,
    "countries": {
     "US": 36,
     "JP": 3,
     "GB": 21,
-    "SA": 21,
+    "SA": 22,
     "FR": 4,
     "HK": 2
    },
@@ -53251,7 +53251,7 @@
     "AP News": 12,
     "Nikkei Asia": 3,
     "BBC": 6,
-    "Arab News": 16,
+    "Arab News": 17,
     "NewsBytes": 1,
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 8,
@@ -53357,7 +53357,7 @@
     ],
     "Arab News": [
      0,
-     16,
+     17,
      0
     ],
     "NewsBytes": [
