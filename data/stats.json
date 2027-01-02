@@ -52582,16 +52582,16 @@
    }
   },
   "2027-01-01": {
-   "total": 408,
-   "news": 403,
+   "total": 415,
+   "news": 410,
    "articles": 5,
    "positive": 0,
-   "neutral": 408,
+   "neutral": 415,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 91,
-    "US": 100,
+    "GB": 94,
+    "US": 101,
     "HK": 3,
     "FR": 5,
     "SA": 62
@@ -52604,8 +52604,8 @@
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 61,
-    "Financial Times": 32,
+    "The New York Times": 62,
+    "Financial Times": 35,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
     "Bioengineer.org": 2,
@@ -52698,7 +52698,10 @@
     "Mining.com.au": 1,
     "ABNA English": 1,
     "Yahoo Sports": 1,
-    "WFSB": 1
+    "WFSB": 1,
+    "WWNY": 1,
+    "RideApart.com": 1,
+    "The Media Line": 1
    },
    "sourceTone": {
     "Reuters": [
@@ -52733,12 +52736,12 @@
     ],
     "The New York Times": [
      0,
-     61,
+     62,
      0
     ],
     "Financial Times": [
      0,
-     32,
+     35,
      0
     ],
     "Pakistan Observer": [
@@ -53205,21 +53208,36 @@
      0,
      1,
      0
+    ],
+    "WWNY": [
+     0,
+     1,
+     0
+    ],
+    "RideApart.com": [
+     0,
+     1,
+     0
+    ],
+    "The Media Line": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-02": {
-   "total": 133,
-   "news": 131,
+   "total": 153,
+   "news": 151,
    "articles": 2,
    "positive": 0,
-   "neutral": 133,
+   "neutral": 153,
    "critical": 0,
-   "mbs": 9,
+   "mbs": 10,
    "countries": {
     "US": 33,
     "JP": 3,
-    "GB": 18,
+    "GB": 19,
     "SA": 19,
     "FR": 4,
     "HK": 2
@@ -53228,18 +53246,18 @@
    "sources": {
     "The Washington Post": 3,
     "ClashReport": 2,
-    "www.marketscreener.com": 1,
+    "www.marketscreener.com": 2,
     "Atlantic Council": 1,
     "AP News": 12,
     "Nikkei Asia": 3,
     "BBC": 6,
-    "Arab News": 14,
+    "Arab News": 15,
     "NewsBytes": 1,
     "Hindustan Times": 1,
-    "https://houseofsaud.com/": 5,
+    "https://houseofsaud.com/": 7,
     "Fox News": 1,
     "Condé Nast Traveller Middle East": 2,
-    "Gulf News": 3,
+    "Gulf News": 4,
     "وكالة الأنباء السعودية": 1,
     "صحيفة سبق الإلكترونية": 1,
     "Demócrata": 1,
@@ -53251,7 +53269,7 @@
     "Anadolu Ajansı": 2,
     "Al-Monitor": 12,
     "France 24": 3,
-    "Financial Times": 2,
+    "Financial Times": 3,
     "South China Morning Post": 2,
     "Le Monde.fr": 1,
     "Reuters": 8,
@@ -53265,8 +53283,8 @@
     "Caspian Post": 1,
     "NewsCord": 1,
     "IraqiNews": 2,
-    "Breakingthenews.net": 2,
-    "Middle East Eye": 2,
+    "Breakingthenews.net": 3,
+    "Middle East Eye": 3,
     "سانا": 2,
     "ASHARQ AL-AWSAT English": 1,
     "Yemen Online": 1,
@@ -53279,7 +53297,19 @@
     "The Indian Express": 1,
     "Open Magazine": 1,
     "EL PAÍS English": 1,
-    "Arab News PK": 1
+    "Arab News PK": 1,
+    "GMA Network": 1,
+    "Latest news from Azerbaijan": 1,
+    "New York Post": 1,
+    "조선일보": 1,
+    "Kuwait Times": 1,
+    "NDTV": 1,
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": 1,
+    "The Times of India": 1,
+    "Dubai Eye 103.8": 1,
+    "The Brussels Times": 1,
+    "وكالة سوا الإخبارية": 1,
+    "Industry Odisha": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53294,7 +53324,7 @@
     ],
     "www.marketscreener.com": [
      0,
-     1,
+     2,
      0
     ],
     "Atlantic Council": [
@@ -53319,7 +53349,7 @@
     ],
     "Arab News": [
      0,
-     14,
+     15,
      0
     ],
     "NewsBytes": [
@@ -53334,7 +53364,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     5,
+     7,
      0
     ],
     "Fox News": [
@@ -53349,7 +53379,7 @@
     ],
     "Gulf News": [
      0,
-     3,
+     4,
      0
     ],
     "وكالة الأنباء السعودية": [
@@ -53409,7 +53439,7 @@
     ],
     "Financial Times": [
      0,
-     2,
+     3,
      0
     ],
     "South China Morning Post": [
@@ -53479,12 +53509,12 @@
     ],
     "Breakingthenews.net": [
      0,
-     2,
+     3,
      0
     ],
     "Middle East Eye": [
      0,
-     2,
+     3,
      0
     ],
     "سانا": [
@@ -53548,6 +53578,66 @@
      0
     ],
     "Arab News PK": [
+     0,
+     1,
+     0
+    ],
+    "GMA Network": [
+     0,
+     1,
+     0
+    ],
+    "Latest news from Azerbaijan": [
+     0,
+     1,
+     0
+    ],
+    "New York Post": [
+     0,
+     1,
+     0
+    ],
+    "조선일보": [
+     0,
+     1,
+     0
+    ],
+    "Kuwait Times": [
+     0,
+     1,
+     0
+    ],
+    "NDTV": [
+     0,
+     1,
+     0
+    ],
+    "U.S. Embassy & Consulates in Saudi Arabia (.gov)": [
+     0,
+     1,
+     0
+    ],
+    "The Times of India": [
+     0,
+     1,
+     0
+    ],
+    "Dubai Eye 103.8": [
+     0,
+     1,
+     0
+    ],
+    "The Brussels Times": [
+     0,
+     1,
+     0
+    ],
+    "وكالة سوا الإخبارية": [
+     0,
+     1,
+     0
+    ],
+    "Industry Odisha": [
      0,
      1,
      0
