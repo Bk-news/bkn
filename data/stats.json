@@ -52582,16 +52582,16 @@
    }
   },
   "2027-01-01": {
-   "total": 419,
-   "news": 414,
+   "total": 420,
+   "news": 415,
    "articles": 5,
    "positive": 0,
-   "neutral": 419,
+   "neutral": 420,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 95,
-    "US": 102,
+    "US": 103,
     "HK": 3,
     "FR": 5,
     "SA": 62
@@ -52661,7 +52661,7 @@
     "The Siasat Daily": 2,
     "IndexBox": 1,
     "Le Monde.fr": 2,
-    "WSJ": 5,
+    "WSJ": 6,
     "ClashReport": 2,
     "Tehran Times": 1,
     "Middle East Online": 1,
@@ -53021,7 +53021,7 @@
     ],
     "WSJ": [
      0,
-     5,
+     6,
      0
     ],
     "ClashReport": [
@@ -53227,17 +53227,17 @@
    }
   },
   "2027-01-02": {
-   "total": 163,
-   "news": 161,
+   "total": 167,
+   "news": 165,
    "articles": 2,
    "positive": 0,
-   "neutral": 163,
+   "neutral": 167,
    "critical": 0,
    "mbs": 10,
    "countries": {
-    "US": 35,
+    "US": 36,
     "JP": 3,
-    "GB": 19,
+    "GB": 21,
     "SA": 21,
     "FR": 4,
     "HK": 2
@@ -53269,12 +53269,12 @@
     "Anadolu Ajansı": 2,
     "Al-Monitor": 12,
     "France 24": 3,
-    "Financial Times": 3,
+    "Financial Times": 4,
     "South China Morning Post": 2,
     "Le Monde.fr": 1,
-    "Reuters": 8,
+    "Reuters": 9,
     "Business Recorder": 1,
-    "The New York Times": 6,
+    "The New York Times": 7,
     "The Economist": 1,
     "Facebook": 2,
     "MEAWW News": 1,
@@ -53313,7 +53313,8 @@
     "X": 1,
     "شفق نيوز": 1,
     "매일경제": 1,
-    "Diario AS": 1
+    "Diario AS": 1,
+    "1News.az": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53443,7 +53444,7 @@
     ],
     "Financial Times": [
      0,
-     3,
+     4,
      0
     ],
     "South China Morning Post": [
@@ -53458,7 +53459,7 @@
     ],
     "Reuters": [
      0,
-     8,
+     9,
      0
     ],
     "Business Recorder": [
@@ -53468,7 +53469,7 @@
     ],
     "The New York Times": [
      0,
-     6,
+     7,
      0
     ],
     "The Economist": [
@@ -53662,6 +53663,11 @@
      0
     ],
     "Diario AS": [
+     0,
+     1,
+     0
+    ],
+    "1News.az": [
      0,
      1,
      0
