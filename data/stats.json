@@ -52576,15 +52576,15 @@
    }
   },
   "2027-01-01": {
-   "total": 383,
-   "news": 379,
+   "total": 384,
+   "news": 380,
    "articles": 4,
    "positive": 0,
-   "neutral": 383,
+   "neutral": 384,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 85,
+    "GB": 86,
     "US": 87,
     "HK": 2,
     "FR": 5,
@@ -52592,7 +52592,7 @@
    },
    "topics": {},
    "sources": {
-    "Reuters": 39,
+    "Reuters": 40,
     "Gulf News": 2,
     "https://houseofsaud.com/": 16,
     "Bloomberg.com": 6,
@@ -52695,7 +52695,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     39,
+     40,
      0
     ],
     "Gulf News": [
@@ -53191,11 +53191,11 @@
    }
   },
   "2027-01-02": {
-   "total": 23,
-   "news": 22,
+   "total": 24,
+   "news": 23,
    "articles": 1,
    "positive": 0,
-   "neutral": 23,
+   "neutral": 24,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -53218,7 +53218,8 @@
     "https://houseofsaud.com/": 1,
     "Fox News": 1,
     "Condé Nast Traveller Middle East": 1,
-    "Gulf News": 1
+    "Gulf News": 1,
+    "وكالة الأنباء السعودية": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53287,6 +53288,11 @@
      0
     ],
     "Gulf News": [
+     0,
+     1,
+     0
+    ],
+    "وكالة الأنباء السعودية": [
      0,
      1,
      0
