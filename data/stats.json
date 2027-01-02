@@ -52576,29 +52576,29 @@
    }
   },
   "2027-01-01": {
-   "total": 381,
-   "news": 377,
+   "total": 383,
+   "news": 379,
    "articles": 4,
    "positive": 0,
-   "neutral": 381,
+   "neutral": 383,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 84,
-    "US": 86,
+    "GB": 85,
+    "US": 87,
     "HK": 2,
     "FR": 5,
     "SA": 60
    },
    "topics": {},
    "sources": {
-    "Reuters": 38,
+    "Reuters": 39,
     "Gulf News": 2,
     "https://houseofsaud.com/": 16,
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 50,
+    "The New York Times": 51,
     "Financial Times": 31,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52695,7 +52695,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     38,
+     39,
      0
     ],
     "Gulf News": [
@@ -52725,7 +52725,7 @@
     ],
     "The New York Times": [
      0,
-     50,
+     51,
      0
     ],
     "Financial Times": [
@@ -53191,11 +53191,11 @@
    }
   },
   "2027-01-02": {
-   "total": 22,
-   "news": 21,
+   "total": 23,
+   "news": 22,
    "articles": 1,
    "positive": 0,
-   "neutral": 22,
+   "neutral": 23,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -53217,7 +53217,8 @@
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 1,
     "Fox News": 1,
-    "Condé Nast Traveller Middle East": 1
+    "Condé Nast Traveller Middle East": 1,
+    "Gulf News": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53281,6 +53282,11 @@
      0
     ],
     "Condé Nast Traveller Middle East": [
+     0,
+     1,
+     0
+    ],
+    "Gulf News": [
      0,
      1,
      0
