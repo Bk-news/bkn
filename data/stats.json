@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 619,
-   "news": 616,
+   "total": 625,
+   "news": 622,
    "articles": 3,
    "positive": 0,
-   "neutral": 619,
+   "neutral": 625,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 178,
+    "GB": 183,
     "SA": 73,
-    "US": 174,
+    "US": 175,
     "FR": 3,
     "DE": 1,
     "HK": 1
@@ -51792,7 +51792,7 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 90,
+    "Reuters": 95,
     "The Guardian": 57,
     "Arab News": 51,
     "Bloomberg.com": 38,
@@ -51815,7 +51815,7 @@
     "The Economic Times": 1,
     "Firstpost": 1,
     "Iran International": 1,
-    "AP News": 6,
+    "AP News": 7,
     "اسلام تايمز": 2,
     "Saudi Gazette": 30,
     "CNN": 6,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     90,
+     95,
      0
     ],
     "The Guardian": [
@@ -52045,7 +52045,7 @@
     ],
     "AP News": [
      0,
-     6,
+     7,
      0
     ],
     "اسلام تايمز": [
@@ -52576,29 +52576,29 @@
    }
   },
   "2027-01-01": {
-   "total": 345,
-   "news": 341,
+   "total": 375,
+   "news": 371,
    "articles": 4,
    "positive": 0,
-   "neutral": 345,
+   "neutral": 375,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "GB": 80,
-    "US": 73,
+    "GB": 83,
+    "US": 84,
     "HK": 2,
     "FR": 5,
-    "SA": 52
+    "SA": 60
    },
    "topics": {},
    "sources": {
-    "Reuters": 35,
+    "Reuters": 38,
     "Gulf News": 2,
-    "https://houseofsaud.com/": 12,
+    "https://houseofsaud.com/": 16,
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 40,
+    "The New York Times": 48,
     "Financial Times": 31,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52617,9 +52617,9 @@
     "New Age BD": 1,
     "Saudi Gazette": 19,
     "وكالة الأنباء السعودية": 6,
-    "Arab News": 40,
+    "Arab News": 49,
     "Bloomberg": 2,
-    "AP News": 2,
+    "AP News": 5,
     "Foreign Affairs": 1,
     "The Guardian": 4,
     "The Economist": 2,
@@ -52687,12 +52687,15 @@
     "The Indian Panorama": 1,
     "Modern Ghana": 1,
     "Latest news from Azerbaijan": 2,
-    "Howl.Link": 2
+    "Howl.Link": 2,
+    "WHEC.com": 1,
+    "Mining.com.au": 1,
+    "ABNA English": 1
    },
    "sourceTone": {
     "Reuters": [
      0,
-     35,
+     38,
      0
     ],
     "Gulf News": [
@@ -52702,7 +52705,7 @@
     ],
     "https://houseofsaud.com/": [
      0,
-     12,
+     16,
      0
     ],
     "Bloomberg.com": [
@@ -52722,7 +52725,7 @@
     ],
     "The New York Times": [
      0,
-     40,
+     48,
      0
     ],
     "Financial Times": [
@@ -52817,7 +52820,7 @@
     ],
     "Arab News": [
      0,
-     40,
+     49,
      0
     ],
     "Bloomberg": [
@@ -52827,7 +52830,7 @@
     ],
     "AP News": [
      0,
-     2,
+     5,
      0
     ],
     "Foreign Affairs": [
@@ -53169,19 +53172,34 @@
      0,
      2,
      0
+    ],
+    "WHEC.com": [
+     0,
+     1,
+     0
+    ],
+    "Mining.com.au": [
+     0,
+     1,
+     0
+    ],
+    "ABNA English": [
+     0,
+     1,
+     0
     ]
    }
   },
   "2027-01-02": {
-   "total": 17,
-   "news": 16,
+   "total": 21,
+   "news": 20,
    "articles": 1,
    "positive": 0,
-   "neutral": 17,
+   "neutral": 21,
    "critical": 0,
-   "mbs": 4,
+   "mbs": 5,
    "countries": {
-    "US": 7,
+    "US": 10,
     "JP": 2,
     "GB": 1
    },
@@ -53191,13 +53209,14 @@
     "ClashReport": 2,
     "www.marketscreener.com": 1,
     "Atlantic Council": 1,
-    "AP News": 4,
+    "AP News": 7,
     "Nikkei Asia": 2,
     "BBC": 1,
     "Arab News": 1,
     "NewsBytes": 1,
     "Hindustan Times": 1,
-    "https://houseofsaud.com/": 1
+    "https://houseofsaud.com/": 1,
+    "Fox News": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53222,7 +53241,7 @@
     ],
     "AP News": [
      0,
-     4,
+     7,
      0
     ],
     "Nikkei Asia": [
@@ -53251,6 +53270,11 @@
      0
     ],
     "https://houseofsaud.com/": [
+     0,
+     1,
+     0
+    ],
+    "Fox News": [
      0,
      1,
      0
