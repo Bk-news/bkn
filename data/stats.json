@@ -51774,17 +51774,17 @@
    }
   },
   "2026-12-31": {
-   "total": 625,
-   "news": 622,
+   "total": 641,
+   "news": 638,
    "articles": 3,
    "positive": 0,
-   "neutral": 625,
+   "neutral": 641,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 183,
-    "SA": 73,
-    "US": 175,
+    "GB": 190,
+    "SA": 79,
+    "US": 178,
     "FR": 3,
     "DE": 1,
     "HK": 1
@@ -51792,11 +51792,11 @@
    "topics": {},
    "sources": {
     "Arab News PK": 5,
-    "Reuters": 95,
+    "Reuters": 102,
     "The Guardian": 57,
-    "Arab News": 51,
+    "Arab News": 57,
     "Bloomberg.com": 38,
-    "The New York Times": 90,
+    "The New York Times": 93,
     "Al-Monitor": 13,
     "BBC": 9,
     "The Edge Malaysia": 1,
@@ -51930,7 +51930,7 @@
     ],
     "Reuters": [
      0,
-     95,
+     102,
      0
     ],
     "The Guardian": [
@@ -51940,7 +51940,7 @@
     ],
     "Arab News": [
      0,
-     51,
+     57,
      0
     ],
     "Bloomberg.com": [
@@ -51950,7 +51950,7 @@
     ],
     "The New York Times": [
      0,
-     90,
+     93,
      0
     ],
     "Al-Monitor": [
@@ -52576,16 +52576,16 @@
    }
   },
   "2027-01-01": {
-   "total": 375,
-   "news": 371,
+   "total": 376,
+   "news": 372,
    "articles": 4,
    "positive": 0,
-   "neutral": 375,
+   "neutral": 376,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 83,
-    "US": 84,
+    "US": 85,
     "HK": 2,
     "FR": 5,
     "SA": 60
@@ -52598,7 +52598,7 @@
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 48,
+    "The New York Times": 49,
     "Financial Times": 31,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52725,7 +52725,7 @@
     ],
     "The New York Times": [
      0,
-     48,
+     49,
      0
     ],
     "Financial Times": [
