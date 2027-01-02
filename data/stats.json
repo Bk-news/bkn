@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 176,
-   "news": 174,
+   "total": 177,
+   "news": 175,
    "articles": 2,
    "positive": 0,
-   "neutral": 176,
+   "neutral": 177,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53318,7 +53318,8 @@
     "Khaleej Times": 1,
     "Dawn": 1,
     "Eastern Riverina Chronicle": 1,
-    "صوت الإمارات": 1
+    "صوت الإمارات": 1,
+    "WFLX": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53692,6 +53693,11 @@
      0
     ],
     "صوت الإمارات": [
+     0,
+     1,
+     0
+    ],
+    "WFLX": [
      0,
      1,
      0
