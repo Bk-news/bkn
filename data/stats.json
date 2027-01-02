@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 170,
-   "news": 168,
+   "total": 171,
+   "news": 169,
    "articles": 2,
    "positive": 0,
-   "neutral": 170,
+   "neutral": 171,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53316,7 +53316,8 @@
     "Diario AS": 1,
     "1News.az": 1,
     "Khaleej Times": 1,
-    "Dawn": 1
+    "Dawn": 1,
+    "Eastern Riverina Chronicle": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53680,6 +53681,11 @@
      0
     ],
     "Dawn": [
+     0,
+     1,
+     0
+    ],
+    "Eastern Riverina Chronicle": [
      0,
      1,
      0
