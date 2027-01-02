@@ -52576,16 +52576,16 @@
    }
   },
   "2027-01-01": {
-   "total": 380,
-   "news": 376,
+   "total": 381,
+   "news": 377,
    "articles": 4,
    "positive": 0,
-   "neutral": 380,
+   "neutral": 381,
    "critical": 0,
    "mbs": 5,
    "countries": {
     "GB": 84,
-    "US": 85,
+    "US": 86,
     "HK": 2,
     "FR": 5,
     "SA": 60
@@ -52598,7 +52598,7 @@
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 49,
+    "The New York Times": 50,
     "Financial Times": 31,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52725,7 +52725,7 @@
     ],
     "The New York Times": [
      0,
-     49,
+     50,
      0
     ],
     "Financial Times": [
@@ -53191,11 +53191,11 @@
    }
   },
   "2027-01-02": {
-   "total": 21,
-   "news": 20,
+   "total": 22,
+   "news": 21,
    "articles": 1,
    "positive": 0,
-   "neutral": 21,
+   "neutral": 22,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -53216,7 +53216,8 @@
     "NewsBytes": 1,
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 1,
-    "Fox News": 1
+    "Fox News": 1,
+    "Condé Nast Traveller Middle East": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53275,6 +53276,11 @@
      0
     ],
     "Fox News": [
+     0,
+     1,
+     0
+    ],
+    "Condé Nast Traveller Middle East": [
      0,
      1,
      0
