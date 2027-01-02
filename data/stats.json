@@ -51774,15 +51774,15 @@
    }
   },
   "2026-12-31": {
-   "total": 643,
-   "news": 640,
+   "total": 644,
+   "news": 641,
    "articles": 3,
    "positive": 0,
-   "neutral": 643,
+   "neutral": 644,
    "critical": 0,
    "mbs": 8,
    "countries": {
-    "GB": 190,
+    "GB": 191,
     "SA": 80,
     "US": 179,
     "FR": 3,
@@ -51798,7 +51798,7 @@
     "Bloomberg.com": 38,
     "The New York Times": 93,
     "Al-Monitor": 13,
-    "BBC": 9,
+    "BBC": 10,
     "The Edge Malaysia": 1,
     "Anadolu Ajansı": 2,
     "https://houseofsaud.com/": 17,
@@ -51961,7 +51961,7 @@
     ],
     "BBC": [
      0,
-     9,
+     10,
      0
     ],
     "The Edge Malaysia": [
@@ -52582,29 +52582,29 @@
    }
   },
   "2027-01-01": {
-   "total": 394,
-   "news": 390,
-   "articles": 4,
+   "total": 401,
+   "news": 396,
+   "articles": 5,
    "positive": 0,
-   "neutral": 394,
+   "neutral": 401,
    "critical": 0,
    "mbs": 5,
    "countries": {
-    "GB": 88,
-    "US": 90,
+    "GB": 90,
+    "US": 95,
     "HK": 3,
     "FR": 5,
     "SA": 61
    },
    "topics": {},
    "sources": {
-    "Reuters": 40,
+    "Reuters": 41,
     "Gulf News": 2,
     "https://houseofsaud.com/": 16,
     "Bloomberg.com": 6,
     "houseofsaud.com": 6,
     "Al-Monitor": 14,
-    "The New York Times": 53,
+    "The New York Times": 56,
     "Financial Times": 32,
     "Pakistan Observer": 1,
     "Ynetnews": 2,
@@ -52625,10 +52625,10 @@
     "وكالة الأنباء السعودية": 6,
     "Arab News": 50,
     "Bloomberg": 2,
-    "AP News": 5,
+    "AP News": 7,
     "Foreign Affairs": 1,
     "The Guardian": 6,
-    "The Economist": 2,
+    "The Economist": 3,
     "The Peninsula Qatar": 2,
     "www.taghribnews.com": 2,
     "Daily Observer": 2,
@@ -52703,7 +52703,7 @@
    "sourceTone": {
     "Reuters": [
      0,
-     40,
+     41,
      0
     ],
     "Gulf News": [
@@ -52733,7 +52733,7 @@
     ],
     "The New York Times": [
      0,
-     53,
+     56,
      0
     ],
     "Financial Times": [
@@ -52838,7 +52838,7 @@
     ],
     "AP News": [
      0,
-     5,
+     7,
      0
     ],
     "Foreign Affairs": [
@@ -52853,7 +52853,7 @@
     ],
     "The Economist": [
      0,
-     2,
+     3,
      0
     ],
     "The Peninsula Qatar": [
@@ -53209,18 +53209,18 @@
    }
   },
   "2027-01-02": {
-   "total": 70,
-   "news": 68,
+   "total": 102,
+   "news": 100,
    "articles": 2,
    "positive": 0,
-   "neutral": 70,
+   "neutral": 102,
    "critical": 0,
-   "mbs": 8,
+   "mbs": 9,
    "countries": {
-    "US": 19,
+    "US": 29,
     "JP": 3,
-    "GB": 12,
-    "SA": 7,
+    "GB": 18,
+    "SA": 17,
     "FR": 4,
     "HK": 2
    },
@@ -53230,10 +53230,10 @@
     "ClashReport": 2,
     "www.marketscreener.com": 1,
     "Atlantic Council": 1,
-    "AP News": 9,
+    "AP News": 12,
     "Nikkei Asia": 3,
-    "BBC": 4,
-    "Arab News": 5,
+    "BBC": 6,
+    "Arab News": 11,
     "NewsBytes": 1,
     "Hindustan Times": 1,
     "https://houseofsaud.com/": 2,
@@ -53247,20 +53247,25 @@
     "Mediaite": 1,
     "Bloomberg": 1,
     "The Hindu": 1,
-    "Saudi Gazette": 3,
+    "Saudi Gazette": 8,
     "Anadolu Ajansı": 1,
-    "Al-Monitor": 3,
+    "Al-Monitor": 8,
     "France 24": 3,
     "Financial Times": 2,
     "South China Morning Post": 2,
     "Le Monde.fr": 1,
-    "Reuters": 3,
+    "Reuters": 7,
     "Business Recorder": 1,
-    "The New York Times": 2,
+    "The New York Times": 4,
     "The Economist": 1,
     "Facebook": 1,
     "MEAWW News": 1,
-    "Nacionale": 1
+    "Nacionale": 1,
+    "Newsmax": 1,
+    "Caspian Post": 1,
+    "NewsCord": 1,
+    "IraqiNews": 1,
+    "Breakingthenews.net": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53285,7 +53290,7 @@
     ],
     "AP News": [
      0,
-     9,
+     12,
      0
     ],
     "Nikkei Asia": [
@@ -53295,12 +53300,12 @@
     ],
     "BBC": [
      0,
-     4,
+     6,
      0
     ],
     "Arab News": [
      0,
-     5,
+     11,
      0
     ],
     "NewsBytes": [
@@ -53370,7 +53375,7 @@
     ],
     "Saudi Gazette": [
      0,
-     3,
+     8,
      0
     ],
     "Anadolu Ajansı": [
@@ -53380,7 +53385,7 @@
     ],
     "Al-Monitor": [
      0,
-     3,
+     8,
      0
     ],
     "France 24": [
@@ -53405,7 +53410,7 @@
     ],
     "Reuters": [
      0,
-     3,
+     7,
      0
     ],
     "Business Recorder": [
@@ -53415,7 +53420,7 @@
     ],
     "The New York Times": [
      0,
-     2,
+     4,
      0
     ],
     "The Economist": [
@@ -53434,6 +53439,31 @@
      0
     ],
     "Nacionale": [
+     0,
+     1,
+     0
+    ],
+    "Newsmax": [
+     0,
+     1,
+     0
+    ],
+    "Caspian Post": [
+     0,
+     1,
+     0
+    ],
+    "NewsCord": [
+     0,
+     1,
+     0
+    ],
+    "IraqiNews": [
+     0,
+     1,
+     0
+    ],
+    "Breakingthenews.net": [
      0,
      1,
      0
