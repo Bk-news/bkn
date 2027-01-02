@@ -52582,11 +52582,11 @@
    }
   },
   "2027-01-01": {
-   "total": 415,
-   "news": 410,
+   "total": 416,
+   "news": 411,
    "articles": 5,
    "positive": 0,
-   "neutral": 415,
+   "neutral": 416,
    "critical": 0,
    "mbs": 5,
    "countries": {
@@ -52676,7 +52676,7 @@
     "Defence24.com": 1,
     "Forbes Middle East": 1,
     "TradeArabia": 1,
-    "EnergyNow.com": 8,
+    "EnergyNow.com": 9,
     "International Business Times": 1,
     "Cityairnews": 1,
     "Al Jazeera": 1,
@@ -53096,7 +53096,7 @@
     ],
     "EnergyNow.com": [
      0,
-     8,
+     9,
      0
     ],
     "International Business Times": [
@@ -53227,11 +53227,11 @@
    }
   },
   "2027-01-02": {
-   "total": 155,
-   "news": 153,
+   "total": 159,
+   "news": 157,
    "articles": 2,
    "positive": 0,
-   "neutral": 155,
+   "neutral": 159,
    "critical": 0,
    "mbs": 10,
    "countries": {
@@ -53276,7 +53276,7 @@
     "Business Recorder": 1,
     "The New York Times": 4,
     "The Economist": 1,
-    "Facebook": 1,
+    "Facebook": 2,
     "MEAWW News": 1,
     "Nacionale": 1,
     "Newsmax": 1,
@@ -53309,7 +53309,10 @@
     "Dubai Eye 103.8": 1,
     "The Brussels Times": 1,
     "وكالة سوا الإخبارية": 1,
-    "Industry Odisha": 1
+    "Industry Odisha": 1,
+    "X": 1,
+    "شفق نيوز": 1,
+    "매일경제": 1
    },
    "sourceTone": {
     "The Washington Post": [
@@ -53474,7 +53477,7 @@
     ],
     "Facebook": [
      0,
-     1,
+     2,
      0
     ],
     "MEAWW News": [
@@ -53638,6 +53641,21 @@
      0
     ],
     "Industry Odisha": [
+     0,
+     1,
+     0
+    ],
+    "X": [
+     0,
+     1,
+     0
+    ],
+    "شفق نيوز": [
+     0,
+     1,
+     0
+    ],
+    "매일경제": [
      0,
      1,
      0
